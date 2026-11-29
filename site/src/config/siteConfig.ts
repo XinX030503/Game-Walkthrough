@@ -62,7 +62,6 @@ export const siteConfig: SiteConfig = {
 		"流程攻略",
 		"支线任务",
 		"BOSS 攻略",
-		"八方旅人",
 		"单机游戏",
 		"Game Walkthrough",
 	],
