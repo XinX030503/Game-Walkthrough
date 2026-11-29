@@ -1,7 +1,7 @@
-# 已删除的《歧路旅人 II》旧地址，跳转到归档页
-/octopath-traveler-2/ /archive/ 302
-/octopath-traveler-2 /archive/ 302
-/posts/octopath-traveler-2/ /archive/ 302
-/posts/octopath-traveler-2 /archive/ 302
+# 已删除的互动版《歧路旅人 II》，跳转到归档页
 /guides/octopath-traveler-2/ /archive/ 302
 /guides/octopath-traveler-2/* /archive/ 302
+
+# 旧版 Starlight 地址跳转到新的文章地址
+/octopath-traveler-2/ /posts/octopath-traveler-2/ 301
+/octopath-traveler-2 /posts/octopath-traveler-2/ 301
