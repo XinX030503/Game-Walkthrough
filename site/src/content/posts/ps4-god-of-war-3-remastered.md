@@ -1,8 +1,8 @@
 ---
 title: PS4《战神 III 重制版》白金攻略
 published: 2026-11-29
-updated: 2026-11-29
-description: PS4《战神 III 重制版》白金攻略：本体 35 杯、两轮路线规划、可错过奖杯清单、三类收集品各 12 件与 10 件 Godly Possessions、Claws of Hades 九魂灵、七项奥林匹斯挑战与 Titan 难度通关。
+updated: 2026-12-03
+description: PS4《战神 III 重制版》白金攻略：本体 35 杯、两轮路线规划、可错过奖杯清单、按主线地点清扫的三类收集品与 10 件 Godly Possessions、Claws of Hades 九魂灵、七项奥林匹斯挑战与 Titan 难度通关。
 tags: [战神, God of War, 动作冒险, 攻略, 奖杯]
 category: 游戏攻略
 pinned: true
@@ -131,46 +131,110 @@ pinned: true
 
 - **条件**：分别取得 12 枚 Gorgon Eye、12 根 Phoenix Feather、12 个 Minotaur Horn。
 - **分类 / 时机**：可错过；沿主线逐区收集。
-- **计数说明**：每类都至少需要 12 件来升满对应计量条。游戏内有额外同类宝箱，漏掉少数箱子仍能集满；达到上限后，同类箱会改给红魂。无需把后续所有冗余箱都当成额外目标。收集数可在暂停菜单的 Treasures / 收藏信息中核对。
-- **路线索引**：以下每类列出一条可集满的 12 件路线。按括号内地标检查；拿到第 12 件后，对应奖杯会跳出。
+- **计数说明**：每类强化计量条升满需要 12 件；本路线各列出一条能取得 12 件的主线路线。游戏另有冗余同类宝箱，漏掉少数仍可补足；计量条满后后续同类箱会改给红魂。多余宝箱仍值得顺手打开，以补充 Maxed Out! 所需红魂。
+- **路线顺序**：离开地点后不能用章节选择返回。取得 Bow of Apollo、Head of Helios 或 Nemesis Whip 后才可开对应暗门 / 宝箱；若路线描述提到这些工具，先确认已取得再继续推进。
 
-| 序号 | Gorgon Eye（生命） | Phoenix Feather（魔法） | Minotaur Horn（道具） |
-|---:|---|---|---|
-| 1 | Realm of Hades：摆荡到远侧后落到下层平台，红魂箱右侧还有 Gorgon Eye | Realm of Hades：取得 Bow 后用蓄力火箭烧掉左上方藤蔓，再借上升气流到高台 | Realm of Hades：用火箭烧掉小片藤蔓，露出 Minotaur Horn 宝箱 |
-| 2 | Realm of Hades：爬到最上层后先向左绕到角落开箱，再继续走主路 | Hades Puzzle：乘新升起的气流上行，爬上铁笼开门，Hades Arm 秘密房间尽头宝箱 | Judges of the Underworld：走出隧道后右侧有隐藏传送门，进入拿 Minotaur Horn |
-| 3 | Judges of the Underworld：完成试炼后回存档点，再往左下跳到左侧平台 | Palace of Hades：转动机关、爬中央树后上右侧；到上层走左侧后方梯子，右后方宝箱 | City of Olympia：用 Bow 引 Harpy 到右侧边缘，骑到最右高台，和 Gorgon Eye 同处一层 |
-| 4 | The Forge：与 Hephaestus 交谈后往左，大型 Hades 门左侧的宝箱 | Path of Eos：到手攀绳索处先向下爬，拿 Feather 后再继续 | City of Olympia：取得 Head 后照亮右下方闪光点，显出宝箱 |
-| 5 | City of Olympia：用 Bow 引最后一只 Harpy 到右侧，骑到最右高台 | Chain of Balance：落到看似摇晃的平台后用 Head 显出物品箱 | The Caverns：落到巨大箱体上后，角落里有物品箱 |
-| 6 | Path of Eos：存档点后方的隐蔽物品箱 | Olympian Citadel：落到壁画平台后，用 Head 照左下方显出物品箱 | Olympian Citadel：击败敌人后、进门前走最左侧小路 |
-| 7 | Path of Eos：到达生命与魔法箱的平台后，用 Head 照脚手架后方暗区 | Flame of Olympus Puzzle：向左借 Icarus Vent 到上层平台，取左侧 Feather | Hercules 战斗后：从他坠入水池的房间出水，回头朝镜头方向找物品箱 |
-| 8 | Flame of Olympus：用 Head 显出北侧链条区域左边的密室 | Hercules 战斗后：与 Pandora 交谈后，用 Head 照房间右侧 | Aphrodite’s Chamber：进门先往右，角落小凹室内的物品箱 |
-| 9 | Flame of Olympus Puzzle：拉杆乘电梯下行，到楼梯底用 Head 显出物品箱 | Tartarus：沿下坡路向右走，路边显眼宝箱 | Daedalus’ Workshop：转动 Ballista 向左射击后，用绳索到右上平台，再滑翔到最左侧绳索 |
-| 10 | Hercules 战斗后：他坠入水池的房间，右侧物品箱 | Gates of Tisiphone：去存档点的路上，左侧物品箱 | Daedalus’ Workshop：从 Ballista 平台落下木杆后朝镜头方向，红魂箱旁的物品箱 |
-| 11 | Daedalus’ Workshop：再次发射 Ballista 后沿绳索到右上平台 | Daedalus’ Workshop：调整 Ballista 降下平台，走下去拿到与 Daedalus’ Schematics 同处的物品箱 | Hera’s Garden Part 2：踩中央地板机关后越过栅栏，走新楼梯、开门下梯，再滑翔进左侧小门 |
-| 12 | Hera’s Garden：击败 Satyrs 后，先杀挡在生命箱前的平民，再回头往右找两只红魂箱旁的隐藏物品箱 | Hera’s Garden：回到存档点后走左侧岔路，用 Head 显出宝箱 | The Caverns：Scorpion 后段的 Cyclops 战中，骑 Berserker 清敌后检查两只物品箱，末箱为 Minotaur Horn |
+#### 按主线地点清扫（12 + 12 + 12 + 10）
 
-- **注意**：编号按攻略路线而非宝箱在游戏里的固定编号。部分物品需先取得 Bow、Head 或 Nemesis Whip 才能到达；不要在取得对应工具前强行跳过机关。
+以下每项前的复选框可逐个核对。Gorgon Eye、Phoenix Feather、Minotaur Horn 的编号只表示本路线的目标次序，不代表游戏记录里的固定宝箱编号。
+
+**Heart of Gaia**
+
+- [ ] Godly Possession：爬上心脏右侧的藤蔓，到上方凹处拾取 Zeus’ Eagle。
+
+**Realm of Hades**
+
+- [ ] Gorgon Eye #1：取得 Blades of Exile 后摆荡到下层平台，沿平台边缘绕到宝箱后侧。
+- [ ] Gorgon Eye #2：爬到最上层后先向左绕到角落开箱，再继续主路。
+- [ ] Phoenix Feather #1：取得 Bow of Apollo 后烧掉高处门洞的藤蔓，借气流进入门内开箱。
+- [ ] Minotaur Horn #1：用 Bow 烧掉小片藤蔓，露出 Minotaur Horn 宝箱。
+
+**The Three Judges / Hades Arm 秘密房间**
+
+- [ ] Gorgon Eye #3：从存档点走到大链条旁机关，沿断裂楼梯跳到左侧平台。
+- [ ] Minotaur Horn #2：完成试炼并打开蓝色传送门；经过隧道后右转进入另一蓝色传送门。
+- [ ] Phoenix Feather #2：在推燃烧植物罐、升起铁笼的房间继续借气流爬到笼顶，打开正前方门进入 Hades Arm 房间；房间尽头开箱。此处同时解锁 Mr. Hand。
+
+**The Forge / Palace of Hades**
+
+- [ ] Gorgon Eye #4：与 Hephaestus 交谈后绕过水池，上楼到大门前，开左侧半隐蔽宝箱。
+- [ ] Phoenix Feather #3：在 Hades 雕像房间沿左侧走道到尽头，爬右侧梯子并走入窄道。
+- [ ] Godly Possession：击败 Hades 后潜入 Styx 右侧并下潜至河底，拾取 Hades’ Helm；离开水域前确认已拿到。
+
+**City of Olympia**
+
+- [ ] Minotaur Horn #3、Gorgon Eye #5：用 Bow 引第二只 Harpy 到高处平台；左箱是 Gorgon Eye，右箱是 Minotaur Horn。
+- [ ] Godly Possession：取得 Head of Helios 后回到 Helios 尸体旁，检查右侧拾取 Helios’ Shield。
+- [ ] Minotaur Horn #4：在尸体右侧短栏杆处用 Head of Helios 显出隐藏箱。
+
+**The Path of Eos**
+
+- [ ] Gorgon Eye #6：用 Head of Helios 打开尸体附近暗门，出隧道后沿左侧绕到宝箱。
+- [ ] Phoenix Feather #4：到手攀绳索前先向下爬墙，落到底部开身后宝箱。
+- [ ] Gorgon Eye #7：到达生命与魔法箱的平台后，用 Head 照脚手架后方暗区显出宝箱。
+
+**Chain of Balance / The Caverns**
+
+- [ ] Phoenix Feather #5：落到看似摇晃的平台后，用 Head 显出物品箱。
+- [ ] Minotaur Horn #5：继续爬上链条、落到巨大方块后，用 Head 照中央链条旁右侧角落的金色闪光。
+
+**The Flame of Olympus / Olympian Citadel / Grand Vestibule / Upper Chamber of the Flame**
+
+- [ ] Gorgon Eye #8：在 Flame of Olympus 房间走到北侧大链条，用 Head 照链条左侧墙板，进入蓝晶石旁的密室。
+- [ ] Godly Possession：追逐 Hermes 并用投石器撞毁他脚下雕像后，回到雕像头右侧拾取 Hermes’ Coin。
+- [ ] Phoenix Feather #6：落到 Olympian Citadel 的壁画平台后，用 Head 照左下方显出宝箱。
+- [ ] Minotaur Horn #6：在 Grand Vestibule 击败装甲独眼巨人后、进门前走左侧小路。
+- [ ] Phoenix Feather #7：在 Flame of Olympus Puzzle 向左借 Icarus Vent 到上层平台，开左侧宝箱。
+- [ ] Gorgon Eye #9：拉杆乘电梯下行，到楼梯底部用 Head 显出宝箱。
+
+**The Forum / Poseidon’s Chamber**
+
+- [ ] Godly Possession：击败 Hercules 后潜入落水池底、他的身体下方，拾取 Hercules’ Shoulder Guard。
+- [ ] Minotaur Horn #7：离开水池后检查水池另一侧的物品箱。
+- [ ] Gorgon Eye #10：Hercules 身体落入水池后的房间，右侧物品箱。
+- [ ] Godly Possession：到 Poseidon 公主所在房间，检查右侧最深处角落，拾取 Poseidon’s Conch Shell。
+- [ ] Phoenix Feather #8：与 Pandora 交谈后，用 Head 照房间右侧显出宝箱。
+
+**Aphrodite’s Chamber**
+
+- [ ] Minotaur Horn #8：进门后绕右侧柱子，到暗色小凹室开箱。
+- [ ] Godly Possession：不要直接上床；沿床侧走道跳滑翔到床后隐藏平台，拾取 Aphrodite’s Garter。
+
+**Tartarus / Gates of Tisiphone / Pit of Tartarus**
+
+- [ ] Phoenix Feather #9：进入 Tartarus 后沿下坡路向右走，开路边宝箱。
+- [ ] Phoenix Feather #10：打开 Gates of Tisiphone 并进入 Pit of Tartarus 后，经过大门立即检查左侧半遮蔽宝箱。
+
+**The Forge（击败 Hephaestus 后）**
+
+- [ ] Godly Possession：取得 Nemesis Whip、击败 Hephaestus 后，跳过左侧缺口到原 Tartarus 大门旁，在废墟附近拾取 Hephaestus’ Ring；离开熔炉前确认已拿到。
+
+**Upper Gardens / Daedalus’ Workshop**
+
+- [ ] Minotaur Horn #9：转动 Ballista 向左射击后沿绳索到右上平台，再滑翔到最左侧绳索。
+- [ ] Gorgon Eye #11：再次发射 Ballista 后沿绳索到右上平台开箱。
+- [ ] Phoenix Feather #11、Godly Possession：调整 Ballista 降下平台，走下去拿到与 Daedalus’ Schematics 同处的物品箱；两件都要拾取。
+- [ ] Minotaur Horn #10：从 Ballista 平台落下木杆后朝镜头方向，打开红魂箱旁的物品箱。
+
+**Hera’s Garden**
+
+- [ ] Phoenix Feather #12：回到存档点后走左侧岔路，用 Head 显出宝箱。
+- [ ] Godly Possession：经过剧情后检查存档点左侧地面，拾取 Hera’s Chalice。
+- [ ] Gorgon Eye #12：击败 Satyrs 后清掉生命箱前的平民，再回到右侧；两只红魂箱旁还有隐藏物品箱。
+- [ ] Minotaur Horn #11：踩中央地板机关后越过栅栏，走新楼梯、开门下梯，再滑翔进左侧小门。
+
+**The Caverns（Scorpion 后段）**
+
+- [ ] Minotaur Horn #12：Scorpion 战后骑 Berserker 清理 Cyclops，检查后段两只物品箱，末箱是 Minotaur Horn。
+
+- **注意**：这条路线收齐即满足三个强化收集奖杯；游戏后续还有额外同类宝箱可补漏，强化计量满后也可继续开箱取得红魂。
 
 ### Priceless（金）
 
 - **条件**：收齐全部 10 件 Godly Possessions。
 - **分类 / 时机**：可错过；均为地图中的实体遗物，捡起即计数。
-- **攻略 / 清单**：
-
-| 遗物 | 位置与拿法 |
-|---|---|
-| Zeus’ Eagle | Gaia’s Heart：心脏右侧晶体旁爬藤蔓，到上方凹处拾取 |
-| Hades’ Helm | 击败 Hades 后存档并跳入 Styx，径直潜到河底，再回游时拾取 |
-| Helios’ Shield | 取得 Head of Helios 后，在尸体所在区域右上角拾取 |
-| Hermes’ Coin | 击败 Hermes 后恢复控制，拾取雕像头后方的硬币 |
-| Hercules’ Shoulder Guard | Hercules 的身体坠入水池后，绕到身体上侧并潜到底部 |
-| Poseidon’s Conch Shell | Hercules 战斗后身体坠入水池的房间，检查右侧最深处角落 |
-| Aphrodite’s Garter | Aphrodite’s Chamber：先到床左侧，经过两只红魂箱后双跳滑翔到床后 |
-| Hephaestus’ Ring | Tartarus：沿路到存档点前，空水池左侧的遗物 |
-| Daedalus’ Schematics | Daedalus’ Workshop：操作 Ballista 降下平台后走下去，在平台下层拿遗物与同处的 Phoenix Feather |
-| Hera’s Chalice | Hera’s Garden：拿到 Phoenix Feather #12 后返回存档点，再沿左路继续拾取 |
-
-- **注意**：Hades’ Helm 很容易在击败 Hades 后直接游走而错过；与 Hades Arm 房间不是同一个地点。Godly Possessions 的作弊效果留到不计奖杯的游玩时再启用。
+- **攻略**：10 件遗物已合并进上方「按主线地点清扫」路线，按流程勾选 Godly Possession 项即可；Hades’ Helm 与 Hades Arm 秘密房间是不同地点。
+- **注意**：Godly Possessions 的作弊效果会影响奖杯判定；留到不计奖杯的游玩时再启用。
 
 ### Maxed Out!（银）
 
