@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>女神异闻录 4 Revival | 实体版店铺特典专区</title>
 <style>
   :root {
@@ -47,7 +47,7 @@
     overflow-x: hidden;
   }
 
-  .nowrap { white-space: nowrap; }
+  .nowrap, .keep-short { white-space: nowrap; }
 
   .source-link { color: inherit; text-decoration: none; }
   .source-link:hover, .source-link:focus-visible { text-decoration: underline; }
@@ -823,7 +823,7 @@
   /* Part 3: Subtitle (Original Japanese / foreign channel name) */
   .shop-ja {
     margin-top: 3px;
-    font-size: 14.5px;
+    font-size: 15.5px;
     line-height: 1.38;
     color: var(--p4-muted);
     overflow-wrap: anywhere;
@@ -831,7 +831,7 @@
   .card-paid .shop-ja,
   .card-special .shop-ja {
     margin-top: 4px;
-    font-size: 15px;
+    font-size: 16px;
   }
 
   /* Part 4: Thin divider + Theme-highlighted item title & details */
@@ -880,8 +880,8 @@
     margin-top: 9px;
     list-style: none;
     display: grid;
-    gap: 6px;
-    font-size: 16.5px;
+    gap: 7px;
+    font-size: 17.5px;
     line-height: 1.5;
     color: #e4ecfb;
   }
@@ -908,8 +908,8 @@
 
   /* Part 5: Optional bottom extra note (omitted when none) */
   .note {
-    margin-top: 7px;
-    font-size: 15px;
+    margin-top: 8px;
+    font-size: 16.5px;
     line-height: 1.46;
     color: var(--p4-sub);
   }
@@ -918,11 +918,11 @@
   }
   .bhighlight {
     margin-top: auto;
-    padding: 8px 12px;
+    padding: 9px 13px;
     border-radius: 6px;
     background: rgba(255, 243, 0, 0.11);
     border-left: 3px solid var(--p4-yellow);
-    font-size: 15px;
+    font-size: 16.5px;
     line-height: 1.48;
     color: #fff6a8;
   }
@@ -1134,6 +1134,66 @@
   body.export-module main { padding-top: 34px; padding-bottom: 26px; gap: 0; }
   body.export-module main[data-empty="true"] { display: none !important; }
   body.export-module footer { margin-top: 12px; margin-bottom: 34px; }
+
+  /* ================= 360px SINGLE-COLUMN MOBILE REFLOW (ONLY <= 640px) ================= */
+  @media (max-width: 640px) {
+    html, body, .hero, main { width: 100% !important; max-width: 100% !important; }
+    .hero-stage { height: auto; padding-bottom: 22px; }
+    .hero-slash, .hero-slash-edge, .hero-bg-flower { display: none; }
+    .hero-left { width: 100%; height: auto; padding: 22px 16px 14px; }
+    .hero-kicker { font-size: 12px; letter-spacing: 1.4px; }
+    .hero-logo { width: 190px; margin: 10px 0 6px; }
+    .hero-title { font-size: 26px; letter-spacing: 0.6px; }
+    .hero-sub { font-size: 11.5px; letter-spacing: 1.4px; }
+    .hero-sub::after { display: none; }
+    .date-badge { font-size: 13px; white-space: normal; padding: 6px 10px; line-height: 1.4; }
+    .plat-line { font-size: 13.5px; }
+    .plat-tag { font-size: 12.5px; }
+    .hero-right { position: relative; top: auto; right: auto; z-index: 5; width: 100%; padding: 6px 16px 0; }
+    .pkg-frame { width: 220px; transform: none; }
+    .pkg-stamp { position: static; margin-top: 8px; text-align: center; font-size: 13px; }
+    .tv-bar { height: 24px; }
+    main .tv-bar { margin: 0 -14px; }
+    .tv-bar-label { font-size: 10.5px; letter-spacing: 1.4px; padding: 2px 10px; }
+    .hero-strip { padding: 16px 14px 20px; gap: 14px; }
+    .stat-bar { grid-template-columns: 1fr; gap: 10px; }
+    .stat-box { justify-content: flex-start; padding: 11px 14px; }
+    .stat-num { font-size: 28px; }
+    .stat-lbl { font-size: 14.5px; white-space: normal; }
+    .info-panel { padding: 13px 14px; font-size: 14px; gap: 10px; }
+    .info-row { flex-direction: column; gap: 5px; }
+    .info-tag { font-size: 12.5px; min-width: 0; }
+    .guide-full { padding: 14px; }
+    .g-title { font-size: 17px; }
+    .g-badge, .g-ai-tag { font-size: 12px; }
+    .g-disclaimer { font-size: 12.5px; }
+    .g-list li { font-size: 14px; line-height: 1.55; }
+    main { padding: 24px 14px 16px; gap: 28px; }
+    .shead-en { font-size: 12px; letter-spacing: 3px; }
+    .shead-title-row::before, .shead-title-row::after { display: none; }
+    .shead h2 { font-size: 21px; white-space: normal; flex-wrap: wrap; justify-content: center; letter-spacing: 0.6px; }
+    .scount { font-size: 13px; padding: 3px 10px; }
+    .sdesc { font-size: 13.5px; line-height: 1.5; }
+    .grid-3, .grid-2 { grid-template-columns: 1fr !important; gap: 14px; }
+    .thumb, .card-paid .thumb, .card-special .thumb { height: 220px; padding: 42px 12px 12px; }
+    .cat, .card-paid .cat, .card-special .cat { font-size: 12.5px; padding: 3px 8px; }
+    .ribbon, .card-paid .ribbon, .card-special .ribbon { font-size: 12px; padding: 4px 9px; }
+    .cbody, .card-paid .cbody, .card-special .cbody { padding: 13px 14px 15px; }
+    .shop-zh, .card-paid .shop-zh, .card-special .shop-zh { font-size: 18px; }
+    .shop-zh.merged { font-size: 16.5px; white-space: normal; }
+    .shop-ja, .card-paid .shop-ja, .card-special .shop-ja { font-size: 13px; }
+    .bonus, .card-paid .bonus, .card-special .bonus { font-size: 16px; }
+    .blist { font-size: 14px; }
+    .note, .bhighlight { font-size: 13.5px; line-height: 1.5; }
+    .nowrap { white-space: normal; }
+    .keep-short { white-space: nowrap; }
+    footer { margin: 20px 14px 24px; }
+    .footer-inner { padding: 18px 16px; }
+    .ft-title { font-size: 19px; }
+    .ft-en { font-size: 11px; letter-spacing: 2px; }
+    footer ul { font-size: 13.5px; line-height: 1.55; }
+    .footer-meta { flex-direction: column; align-items: flex-start; white-space: normal; font-size: 12.5px; gap: 6px; }
+  }
 </style>
 <link rel="icon" href="/favicon/firefly-32.png" type="image/png">
 
@@ -1361,11 +1421,20 @@
     border-color: rgba(56, 176, 255, 0.45);
     color: #8fd3ff;
   }
-  .bw-plat-pill.plat-switch2,
-  .bw-plat-pill.plat-switch {
-    background: rgba(255, 58, 92, 0.15);
-    border-color: rgba(255, 92, 122, 0.45);
+  .bw-plat-pill.plat-ps4 {
+    background: rgba(79, 70, 229, 0.18);
+    border-color: rgba(129, 140, 248, 0.48);
+    color: #b7c2ff;
+  }
+  .bw-plat-pill.plat-switch2 {
+    background: rgba(255, 58, 92, 0.16);
+    border-color: rgba(255, 92, 122, 0.48);
     color: #ff9eb0;
+  }
+  .bw-plat-pill.plat-switch {
+    background: rgba(249, 115, 22, 0.16);
+    border-color: rgba(251, 146, 60, 0.48);
+    color: #fdba74;
   }
   .bw-plat-pill.plat-pc {
     background: rgba(46, 230, 122, 0.14);
@@ -1376,6 +1445,11 @@
     background: rgba(34, 197, 94, 0.15);
     border-color: rgba(74, 222, 128, 0.45);
     color: #86efac;
+  }
+  .bw-plat-pill.plat-other {
+    background: rgba(168, 85, 247, 0.15);
+    border-color: rgba(192, 132, 252, 0.42);
+    color: #e2c6ff;
   }
   .bw-plat-pill.is-coming-soon {
     background: rgba(255, 255, 255, 0.04);
@@ -1760,9 +1834,9 @@
         <div class="hero-meta-badges">
           <div class="date-badge">PS5 版 2027年2月18日 <span class="sep">|</span> Switch 2 版 2027年5月20日</div>
           <div class="plat-line">
-            PS5 / Switch 2 日版实体版
+            PS5 / <span class="keep-short">Switch 2</span> 日版实体版
             <span class="plat-tag">普通版 ¥9,900</span>
-            <span class="plat-tag">豪华版 ¥18,480</span>
+            <span class="plat-tag">豪华版 ¥18,480（仅 PS5）</span>
           </div>
         </div>
       </div>
@@ -1824,7 +1898,7 @@
         <ul class="g-list">
           <li><em>大尺寸收藏优先</em>：<strong>Bic Camera 集团 3 店</strong>（原创 B2 挂轴）与 <strong>Gamers</strong>（原创 B2 布海报）展示感最强；桌面摆件可看 <strong>BOOKOFF</strong> 亚克力画板或 <strong>Seven Net</strong> 亚克力手机支架。</li>
           <li><em class="r">特色与多件套周边</em>：<strong>日亚</strong>独家附赠「堂岛菜菜子语音钥匙扣」；想一次收齐多位角色可选 <strong>AmiAmi</strong>（方形徽章 8 款套装）或 <strong>Animate</strong>（亚克力钥匙扣 5 件套装）。</li>
-          <li><em class="c">自选角色与下单提醒</em>：<strong>乐天 Books</strong> 支持 8 款角色任选 1 款，需进入对应角色页下单；<strong>日亚</strong>与 <strong>Seven Net</strong> 均存在无特典普通链接，付款前务必核对商品标题。</li>
+          <li><em class="c">自选角色与下单提醒</em>：<strong>乐天 Books</strong> 支持 8 款角色任选 1 款，请从专题页或检索页选款下单（部分详情页暂不可用）；<strong>日亚</strong>与 <strong>Seven Net</strong> 均存在无特典普通链接，付款前务必核对商品标题。</li>
         </ul>
       </aside>
     </div>
@@ -1854,10 +1928,10 @@
           </div>
           <div class="cbody">
             <div class="shop-zh merged" data-card-shop><a class="source-link" href="https://www.biccamera.com/bc/item/15194138/" target="_blank" rel="noopener noreferrer">Bic Camera 网店</a> · <a class="source-link" href="https://www.kojima.net/ec/prod_detail.html?prod=2919200225978&amp;sku=2919200225978" target="_blank" rel="noopener noreferrer">Kojima 网店</a> · <a class="source-link" href="https://a.sofmap.com/product_detail.aspx?sku=80052380" target="_blank" rel="noopener noreferrer">秋叶原 Sofmap 网店</a></div>
-            <div class="shop-ja" data-card-shop-orig>ビックカメラ.com／コジマネット／アキバ☆ソフマップ</div>
+            <div class="shop-ja" data-card-shop-orig>ビックカメラ.com／コジマネット／<span class="keep-short">アキバ☆ソフマップ</span></div>
             <div class="rule"></div>
             <div class="bonus" data-card-detail>Bic Camera 集团 原创 B2 挂轴</div>
-            <div class="note">Kojima 的 Switch 2 版预约入口暂未开放</div>
+            <div class="note" data-card-note>Kojima 的 Switch 2 预约入口暂未开放</div>
           
             <div class="bw-plat-bar is-multi is-compact"><div class="bw-plat-shop-row"><span class="bw-plat-shop-label">Bic Camera</span><div class="bw-plat-row-pills"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.biccamera.com/bc/item/15194138/" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.biccamera.com/bc/item/15194139/" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.biccamera.com/bc/item/15603624/" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div></div><div class="bw-plat-shop-row"><span class="bw-plat-shop-label">Kojima</span><div class="bw-plat-row-pills"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.kojima.net/ec/prod_detail.html?prod=2919200225978&amp;sku=2919200225978" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.kojima.net/ec/prod_detail.html?prod=2919200225985&amp;sku=2919200225985" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch2 is-coming-soon" data-plat="Switch 2">Switch 2 暂未开放</span></div></div><div class="bw-plat-shop-row"><span class="bw-plat-shop-label">Sofmap</span><div class="bw-plat-row-pills"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://a.sofmap.com/product_detail.aspx?sku=80052380" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://a.sofmap.com/product_detail.aspx?sku=80052381" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://a.sofmap.com/product_detail.aspx?sku=80054473" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div></div></div>
           </div>
@@ -1889,7 +1963,7 @@
             <div class="shop-ja" data-card-shop-orig>セブンネットショッピング</div>
             <div class="rule"></div>
             <div class="bonus" data-card-detail>亚克力手机支架</div>
-            <div class="note">需选购标明「特典付き」的指定商品页</div>
+            <div class="note" data-card-note>需选购标明「特典付き」的指定商品页</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://7net.omni7.jp/detail/2110693668" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://7net.omni7.jp/detail/2110693667" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://7net.omni7.jp/detail/2190051662.html" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -1906,9 +1980,9 @@
             <div class="shop-ja" data-card-shop-orig>ブックオフ</div>
             <div class="rule"></div>
             <div class="bonus" data-card-detail>亚克力画板</div>
-            <div class="note">官网为门店查询页，预约规则以各门店为准</div>
+            <div class="note" data-card-note>官网为门店查询页，规则以各门店为准</div>
           
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5 is-store-finder" data-plat="PS5" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">PS5 门店查询<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-store-finder" data-plat="Switch 2" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">Switch 2 门店查询<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5 is-store-finder" data-plat="PS5" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">PS5 普通版（门店查询）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-store-finder" data-plat="PS5" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">PS5 豪华版（门店查询）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-store-finder" data-plat="Switch 2" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">Switch 2（门店查询）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -1937,7 +2011,7 @@
             <div class="shop-ja" data-card-shop-orig>Amazon.co.jp</div>
             <div class="rule"></div>
             <div class="bonus" data-card-detail>堂岛菜菜子语音钥匙扣</div>
-            <div class="note">需选购【Amazon.co.jp限定】商品页</div>
+            <div class="note" data-card-note>需选购【Amazon.co.jp限定】商品页</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://amzn.asia/d/0ciuBcpq" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://amzn.asia/d/0c2kjLxM" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://amzn.asia/d/0j6fnxDw" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -1966,13 +2040,13 @@
             <span class="ribbon pick">8 选 1</span>
           </div>
           <div class="cbody">
-            <div class="shop-zh" data-card-shop><a class="source-link" href="https://books.rakuten.co.jp/rb/18668508/?l-id=item-c-topackage-n-bu" target="_blank" rel="noopener noreferrer">乐天 Books</a></div>
+            <div class="shop-zh" data-card-shop><a class="source-link" href="https://books.rakuten.co.jp/event/game/p4re/" target="_blank" rel="noopener noreferrer">乐天 Books</a></div>
             <div class="shop-ja" data-card-shop-orig>楽天ブックス</div>
             <div class="rule"></div>
             <div class="bonus" data-card-detail>自选亚克力钥匙扣<span class="nowrap">（直径约 50&nbsp;mm）</span></div>
-            <div class="note">8 款角色任选 1 款，按角色页下单</div>
+            <div class="note" data-card-note>8 款任选 1 款，请从专题/检索页选款（部分详情页暂不可用）</div>
           
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/rb/18668508/?l-id=item-c-topackage-n-bu" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/rb/18676327/?l-id=item-c-topackage-n-bu" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://books.rakuten.co.jp/rb/18810713/?l-id=item-c-topackage-n-bu" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/event/game/p4re/" target="_blank" rel="noopener noreferrer">PS5 普通版（专题选角色）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/event/game/p4re/" target="_blank" rel="noopener noreferrer">PS5 豪华版（专题选角色）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://books.rakuten.co.jp/search?sitem=%E3%83%9A%E3%83%AB%E3%82%BD%E3%83%8A4+%E3%83%AA%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;s=2&amp;g=006519" target="_blank" rel="noopener noreferrer">Switch 2（8 角色检索）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2016,8 +2090,8 @@
             <div class="shop-zh" data-card-shop><a class="source-link" href="https://www.ec.otakarasouko.com/shop/shopdetail.html?brandcode=000000804006" target="_blank" rel="noopener noreferrer">お宝創庫</a></div>
             <div class="shop-ja" data-card-shop-orig>お宝創庫</div>
             <div class="rule"></div>
-            <div class="bonus" data-card-detail>原创竖型徽章（77 mm）</div>
-            <div class="note">Switch 2 版预约入口暂未开放</div>
+            <div class="bonus" data-card-detail>原创竖款徽章（77 mm）</div>
+            <div class="note" data-card-note>PS5 豪华版入口暂不可用；Switch 2 版预约入口暂未开放</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.ec.otakarasouko.com/shop/shopdetail.html?brandcode=000000804006" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-ps5 is-coming-soon" data-plat="PS5">PS5 豪华版暂不可用</span><span class="bw-plat-pill plat-switch2 is-coming-soon" data-plat="Switch 2">Switch 2 暂未开放</span></div>
           </div>
@@ -2064,9 +2138,9 @@
             <div class="shop-ja" data-card-shop-orig>Game TSUTAYA加盟店</div>
             <div class="rule"></div>
             <div class="bonus" data-card-detail>TSUTAYA 原创角色贴纸</div>
-            <div class="note">TSUTAYA 商品页维护中，暂指向官网特典说明</div>
+            <div class="note" data-card-note>TSUTAYA 商品页维护中，暂指向官网特典说明</div>
           
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5 is-maintenance" data-plat="PS5" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">PS5（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-maintenance" data-plat="Switch 2" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">Switch 2（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5 is-maintenance" data-plat="PS5" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">PS5 普通版（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-maintenance" data-plat="PS5" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">PS5 豪华版（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-maintenance" data-plat="Switch 2" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">Switch 2（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2096,7 +2170,7 @@
             <div class="shop-ja" data-card-shop-orig>Joshin／Joshin webショップ</div>
             <div class="rule"></div>
             <div class="bonus" data-card-detail>原创便签本</div>
-            <div class="note">仅限经营电视游戏的门店及 Joshin 网店</div>
+            <div class="note" data-card-note>仅限电视游戏经销门店及 Joshin 网店</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://joshinweb.jp/game/56663/4984995909707.html" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://joshinweb.jp/game/56663/4984995909714.html" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://joshinweb.jp/game/73630/4984995910505.html" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -2126,7 +2200,7 @@
             <div class="shop-zh" data-card-shop><a class="source-link" href="https://www.yamada-denkiweb.com/2821676013/" target="_blank" rel="noopener noreferrer">山田电机网店</a></div>
             <div class="shop-ja" data-card-shop-orig>ヤマダウェブコム</div>
             <div class="rule"></div>
-            <div class="bonus" data-card-detail>超细纤维迷你布</div>
+            <div class="bonus" data-card-detail>小块超细纤维布</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.yamada-denkiweb.com/2821676013/" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.yamada-denkiweb.com/2821675016/" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.yamada-denkiweb.com/2821974010/" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -2158,7 +2232,7 @@
           <div class="thumb">
             <img src="img/shop/bonus_ebten_atlus_d_shop.webp" alt="ebten ATLUS D-Shop 手办限定版">
             <span class="cat" data-card-category>手办限定套装</span>
-            <span class="ribbon exclusive">仅 PS5 版</span>
+            <span class="ribbon exclusive">仅 PS5 · 加价 ¥14,300</span>
           </div>
           <div class="cbody">
             <div class="shop-zh" data-card-shop><a class="source-link" href="https://store.kadokawa.co.jp/shop/g/g7015027029905/" target="_blank" rel="noopener noreferrer">ebten</a></div>
@@ -2166,10 +2240,10 @@
             <div class="rule"></div>
             <div class="bonus" data-card-detail>ATLUS D-Shop 限定版（主人公 &amp; 伊邪那岐 <span class="nowrap">涂装完成品手办</span>）</div>
             <ul class="blist">
-              <li><strong>手办规格</strong>：约 宽 160 × 高 250 × 深 190 mm<span class="nowrap">（含底座武器）</span>，PVC / ABS</li>
-              <li><strong>含税售价</strong>：普通版套装 <strong>¥24,200</strong> ／ 豪华版套装 <strong>¥32,780</strong></li>
+              <li><strong>手办规格</strong>：约 宽 160 × 高 250 × 深 190 mm<span class="nowrap">（含底座及武器）</span>；本体 ATBC-PVC／ABS、底座 ABS</li>
+              <li><strong>含税售价</strong>：<span class="nowrap">普通版（仅 PS5）<strong>¥24,200</strong></span> ／ <span class="nowrap">豪华版（仅 PS5）<strong>¥32,780</strong></span>（较本体加价 ¥14,300）</li>
             </ul>
-            <div class="bhighlight">仅 PS5 版；可另加 ¥4,400 叠加 Famitsu DX Pack；对象年龄 15 岁以上；经角川官方商城下单</div>
+            <div class="bhighlight" data-card-note>仅 PS5 版；另加 ¥4,400 可叠加 Famitsu DX Pack（¥28,600／¥37,180）；对象年龄 15 岁以上；经角川官方商城下单</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029905/" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029902/" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029904/" target="_blank" rel="noopener noreferrer">PS5 普通+DX<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029901/" target="_blank" rel="noopener noreferrer">PS5 豪华+DX<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -2188,10 +2262,10 @@
             <div class="rule"></div>
             <div class="bonus" data-card-detail>Famitsu DX Pack（B2 挂轴、马克杯、台历、8 款明信片）</div>
             <ul class="blist">
-              <li><strong>套装规格</strong>：共 4 件周边，内含 2027.4–2028.3 角色台历</li>
-              <li><strong>含税售价</strong>：普通版套装 <strong>¥14,300</strong> ／ 豪华版套装 <strong>¥22,880</strong>（PS5 / Switch 2 均可选）</li>
+              <li><strong>套装规格</strong>：共 4 类周边，内含 2027.4–2028.3 角色台历</li>
+              <li><strong>含税售价</strong>：<span class="nowrap">普通版（PS5／<span class="keep-short">Switch 2</span>）<strong>¥14,300</strong></span> ／ <span class="nowrap">豪华版（仅 PS5）<strong>¥22,880</strong></span></li>
             </ul>
-            <div class="bhighlight">PS5 版可与手办限定版叠加选购（¥28,600 / ¥37,180 含税）；经角川官方商城下单</div>
+            <div class="bhighlight" data-card-note>PS5 版可与手办限定版叠加选购（¥28,600／¥37,180 含税）；经角川官方商城下单</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029906/" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029903/" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027052001/" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -2208,12 +2282,11 @@
             <div class="shop-zh" data-card-shop><a class="source-link" href="https://7net.omni7.jp/detail/2110693680" target="_blank" rel="noopener noreferrer">Seven Net</a></div>
             <div class="shop-ja" data-card-shop-orig>セブンネットショッピング</div>
             <div class="rule"></div>
-            <div class="bonus" data-card-detail>八十神高等学校套装（折叠伞、笔袋、圆珠笔）<span class="nowrap">＋亚克力手机支架</span></div>
+            <div class="bonus" data-card-detail>八十神高等学校套装（校徽折叠伞、笔袋、圆珠笔）</div>
             <ul class="blist">
-              <li><strong>套装规格</strong>：校园主题 3 件套（校徽折叠伞、笔袋、圆珠笔）</li>
-              <li><strong>含税售价</strong>：普通版套装 <strong>¥17,600</strong> ／ 豪华版套装 <strong>¥26,180</strong>（PS5 / Switch 2 均可选）</li>
+              <li><strong>含税售价</strong>：<span class="nowrap">普通版（PS5／<span class="keep-short">Switch 2</span>）<strong>¥17,600</strong></span> ／ <span class="nowrap">豪华版（仅 PS5）<strong>¥26,180</strong></span></li>
             </ul>
-            <div class="bhighlight">同步附赠 Seven Net 限定特典「亚克力手机支架」；对象年龄 15 岁以上</div>
+            <div class="bhighlight" data-card-note>同步附赠 Seven Net 限定特典「亚克力手机支架」；对象年龄 15 岁以上</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://7net.omni7.jp/detail/2110693680" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://7net.omni7.jp/detail/2110693679.html" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://7net.omni7.jp/detail/2190051663.html" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -2233,7 +2306,7 @@
             <div class="bonus" data-card-detail>画布画套装（キャンバスアートセット）</div>
             <ul class="blist">
               <li><strong>套装组成</strong>：原创画布画 ＋ 游戏本体</li>
-              <li><strong>含税售价</strong>：普通版套装 <strong>¥11,000</strong> ／ 豪华版套装 <strong>¥19,580</strong>（PS5 / Switch 2 均可选）</li>
+              <li><strong>含税售价</strong>：<span class="nowrap">普通版（PS5／<span class="keep-short">Switch 2</span>）<strong>¥11,000</strong></span> ／ <span class="nowrap">豪华版（仅 PS5）<strong>¥19,580</strong></span></li>
             </ul>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/b984995909707" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/b984995909714" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://shinseidowondergoo.com/products/b984995910505" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
@@ -2254,7 +2327,7 @@
             <div class="bonus" data-card-detail>亚克力砖套装（アクリルブロックセット）</div>
             <ul class="blist">
               <li><strong>套装组成</strong>：原创亚克力砖 ＋ 游戏本体</li>
-              <li><strong>含税售价</strong>：普通版套装 <strong>¥11,000</strong> ／ 豪华版套装 <strong>¥19,580</strong>（PS5 / Switch 2 均可选）</li>
+              <li><strong>含税售价</strong>：<span class="nowrap">普通版（PS5／<span class="keep-short">Switch 2</span>）<strong>¥11,000</strong></span> ／ <span class="nowrap">豪华版（仅 PS5）<strong>¥19,580</strong></span></li>
             </ul>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/c984995909707" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/c984995909714" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://shinseidowondergoo.com/products/c984995910505" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
@@ -2275,7 +2348,7 @@
             <div class="bonus" data-card-detail>徽章 5 款套装（缶バッジセット）</div>
             <ul class="blist">
               <li><strong>套装组成</strong>：圆形角色徽章 5 款套装 ＋ 游戏本体</li>
-              <li><strong>含税售价</strong>：普通版套装 <strong>¥11,000</strong> ／ 豪华版套装 <strong>¥19,580</strong>（PS5 / Switch 2 均可选）</li>
+              <li><strong>含税售价</strong>：<span class="nowrap">普通版（PS5／<span class="keep-short">Switch 2</span>）<strong>¥11,000</strong></span> ／ <span class="nowrap">豪华版（仅 PS5）<strong>¥19,580</strong></span></li>
             </ul>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/a984995909707" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/a984995909714" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://shinseidowondergoo.com/products/a984995910505" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
@@ -2310,16 +2383,16 @@
             <span class="ribbon exclusive">仅 PS5 · ¥18,480</span>
           </div>
           <div class="cbody">
-            <div class="shop-zh" data-card-shop><a class="source-link" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">官方实体豪华版</a></div>
-            <div class="shop-ja" data-card-shop-orig>PERSONA 4 REVIVAL: LIMITED BOX</div>
+            <div class="shop-zh" data-card-shop><a class="source-link" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">ATLUS 官方</a></div>
+            <div class="shop-ja" data-card-shop-orig>アトラス</div>
             <div class="rule"></div>
-            <div class="bonus" data-card-detail>限量豪华版（¥18,480 含税）</div>
+            <div class="bonus" data-card-detail>PERSONA 4 REVIVAL: LIMITED BOX <span class="nowrap">（限量豪华版 · ¥18,480 含税）</span></div>
             <ul class="blist">
               <li><strong>副岛成记新绘特别装帧礼盒</strong> ＋ PS5 实体版游戏</li>
               <li><strong>实体周边</strong>：深夜电视造型手机包 ＋ 限定版原创 T 恤<span class="nowrap">（L 码）</span>＋ 美术画册（全 48 页）</li>
               <li><strong>限定 DLC</strong>：「群青色服装套装」</li>
             </ul>
-            <div class="bhighlight">限量发售，仅推出 PS5 版；因含实体周边，对象年龄 15 岁以上</div>
+            <div class="bhighlight" data-card-note>限量发售，仅推出 PS5 版；因含实体周边，对象年龄 15 岁以上</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">PS5 官网说明<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -2332,16 +2405,16 @@
             <span class="ribbon shared">实体版通用</span>
           </div>
           <div class="cbody">
-            <div class="shop-zh" data-card-shop><a class="source-link" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">实体版先到先得特典</a></div>
-            <div class="shop-ja" data-card-shop-orig>パッケージ版 先着購入特典</div>
+            <div class="shop-zh" data-card-shop><a class="source-link" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">ATLUS 官方</a></div>
+            <div class="shop-ja" data-card-shop-orig>アトラス</div>
             <div class="rule"></div>
-            <div class="bonus" data-card-detail>P3R &amp; P5R Extra BGM 套装（DLC）</div>
+            <div class="bonus" data-card-detail>先到先得特典：P3R &amp; P5R Extra BGM 套装（DLC）</div>
             <ul class="blist">
               <li><strong>迷宫 BGM</strong>：<span class="nowrap">《Basement (P3R ver.)》</span><span class="nowrap">《The Whims of Fate》</span></li>
               <li><strong>战斗 BGM</strong>：<span class="nowrap">《Will Power》</span>（通常战）／<span class="nowrap">《Heartful Cry》</span>（Boss 战）</li>
               <li><strong>结算 BGM</strong>：<span class="nowrap">《戦いのあと (P3R ver.)》</span><span class="nowrap">《勝利》</span></li>
             </ul>
-            <div class="bhighlight">各实体渠道通用，数量有限、送完即止</div>
+            <div class="bhighlight" data-card-note>各实体渠道通用，数量有限、送完即止</div>
           
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">PS5 官网说明<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">Switch 2 官网说明<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
@@ -2366,10 +2439,10 @@
         <li>本图依据《女神异闻录 4 Revival》日本官网及各店铺商品页整理，共收录 <strong>22 家有特典实体渠道</strong>（含 <strong>20 家免费店铺特典</strong>，Bic Camera 集团 3 店同款已合并展示；以及 <strong>3 家共 6 款付费限定套装</strong>，其中 Seven Net 同时提供免费特典与付费套装）；AEON、GEO 等未设店铺特典的零售渠道未计入。</li>
         <li><strong>Nintendo Switch 2 版</strong>发售日为 2027 年 5 月 20 日（较 PS5 版晚约 3 个月），且不发行实体豪华版（LIMITED BOX）及 ATLUS D-Shop 手办限定版。</li>
         <li>豪华版、ATLUS D-Shop 手办限定版及 Seven Net「八十神高等学校套装」因含实体周边，官方标注对象年龄为 <strong class="nowrap">15 岁以上</strong>（游戏本篇 CERO B）。</li>
-        <li>所有特典示例图均取自官方产品页，图片仅供参考，实际设计与库存以各渠道商品页为准，送完或售完即止；HTML 版可点击店名直达对应商品页。</li>
+        <li>所有特典示例图均取自官方产品页，图片仅供参考，实际设计与库存以各渠道商品页为准，送完或售完即止；HTML 版可点击店名直达对应商品页、门店查询页或官网说明页。</li>
       </ul>
       <div class="footer-meta">
-        <span>信息来源｜<a class="source-link" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">p4re.jp/product/</a> 及各官方店铺商品页 ｜ 整理校对：2026-12-27</span>
+        <span>信息来源｜<a class="source-link" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">p4re.jp/product/</a> 及各官方店铺商品页 ｜ 整理校对：2026-12-28</span>
         <span class="footer-brand">PERSONA 4 REVIVAL</span>
       </div>
     </div>
@@ -2378,7 +2451,7 @@
   <!-- Standalone Module Bottom Bar (only shown during per-module export) -->
   <div class="mod-chrome-bottom" id="mod-chrome-bottom">
     <div class="mod-bot-bar">
-      <span id="mod-bot-note">信息来源：p4re.jp/product/ 及各官方店铺商品页 ｜ 整理校对：2026-12-27</span>
+      <span id="mod-bot-note">信息来源：p4re.jp/product/ 及各官方店铺商品页 ｜ 整理校对：2026-12-28</span>
       <strong id="mod-bot-right">PERSONA 4 REVIVAL</strong>
     </div>
     <div class="mod-top-stripe"></div>
@@ -2415,7 +2488,7 @@
           <span class="bw-qp-ai">仅代表 AI 总结 · 非作者个人推荐</span>
         </div>
         <ul class="bw-qp-list">
-          <li><strong>大尺寸收藏优先</strong>：Bic Camera 集团 3 店（原创 B2 挂轴）与 Gamers（原创 B2 布海报）展示感最强；桌面摆件可看 BOOKOFF 亚克力画板或 Seven Net 亚克力手机支架。</li><li><strong>特色与多件套周边</strong>：日亚独家附赠「堂岛菜菜子语音钥匙扣」；想一次收齐多位角色可选 AmiAmi（方形徽章 8 款套装）或 Animate（亚克力钥匙扣 5 件套装）。</li><li><strong>自选角色与下单提醒</strong>：乐天 Books 支持 8 款角色任选 1 款，需进入对应角色页下单；日亚与 Seven Net 均存在无特典普通链接，付款前务必核对商品标题。</li>
+          <li><strong>大尺寸收藏优先</strong>：Bic Camera 集团 3 店（原创 B2 挂轴）与 Gamers（原创 B2 布海报）展示感最强；桌面摆件可看 BOOKOFF 亚克力画板或 Seven Net 亚克力手机支架。</li><li><strong>特色与多件套周边</strong>：日亚独家附赠「堂岛菜菜子语音钥匙扣」；想一次收齐多位角色可选 AmiAmi（方形徽章 8 款套装）或 Animate（亚克力钥匙扣 5 件套装）。</li><li><strong>自选角色与下单提醒</strong>：乐天 Books 支持 8 款角色任选 1 款，请从专题页或检索页选款下单（部分详情页暂不可用）；日亚与 Seven Net 均存在无特典普通链接，付款前务必核对商品标题。</li>
         </ul>
       </div>
       </section>
@@ -2521,7 +2594,7 @@
           <div class="bw-fcard-detail">亚克力画板</div>
           
           <div class="bw-fcard-note">官网跳转为门店查询页，预约规则以各门店为准</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5 is-store-finder" data-plat="PS5" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">PS5 门店查询<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-store-finder" data-plat="Switch 2" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">Switch 2 门店查询<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5 is-store-finder" data-plat="PS5" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">PS5 普通版（门店查询）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-store-finder" data-plat="PS5" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">PS5 豪华版（门店查询）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-store-finder" data-plat="Switch 2" href="https://www.bookoff.co.jp/shop/" target="_blank" rel="noopener noreferrer">Switch 2（门店查询）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
@@ -2576,7 +2649,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="亚克力钥匙扣" data-plats="PS5,Switch 2" data-q="乐天 books 楽天ブックス 亚克力钥匙扣 自选亚克力钥匙扣（直径约 50 mm）  8 款角色任选 1 款，需进入对应角色商品页下单 ps5 switch 2">
+      <article class="bw-fcard" data-group="free" data-cat="亚克力钥匙扣" data-plats="PS5,Switch 2" data-q="乐天 books 楽天ブックス 亚克力钥匙扣 自选亚克力钥匙扣（直径约 50 mm）  8 款角色任选 1 款，请从专题页或 switch 2 检索页选款下单（检索页含加购按钮，部分单品详情页实测暂不可用） ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力钥匙扣</span>
           
@@ -2588,8 +2661,8 @@
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">自选亚克力钥匙扣（直径约 50 mm）</div>
           
-          <div class="bw-fcard-note">8 款角色任选 1 款，需进入对应角色商品页下单</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/rb/18668508/?l-id=item-c-topackage-n-bu" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/rb/18676327/?l-id=item-c-topackage-n-bu" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://books.rakuten.co.jp/rb/18810713/?l-id=item-c-topackage-n-bu" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-fcard-note">8 款角色任选 1 款，请从专题页或 Switch 2 检索页选款下单（检索页含加购按钮，部分单品详情页实测暂不可用）</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/event/game/p4re/" target="_blank" rel="noopener noreferrer">PS5 普通版（专题选角色）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/event/game/p4re/" target="_blank" rel="noopener noreferrer">PS5 豪华版（专题选角色）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://books.rakuten.co.jp/search?sitem=%E3%83%9A%E3%83%AB%E3%82%BD%E3%83%8A4+%E3%83%AA%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;s=2&amp;g=006519" target="_blank" rel="noopener noreferrer">Switch 2（8 角色检索）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
@@ -2627,19 +2700,19 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="徽章" data-plats="PS5,Switch 2" data-q="お宝創庫 お宝創庫 徽章 原创竖型徽章（77 mm）  switch 2 版预约入口暂未开放（官网标示 coming soon） ps5 switch 2">
+      <article class="bw-fcard" data-group="free" data-cat="徽章" data-plats="PS5,Switch 2" data-q="お宝創庫 お宝創庫 徽章 原创竖款徽章（77 mm）  ps5 豪华版入口暂不可用（404）；switch 2 版预约入口暂未开放（官网标示 coming soon） ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章</span>
           
-          <img src="img/shop/bonus_otakarasouko.webp" alt="原创竖型徽章（77 mm）" loading="lazy">
+          <img src="img/shop/bonus_otakarasouko.webp" alt="原创竖款徽章（77 mm）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
           <div class="bw-fcard-shop">お宝創庫</div>
           <div class="bw-fcard-orig">お宝創庫</div>
           <div class="bw-fcard-div"></div>
-          <div class="bw-fcard-detail">原创竖型徽章（77 mm）</div>
+          <div class="bw-fcard-detail">原创竖款徽章（77 mm）</div>
           
-          <div class="bw-fcard-note">Switch 2 版预约入口暂未开放（官网标示 COMING SOON）</div>
+          <div class="bw-fcard-note">PS5 豪华版入口暂不可用（404）；Switch 2 版预约入口暂未开放（官网标示 COMING SOON）</div>
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.ec.otakarasouko.com/shop/shopdetail.html?brandcode=000000804006" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-ps5 is-coming-soon" data-plat="PS5">PS5 豪华版暂不可用</span><span class="bw-plat-pill plat-switch2 is-coming-soon" data-plat="Switch 2">Switch 2 暂未开放</span></div>
         </div>
       </article>
@@ -2691,7 +2764,7 @@
           <div class="bw-fcard-detail">TSUTAYA 原创角色贴纸</div>
           
           <div class="bw-fcard-note">TSUTAYA 商品检索页当前维护中，链接暂指向 ATLUS 官网特典说明</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5 is-maintenance" data-plat="PS5" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">PS5（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-maintenance" data-plat="Switch 2" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">Switch 2（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5 is-maintenance" data-plat="PS5" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">PS5 普通版（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-maintenance" data-plat="PS5" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">PS5 豪华版（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-maintenance" data-plat="Switch 2" href="https://p4re.jp/product/#stores-heading" target="_blank" rel="noopener noreferrer">Switch 2（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
@@ -2746,27 +2819,27 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="超细纤维布" data-plats="PS5,Switch 2" data-q="山田电机网店 ヤマダウェブコム 超细纤维布 超细纤维迷你布   ps5 switch 2">
+      <article class="bw-fcard" data-group="free" data-cat="超细纤维布" data-plats="PS5,Switch 2" data-q="山田电机网店 ヤマダウェブコム 超细纤维布 小块超细纤维布   ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">超细纤维布</span>
           
-          <img src="img/shop/bonus_yamada.webp" alt="超细纤维迷你布" loading="lazy">
+          <img src="img/shop/bonus_yamada.webp" alt="小块超细纤维布" loading="lazy">
         </div>
         <div class="bw-fcard-body">
           <div class="bw-fcard-shop">山田电机网店</div>
           <div class="bw-fcard-orig">ヤマダウェブコム</div>
           <div class="bw-fcard-div"></div>
-          <div class="bw-fcard-detail">超细纤维迷你布</div>
+          <div class="bw-fcard-detail">小块超细纤维布</div>
           
           
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.yamada-denkiweb.com/2821676013/" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.yamada-denkiweb.com/2821675016/" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.yamada-denkiweb.com/2821974010/" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="手办限定套装" data-plats="PS5" data-q="ebten エビテン[ebten] 手办限定套装 atlus d-shop 限定版（主人公 &amp; 伊邪那岐 涂装完成品手办） 约 宽 160 × 高 250 × 深 190 mm（含底座武器），pvc / abs；普通版套装 ¥24,200 ／ 豪华版套装 ¥32,780（含税） 仅 ps5 版；可另加 ¥4,400 叠加 famitsu dx pack；对象年龄 15 岁以上；经角川官方商城下单 ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="手办限定套装" data-plats="PS5" data-q="ebten エビテン[ebten] 手办限定套装 atlus d-shop 限定版（主人公 &amp; 伊邪那岐 涂装完成品手办） 约 宽 160 × 高 250 × 深 190 mm（含底座及武器）；本体 atbc-pvc／abs、底座 abs；普通版（仅 ps5）¥24,200 ／ 豪华版（仅 ps5）¥32,780（含税，较本体加价 ¥14,300） 仅 ps5 版；另加 ¥4,400 可叠加 famitsu dx pack（¥28,600／¥37,180 含税）；对象年龄 15 岁以上；经角川官方商城下单 ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">手办限定套装</span>
-          <span class="bw-fcard-tag">仅 PS5 版</span>
+          <span class="bw-fcard-tag">仅 PS5 · 加价 ¥14,300</span>
           <img src="img/shop/bonus_ebten_atlus_d_shop.webp" alt="ATLUS D-Shop 限定版（主人公 &amp; 伊邪那岐 涂装完成品手办）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2774,13 +2847,13 @@
           <div class="bw-fcard-orig">エビテン[ebten]</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">ATLUS D-Shop 限定版（主人公 &amp; 伊邪那岐 涂装完成品手办）</div>
-          <div class="bw-fcard-specs">约 宽 160 × 高 250 × 深 190 mm（含底座武器），PVC / ABS；普通版套装 ¥24,200 ／ 豪华版套装 ¥32,780（含税）</div>
-          <div class="bw-fcard-note">仅 PS5 版；可另加 ¥4,400 叠加 Famitsu DX Pack；对象年龄 15 岁以上；经角川官方商城下单</div>
+          <div class="bw-fcard-specs">约 宽 160 × 高 250 × 深 190 mm（含底座及武器）；本体 ATBC-PVC／ABS、底座 ABS；普通版（仅 PS5）¥24,200 ／ 豪华版（仅 PS5）¥32,780（含税，较本体加价 ¥14,300）</div>
+          <div class="bw-fcard-note">仅 PS5 版；另加 ¥4,400 可叠加 Famitsu DX Pack（¥28,600／¥37,180 含税）；对象年龄 15 岁以上；经角川官方商城下单</div>
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029905/" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029902/" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029904/" target="_blank" rel="noopener noreferrer">PS5 普通+DX<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029901/" target="_blank" rel="noopener noreferrer">PS5 豪华+DX<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="周边套装" data-plats="PS5,Switch 2" data-q="ebten エビテン[ebten] 周边套装 famitsu dx pack（b2 挂轴、马克杯、台历、8 款明信片） b2 挂轴、马克杯、台历（2027.4–2028.3）、明信片 8 款套装；普通版套装 ¥14,300 ／ 豪华版套装 ¥22,880（含税） ps5 版可与 atlus d-shop 限定版叠加选购（¥28,600 / ¥37,180 含税）；经角川官方商城下单 ps5 switch 2">
+      <article class="bw-fcard" data-group="paid" data-cat="周边套装" data-plats="PS5,Switch 2" data-q="ebten エビテン[ebten] 周边套装 famitsu dx pack（b2 挂轴、马克杯、台历、8 款明信片） 共 4 类周边：b2 挂轴、马克杯、台历（2027.4–2028.3）、明信片 8 款套装；普通版（ps5／switch 2）¥14,300 ／ 豪华版（仅 ps5）¥22,880（含税） ps5 版可与 atlus d-shop 限定版叠加选购（¥28,600／¥37,180 含税）；经角川官方商城下单 ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">周边套装</span>
           <span class="bw-fcard-tag">加价 ¥4,400</span>
@@ -2791,30 +2864,30 @@
           <div class="bw-fcard-orig">エビテン[ebten]</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">Famitsu DX Pack（B2 挂轴、马克杯、台历、8 款明信片）</div>
-          <div class="bw-fcard-specs">B2 挂轴、马克杯、台历（2027.4–2028.3）、明信片 8 款套装；普通版套装 ¥14,300 ／ 豪华版套装 ¥22,880（含税）</div>
-          <div class="bw-fcard-note">PS5 版可与 ATLUS D-Shop 限定版叠加选购（¥28,600 / ¥37,180 含税）；经角川官方商城下单</div>
+          <div class="bw-fcard-specs">共 4 类周边：B2 挂轴、马克杯、台历（2027.4–2028.3）、明信片 8 款套装；普通版（PS5／Switch 2）¥14,300 ／ 豪华版（仅 PS5）¥22,880（含税）</div>
+          <div class="bw-fcard-note">PS5 版可与 ATLUS D-Shop 限定版叠加选购（¥28,600／¥37,180 含税）；经角川官方商城下单</div>
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029906/" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027029903/" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027052001/" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="周边套装" data-plats="PS5,Switch 2" data-q="seven net セブンネットショッピング 周边套装 八十神高等学校套装（折叠伞、笔袋、圆珠笔）＋亚克力手机支架 八十神校徽折叠伞、笔袋、圆珠笔，另赠亚克力手机支架；普通版套装 ¥17,600 ／ 豪华版套装 ¥26,180（含税） 随套装同步附赠 seven net 限定特典「亚克力手机支架」；对象年龄 15 岁以上 ps5 switch 2">
+      <article class="bw-fcard" data-group="paid" data-cat="周边套装" data-plats="PS5,Switch 2" data-q="seven net セブンネットショッピング 周边套装 八十神高等学校套装（校徽折叠伞、笔袋、圆珠笔） 普通版（ps5／switch 2）¥17,600 ／ 豪华版（仅 ps5）¥26,180（含税） 同步附赠 seven net 限定特典「亚克力手机支架」；对象年龄 15 岁以上 ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">周边套装</span>
           <span class="bw-fcard-tag">加价 ¥7,700</span>
-          <img src="img/shop/bonus_seven_net_set.webp" alt="八十神高等学校套装（折叠伞、笔袋、圆珠笔）＋亚克力手机支架" loading="lazy">
+          <img src="img/shop/bonus_seven_net_set.webp" alt="八十神高等学校套装（校徽折叠伞、笔袋、圆珠笔）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
           <div class="bw-fcard-shop">Seven Net</div>
           <div class="bw-fcard-orig">セブンネットショッピング</div>
           <div class="bw-fcard-div"></div>
-          <div class="bw-fcard-detail">八十神高等学校套装（折叠伞、笔袋、圆珠笔）＋亚克力手机支架</div>
-          <div class="bw-fcard-specs">八十神校徽折叠伞、笔袋、圆珠笔，另赠亚克力手机支架；普通版套装 ¥17,600 ／ 豪华版套装 ¥26,180（含税）</div>
-          <div class="bw-fcard-note">随套装同步附赠 Seven Net 限定特典「亚克力手机支架」；对象年龄 15 岁以上</div>
+          <div class="bw-fcard-detail">八十神高等学校套装（校徽折叠伞、笔袋、圆珠笔）</div>
+          <div class="bw-fcard-specs">普通版（PS5／Switch 2）¥17,600 ／ 豪华版（仅 PS5）¥26,180（含税）</div>
+          <div class="bw-fcard-note">同步附赠 Seven Net 限定特典「亚克力手机支架」；对象年龄 15 岁以上</div>
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://7net.omni7.jp/detail/2110693680" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://7net.omni7.jp/detail/2110693679.html" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://7net.omni7.jp/detail/2190051663.html" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="画布画" data-plats="PS5,Switch 2" data-q="wondergoo wondergoo 画布画 画布画套装 画布画（官网未公布尺寸）；普通版套装 ¥11,000 ／ 豪华版套装 ¥19,580（含税）  ps5 switch 2">
+      <article class="bw-fcard" data-group="paid" data-cat="画布画" data-plats="PS5,Switch 2" data-q="wondergoo wondergoo 画布画 画布画套装 画布画（官网未公布尺寸）；普通版（ps5／switch 2）¥11,000 ／ 豪华版（仅 ps5）¥19,580（含税）  ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">画布画</span>
           <span class="bw-fcard-tag">加价 ¥1,100</span>
@@ -2825,13 +2898,13 @@
           <div class="bw-fcard-orig">WonderGOO</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">画布画套装</div>
-          <div class="bw-fcard-specs">画布画（官网未公布尺寸）；普通版套装 ¥11,000 ／ 豪华版套装 ¥19,580（含税）</div>
+          <div class="bw-fcard-specs">画布画（官网未公布尺寸）；普通版（PS5／Switch 2）¥11,000 ／ 豪华版（仅 PS5）¥19,580（含税）</div>
           
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/b984995909707" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/b984995909714" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://shinseidowondergoo.com/products/b984995910505" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="亚克力砖" data-plats="PS5,Switch 2" data-q="wondergoo wondergoo 亚克力砖 亚克力砖套装 亚克力砖（官网未公布厚度）；普通版套装 ¥11,000 ／ 豪华版套装 ¥19,580（含税）  ps5 switch 2">
+      <article class="bw-fcard" data-group="paid" data-cat="亚克力砖" data-plats="PS5,Switch 2" data-q="wondergoo wondergoo 亚克力砖 亚克力砖套装 亚克力砖（官网未公布厚度）；普通版（ps5／switch 2）¥11,000 ／ 豪华版（仅 ps5）¥19,580（含税）  ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力砖</span>
           <span class="bw-fcard-tag">加价 ¥1,100</span>
@@ -2842,13 +2915,13 @@
           <div class="bw-fcard-orig">WonderGOO</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">亚克力砖套装</div>
-          <div class="bw-fcard-specs">亚克力砖（官网未公布厚度）；普通版套装 ¥11,000 ／ 豪华版套装 ¥19,580（含税）</div>
+          <div class="bw-fcard-specs">亚克力砖（官网未公布厚度）；普通版（PS5／Switch 2）¥11,000 ／ 豪华版（仅 PS5）¥19,580（含税）</div>
           
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/c984995909707" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/c984995909714" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://shinseidowondergoo.com/products/c984995910505" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="徽章" data-plats="PS5,Switch 2" data-q="wondergoo wondergoo 徽章 徽章 5 款套装 圆形徽章 5 款套装；普通版套装 ¥11,000 ／ 豪华版套装 ¥19,580（含税）  ps5 switch 2">
+      <article class="bw-fcard" data-group="paid" data-cat="徽章" data-plats="PS5,Switch 2" data-q="wondergoo wondergoo 徽章 徽章 5 款套装 圆形徽章 5 款套装；普通版（ps5／switch 2）¥11,000 ／ 豪华版（仅 ps5）¥19,580（含税）  ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章</span>
           <span class="bw-fcard-tag">加价 ¥1,100</span>
@@ -2859,40 +2932,40 @@
           <div class="bw-fcard-orig">WonderGOO</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">徽章 5 款套装</div>
-          <div class="bw-fcard-specs">圆形徽章 5 款套装；普通版套装 ¥11,000 ／ 豪华版套装 ¥19,580（含税）</div>
+          <div class="bw-fcard-specs">圆形徽章 5 款套装；普通版（PS5／Switch 2）¥11,000 ／ 豪华版（仅 PS5）¥19,580（含税）</div>
           
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/a984995909707" target="_blank" rel="noopener noreferrer">PS5 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://shinseidowondergoo.com/products/a984995909714" target="_blank" rel="noopener noreferrer">PS5 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://shinseidowondergoo.com/products/a984995910505" target="_blank" rel="noopener noreferrer">Switch 2<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="豪华版礼盒" data-plats="PS5" data-q="官方实体豪华版 persona 4 revival: limited box 豪华版礼盒 限量豪华版（¥18,480 含税） 副岛成记新绘特别装帧礼盒、深夜电视造型手机包、限定版原创 t 恤（l 码）、美术画册（全 48 页）、dlc「群青色服装套装」、ps5 实体版游戏 限量发售，仅推出 ps5 版；因含实体周边，对象年龄 15 岁以上（游戏本篇 cero b） ps5">
+      <article class="bw-fcard" data-group="official" data-cat="豪华版礼盒" data-plats="PS5" data-q="atlus 官方 アトラス 豪华版礼盒 persona 4 revival: limited box（限量豪华版 · ¥18,480 含税） 副岛成记新绘特别装帧礼盒、深夜电视造型手机包、限定版原创 t 恤（l 码）、美术画册（全 48 页）、dlc「群青色服装套装」、ps5 实体版游戏 限量发售，仅推出 ps5 版；因含实体周边，对象年龄 15 岁以上（游戏本篇 cero b） ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">豪华版礼盒</span>
           <span class="bw-fcard-tag">仅 PS5 版</span>
-          <img src="img/limited-box.webp" alt="限量豪华版（¥18,480 含税）" loading="lazy">
+          <img src="img/limited-box.webp" alt="PERSONA 4 REVIVAL: LIMITED BOX（限量豪华版 · ¥18,480 含税）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
-          <div class="bw-fcard-shop">官方实体豪华版</div>
-          <div class="bw-fcard-orig">PERSONA 4 REVIVAL: LIMITED BOX</div>
+          <div class="bw-fcard-shop">ATLUS 官方</div>
+          <div class="bw-fcard-orig">アトラス</div>
           <div class="bw-fcard-div"></div>
-          <div class="bw-fcard-detail">限量豪华版（¥18,480 含税）</div>
+          <div class="bw-fcard-detail">PERSONA 4 REVIVAL: LIMITED BOX（限量豪华版 · ¥18,480 含税）</div>
           <div class="bw-fcard-specs">副岛成记新绘特别装帧礼盒、深夜电视造型手机包、限定版原创 T 恤（L 码）、美术画册（全 48 页）、DLC「群青色服装套装」、PS5 实体版游戏</div>
           <div class="bw-fcard-note">限量发售，仅推出 PS5 版；因含实体周边，对象年龄 15 岁以上（游戏本篇 CERO B）</div>
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">PS5 官网说明<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="下载码" data-plats="PS5,Switch 2" data-q="实体版先到先得特典 パッケージ版 先着購入特典 下载码 p3r &amp; p5r extra bgm 套装（dlc） 迷宫 bgm：《basement (p3r ver.)》《the whims of fate》；战斗 bgm：《will power》／《heartful cry》；结算 bgm：《戦いのあと (p3r ver.)》《勝利》 各实体渠道通用，数量有限、送完即止 ps5 switch 2">
+      <article class="bw-fcard" data-group="official" data-cat="下载码" data-plats="PS5,Switch 2" data-q="atlus 官方 アトラス 下载码 先到先得特典：p3r &amp; p5r extra bgm 套装（dlc） 迷宫 bgm：《basement (p3r ver.)》《the whims of fate》；战斗 bgm：《will power》／《heartful cry》；结算 bgm：《戦いのあと (p3r ver.)》《勝利》 各实体渠道通用，数量有限、送完即止 ps5 switch 2">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">下载码</span>
           <span class="bw-fcard-tag">首发附赠</span>
-          <img src="img/preorder-dlc.webp" alt="P3R &amp; P5R Extra BGM 套装（DLC）" loading="lazy">
+          <img src="img/preorder-dlc.webp" alt="先到先得特典：P3R &amp; P5R Extra BGM 套装（DLC）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
-          <div class="bw-fcard-shop">实体版先到先得特典</div>
-          <div class="bw-fcard-orig">パッケージ版 先着購入特典</div>
+          <div class="bw-fcard-shop">ATLUS 官方</div>
+          <div class="bw-fcard-orig">アトラス</div>
           <div class="bw-fcard-div"></div>
-          <div class="bw-fcard-detail">P3R &amp; P5R Extra BGM 套装（DLC）</div>
+          <div class="bw-fcard-detail">先到先得特典：P3R &amp; P5R Extra BGM 套装（DLC）</div>
           <div class="bw-fcard-specs">迷宫 BGM：《Basement (P3R ver.)》《The Whims of Fate》；战斗 BGM：《Will Power》／《Heartful Cry》；结算 BGM：《戦いのあと (P3R ver.)》《勝利》</div>
           <div class="bw-fcard-note">各实体渠道通用，数量有限、送完即止</div>
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">PS5 官网说明<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://p4re.jp/product/" target="_blank" rel="noopener noreferrer">Switch 2 官网说明<span class="bw-arr" aria-hidden="true">↗</span></a></div>
@@ -2901,9 +2974,9 @@
       </div>
       
       <div class="bw-unverified-box">
-        <strong>链接核验状态提醒（核对日期：2026-12-27）</strong>
+        <strong>链接核验状态提醒（核对日期：2026-12-28）</strong>
         <ul>
-          <li><strong>お宝創庫（PS5 豪华版）</strong>：ATLUS 官网提供的 PS5 豪华版链接实测返回 HTTP 404，已标为暂不可用；PS5 普通版链接可正常访问</li><li><strong>Game TSUTAYA 加盟店</strong>：跳转至 TSUTAYA 维护页，已改用 ATLUS 官网特典说明作为备选入口</li><li><strong>Animate</strong>：自动核验遇排队页，请下单前自行确认商品页状态</li><li><strong>AmiAmi / EDION / Joshin / WonderGOO</strong>：自动核验返回 403 或 429 限流，链接取自 ATLUS 官网跳转，请访客自行核对商品页</li><li><strong>Bic Camera 网店 / Kojima 网店 / 友都八喜网店 / 山田电机网店</strong>：自动核验超时或返回 202 挑战页，链接取自 ATLUS 官网跳转，请访客自行核对商品页</li>
+          <li><strong>乐天 Books（ATLUS 官网原挂 PS5 普通版主人公款 SKU）</strong>：实测返回「找不到页面」，已改指向可正常打开的乐天官方 P4R 专题页（含全 8 角色选款）</li><li><strong>乐天 Books（ATLUS 官网原挂 PS5 豪华版主人公款 SKU）</strong>：实测返回「找不到页面」，已改指向可正常打开的乐天官方 P4R 专题页（含全 8 角色选款）</li><li><strong>乐天 Books（ATLUS 官网原挂 Switch 2 普通版主人公款 SKU）</strong>：实测单品详情页（含 18810713 / 18810718）均返回「找不到页面」，已改指向可正常打开且含 8 角色加购按钮的 Switch 2 检索页</li><li><strong>お宝創庫（PS5 豪华版）</strong>：ATLUS 官网提供的 PS5 豪华版链接实测返回 HTTP 404，已标为暂不可用；PS5 普通版链接（000000804006）实测 200 OK</li><li><strong>Game TSUTAYA 加盟店（PS5 普通 / PS5 豪华 / Switch 2）</strong>：三条官网原链（4984995909707 / 4984995909714 / 4984995910505）均 302 跳转至 TSUTAYA 维护页，已逐版本保留 ATLUS 官网特典说明作为备选入口</li><li><strong>WonderGOO（画布画 / 亚克力砖 / 徽章套装）</strong>：实测返回 HTTP 429 限流已触发熔断，三款套装入口取自 ATLUS 官网，¥11,000／¥19,580 售价与加价 ¥1,100 请以下单时商品页为准</li><li><strong>Animate</strong>：高风控/排队页保护跳过探活，链接取自 ATLUS 官网跳转，请下单前自行确认商品页状态</li><li><strong>AmiAmi / EDION / Joshin</strong>：高风控 WAF 保护跳过探活（amiami.jp / edion.com / joshinweb.jp），链接取自 ATLUS 官网跳转，请访客自行核对商品页</li><li><strong>Bic Camera 网店 / Kojima 网店</strong>：自动核验返回 403 或 202 挑战页已触发熔断，链接取自 ATLUS 官网跳转，请访客自行核对商品页</li><li><strong>友都八喜网店（Switch 2 普通版）</strong>：PS5 链接与前期探活曾 200 OK，但复审时 Switch 2 单页曾偶发超时，链接取自 ATLUS 官网，请访客自行核对商品页</li>
         </ul>
       </div>
     </div>
