@@ -22,5 +22,6 @@ Chacha，单机党，喷喷苦手，喜欢 JRPG 和 AVG。欢迎扩列！
 
 - 《女神异闻录 3 Reload》主视觉、结城理与 Aegis 插画来自 [Atlus Persona Channel 官方壁纸](https://p-ch.jp/news/15777/)。
 - S.E.E.S. Q 版插画来自 [Atlus Persona Channel 的 S.E.E.S. 壁纸](https://p-ch.jp/news/21686/)。
+- 《女神异闻录》30 周年横幅使用 [Atlus Persona Channel 的周年公告配图](https://p-ch.jp/news/21745/)。
 
-官方壁纸版权归 Atlus 与世嘉所有（©ATLUS. ©SEGA.），不在本站的 CC 许可范围内。
+上述官方图片版权归 Atlus 与世嘉所有（©ATLUS. ©SEGA.），不在本站的 CC 许可范围内。

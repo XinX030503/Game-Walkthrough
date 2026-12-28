@@ -45,6 +45,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			"/assets/wallpapers/persona-official/a1-p3r-key-visual.jpg",
 			"/assets/wallpapers/persona-official/a2-p3r-makoto.jpg",
 			"/assets/wallpapers/persona-official/a3-p3r-sees-chibi.jpg",
+			"https://p-ch.jp/wp-content/uploads/2026/01/20260106_eyecatch001.jpg",
 		],
 		mobile: [
 			"/assets/wallpapers/persona-official/b1-p3r-makoto.jpg",
