@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:13:15.396Z",
+  "updatedAt": "2026-12-28T15:05:05.607Z",
   "entries": [
     {
       "slug": "meltyblood-twi-lumina",
@@ -51,9 +51,9 @@
         "Windows"
       ],
       "accentColor": "#4a82c4",
-      "coverImage": "img/package_box.webp",
+      "coverImage": "img/web-cover.webp",
       "moduleCount": 4,
-      "updatedAt": "2026-12-28T12:11:49.008Z"
+      "updatedAt": "2026-12-28T15:05:05.606Z"
     },
     {
       "slug": "owen",
@@ -69,15 +69,17 @@
       "freeCards": 8,
       "paidShops": 3,
       "paidCount": 3,
+      "tbaShops": 0,
+      "tbaCount": 0,
       "officialCount": 2,
       "totalCards": 13,
       "platforms": [
         "Switch"
       ],
       "accentColor": "#dfb468",
-      "coverImage": "img/official/cover_jp.webp",
+      "coverImage": "img/web-cover.webp",
       "moduleCount": 4,
-      "updatedAt": "2026-12-28T11:52:44.554Z"
+      "updatedAt": "2026-12-28T15:05:01.824Z"
     },
     {
       "slug": "p4re",
@@ -118,6 +120,8 @@
       "freeCards": 20,
       "paidShops": 4,
       "paidCount": 6,
+      "tbaShops": 0,
+      "tbaCount": 0,
       "officialCount": 2,
       "totalCards": 28,
       "platforms": [
@@ -126,9 +130,9 @@
         "PS5"
       ],
       "accentColor": "#f5c518",
-      "coverImage": "img/official/pkg_ps5_standard.webp",
+      "coverImage": "img/web-cover.webp",
       "moduleCount": 4,
-      "updatedAt": "2026-12-28T10:00:05.035Z"
+      "updatedAt": "2026-12-28T15:04:59.298Z"
     }
   ]
 }
