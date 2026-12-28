@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-28T12:11:49.009Z",
+  "updatedAt": "2026-12-28T13:13:15.396Z",
   "entries": [
+    {
+      "slug": "meltyblood-twi-lumina",
+      "title": "MELTY BLOOD: TWI-LUMINA",
+      "titleOriginal": "MELTY BLOOD: TWI-LUMINA（メルティブラッド：トワイルミナ）",
+      "publisher": "Aniplex（原作：奈须蘑菇 / TYPE-MOON，开发：French-Bread）",
+      "officialUrl": "https://meltyblood.twilumina.com/product/?target=prize",
+      "checkedOn": "2026-12-28",
+      "releaseDisplay": "2027年4月22日（周四）",
+      "scope": "日本实体版（PlayStation 5 / Nintendo Switch）",
+      "uniqueChannels": 18,
+      "freeShops": 18,
+      "freeCards": 15,
+      "paidShops": 12,
+      "paidCount": 10,
+      "tbaShops": 0,
+      "tbaCount": 0,
+      "officialCount": 2,
+      "totalCards": 27,
+      "platforms": [
+        "PS5",
+        "Switch"
+      ],
+      "accentColor": "#d3abfd",
+      "coverImage": "img/official/img_main.webp",
+      "moduleCount": 5,
+      "updatedAt": "2026-12-28T13:13:15.395Z"
+    },
     {
       "slug": "wa2ve",
       "title": "WHITE ALBUM2 Visual Enhanced",
