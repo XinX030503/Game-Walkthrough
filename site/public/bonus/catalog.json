@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:05:05.607Z",
+  "updatedAt": "2026-12-28T15:21:53.413Z",
   "entries": [
     {
       "slug": "meltyblood-twi-lumina",
@@ -24,9 +24,9 @@
         "Switch"
       ],
       "accentColor": "#d3abfd",
-      "coverImage": "img/official/img_main.webp",
+      "coverImage": "img/web-cover-card.webp",
       "moduleCount": 5,
-      "updatedAt": "2026-12-28T13:13:15.395Z"
+      "updatedAt": "2026-12-28T15:21:53.412Z"
     },
     {
       "slug": "wa2ve",
@@ -51,9 +51,9 @@
         "Windows"
       ],
       "accentColor": "#4a82c4",
-      "coverImage": "img/web-cover.webp",
+      "coverImage": "img/web-cover-card.webp",
       "moduleCount": 4,
-      "updatedAt": "2026-12-28T15:05:05.606Z"
+      "updatedAt": "2026-12-28T15:21:47.472Z"
     },
     {
       "slug": "owen",
@@ -77,9 +77,9 @@
         "Switch"
       ],
       "accentColor": "#dfb468",
-      "coverImage": "img/web-cover.webp",
+      "coverImage": "img/web-cover-card.webp",
       "moduleCount": 4,
-      "updatedAt": "2026-12-28T15:05:01.824Z"
+      "updatedAt": "2026-12-28T15:21:44.211Z"
     },
     {
       "slug": "p4re",
@@ -95,6 +95,8 @@
       "freeCards": 18,
       "paidShops": 3,
       "paidCount": 6,
+      "tbaShops": 0,
+      "tbaCount": 0,
       "officialCount": 2,
       "totalCards": 26,
       "platforms": [
@@ -102,9 +104,9 @@
         "Switch 2"
       ],
       "accentColor": "#fff300",
-      "coverImage": "img/package-ps5.webp",
+      "coverImage": "img/web-cover-card.webp",
       "moduleCount": 4,
-      "updatedAt": "2026-12-28T10:19:30.439Z"
+      "updatedAt": "2026-12-28T15:21:41.743Z"
     },
     {
       "slug": "oboro-muramasa-kaikitan",
@@ -130,9 +132,9 @@
         "PS5"
       ],
       "accentColor": "#f5c518",
-      "coverImage": "img/web-cover.webp",
+      "coverImage": "img/web-cover-card.webp",
       "moduleCount": 4,
-      "updatedAt": "2026-12-28T15:04:59.298Z"
+      "updatedAt": "2026-12-28T15:21:39.721Z"
     }
   ]
 }
