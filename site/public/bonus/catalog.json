@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:59:46.491Z",
+  "updatedAt": "2026-12-28T05:57:58.115Z",
   "entries": [
     {
       "slug": "p4re",
@@ -17,10 +17,14 @@
       "paidCount": 6,
       "officialCount": 2,
       "totalCards": 26,
+      "platforms": [
+        "PS5",
+        "Switch 2"
+      ],
       "accentColor": "#fff300",
       "coverImage": "img/package-ps5.webp",
       "moduleCount": 4,
-      "updatedAt": "2026-12-28T04:59:46.490Z"
+      "updatedAt": "2026-12-28T05:57:58.114Z"
     }
   ]
 }
