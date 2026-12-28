@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-28T11:52:44.555Z",
+  "updatedAt": "2026-12-28T12:11:49.009Z",
   "entries": [
+    {
+      "slug": "wa2ve",
+      "title": "WHITE ALBUM2 Visual Enhanced",
+      "titleOriginal": "WHITE ALBUM2 Visual Enhanced",
+      "publisher": "AQUAPLUS（アクアプラス）",
+      "officialUrl": "https://aquaplus.jp/wa2ve/",
+      "checkedOn": "2026-12-28",
+      "releaseDisplay": "2027年3月25日（周四）发售预定",
+      "scope": "日本实体版（Nintendo Switch / Windows）",
+      "uniqueChannels": 23,
+      "freeShops": 22,
+      "freeCards": 22,
+      "paidShops": 0,
+      "paidCount": 0,
+      "tbaShops": 1,
+      "tbaCount": 1,
+      "officialCount": 2,
+      "totalCards": 25,
+      "platforms": [
+        "Switch",
+        "Windows"
+      ],
+      "accentColor": "#4a82c4",
+      "coverImage": "img/package_box.webp",
+      "moduleCount": 4,
+      "updatedAt": "2026-12-28T12:11:49.008Z"
+    },
     {
       "slug": "owen",
       "title": "大秽（大穢）",
