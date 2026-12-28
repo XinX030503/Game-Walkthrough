@@ -68,6 +68,60 @@
     .slide-item img {
         transition: transform 1s ease-out !important;
     }
+
+    /* A3 keeps its full artwork above the wave and card overlap. */
+    html[data-wallpaper-mode="banner"] #wallpaper-wrapper {
+        --sees-art-top: 4.75rem;
+        --sees-art-bottom: clamp(3.5rem, 15vh, 9.375rem);
+        --sees-art-height: clamp(0px, 100% - var(--sees-art-top) - var(--sees-art-bottom), 56.25vw);
+    }
+
+    html[data-wallpaper-mode="banner"] body:not(.is-home) #wallpaper-wrapper {
+        --sees-art-top: calc(4.75rem + var(--banner-height-home) - var(--banner-height-non-home));
+    }
+
+    html[data-wallpaper-mode="banner"] .wallpaper-sees-chibi {
+        background: #b5e0f0;
+    }
+
+    html[data-wallpaper-mode="banner"] .wallpaper-sees-chibi img {
+        position: absolute;
+        inset: auto 0 var(--sees-art-bottom);
+        height: var(--sees-art-height);
+        object-fit: contain;
+        object-position: center bottom !important;
+    }
+
+    /* Center the title in the blank strip between the logo and the characters. */
+    html[data-wallpaper-mode="banner"] body.is-home #wallpaper-wrapper:has(
+        .slide-item.active > .wallpaper-sees-chibi,
+        .banner-image-slot > .wallpaper-sees-chibi
+    ) .banner-home-text-overlay {
+        top: calc(100% - var(--sees-art-bottom) - var(--sees-art-height) * 0.77 + 0.25rem);
+        bottom: calc(var(--sees-art-bottom) + var(--sees-art-height) * 0.34 + 0.375rem);
+        padding-block: 0 !important;
+
+        .banner-title {
+            font-size: min(var(--banner-title-size, 3rem), max(1.5rem, 5vh)) !important;
+            margin-bottom: 0.15rem !important;
+        }
+
+        .banner-subtitle {
+            font-size: clamp(0.875rem, 2.6vh, 1.5rem) !important;
+        }
+
+        .banner-links {
+            margin-top: clamp(0.25rem, calc(2vh - 0.5rem), 0.875rem);
+        }
+
+        .banner-link {
+            height: clamp(1.65rem, 4.5vh, 2.75rem);
+        }
+
+        .banner-link:not(.banner-link-text) {
+            width: clamp(1.65rem, 4.5vh, 2.75rem);
+        }
+    }
 }
 
 /* 移动端图片优化 */

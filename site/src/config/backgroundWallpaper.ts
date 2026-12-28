@@ -1,5 +1,8 @@
 import type { BackgroundWallpaperConfig } from "@/types/backgroundWallpaper";
 
+export const seesChibiWallpaper =
+	"/assets/wallpapers/persona-official/a3-p3r-sees-chibi.jpg";
+
 export const backgroundWallpaper: BackgroundWallpaperConfig = {
 	// 壁纸模式："banner" 横幅壁纸，"fullscreen" 全屏壁纸，"overlay" 覆盖透明，"none" 纯色背景无壁纸
 	mode: "banner",
@@ -44,7 +47,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			"assets/images/ChachaWallpaper/desktop/aigis-day-dream.webp",
 			"/assets/wallpapers/persona-official/a1-p3r-key-visual.jpg",
 			"/assets/wallpapers/persona-official/a2-p3r-makoto.jpg",
-			"/assets/wallpapers/persona-official/a3-p3r-sees-chibi.jpg",
+			seesChibiWallpaper,
 			"https://p-ch.jp/wp-content/uploads/2026/01/20260106_eyecatch001.jpg",
 		],
 		mobile: [

@@ -5,6 +5,7 @@ import BackgroundPlayer from "@/components/features/BackgroundPlayer.astro";
 import BannerHomeTextOverlay from "@/components/layout/BannerHomeTextOverlay.astro";
 import BannerPostMetaOverlay from "@/components/layout/BannerPostMetaOverlay.astro";
 import { backgroundWallpaper } from "@/config";
+import { seesChibiWallpaper } from "@/config/backgroundWallpaper";
 import type {
 	BannerPostMeta,
 	BannerVisibilityState,
@@ -23,6 +24,15 @@ const wallpaperPosition = state.isFullscreenMode
 	? (backgroundWallpaper.fullscreen?.position ??
 		backgroundWallpaper.banner?.position)
 	: backgroundWallpaper.banner?.position;
+const desktopWallpaperClass = (src: string) =>
+	src === seesChibiWallpaper
+		? "object-cover h-full wallpaper-sees-chibi"
+		: "object-cover h-full";
+const previewWallpaperId = (src: string) => {
+	if (!import.meta.env.DEV) return undefined;
+	if (src === seesChibiWallpaper) return "a3";
+	if (src.endsWith("/20260106_eyecatch001.jpg")) return "a4";
+};
 ---
 
 <!-- Wallpaper - 如果允许切换则始终渲染，否则只渲染当前模式 -->
@@ -56,11 +66,11 @@ const wallpaperPosition = state.isFullscreenMode
             </div>
         ))}
         {backgroundImages.desktop.map((src, index) => (
-            <div class:list={["slide-item hidden lg:block", index === 0 && "active"]} data-index={index}>
+            <div class:list={["slide-item hidden lg:block", index === 0 && "active"]} data-index={index} data-preview-wallpaper={previewWallpaperId(src)}>
                 <template>
                     <ImageWrapper
                         alt="Desktop background image of the blog"
-                        class="object-cover h-full"
+                        class={desktopWallpaperClass(src)}
                         src={src}
                         position={wallpaperPosition}
                         width={1920}
@@ -94,7 +104,7 @@ const wallpaperPosition = state.isFullscreenMode
                 <div class="slide-item active hidden lg:block">
                     <ImageWrapper
                         alt="Desktop background image of the blog"
-                        class="object-cover h-full"
+                        class={desktopWallpaperClass(backgroundImages.desktop[0])}
                         src={backgroundImages.desktop[0]}
                         position={wallpaperPosition}
                         width={1920}
@@ -136,7 +146,7 @@ const wallpaperPosition = state.isFullscreenMode
                 <template>
                     <ImageWrapper
                         alt="Desktop background image of the blog"
-                        class="object-cover h-full"
+                        class={desktopWallpaperClass(backgroundImages.desktop[0])}
                         src={backgroundImages.desktop[0]}
                         position={wallpaperPosition}
                         width={1920}
@@ -170,7 +180,7 @@ const wallpaperPosition = state.isFullscreenMode
                 <div class="absolute inset-0 hidden lg:block">
                     <ImageWrapper
                         alt="Desktop background image of the blog"
-                        class="object-cover h-full"
+                        class={desktopWallpaperClass(backgroundImages.desktop[0])}
                         src={backgroundImages.desktop[0]}
                         position={wallpaperPosition}
                         width={1920}
@@ -413,6 +423,13 @@ const wallpaperPosition = state.isFullscreenMode
             // 随机首张：只有被抽中的这一张会真的下载，其余仍留在 <template> 里
             var slides = getVisibleSlides();
             var startIdx = slides.length > 1 ? Math.floor(Math.random() * slides.length) : 0;
+            if (container.querySelector('[data-preview-wallpaper]')) {
+                var previewId = new URLSearchParams(window.location.search).get('wallpaper');
+                var previewIndex = slides.findIndex(function (slide) {
+                    return slide.dataset.previewWallpaper === previewId;
+                });
+                if (previewIndex >= 0) startIdx = previewIndex;
+            }
             var firstSlide = slides[startIdx];
             // .slide-item 自带 1000ms 的 opacity 过渡，首张不该吃它（它是 LCP 元素）。
             // 必须在下面加 active 之前就关掉，否则过渡已经启动了。
