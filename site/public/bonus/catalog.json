@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-28T05:57:58.115Z",
+  "updatedAt": "2026-12-28T10:00:05.035Z",
   "entries": [
+    {
+      "slug": "oboro-muramasa-kaikitan",
+      "title": "胧村正怪奇谭（朧村正怪奇譚）",
+      "titleOriginal": "朧村正怪奇譚",
+      "publisher": "Marvelous（开发：Vanillaware）",
+      "officialUrl": "https://oboromuramasakaikitan.marv.jp/shoplist/",
+      "checkedOn": "2026-12-28",
+      "releaseDisplay": "2027年2月4日（Steam 版 2月5日配信）",
+      "scope": "日本实体版 Switch 2 / Switch / PS5",
+      "uniqueChannels": 22,
+      "freeShops": 21,
+      "freeCards": 20,
+      "paidShops": 4,
+      "paidCount": 6,
+      "officialCount": 2,
+      "totalCards": 28,
+      "platforms": [
+        "Switch 2",
+        "Switch",
+        "PS5"
+      ],
+      "accentColor": "#f5c518",
+      "coverImage": "img/official/pkg_ps5_standard.webp",
+      "moduleCount": 4,
+      "updatedAt": "2026-12-28T10:00:05.035Z"
+    },
     {
       "slug": "p4re",
       "title": "女神异闻录 4 Revival",

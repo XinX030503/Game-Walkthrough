@@ -1,0 +1,2879 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>胧村正怪奇谭（朧村正怪奇譚） | 实体版店铺特典专区</title>
+<style>
+  :root {
+    --bg-ink: #0d0d14;
+    --bg-lacquer: #151420;
+    --bg-card: #181623;
+    --bg-card-2: #12111b;
+    --washi: #f4f1e8;
+    --gold: #e3ca77;
+    --gold-bright: #f6e4a4;
+    --gold-dim: rgba(227, 202, 119, 0.36);
+    --gold-line: rgba(227, 202, 119, 0.24);
+    --crimson: #b83244;
+    --crimson-deep: #7f1d2c;
+    --text-main: #f8f4ec;
+    --text-sub: #cec6b5;
+    --text-muted: #a69e8d;
+    --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "Yu Mincho", Georgia, serif;
+    --font-sans: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px;
+    background: var(--bg-ink);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  a.source-link {
+    color: inherit;
+    text-decoration: none;
+  }
+  .nw {
+    white-space: nowrap;
+  }
+
+  #sheet {
+    width: 1080px;
+    background:
+      radial-gradient(ellipse 900px 520px at 85% 0%, rgba(196, 152, 62, 0.14), transparent 70%),
+      radial-gradient(ellipse 700px 480px at 10% 35%, rgba(184, 50, 68, 0.08), transparent 72%),
+      var(--bg-ink);
+    position: relative;
+  }
+
+  /* ===== MODULE EXPORT CHROME (hidden in long PNG) ===== */
+  .mod-chrome-top,
+  .mod-chrome-bottom {
+    display: none;
+  }
+
+  body.export-module .mod-chrome-top[data-module-hidden="false"] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 36px 16px;
+    background: linear-gradient(90deg, #161420 0%, #221b18 52%, #161420 100%);
+    border-bottom: 1px solid var(--gold-dim);
+  }
+  .mod-top-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .mod-top-logo {
+    height: 44px;
+    width: auto;
+    display: block;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.7));
+  }
+  .mod-top-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .mod-top-title {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--gold-bright);
+    letter-spacing: 0.05em;
+  }
+  .mod-top-sub {
+    font-size: 13.5px;
+    color: var(--text-sub);
+    letter-spacing: 0.03em;
+  }
+  .mod-page-pill {
+    padding: 7px 18px;
+    border-radius: 999px;
+    background: rgba(227, 202, 119, 0.16);
+    border: 1px solid var(--gold-dim);
+    color: var(--gold-bright);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  body.export-module .mod-chrome-bottom[data-module-hidden="false"] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 36px 20px;
+    background: #12111a;
+    border-top: 1px solid var(--gold-line);
+    font-size: 14px;
+    color: var(--text-sub);
+  }
+  .mod-bot-right {
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  body.export-module [data-module-hidden="true"] {
+    display: none !important;
+  }
+  body.export-module main[data-empty="true"] {
+    display: none !important;
+  }
+
+  /* ===== MODULE 01: OVERVIEW HERO ===== */
+  .overview {
+    position: relative;
+    padding-bottom: 34px;
+  }
+
+  .hero-banner {
+    position: relative;
+    min-height: 460px;
+    padding: 34px 36px 28px;
+    overflow: hidden;
+    background: #16110c;
+    border-bottom: 2px solid var(--gold-dim);
+  }
+  .hero-bg-art {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 82% 24%;
+    opacity: 0.94;
+  }
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(13, 13, 20, 0.96) 0%, rgba(13, 13, 20, 0.9) 43%, rgba(13, 13, 20, 0.44) 66%, rgba(13, 13, 20, 0.08) 100%),
+      linear-gradient(180deg, rgba(13, 13, 20, 0.28) 0%, rgba(13, 13, 20, 0) 36%, rgba(13, 13, 20, 0.92) 100%);
+  }
+  .hero-koyo {
+    position: absolute;
+    left: -18px;
+    top: -12px;
+    width: 150px;
+    opacity: 0.22;
+    pointer-events: none;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 610px;
+  }
+  .hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 15px;
+    border-radius: 4px;
+    background: rgba(184, 50, 68, 0.9);
+    border: 1px solid rgba(244, 225, 156, 0.48);
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #fffaf0;
+    margin-bottom: 16px;
+  }
+  .hero-logo {
+    display: block;
+    height: 108px;
+    width: auto;
+    margin-bottom: 12px;
+    filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.85));
+  }
+  .hero-title {
+    font-family: var(--font-serif);
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+    color: var(--gold-bright);
+    text-shadow: 0 3px 14px rgba(0, 0, 0, 0.85);
+    margin-bottom: 8px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #efe8d8;
+    line-height: 1.5;
+    margin-bottom: 18px;
+  }
+  .hero-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border-radius: 5px;
+    background: rgba(13, 13, 20, 0.85);
+    border: 1px solid var(--gold-dim);
+    color: var(--text-main);
+    font-size: 14.5px;
+    font-weight: 600;
+  }
+  .pill strong {
+    color: var(--gold-bright);
+  }
+
+  /* Stats strip */
+  .overview-body {
+    padding: 24px 36px 0;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .stat-box {
+    background: linear-gradient(180deg, #1b1826 0%, #13121c 100%);
+    border: 1px solid var(--gold-dim);
+    border-top: 3px solid var(--gold);
+    border-radius: 8px;
+    padding: 16px 14px 15px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    font-weight: 900;
+    color: var(--gold-bright);
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+  }
+  .stat-label {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-top: 5px;
+  }
+  .stat-hint {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 3px;
+  }
+
+  /* Summary panel */
+  .summary-panel {
+    background: linear-gradient(180deg, rgba(28, 25, 38, 0.94) 0%, rgba(19, 18, 28, 0.96) 100%);
+    border: 1px solid var(--gold-line);
+    border-radius: 10px;
+    padding: 18px 22px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 24px;
+    margin-bottom: 20px;
+  }
+  .sum-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .sum-item--full {
+    grid-column: 1 / -1;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(227, 202, 119, 0.24);
+  }
+  .sum-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.04em;
+  }
+  .sum-label img {
+    width: 12px;
+    height: 12px;
+  }
+  .sum-val {
+    font-size: 17px;
+    line-height: 1.56;
+    color: var(--text-main);
+  }
+  .sum-val strong {
+    color: var(--gold-bright);
+  }
+
+  /* Quick Picks (inside 01-overview, titled 选购速览, with AI disclaimer) */
+  .quick-picks {
+    background:
+      linear-gradient(135deg, rgba(184, 50, 68, 0.14) 0%, rgba(24, 21, 34, 0.96) 44%, rgba(227, 202, 119, 0.09) 100%);
+    border: 1px solid var(--gold-dim);
+    border-left: 4px solid var(--crimson);
+    border-radius: 10px;
+    padding: 20px 22px 18px;
+  }
+  .qp-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--gold-line);
+  }
+  .qp-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .qp-title {
+    font-family: var(--font-serif);
+    font-size: 23px;
+    font-weight: 900;
+    color: var(--gold-bright);
+    letter-spacing: 0.08em;
+  }
+  .qp-ai-badge {
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(184, 50, 68, 0.32);
+    border: 1px solid rgba(235, 118, 134, 0.6);
+    color: #ffe2e6;
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .qp-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .qp-row {
+    display: grid;
+    grid-template-columns: 148px 1fr;
+    gap: 14px;
+    align-items: baseline;
+  }
+  .qp-tag {
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff6e0;
+    background: rgba(227, 202, 119, 0.16);
+    border: 1px solid rgba(227, 202, 119, 0.36);
+    border-radius: 5px;
+    padding: 5px 10px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .qp-text {
+    font-size: 17px;
+    line-height: 1.56;
+    color: var(--text-main);
+  }
+
+  /* ===== SECTION DIVIDERS ===== */
+  .scroll-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 8px 36px 6px;
+  }
+  .scroll-divider-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-dim), transparent);
+  }
+  .scroll-divider-orn {
+    height: 18px;
+    width: auto;
+    opacity: 0.85;
+  }
+
+  /* ===== MAIN SECTIONS ===== */
+  .section {
+    padding: 26px 36px 30px;
+  }
+  .section-head {
+    margin-bottom: 20px;
+  }
+  .section-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 8px;
+  }
+  .section-title-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .sec-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+    background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+    border: 1px solid rgba(244, 225, 156, 0.45);
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 900;
+    color: #fffaf0;
+  }
+  .section-title {
+    font-family: var(--font-serif);
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--gold-bright);
+    letter-spacing: 0.05em;
+  }
+  .section-count-pill {
+    padding: 6px 15px;
+    border-radius: 999px;
+    background: rgba(227, 202, 119, 0.14);
+    border: 1px solid var(--gold-dim);
+    color: var(--gold-bright);
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .section-sub {
+    font-size: 15.5px;
+    color: var(--text-sub);
+    line-height: 1.55;
+    padding-left: 48px;
+  }
+
+  /* ===== GRIDS ===== */
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: stretch;
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    align-items: stretch;
+  }
+
+  /* ===== UNIFIED 5-PART CARD (boosted typography for 360px mobile readability) ===== */
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-card-2) 100%);
+    border: 1px solid var(--gold-line);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.32);
+  }
+  .card--paid {
+    border-color: rgba(227, 202, 119, 0.34);
+  }
+  .card--official {
+    border-color: rgba(227, 202, 119, 0.36);
+  }
+
+  /* 1. Media well with >= 56px top safe area for high-contrast readable badges */
+  .card-media {
+    position: relative;
+    height: 278px;
+    background: var(--washi);
+    padding: 56px 14px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid var(--gold-dim);
+  }
+  .card-media--paid {
+    height: 314px;
+    padding: 58px 16px 14px;
+  }
+  .card-media--official {
+    height: 294px;
+    padding: 58px 16px 14px;
+  }
+  .card-media img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  .badge-cat {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    padding: 5px 11px;
+    border-radius: 5px;
+    background: #1a151d;
+    border: 1px solid rgba(227, 202, 119, 0.75);
+    color: var(--gold-bright);
+    font-size: 15.5px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: 0.02em;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  }
+  .badge-status {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    padding: 5px 11px;
+    border-radius: 5px;
+    font-size: 14.5px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: 0.02em;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  }
+  .badge-status--gold {
+    background: #8a5a14;
+    border: 1px solid #f6e4a4;
+    color: #fffaf0;
+  }
+  .badge-status--teal {
+    background: #1f4f63;
+    border: 1px solid rgba(173, 224, 240, 0.6);
+    color: #eef9fc;
+  }
+  .badge-status--shared {
+    background: #4e356d;
+    border: 1px solid rgba(221, 198, 255, 0.6);
+    color: #f6efff;
+  }
+  .badge-status--price {
+    background: linear-gradient(135deg, #b83244 0%, #861d2c 100%);
+    border: 1px solid rgba(244, 225, 156, 0.78);
+    color: #fff9eb;
+    font-size: 17px;
+  }
+
+  /* 2-5. Card body */
+  .card-body {
+    padding: 15px 16px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .card--paid .card-body,
+  .card--official .card-body {
+    padding: 18px 20px 20px;
+  }
+  .card-shop {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--text-main);
+    line-height: 1.26;
+    letter-spacing: 0.01em;
+  }
+  .card-shop--long {
+    font-size: 20px;
+    letter-spacing: -0.01em;
+  }
+  .card--paid .card-shop,
+  .card--official .card-shop {
+    font-size: 26px;
+  }
+  .card-shop-orig {
+    font-size: 15.5px;
+    color: var(--text-muted);
+    line-height: 1.38;
+    margin-top: 4px;
+  }
+  .card-rule {
+    height: 1px;
+    background: linear-gradient(90deg, var(--gold-dim) 0%, rgba(227, 202, 119, 0.1) 100%);
+    margin: 10px 0 11px;
+  }
+  .card-detail {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--gold-bright);
+    line-height: 1.46;
+  }
+  .card--paid .card-detail,
+  .card--official .card-detail {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+  .card-price-line {
+    margin-top: 10px;
+    padding: 7px 10px;
+    border-radius: 6px;
+    background: rgba(227, 202, 119, 0.14);
+    border: 1px solid rgba(227, 202, 119, 0.36);
+    color: #fff8e3;
+    font-size: 17.5px;
+    letter-spacing: -0.01em;
+    font-weight: 800;
+    line-height: 1.38;
+  }
+  .card-note {
+    margin-top: auto;
+    padding-top: 12px;
+    font-size: 16.5px;
+    line-height: 1.48;
+    color: #ded6c6;
+  }
+  .card--paid .card-note,
+  .card--official .card-note {
+    font-size: 17px;
+    line-height: 1.48;
+  }
+
+  /* Slot #21 Collector Reference Card in 02-shop-original-bonus */
+  .card--guide {
+    background: linear-gradient(180deg, #1d1927 0%, #14121d 100%);
+    border: 1px solid var(--gold-dim);
+    padding: 18px 18px 16px;
+    justify-content: space-between;
+  }
+  .guide-eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--gold);
+    margin-bottom: 5px;
+  }
+  .guide-title {
+    font-family: var(--font-serif);
+    font-size: 21px;
+    font-weight: 900;
+    color: var(--gold-bright);
+    line-height: 1.3;
+    margin-bottom: 6px;
+  }
+  .guide-sub {
+    font-size: 15px;
+    line-height: 1.48;
+    color: var(--text-sub);
+    margin-bottom: 12px;
+  }
+  .guide-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .guide-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 11px;
+    border-radius: 6px;
+    background: rgba(227, 202, 119, 0.08);
+    border: 1px solid rgba(227, 202, 119, 0.22);
+    font-size: 15.5px;
+  }
+  .guide-char {
+    font-family: var(--font-serif);
+    font-weight: 900;
+    color: var(--gold-bright);
+    white-space: nowrap;
+  }
+  .guide-shop {
+    color: var(--text-main);
+    font-weight: 600;
+    text-align: right;
+  }
+  .guide-foot {
+    font-size: 14.5px;
+    line-height: 1.46;
+    color: var(--text-sub);
+    padding-top: 9px;
+    border-top: 1px dashed var(--gold-line);
+  }
+
+  /* ===== FOOTER ===== */
+  .site-footer {
+    position: relative;
+    padding: 26px 36px 30px;
+    background:
+      linear-gradient(180deg, rgba(16, 15, 24, 0.94) 0%, rgba(11, 11, 18, 0.98) 100%);
+    border-top: 2px solid var(--gold-dim);
+    overflow: hidden;
+  }
+  .footer-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.14;
+    pointer-events: none;
+  }
+  .footer-inner {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .footer-notes {
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--text-sub);
+  }
+  .footer-notes strong {
+    color: var(--gold-bright);
+  }
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--gold-line);
+  }
+  .footer-logos {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .footer-logos img {
+    height: 30px;
+    width: auto;
+    opacity: 0.9;
+  }
+  .footer-logos img.logo-invert {
+    filter: brightness(0) invert(1);
+    opacity: 0.88;
+  }
+  .footer-meta {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    text-align: right;
+    line-height: 1.5;
+  }
+</style>
+<link rel="icon" href="/favicon/firefly-32.png" type="image/png">
+
+<style id="bonus-web-shell-css">
+  html.bonus-web-mode {
+    width: 100% !important;
+    min-height: 100%;
+    background: #090b11 !important;
+  }
+  body.bonus-web-mode {
+    width: 100% !important;
+    min-height: 100vh;
+    margin: 0 !important;
+    overflow-x: hidden;
+    background: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.05), transparent 45%), #090b11 !important;
+  }
+
+  /* Sticky Top Navigation Bar */
+  .bw-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    width: 100%;
+    background: rgba(11, 14, 22, 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #f3f6ff;
+    font-family: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  }
+  .bw-topbar-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 14px;
+  }
+  .bw-nav-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .bw-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.06);
+    color: #eef2ff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.18s, border-color 0.18s;
+  }
+  .bw-link-btn:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+  .bw-link-btn.secondary {
+    color: #a9b6d3;
+    background: transparent;
+  }
+
+  .bw-tabs {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .bw-tab {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: #c2cde6;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s;
+    white-space: nowrap;
+  }
+  .bw-tab:hover { color: #ffffff; }
+  .bw-tab[aria-selected="true"] {
+    background: #f5c518;
+    color: #0b0d14;
+  }
+
+  .bw-stage-wrap {
+    width: 100%;
+    padding: 18px 0 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .bw-view { display: none; width: 100%; }
+  .bw-view.active { display: block; }
+
+  /* Scaled Canvas Host for 「特典总览」 */
+  .bw-canvas-outer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .bw-canvas-scale-box {
+    width: 1080px;
+    min-width: 1080px;
+    flex: 0 0 1080px;
+    transform-origin: top left;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  @media (max-width: 1110px) {
+    .bw-stage-wrap { padding-top: 8px; }
+    .bw-canvas-scale-box { border-radius: 0; box-shadow: none; }
+  }
+  @media (max-width: 640px) {
+    .bw-topbar-inner { padding: 8px 12px; gap: 8px; }
+    .bw-tabs { width: 100%; border-radius: 12px; justify-content: space-between; gap: 2px; }
+    .bw-tab { flex: 1 1 0; text-align: center; padding: 7px 6px; font-size: 12.5px; }
+  }
+
+  /* Showcase card shop links & injected multi-platform purchase bar */
+  body.bonus-web-mode a.source-link {
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.28);
+    padding-bottom: 1px;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  body.bonus-web-mode a.source-link:hover {
+    border-bottom-style: solid;
+    border-bottom-color: currentColor;
+  }
+  body.bonus-web-mode .bw-canvas-scale-box .shop-zh,
+  body.bonus-web-mode .bw-canvas-scale-box [data-card-shop] {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+  }
+  body.bonus-web-mode .bw-canvas-scale-box img {
+    cursor: zoom-in;
+  }
+
+  /* Synchronized Multi-Platform Link Pills (Shared by 特典总览 & 筛选速查) */
+  .bw-plat-bar {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .bw-plat-bar.is-compact {
+    margin-top: auto;
+    padding-top: 9px;
+    gap: 5px;
+  }
+  .bw-plat-bar.is-multi {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+  .bw-plat-shop-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .bw-plat-shop-label {
+    font-size: 11px;
+    font-weight: 800;
+    color: #9eb0d1;
+    min-width: 60px;
+    flex-shrink: 0;
+  }
+  .bw-plat-row-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: 1;
+  }
+  .bw-plat-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.07);
+    color: #e6eeff;
+    transition: transform 0.12s, background 0.15s, border-color 0.15s, opacity 0.15s;
+    white-space: nowrap;
+  }
+  .bw-plat-bar.is-compact .bw-plat-pill {
+    font-size: 11px;
+    padding: 3px 7px;
+  }
+  a.bw-plat-pill:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.18);
+  }
+  .bw-plat-pill .bw-arr {
+    font-size: 0.85em;
+    opacity: 0.78;
+  }
+  .bw-plat-pill.plat-ps5 {
+    background: rgba(0, 128, 255, 0.16);
+    border-color: rgba(56, 176, 255, 0.45);
+    color: #8fd3ff;
+  }
+  .bw-plat-pill.plat-ps4 {
+    background: rgba(79, 70, 229, 0.18);
+    border-color: rgba(129, 140, 248, 0.48);
+    color: #b7c2ff;
+  }
+  .bw-plat-pill.plat-switch2 {
+    background: rgba(255, 58, 92, 0.16);
+    border-color: rgba(255, 92, 122, 0.48);
+    color: #ff9eb0;
+  }
+  .bw-plat-pill.plat-switch {
+    background: rgba(249, 115, 22, 0.16);
+    border-color: rgba(251, 146, 60, 0.48);
+    color: #fdba74;
+  }
+  .bw-plat-pill.plat-pc {
+    background: rgba(46, 230, 122, 0.14);
+    border-color: rgba(46, 230, 122, 0.42);
+    color: #8ef5b8;
+  }
+  .bw-plat-pill.plat-xbox {
+    background: rgba(34, 197, 94, 0.15);
+    border-color: rgba(74, 222, 128, 0.45);
+    color: #86efac;
+  }
+  .bw-plat-pill.plat-other {
+    background: rgba(168, 85, 247, 0.15);
+    border-color: rgba(192, 132, 252, 0.42);
+    color: #e2c6ff;
+  }
+  .bw-plat-pill.is-coming-soon {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.12);
+    color: #7c89a3;
+    cursor: default;
+  }
+  .bw-plat-pill.is-maintenance {
+    background: rgba(245, 158, 11, 0.14);
+    border-color: rgba(245, 158, 11, 0.42);
+    color: #fcd34d;
+  }
+  .bw-plat-pill.is-store-finder,
+  .bw-plat-pill.is-official {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.22);
+    color: #dce5fa;
+  }
+  .bw-plat-pill.is-dimmed { opacity: 0.34; }
+  .bw-plat-pill.is-focused { box-shadow: 0 0 0 1.5px currentColor; }
+
+  /* 「筛选速查」：按平台与商品种类速查（桌面/手机全响应） */
+  .bw-finder {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 14px 16px 32px;
+    color: #edf2ff;
+    font-family: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  }
+  .bw-section-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 14px;
+    margin-bottom: 14px;
+  }
+  .bw-section-banner h2 {
+    font-size: 20px;
+    font-weight: 900;
+    color: #ffffff;
+  }
+  .bw-section-banner span {
+    font-size: 13px;
+    color: #9baac7;
+  }
+
+  .bw-overview-card {
+    background: linear-gradient(135deg, #131724 0%, #0e111b 100%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .bw-overview-top { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  .bw-overview-cover {
+    width: 96px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: #0a0c12;
+  }
+  .bw-overview-cover img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+  .bw-overview-info { flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; }
+  .bw-overview-kicker { font-size: 12px; font-weight: 800; letter-spacing: 1px; color: #f5c518; }
+  .bw-overview-title { font-size: 22px; font-weight: 900; line-height: 1.25; color: #ffffff; }
+  .bw-overview-sub { font-size: 13px; color: #9baac7; }
+  .bw-overview-meta { font-size: 13.5px; color: #dce5fa; line-height: 1.5; }
+  .bw-overview-stats { display: flex; flex-wrap: wrap; gap: 8px; }
+  .bw-stat-pill {
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 12.5px;
+    color: #d6e0f5;
+  }
+  .bw-stat-pill strong { color: #f5c518; font-weight: 800; }
+
+  .bw-quickpick {
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-left: 3px solid #f5c518;
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .bw-qp-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+  .bw-qp-title { font-size: 15px; font-weight: 800; color: #ffffff; }
+  .bw-qp-ai {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(0, 200, 255, 0.15);
+    border: 1px solid rgba(0, 200, 255, 0.4);
+    color: #8ee7ff;
+  }
+  .bw-qp-list { list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; line-height: 1.55; color: #d6e0f5; }
+  .bw-qp-list strong { color: #f5c518; }
+
+  .bw-finder-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding: 15px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .bw-search-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .bw-search-input {
+    flex: 1 1 200px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(9, 12, 20, 0.85);
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+  }
+  .bw-search-input:focus { border-color: #f5c518; }
+  .bw-count-badge { font-size: 13px; color: #a9b6d3; }
+  .bw-filter-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .bw-filter-label {
+    font-size: 12px;
+    font-weight: 800;
+    color: #8f9fbd;
+    padding-top: 5px;
+    min-width: 58px;
+    flex-shrink: 0;
+  }
+  .bw-chips { display: flex; flex-wrap: wrap; gap: 7px; flex: 1; }
+  .bw-chip {
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    color: #d6e0f5;
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .bw-chip[data-active="true"] {
+    background: #f5c518;
+    color: #0b0d14;
+    border-color: transparent;
+  }
+  .bw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(305px, 1fr)); gap: 16px; }
+  @media (max-width: 420px) {
+    .bw-grid { grid-template-columns: 1fr; }
+    .bw-finder { padding: 10px 12px 28px; }
+  }
+
+  .bw-fcard {
+    display: flex;
+    flex-direction: column;
+    background: #141824;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .bw-fcard-media {
+    position: relative;
+    height: 195px;
+    background: #0d1018;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 44px 14px 12px;
+  }
+  .bw-fcard-media img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; }
+  .bw-fcard-cat {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 3px 10px;
+    border-radius: 6px;
+    background: #f5c518;
+    color: #090b10;
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .bw-fcard-tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: rgba(0, 200, 255, 0.16);
+    border: 1px solid rgba(0, 200, 255, 0.45);
+    color: #7ee3ff;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+  .bw-fcard-body { padding: 14px 16px 15px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .bw-fcard-shop { font-size: 17.5px; font-weight: 800; line-height: 1.38; color: #ffffff; }
+  .bw-fcard-orig { font-size: 13px; color: #95a4c2; line-height: 1.4; }
+  .bw-fcard-div { height: 1px; background: rgba(255, 255, 255, 0.1); margin: 4px 0; }
+  .bw-fcard-detail { font-size: 15px; font-weight: 700; color: #f5c518; line-height: 1.45; }
+  .bw-fcard-specs { font-size: 13px; color: #c7d2eb; line-height: 1.5; }
+  .bw-fcard-note { font-size: 13px; color: #a6b7d8; line-height: 1.48; }
+
+  .bw-unverified-box {
+    margin-top: 22px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 12.5px;
+    color: #9baac7;
+    line-height: 1.6;
+  }
+  .bw-unverified-box strong { color: #dce5fa; }
+  .bw-unverified-box ul { margin-top: 6px; padding-left: 18px; }
+
+  /* Unified 「图片下载」 Section (完整长图 + 分模块套图) */
+  .bw-downloads {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    color: #edf2ff;
+    font-family: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  }
+  .bw-dl-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .bw-dl-header h2 { font-size: 18px; font-weight: 900; color: #ffffff; }
+  .bw-dl-header p { font-size: 13px; color: #9baac7; margin-top: 4px; }
+  .bw-gallery-card {
+    background: #141824;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .bw-gallery-head {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .bw-dl-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-right: 8px;
+    background: #f5c518;
+    color: #090b10;
+  }
+  .bw-dl-tag.is-mod {
+    background: rgba(0, 200, 255, 0.18);
+    color: #8ee7ff;
+  }
+  .bw-gallery-card img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+
+  /* Lightbox */
+  .bw-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(5, 7, 12, 0.92);
+    backdrop-filter: blur(8px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .bw-lightbox.open { display: flex; }
+  .bw-lightbox img { max-width: 94vw; max-height: 88vh; object-fit: contain; border-radius: 8px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7); }
+  .bw-lightbox-close {
+    position: fixed;
+    top: 16px;
+    right: 20px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(15, 18, 28, 0.85);
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+  }
+  .bw-lightbox-caption {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(15, 18, 28, 0.88);
+    color: #e2e9fc;
+    font-size: 13px;
+    max-width: 90vw;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+</style>
+
+</head>
+<body>
+
+<header class="bw-topbar" role="banner">
+  <div class="bw-topbar-inner">
+    <div class="bw-nav-left">
+      <a class="bw-link-btn" href="/bonus/">← 店铺特典</a>
+      <a class="bw-link-btn secondary" href="/">Chacha的印象空间</a>
+    </div>
+    <div class="bw-tabs" role="tablist" aria-label="视图切换">
+      <button type="button" class="bw-tab" role="tab" data-view="showcase" aria-selected="true">特典总览</button>
+      <button type="button" class="bw-tab" role="tab" data-view="finder" aria-selected="false">筛选速查 (28)</button>
+      <button type="button" class="bw-tab" role="tab" data-view="downloads" aria-selected="false">图片下载 (5)</button>
+    </div>
+  </div>
+</header>
+<div class="bw-stage-wrap">
+  <div id="bw-view-showcase" class="bw-view active">
+    <div class="bw-canvas-outer" id="bw-canvas-outer">
+      <div class="bw-canvas-scale-box" id="bw-canvas-box">
+
+<div id="sheet">
+
+  <!-- Module Mode Top Chrome -->
+  <header id="mod-chrome-top" class="mod-chrome-top" data-module-hidden="true">
+    <div class="mod-top-left">
+      <img class="mod-top-logo" src="img/hero/logo_white.webp" alt="胧村正怪奇谭 官方标志">
+      <div class="mod-top-meta">
+        <div class="mod-top-title">《胧村正怪奇谭》日本实体版店铺特典总览</div>
+        <div class="mod-top-sub">Switch 2 ／ Switch ／ PS5 · 2027年2月4日发售 · 资料核对至 2026-12-28</div>
+      </div>
+    </div>
+    <div id="mod-page-pill" class="mod-page-pill">01 / 04</div>
+  </header>
+
+  <!-- ===== MODULE 01: OVERVIEW + QUICK PICKS ===== -->
+  <section class="overview" data-module="01-overview" data-module-title="概览与选购速览" data-module-cover="true">
+    <div class="hero-banner">
+      <img class="hero-bg-art" src="img/hero/top_bg_fv.webp" alt="《胧村正怪奇谭》金屏风六主角官方主视觉">
+      <div class="hero-scrim"></div>
+      <img class="hero-koyo" src="img/hero/deco_koyo_s.webp" alt="">
+      <div class="hero-content">
+        <div class="hero-kicker">日本实体版 · 店铺特典全整理</div>
+        <img class="hero-logo" src="img/hero/logo_white.webp" alt="朧村正怪奇譚 官方透明标志">
+        <h1 class="hero-title">《胧村正怪奇谭》店铺特典导购</h1>
+        <p class="hero-sub">《胧村正》本篇＋DLC〈元禄怪奇谭〉合而为一 · Marvelous × Vanillaware</p>
+        <div class="hero-pills">
+          <span class="pill"><strong>发售日</strong> 2027年2月4日</span>
+          <span class="pill"><strong>实体平台</strong> Switch 2 ／ Switch ／ PS5</span>
+          <span class="pill"><strong>字幕</strong> 内置简繁中文等 10 语</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="overview-body">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-num">22 家</div>
+          <div class="stat-label">日本实体渠道（去重）</div>
+          <div class="stat-hint">官网公布全量收录</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">21 家</div>
+          <div class="stat-label">免费店铺原创特典</div>
+          <div class="stat-hint">含 2 店同款合并展示</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">4 家 · 6 款</div>
+          <div class="stat-label">付费店铺限定套装</div>
+          <div class="stat-hint">Animate／日亚／ebten／WG</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">全平台共通</div>
+          <div class="stat-label">通常版・限定特装版</div>
+          <div class="stat-hint">3 实体平台特典一致</div>
+        </div>
+      </div>
+
+      <div class="summary-panel">
+        <div class="sum-item">
+          <div class="sum-label"><img src="img/hero/list_dot.webp" alt="">日本官方定价（含税）</div>
+          <div class="sum-val">通常版 <strong>6,578 日元</strong><br>限定特装版 <strong>8,778 日元</strong>（含画集《丽画撰集》＋特制收纳盒）</div>
+        </div>
+        <div class="sum-item">
+          <div class="sum-label"><img src="img/hero/list_dot.webp" alt="">收录口径与版本对照</div>
+          <div class="sum-val">覆盖日本官网全部 22 家实体零售渠道，末页附 Marvelous 官方限定特装版与亚洲中文官网典藏色纸对照。</div>
+        </div>
+        <div class="sum-item sum-item--full">
+          <div class="sum-label"><img src="img/hero/list_dot.webp" alt="">购前重要提醒</div>
+          <div class="sum-val">① <strong>Switch 2 实体版为钥匙卡（キーカード）</strong>，首次游玩须联网下载游戏本篇（需预留 8GB 以上空间），且与 Switch 版存档不互通；② <strong>Sofmap、乐天 Books、日亚</strong>均存在未附全套特典的商品页，下单前务必核对商品标题与特典栏标示。</div>
+        </div>
+      </div>
+
+      <div class="quick-picks" data-quick-picks="true">
+        <div class="qp-head">
+          <div class="qp-title-wrap">
+            <h2 class="qp-title">选购速览</h2>
+          </div>
+          <span class="qp-ai-badge">仅代表 AI 总结 · 非作者个人推荐</span>
+        </div>
+        <div class="qp-list">
+
+            <div class="qp-row">
+              <div class="qp-tag">新绘独占优先</div>
+              <div class="qp-text">Sofmap（百姬新绘亚克力卡＋鬼助筷架，须选标明「ソフマップ特典」页面）、TRADER（弓弦叶新绘立牌）、WonderGOO（绀菊新绘立牌）均为免费专属新绘。</div>
+            </div>
+
+            <div class="qp-row">
+              <div class="qp-tag">免费双件／实用</div>
+              <div class="qp-text">Animate 送百姬＆鬼助双立牌；乐天 Books 标明双特典页附岚丸筷架＋钥匙扣；日亚送和纸文件夹＋壁纸；GEO 与 Joshin 分别送绀菊／弓弦叶拼装存钱罐。</div>
+            </div>
+
+            <div class="qp-row">
+              <div class="qp-tag">六主角玻璃筷架</div>
+              <div class="qp-text">全 6 位主角分落不同量贩渠道：百姬（友都八喜）、鬼助（Bic Camera／Kojima／Sofmap）、阿恋（山田电机）、权兵卫（古本市场／Furuichi）、岚丸（乐天 Books）、罗邪鬼（EDION）。</div>
+            </div>
+
+            <div class="qp-row">
+              <div class="qp-tag">付费套装阶梯</div>
+              <div class="qp-text">Animate（+4,730 日元）由付费 4 件加免费 2 件凑齐六主角立牌，另附 A3 多功能布 3 件套；WonderGOO（+6,600／+9,900 日元）主打狐娘与百姬挂轴立牌；日亚（+7,700 日元）含千两箱与美食明信片；ebten（+7,150／+19,250 日元）提供餐具挂轴与双 3D 水晶。</div>
+            </div>
+
+            <div class="qp-row">
+              <div class="qp-tag">版本与地区对照</div>
+              <div class="qp-text">官方限定特装版（+2,200 日元）含画集《丽画撰集》可叠加各日本店特；亚洲中文版标价一般版 1,290 TWD／298 HKD 并随购买渠道附典藏色纸 A／B／C 款之一，可供横向对照。</div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="scroll-divider" data-module-divider="true">
+      <div class="scroll-divider-line"></div>
+      <img class="scroll-divider-orn" src="img/hero/ornament_left.webp" alt="">
+      <img class="scroll-divider-orn" src="img/hero/ornament_right.webp" alt="">
+      <div class="scroll-divider-line"></div>
+    </div>
+
+    <!-- ===== MODULE 02: FREE SHOP ORIGINAL BONUSES ===== -->
+    <section class="section" data-module="02-shop-original-bonus" data-module-title="店铺原创特典（21 家渠道）">
+      <div class="section-head">
+        <div class="section-title-row">
+          <div class="section-title-left">
+            <span class="sec-num">壹</span>
+            <h2 class="section-title">店铺原创特典（随指定商品附赠）</h2>
+          </div>
+          <span class="section-count-pill">21 家渠道 · 20 张特典卡（2 店同款合并）</span>
+        </div>
+        <p class="section-sub">Switch 2 ／ Switch ／ PS5 实体版（通常版・限定特装版）共通，送完即止；点击卡片店名可直达官方商品或检索页。</p>
+      </div>
+      <div class="grid-3">
+
+      <article class="card" data-card="true" data-card-key="animate-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>亚克力立牌</span>
+          <span class="badge-status badge-status--teal">双主角套</span>
+          <img src="img/shop/shop_animate-01.webp" alt="Animate 免费特典：百姬与鬼助 2 件套亚克力立牌及印有作品标志的底座" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=83&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener">Animate</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>アニメイト</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>亚克力立牌 2 件套（百姬、鬼助）</div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=101&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=57&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.animate-onlineshop.jp/pd/3591159/" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.animate-onlineshop.jp/pd/3591158/" target="_blank" rel="noopener noreferrer">PS5 限定特装版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="sofmap-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>亚克力卡／筷架</span>
+          <span class="badge-status badge-status--gold">新绘独占</span>
+          <img src="img/shop/shop_sofmap.webp" alt="Sofmap 免费特典：百姬新绘亚克力卡与 Bic Camera 集团共通鬼助透明玻璃筷架" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://a.sofmap.com/search_result.aspx?keyword=%9eO%91%ba%90%b3%89%f6%8a%ef%e6%9d&amp;product_type=ALL&amp;order_by=&amp;gid=002110020090" target="_blank" rel="noopener">Sofmap</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>ソフマップ</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>新绘亚克力卡<span class="nw">（百姬）</span>＋ 玻璃筷架<span class="nw">（鬼助）</span></div>
+          <div class="card-note" data-card-note>须选标题标明「ソフマップ特典」的商品页，否则仅附鬼助筷架</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://a.sofmap.com/search_result.aspx?keyword=%9eO%91%ba%90%b3%89%f6%8a%ef%e6%9d&amp;product_type=ALL&amp;order_by=&amp;gid=002110020110" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://a.sofmap.com/search_result.aspx?keyword=%9eO%91%ba%90%b3%89%f6%8a%ef%e6%9d&amp;product_type=ALL&amp;order_by=&amp;gid=002110020010" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://a.sofmap.com/search_result.aspx?keyword=%9eO%91%ba%90%b3%89%f6%8a%ef%e6%9d&amp;product_type=ALL&amp;order_by=&amp;gid=002110020090" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="trader-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>亚克力立牌</span>
+          <span class="badge-status badge-status--gold">新绘独占</span>
+          <img src="img/shop/shop_trader.webp" alt="TRADER 免费特典：弓弦叶新绘插画亚克力立牌" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.trader.co.jp/shop/shopbrand.html?search=&amp;sort=order&amp;prize1=(ps5%C6%C3%C9%D5)%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD&amp;originalcode1=%B8%C2%C4%EA" target="_blank" rel="noopener">TRADER</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>トレーダー</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>新绘亚克力立牌<span class="nw">（弓弦叶）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.trader.co.jp/shop/shopbrand.html?search=&amp;sort=order&amp;prize1=(ns2%C6%C3%C9%D5)%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD&amp;originalcode1=%B8%C2%C4%EA" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.trader.co.jp/shop/shopbrand.html?search=&amp;sort=order&amp;prize1=(ns%C6%C3%C9%D5)%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD&amp;originalcode1=%B8%C2%C4%EA" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.trader.co.jp/shop/shopbrand.html?search=&amp;sort=order&amp;prize1=(ps5%C6%C3%C9%D5)%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD&amp;originalcode1=%B8%C2%C4%EA" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="wondergoo-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>亚克力立牌</span>
+          <span class="badge-status badge-status--gold">新绘独占</span>
+          <img src="img/shop/shop_wondergoo-01.webp" alt="WonderGOO 免费特典：绀菊新绘插画亚克力立牌" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener">WonderGOO</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>WonderGOO</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>新绘亚克力立牌<span class="nw">（绀菊）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 2 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">PS5 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="amazon-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>A4 透明文件夹／壁纸</span>
+          <span class="badge-status badge-status--teal">双件特典</span>
+          <img src="img/shop/shop_amazon-01.webp" alt="日亚免费特典：和纸风 A4 透明文件夹与 PC 及手机原创电子壁纸" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.amazon.co.jp/dp/B0HJ4X7F98" target="_blank" rel="noopener">日亚</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>Amazon.co.jp</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>和纸风 A4 透明文件夹 ＋ 电子壁纸<span class="nw">（PC＆手机）</span></div>
+          <div class="card-note" data-card-note>须选【Amazon.co.jp限定】含特典商品页，无特典版不附</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.amazon.co.jp/dp/B0HJ54XCJG" target="_blank" rel="noopener noreferrer">Switch 2 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.amazon.co.jp/dp/B0HJ4XMV1V" target="_blank" rel="noopener noreferrer">Switch 2 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4ZSB9G" target="_blank" rel="noopener noreferrer">Switch 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4SB489" target="_blank" rel="noopener noreferrer">Switch 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.amazon.co.jp/dp/B0HJ4X7F98" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.amazon.co.jp/dp/B0HJ4YQ9NM" target="_blank" rel="noopener noreferrer">PS5 限定版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="rakuten-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>筷架／钥匙扣</span>
+          <span class="badge-status badge-status--teal">双件特典</span>
+          <img src="img/shop/shop_rakuten-books.webp" alt="乐天 Books 免费特典：岚丸圆形透明玻璃筷架与主视觉亚克力钥匙扣" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://books.rakuten.co.jp/search?sitem=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;g=006515&amp;l-id=search-l-genre-2" target="_blank" rel="noopener">乐天 Books</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>楽天ブックス</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>玻璃筷架<span class="nw">（岚丸）</span>＋ 亚克力钥匙扣</div>
+          <div class="card-note" data-card-note>须确认标题同时列出筷架与钥匙扣，部分页面仅附岚丸筷架</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://books.rakuten.co.jp/search?sitem=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;g=006519&amp;l-id=search-l-genre-2" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/search?sitem=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;g=006514&amp;l-id=search-l-genre-2" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/search?sitem=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;g=006515&amp;l-id=search-l-genre-2" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="geo-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>PP 拼装存钱罐</span>
+          
+          <img src="img/shop/shop_geo.webp" alt="GEO 免费特典：绀菊造型 PP 材质拼装存钱罐成品与板件示意图" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://oboromuramasakaikitan.marv.jp/shoplist/" target="_blank" rel="noopener">GEO</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>ゲオ</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>PP 拼装存钱罐<span class="nw">（绀菊）</span></div>
+          <div class="card-note" data-card-note>网店核对当日维护中，链接暂指官网</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2 is-maintenance" data-plat="Switch 2" href="https://oboromuramasakaikitan.marv.jp/shoplist/" target="_blank" rel="noopener noreferrer">Switch 2（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-maintenance" data-plat="Switch" href="https://oboromuramasakaikitan.marv.jp/shoplist/" target="_blank" rel="noopener noreferrer">Switch（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-maintenance" data-plat="PS5" href="https://oboromuramasakaikitan.marv.jp/shoplist/" target="_blank" rel="noopener noreferrer">PS5（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="joshin-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>PP 拼装存钱罐</span>
+          
+          <img src="img/shop/shop_joshin.webp" alt="Joshin 免费特典：弓弦叶造型 PP 材质拼装存钱罐成品与板件示意图" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://joshinweb.jp/srhzs.html?QK=%81yPS5%81z%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener">Joshin</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>Joshin</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>PP 拼装存钱罐<span class="nw">（弓弦叶）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://joshinweb.jp/srhzs.html?QK=%81ySwitch2%81z%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://joshinweb.jp/srhzs.html?QK=%81ySwitch%81z%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://joshinweb.jp/srhzs.html?QK=%81yPS5%81z%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="asakusamach-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>亚克力御守吊饰</span>
+          
+          <img src="img/shop/shop_asakusa-mach.webp" alt="浅草マッハ！！免费特典：附红色编织挂绳的百鬼画卷亚克力御守吊饰" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://store.shopping.yahoo.co.jp/asakusa-mach/search.html?p=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;strcid=aa2eda7c555&amp;sc_i=shopping-pc-web-result-storesch-cat_nrw-slctc" target="_blank" rel="noopener">浅草マッハ！！</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>浅草マッハ！！</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>亚克力御守吊饰</div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.shopping.yahoo.co.jp/asakusa-mach/search.html?p=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;strcid=5baca55f23a&amp;sc_i=shopping-pc-web-result-storesch-cat_nrw-slctc" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.shopping.yahoo.co.jp/asakusa-mach/search.html?p=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;strcid=a5cba5f3a5&amp;sc_i=shopping-pc-web-result-storesch-cat_nrw-slctc" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.shopping.yahoo.co.jp/asakusa-mach/search.html?p=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;strcid=aa2eda7c555&amp;sc_i=shopping-pc-web-result-storesch-cat_nrw-slctc" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="amiami-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>卡套</span>
+          
+          <img src="img/shop/shop_amiami.webp" alt="AmiAmi 免费特典：印有本作主视觉的竖版卡套" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://slist.amiami.jp/top/search/list?s_keywords=%E3%80%90%E3%81%82%E3%81%BF%E3%81%82%E3%81%BF%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E3%80%91PS5+%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;submit_btn=&amp;s_st_list_preorder_available=1&amp;s_st_list_backorder_available=1&amp;s_st_list_newitem_available=1&amp;s_st_condition_flg=1&amp;pagemax=60" target="_blank" rel="noopener">AmiAmi</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>あみあみ</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>主视觉卡套</div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://slist.amiami.jp/top/search/list?s_cate_tag=9&amp;s_keywords=%E3%80%90%E3%81%82%E3%81%BF%E3%81%82%E3%81%BF%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E3%80%91Nintendo+Switch+%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;s_st_condition_flg=1&amp;s_st_list_backorder_available=1&amp;s_st_list_newitem_available=1&amp;s_st_list_preorder_available=1&amp;pagemax=60&amp;s_originaltitle_id=41373" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://slist.amiami.jp/top/search/list?s_cate_tag=9&amp;s_keywords=%E3%80%90%E3%81%82%E3%81%BF%E3%81%82%E3%81%BF%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E3%80%91Nintendo+Switch+%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;s_st_condition_flg=1&amp;s_st_list_backorder_available=1&amp;s_st_list_newitem_available=1&amp;s_st_list_preorder_available=1&amp;pagemax=60&amp;s_originaltitle_id=41373" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://slist.amiami.jp/top/search/list?s_keywords=%E3%80%90%E3%81%82%E3%81%BF%E3%81%82%E3%81%BF%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E3%80%91PS5+%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;submit_btn=&amp;s_st_list_preorder_available=1&amp;s_st_list_backorder_available=1&amp;s_st_list_newitem_available=1&amp;s_st_condition_flg=1&amp;pagemax=60" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="gamers-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>6PW 照片卡</span>
+          
+          <img src="img/shop/shop_gamers.webp" alt="Gamers 免费特典：阿恋与百姬 6PW 大幅照片卡" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.gamers.co.jp/products/list.php?mode=search&amp;smt=%E3%80%90PS5%E3%80%91%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener">Gamers</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>ゲーマーズ</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>6PW 照片卡<span class="nw">（阿恋＆百姬）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.gamers.co.jp/products/list.php?mode=search&amp;smt=%E3%80%90NS2%E3%80%91%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/products/list.php?mode=search&amp;smt=%E3%80%90NS%E3%80%91%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.gamers.co.jp/products/list.php?mode=search&amp;smt=%E3%80%90PS5%E3%80%91%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="stellaworth-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>L 判相卡</span>
+          
+          <img src="img/shop/shop_stellaworth.webp" alt="Stella Worth 免费特典：鬼助、权兵卫、岚丸 3 枚 L 判相卡套装" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop card-shop--long" data-card-shop><a class="source-link" href="https://www.stellaworth.co.jp/shop/item_list.php?nkw=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D&amp;lc=QjZ3S3iSFZ2&amp;sc=4F2i5iS5iz9&amp;st=0&amp;so=0&amp;ei=0" target="_blank" rel="noopener">Stella Worth</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>ステラワース</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>L 判相卡 3 枚套装<span class="nw">（鬼助、权兵卫、岚丸）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.stellaworth.co.jp/shop/item_list.php?nkw=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D&amp;lc=QjZ3S3iSFZ2&amp;sc=CY8HhHVhTCk&amp;st=0&amp;so=0&amp;ei=0" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item_list.php?nkw=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D&amp;lc=QjZ3S3iSFZ2&amp;sc=WKreaeoaera&amp;st=0&amp;so=0&amp;ei=0" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.stellaworth.co.jp/shop/item_list.php?nkw=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D&amp;lc=QjZ3S3iSFZ2&amp;sc=4F2i5iS5iz9&amp;st=0&amp;so=0&amp;ei=0" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="otakarasouko-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>圆形徽章</span>
+          
+          <img src="img/shop/shop_otakarasouko.webp" alt="お宝創庫集团免费特典：直径 57 mm 圆形金属徽章" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.ec.otakarasouko.com/shop/shopbrand.html?search=PS5%A1%CB%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%20%B4%CC%A5%D0%A5%C3%A5%B8" target="_blank" rel="noopener">お宝創庫集团</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>お宝創庫グループ</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>圆形徽章<span class="nw">（直径 57 mm）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.ec.otakarasouko.com/shop/shopbrand.html?search=%8E%BD%8E%B2%8E%AF%8E%C12%A1%CB%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%20%B4%CC%A5%D0%A5%C3%A5%B8" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shop/shopbrand.html?search=Switch%A1%CB%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%20%B4%CC%A5%D0%A5%C3%A5%B8" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.ec.otakarasouko.com/shop/shopbrand.html?search=PS5%A1%CB%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%20%B4%CC%A5%D0%A5%C3%A5%B8" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="neowing-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>明信片</span>
+          
+          <img src="img/shop/shop_neowing.webp" alt="Neowing 免费特典：2 枚组和风角色插画明信片及背面式样" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.neowing.co.jp/tokuten/games-oboromuramasakaikitan-MARV-31055" target="_blank" rel="noopener">Neowing</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>Neowing</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>明信片 2 枚套装</div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.neowing.co.jp/tokuten/games-oboromuramasakaikitan-MARV-31055" target="_blank" rel="noopener noreferrer">Switch 2 特典专题页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/tokuten/games-oboromuramasakaikitan-MARV-31055" target="_blank" rel="noopener noreferrer">Switch 特典专题页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.neowing.co.jp/tokuten/games-oboromuramasakaikitan-MARV-31055" target="_blank" rel="noopener noreferrer">PS5 特典专题页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="beak-takarajima-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>透明明信片</span>
+          
+          <img src="img/shop/shop_beak-takarajima.webp" alt="よろずやショップ びっく宝島免费特典：鬼助、百姬、罗邪鬼 3 枚透明明信片套装" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop card-shop--long" data-card-shop><a class="source-link" href="https://beak-takarajima.celosia.co.jp/shop/shopbrand.html?search=%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%A1%A1PS5" target="_blank" rel="noopener">よろずやショップ びっく宝島</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>よろずやショップ びっく宝島</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>透明明信片 3 枚套装<span class="nw">（鬼助、百姬、罗邪鬼）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://beak-takarajima.celosia.co.jp/shop/shopbrand.html?search=%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%A1%A1%A1%DASwitch2%A1%DB" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shop/shopbrand.html?search=%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%A1%A1%A1%DASwitch%A1%DB" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://beak-takarajima.celosia.co.jp/shop/shopbrand.html?search=%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%A1%A1PS5" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="yodobashi-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>玻璃筷架</span>
+          
+          <img src="img/shop/shop_yodobashi.webp" alt="友都八喜免费特典：百姬图样圆形透明玻璃筷架" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.yodobashi.com/category/140007/140008/500000144001/500000144000/?word=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener">友都八喜</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>ヨドバシカメラ</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>透明玻璃筷架<span class="nw">（百姬）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.yodobashi.com/category/140007/140008/500000282028/500000282030/?word=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.yodobashi.com/category/140007/140008/269036/269014/?word=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.yodobashi.com/category/140007/140008/500000144001/500000144000/?word=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="biccamera-group-chopstick-rest">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>玻璃筷架</span>
+          <span class="badge-status badge-status--shared">2 店同款</span>
+          <img src="img/shop/shop_biccamera.webp" alt="Bic Camera／Kojima 2 店同款免费特典：鬼助图样圆形透明玻璃筷架" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.biccamera.com/bc/category/001/210/129/010/?q=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener">Bic Camera</a> ／ <a class="source-link" href="https://www.kojima.net/ec/prod_list.html?cate=ps5_software&amp;keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener">Kojima</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>ビックカメラ ／ コジマ</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>透明玻璃筷架<span class="nw">（鬼助）</span></div>
+          <div class="card-note" data-card-note>集团共通特典，Sofmap 亦附此款</div>
+        
+            <div class="bw-plat-bar is-multi is-compact"><div class="bw-plat-shop-row"><span class="bw-plat-shop-label">Bic Camera</span><div class="bw-plat-row-pills"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.biccamera.com/bc/category/001/210/115/010/?q=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.biccamera.com/bc/category/001/210/117/010/?q=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.biccamera.com/bc/category/001/210/129/010/?q=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div></div><div class="bw-plat-shop-row"><span class="bw-plat-shop-label">Kojima</span><div class="bw-plat-row-pills"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.kojima.net/ec/prod_list.html?cate=nintendo_switch2_software&amp;keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.kojima.net/ec/prod_list.html?cate=nintendo_switch_software&amp;keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.kojima.net/ec/prod_list.html?cate=ps5_software&amp;keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div></div></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="yamada-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>玻璃筷架</span>
+          
+          <img src="img/shop/shop_yamada.webp" alt="山田电机免费特典：阿恋图样圆形透明玻璃筷架" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.yamada-denkiweb.com/search/%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A/?category=213%3A213014%3A213014002" target="_blank" rel="noopener">山田电机</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>ヤマダデンキ</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>透明玻璃筷架<span class="nw">（阿恋）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.yamada-denkiweb.com/search/%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A/?category=213%3A213016%3A213016002" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.yamada-denkiweb.com/search/%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A/?category=213%3A213001%3A213001002" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.yamada-denkiweb.com/search/%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A/?category=213%3A213014%3A213014002" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="furuichi-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>玻璃筷架</span>
+          
+          <img src="img/shop/shop_furuichi.webp" alt="古本市场／Furuichi 免费特典：权兵卫图样圆形透明玻璃筷架" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop card-shop--long" data-card-shop><a class="source-link" href="https://www.furu1.net/news/news_newarrivals/oboro" target="_blank" rel="noopener">古本市场／Furuichi</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>古本市場／ふるいち</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>透明玻璃筷架<span class="nw">（权兵卫）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.furu1.net/news/news_newarrivals/oboro" target="_blank" rel="noopener noreferrer">Switch 2 预约专题页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.furu1.net/news/news_newarrivals/oboro" target="_blank" rel="noopener noreferrer">Switch 预约专题页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.furu1.net/news/news_newarrivals/oboro" target="_blank" rel="noopener noreferrer">PS5 预约专题页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card" data-card="true" data-card-key="edion-free">
+        <div class="card-media">
+          <span class="badge-cat" data-card-category>玻璃筷架</span>
+          
+          <img src="img/shop/shop_edion.webp" alt="EDION 免费特典：罗邪鬼图样圆形透明玻璃筷架" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.edion.com/item_list.html?keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9APS5&amp;%24csrfToken=VcUXQ9cbQdjHxRN43OAaBSPXUwQ9NEvM1o7JGbgvKzc%3D" target="_blank" rel="noopener">EDION</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>エディオン</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>透明玻璃筷架<span class="nw">（罗邪鬼）</span></div>
+          
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.edion.com/item_list.html?keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9Aswitch2" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.edion.com/item_list.html?keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9ASW&amp;%24csrfToken=xQqkT3%2F%2FkBVT7QzjIc63LgoYSCXgO1oY1YyAsQRRF1g%3D" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.edion.com/item_list.html?keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9APS5&amp;%24csrfToken=VcUXQ9cbQdjHxRN43OAaBSPXUwQ9NEvM1o7JGbgvKzc%3D" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <aside class="card card--guide" aria-label="六主角玻璃筷架全渠道对照">
+        <div class="guide-head">
+          <span class="guide-eyebrow">COLLECTOR INDEX</span>
+          <h3 class="guide-title">六主角玻璃筷架 · 全渠道速查</h3>
+          <p class="guide-sub">本作 6 位主角对应不同量贩渠道的圆形玻璃筷架，方便定向单收或成套集齐：</p>
+        </div>
+        <ul class="guide-list">
+          <li><span class="guide-char">百姬</span><span class="guide-shop">友都八喜（ヨドバシ）</span></li>
+          <li><span class="guide-char">鬼助</span><span class="guide-shop">Bic Camera ／ Kojima ／ Sofmap</span></li>
+          <li><span class="guide-char">阿恋</span><span class="guide-shop">山田电机（ヤマダデンキ）</span></li>
+          <li><span class="guide-char">权兵卫</span><span class="guide-shop">古本市场 ／ Furuichi</span></li>
+          <li><span class="guide-char">岚丸</span><span class="guide-shop">乐天 Books（楽天ブックス）</span></li>
+          <li><span class="guide-char">罗邪鬼</span><span class="guide-shop">EDION（エディオン）</span></li>
+        </ul>
+        <div class="guide-foot">注：Sofmap 须选标明「ソフマップ特典」页面、乐天 Books 须选标题同列筷架与钥匙扣的页面，方可叠加第 2 项特典。</div>
+      </aside>
+      </div>
+    </section>
+
+    <div class="scroll-divider" data-module-divider="true">
+      <div class="scroll-divider-line"></div>
+      <img class="scroll-divider-orn" src="img/hero/ornament_left.webp" alt="">
+      <img class="scroll-divider-orn" src="img/hero/ornament_right.webp" alt="">
+      <div class="scroll-divider-line"></div>
+    </div>
+
+    <!-- ===== MODULE 03: PAID LIMITED BUNDLES ===== -->
+    <section class="section" data-module="03-paid-limited-bundles" data-module-title="店铺限定套装（4 家 · 6 款）">
+      <div class="section-head">
+        <div class="section-title-row">
+          <div class="section-title-left">
+            <span class="sec-num">贰</span>
+            <h2 class="section-title">店铺限定套装（付费同捆版）</h2>
+          </div>
+          <span class="section-count-pill">4 家渠道 · 6 款套装</span>
+        </div>
+        <p class="section-sub">均支持搭配通常版（6,578 日元）或限定特装版（8,778 日元），右上角为相对游戏官方定价的含税加价差额。</p>
+      </div>
+      <div class="grid-2">
+
+      <article class="card card--paid" data-card="true" data-card-key="animate-paid">
+        <div class="card-media card-media--paid">
+          <span class="badge-cat" data-card-category>限定套装</span>
+          <span class="badge-status badge-status--price">+4,730 日元</span>
+          <img src="img/shop/shop_animate_paid_combo.webp" alt="Animate 付费限定套装：阿恋、权兵卫、岚丸、罗邪鬼 4 款亚克力立牌与 3 件 A3 多功能布组合图" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.animate-onlineshop.jp/pd/3591166/" target="_blank" rel="noopener">Animate</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>アニメイト</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>Animate 限定套装（亚克力立牌 4 件套（阿恋、权兵卫、岚丸、罗邪鬼）＋ A3 多功能布 3 件套）<div class="card-price-line">通常版 11,308／限定特装版 <span class="nw">13,508 日元</span><span class="nw">（含税）</span></div></div>
+          <div class="card-note" data-card-note>同步附带免费特典（百姬、鬼助立牌 2 件套），合计集齐六主角立牌</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=101&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=57&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.animate-onlineshop.jp/pd/3591166/" target="_blank" rel="noopener noreferrer">PS5 通常版套装<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.animate-onlineshop.jp/pd/3591165/" target="_blank" rel="noopener noreferrer">PS5 限定版套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card card--paid" data-card="true" data-card-key="amazon-paid">
+        <div class="card-media card-media--paid">
+          <span class="badge-cat" data-card-category>限定套装</span>
+          <span class="badge-status badge-status--price">+7,700 日元</span>
+          <img src="img/shop/shop_amazon_paid_combo.webp" alt="日亚限定周边套装：亚克力场景摆件、木制书签 6 款套、阿恋挂轴风布海报、胧千两箱风收纳盒与香草社美食明信片 3 款套" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.amazon.co.jp/dp/B0HJ53WRRJ" target="_blank" rel="noopener">日亚</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>Amazon.co.jp</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>【Amazon.co.jp 限定】周边套装（挂轴风布海报<span class="nw">（阿恋）</span>、亚克力场景摆件、香草社美食明信片 3 款套、木制书签 6 款套，附胧千两箱风收纳盒）<div class="card-price-line">通常版 14,278／限定特装版 <span class="nw">16,478 日元</span><span class="nw">（含税）</span></div></div>
+          <div class="card-note" data-card-note>同捆免费特典（和纸风 A4 文件夹＋电子壁纸）；日亚页面标注下单后不可取消</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.amazon.co.jp/dp/B0HJ54QP2N" target="_blank" rel="noopener noreferrer">Switch 2 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.amazon.co.jp/dp/B0HJ4ZD95T" target="_blank" rel="noopener noreferrer">Switch 2 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ52S7QF" target="_blank" rel="noopener noreferrer">Switch 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4YC1JT" target="_blank" rel="noopener noreferrer">Switch 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.amazon.co.jp/dp/B0HJ4VKPSS" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.amazon.co.jp/dp/B0HJ53WRRJ" target="_blank" rel="noopener noreferrer">PS5 限定版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card card--paid" data-card="true" data-card-key="ebten-dx">
+        <div class="card-media card-media--paid">
+          <span class="badge-cat" data-card-category>限定套装</span>
+          <span class="badge-status badge-status--price">+7,150 日元</span>
+          <img src="img/shop/shop_ebiten-01.webp" alt="ebten Famitsu DX Pack：主视觉 B2 挂轴、黑色角色剪影茶碗、天然木筷与筷袋" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://store.kadokawa.co.jp/shop/g/g7015027020428/" target="_blank" rel="noopener">ebten</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>エビテン（カドスト）</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>Famitsu DX Pack（B2 挂轴、茶碗（155 mm／800 cc）、天然木筷（230 mm）、筷袋（252×41 mm））<div class="card-price-line">通常版 13,728／限定特装版 <span class="nw">15,928 日元</span><span class="nw">（含税）</span></div></div>
+          <div class="card-note" data-card-note>经角川官方商城（カドスト）销售；另可选配原声 CD（+3,520 日元）组合</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027020460/" target="_blank" rel="noopener noreferrer">Switch 2 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027020436/" target="_blank" rel="noopener noreferrer">Switch 2 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015027020468/" target="_blank" rel="noopener noreferrer">Switch 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015027020444/" target="_blank" rel="noopener noreferrer">Switch 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027020452/" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027020428/" target="_blank" rel="noopener noreferrer">PS5 限定版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card card--paid" data-card="true" data-card-key="ebten-dx-crystal">
+        <div class="card-media card-media--paid">
+          <span class="badge-cat" data-card-category>限定套装</span>
+          <span class="badge-status badge-status--price">+19,250 日元</span>
+          <img src="img/shop/shop_ebiten-02.webp" alt="ebten 双 3D 水晶套装：鬼助与百姬 3D 激光内雕水晶方块及发光展示效果" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://store.kadokawa.co.jp/shop/g/g7015027020425/" target="_blank" rel="noopener">ebten</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>エビテン（カドスト）</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>Famitsu DX Pack 双 3D 水晶套装（DX Pack 4 项＋3D 水晶「鬼助」「百姬」各 50×80×50 mm，附发光底座 ×2）<div class="card-price-line">通常版 25,828／限定特装版 <span class="nw">28,028 日元</span><span class="nw">（含税）</span></div></div>
+          <div class="card-note" data-card-note>另可选单水晶版（鬼助／百姬，+13,200 日元）及原声 CD 组合，售完即止</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027020457/" target="_blank" rel="noopener noreferrer">Switch 2 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027020433/" target="_blank" rel="noopener noreferrer">Switch 2 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015027020465/" target="_blank" rel="noopener noreferrer">Switch 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015027020441/" target="_blank" rel="noopener noreferrer">Switch 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027020449/" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027020425/" target="_blank" rel="noopener noreferrer">PS5 限定版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card card--paid" data-card="true" data-card-key="wondergoo-limited">
+        <div class="card-media card-media--paid">
+          <span class="badge-cat" data-card-category>限定套装</span>
+          <span class="badge-status badge-status--price">+6,600 日元</span>
+          <img src="img/shop/shop_wondergoo-02.webp" alt="WonderGOO 限定套装：绀菊新绘 B2 挂轴 A、绀菊与弓弦叶亚克力立牌及 2 款徽章" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener">WonderGOO</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>WonderGOO</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>WonderGOO 限定套装（新绘 B2 挂轴 A<span class="nw">（绀菊）</span>、亚克力立牌 A<span class="nw">（绀菊）</span>＆ B<span class="nw">（弓弦叶）</span>、徽章 2 款套）<div class="card-price-line">通常版 13,178／限定特装版 <span class="nw">15,378 日元</span><span class="nw">（含税）</span></div></div>
+          <div class="card-note" data-card-note>含免费绀菊新绘立牌；网店刊登价含运费及手续费，加价为相对官方定价差额</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 2 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">PS5 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card card--paid" data-card="true" data-card-key="wondergoo-momohime-kongiku">
+        <div class="card-media card-media--paid">
+          <span class="badge-cat" data-card-category>限定套装</span>
+          <span class="badge-status badge-status--price">+9,900 日元</span>
+          <img src="img/shop/shop_wondergoo-03.webp" alt="WonderGOO 百姬＆绀菊套装：双 B2 挂轴、3 款亚克力立牌与 3 款圆形徽章完整内容" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener">WonderGOO</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>WonderGOO</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>百姬＆绀菊套装（含 WonderGOO 限定套装全项＋B2 挂轴 B<span class="nw">（百姬）</span>、亚克力立牌 C<span class="nw">（百姬）</span>、徽章<span class="nw">（百姬）</span>）<div class="card-price-line">通常版 16,478／限定特装版 <span class="nw">18,678 日元</span><span class="nw">（含税）</span></div></div>
+          <div class="card-note" data-card-note>较限定套装再加 3,300 日元；+9,900 日元为含运费手续费刊登价相对官方定价差额</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 2 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">PS5 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+      </div>
+    </section>
+
+    <div class="scroll-divider" data-module-divider="true">
+      <div class="scroll-divider-line"></div>
+      <img class="scroll-divider-orn" src="img/hero/ornament_left.webp" alt="">
+      <img class="scroll-divider-orn" src="img/hero/ornament_right.webp" alt="">
+      <div class="scroll-divider-line"></div>
+    </div>
+
+    <!-- ===== MODULE 04: OFFICIAL LIMITED EDITION & ASIA REFERENCE ===== -->
+    <section class="section" data-module="04-limited-box-and-notes" data-module-title="官方限定特装版与地区对照" data-module-include-footer="true">
+      <div class="section-head">
+        <div class="section-title-row">
+          <div class="section-title-left">
+            <span class="sec-num">叁</span>
+            <h2 class="section-title">官方限定特装版与亚洲版对照</h2>
+          </div>
+          <span class="section-count-pill">官方盒装版 · 港台预购对照</span>
+        </div>
+        <p class="section-sub">日本官方限定特装版可在全渠道与店铺特典叠加；亚洲中文实体版典藏色纸仅作横向选购对照，不计入上述 22 家日本店铺数。</p>
+      </div>
+      <div class="grid-2">
+
+      <article class="card card--official" data-card="true" data-card-key="official-limited-edition">
+        <div class="card-media card-media--official">
+          <span class="badge-cat" data-card-category>豪华版礼盒</span>
+          <span class="badge-status badge-status--price">+2,200 日元</span>
+          <img src="img/official/pkg_ps5_limited.webp" alt="日本官方限定特装版内容展示：特制收纳盒、实体包装与特制画集《胧村正怪奇谭 -丽画撰集-》" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://oboromuramasakaikitan.marv.jp/#product" target="_blank" rel="noopener">Marvelous 官方</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>マーベラス公式</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>《胧村正怪奇谭》限定特装版（游戏实体本体＋特制画集《丽画撰集》＋特制收纳盒）<div class="card-price-line"><span class="nw">8,778 日元</span><span class="nw">（含税）</span></div></div>
+          <div class="card-note" data-card-note>可与各日本店铺原创特典及付费限定套装叠加选购；Switch 2 版为钥匙卡形态</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://oboromuramasakaikitan.marv.jp/#product" target="_blank" rel="noopener noreferrer">Switch 2 官网详情<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://oboromuramasakaikitan.marv.jp/#product" target="_blank" rel="noopener noreferrer">Switch 官网详情<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://oboromuramasakaikitan.marv.jp/#product" target="_blank" rel="noopener noreferrer">PS5 官网详情<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+
+      <article class="card card--official" data-card="true" data-card-key="asia-tc-shikishi">
+        <div class="card-media card-media--official">
+          <span class="badge-cat" data-card-category>色纸</span>
+          <span class="badge-status badge-status--teal">地区对照</span>
+          <img src="img/official/tc_shikishi_abc.webp" alt="亚洲中文实体版预购特典：典藏色纸 A 款、B 款、C 款三款图样展示" loading="eager" decoding="sync">
+        </div>
+        <div class="card-body">
+          <h3 class="card-shop" data-card-shop><a class="source-link" href="https://oboromuramasakaikitan.marv.jp/tc/#product" target="_blank" rel="noopener">Marvelous 亚洲中文官网</a></h3>
+          <div class="card-shop-orig" data-card-shop-orig>マーベラス繁中公式サイト</div>
+          <div class="card-rule"></div>
+          <div class="card-detail" data-card-detail>《胧村正怪奇谭》典藏色纸（A／B／C 共 3 款，随购买渠道附其中 1 款）<div class="card-price-line">一般版 <span class="nw">1,290 TWD</span>／<span class="nw">298 HKD</span>；限定特装版 <span class="nw">1,690 TWD</span>／<span class="nw">398 HKD</span></div></div>
+          <div class="card-note" data-card-note>横向对照：港台指定店铺预购特典，样式随渠道而异，不计入 22 家日本店铺；日版实体亦内置简繁中文字幕</div>
+        
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://oboromuramasakaikitan.marv.jp/tc/#product" target="_blank" rel="noopener noreferrer">Switch 2 繁中官网<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://oboromuramasakaikitan.marv.jp/tc/#product" target="_blank" rel="noopener noreferrer">Switch 繁中官网<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://oboromuramasakaikitan.marv.jp/tc/#product" target="_blank" rel="noopener noreferrer">PS5 繁中官网<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+      </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full Atmospheric Footer -->
+  <footer class="site-footer" data-module-footer="true">
+    <img class="footer-bg" src="img/hero/footer_bg.webp" alt="">
+    <div class="footer-inner">
+      <div class="footer-notes">
+        <strong>资料来源与核对说明：</strong>全部特典图样、店名、发售日与定价均核自《胧村正怪奇谭》日本官网（<a class="source-link" href="https://oboromuramasakaikitan.marv.jp/shoplist/" target="_blank" rel="noopener">oboromuramasakaikitan.marv.jp/shoplist/</a>）、繁中官网及各店铺商品页，资料核对截至 <strong>2026-12-28</strong>。特典数量有限、送完即止，设计及规格以发售实物为准；付费套装实际库存与加价以各店结算页为准。核对当日 GEO 网店维护中，Joshin、Bic Camera、EDION、山田电机 PS5 抽检返回 403，WonderGOO 线上店返回 429，Animate 单品页触发排队，其实时在售状态请以日区网络访问结算页为准。
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-logos">
+          <img src="img/hero/logo_marvelous.webp" alt="Marvelous">
+          <img class="logo-invert" src="img/hero/logo_vanillaware.webp" alt="Vanillaware">
+        </div>
+        <div class="footer-meta">
+          ©2009,2013,2026 Marvelous Inc. · 仅供玩家选购对照参考<br>
+          整理日期：2026-12-28 · 含可点击核对原链
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Module Mode Bottom Chrome -->
+  <div id="mod-chrome-bottom" class="mod-chrome-bottom" data-module-hidden="true">
+    <span id="mod-bot-note">资料核自官方产品页与店铺商品页（2026-12-28）· 数量有限、送完即止</span>
+    <span id="mod-bot-right" class="mod-bot-right">《胧村正怪奇谭》店铺特典导购</span>
+  </div>
+
+</div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="bw-view-finder" class="bw-view">
+    <div class="bw-finder">
+      <section class="bw-overview-card">
+        <div class="bw-overview-top">
+          <div class="bw-overview-cover"><img src="img/official/pkg_ps5_standard.webp" alt="胧村正怪奇谭（朧村正怪奇譚）"></div>
+          <div class="bw-overview-info">
+            <div class="bw-overview-kicker">Marvelous（开发：Vanillaware）</div>
+            <h1 class="bw-overview-title">胧村正怪奇谭（朧村正怪奇譚） 店铺特典</h1>
+            <div class="bw-overview-sub">朧村正怪奇譚</div>
+            <div class="bw-overview-meta">发售：2027年2月4日（Steam 版 2月5日配信）</div>
+            <div class="bw-overview-meta">范围：日本实体版 Switch 2 / Switch / PS5</div>
+          </div>
+        </div>
+        <div class="bw-overview-stats">
+          <span class="bw-stat-pill"><strong>22</strong> 家特典渠道</span>
+          <span class="bw-stat-pill"><strong>21</strong> 家免费（20 卡）</span>
+          <span class="bw-stat-pill"><strong>4</strong> 家付费（6 款）</span>
+          <span class="bw-stat-pill"><strong>2</strong> 项官方特典</span>
+        </div>
+        
+      <div class="bw-quickpick">
+        <div class="bw-qp-head">
+          <span class="bw-qp-title">选购速览</span>
+          <span class="bw-qp-ai">仅代表 AI 总结 · 非作者个人推荐</span>
+        </div>
+        <ul class="bw-qp-list">
+          <li><strong>新绘独占优先</strong>：Sofmap（百姬新绘亚克力卡＋鬼助筷架，须选标明「ソフマップ特典」页面）、TRADER（弓弦叶新绘立牌）、WonderGOO（绀菊新绘立牌）均为免费专属新绘。</li><li><strong>免费双件／实用</strong>：Animate 送百姬＆鬼助双立牌；乐天 Books 标明双特典页附岚丸筷架＋钥匙扣；日亚送和纸文件夹＋壁纸；GEO 与 Joshin 分别送绀菊／弓弦叶拼装存钱罐。</li><li><strong>六主角玻璃筷架</strong>：全 6 位主角分落不同量贩渠道：百姬（友都八喜）、鬼助（Bic Camera／Kojima／Sofmap）、阿恋（山田电机）、权兵卫（古本市场／Furuichi）、岚丸（乐天 Books）、罗邪鬼（EDION）。</li><li><strong>付费套装阶梯</strong>：Animate（+4,730 日元）由付费 4 件加免费 2 件凑齐六主角立牌，另附 A3 多功能布 3 件套；WonderGOO（+6,600／+9,900 日元）主打狐娘与百姬挂轴立牌；日亚（+7,700 日元）含千两箱与美食明信片；ebten（+7,150／+19,250 日元）提供餐具挂轴与双 3D 水晶。</li><li><strong>版本与地区对照</strong>：官方限定特装版（+2,200 日元）含画集《丽画撰集》可叠加各日本店特；亚洲中文版标价一般版 1,290 TWD／298 HKD 并随购买渠道附典藏色纸 A／B／C 款之一，可供横向对照。</li>
+        </ul>
+      </div>
+      </section>
+
+      <div class="bw-section-banner">
+        <h2>筛选速查 · 按平台与商品种类</h2>
+        <span>与「特典总览」数据同步，选择平台后可直接跳转对应版本的店铺商品页</span>
+      </div>
+
+      <div class="bw-finder-controls">
+        <div class="bw-search-row">
+          <input id="bw-search" class="bw-search-input" type="search" placeholder="搜索店铺、商品种类或平台…">
+          <span id="bw-count" class="bw-count-badge">显示 28 / 28 张卡</span>
+        </div>
+        
+        <div class="bw-filter-row">
+          <span class="bw-filter-label">适用平台</span>
+          <div class="bw-chips" id="bw-plat-chips">
+            <button type="button" class="bw-chip" data-filter-plat="all" data-active="true">全部平台</button><button type="button" class="bw-chip" data-filter-plat="Switch 2">Switch 2</button><button type="button" class="bw-chip" data-filter-plat="Switch">Switch</button><button type="button" class="bw-chip" data-filter-plat="PS5">PS5</button>
+          </div>
+        </div>
+        <div class="bw-filter-row">
+          <span class="bw-filter-label">特典分组</span>
+          <div class="bw-chips" id="bw-group-chips">
+            <button type="button" class="bw-chip" data-filter-group="all" data-active="true">全部 (28)</button>
+            <button type="button" class="bw-chip" data-filter-group="free">免费特典 (20 卡 / 21 家)</button>
+            <button type="button" class="bw-chip" data-filter-group="paid">付费套装 (6 款 / 4 家)</button>
+            <button type="button" class="bw-chip" data-filter-group="official">官方豪华 / 先购 (2)</button>
+          </div>
+        </div>
+        
+        <div class="bw-filter-row">
+          <span class="bw-filter-label">商品种类</span>
+          <div class="bw-chips" id="bw-cat-chips">
+            <button type="button" class="bw-chip" data-filter-cat="all" data-active="true">全品类</button><button type="button" class="bw-chip" data-filter-cat="亚克力立牌" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">亚克力立牌</button><button type="button" class="bw-chip" data-filter-cat="亚克力卡／筷架" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">亚克力卡／筷架</button><button type="button" class="bw-chip" data-filter-cat="A4 透明文件夹／壁纸" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">A4 透明文件夹／壁纸</button><button type="button" class="bw-chip" data-filter-cat="筷架／钥匙扣" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">筷架／钥匙扣</button><button type="button" class="bw-chip" data-filter-cat="PP 拼装存钱罐" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">PP 拼装存钱罐</button><button type="button" class="bw-chip" data-filter-cat="亚克力御守吊饰" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">亚克力御守吊饰</button><button type="button" class="bw-chip" data-filter-cat="卡套" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">卡套</button><button type="button" class="bw-chip" data-filter-cat="6PW 照片卡" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">6PW 照片卡</button><button type="button" class="bw-chip" data-filter-cat="L 判相卡" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">L 判相卡</button><button type="button" class="bw-chip" data-filter-cat="圆形徽章" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">圆形徽章</button><button type="button" class="bw-chip" data-filter-cat="明信片" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">明信片</button><button type="button" class="bw-chip" data-filter-cat="透明明信片" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">透明明信片</button><button type="button" class="bw-chip" data-filter-cat="玻璃筷架" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">玻璃筷架</button><button type="button" class="bw-chip" data-filter-cat="限定套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">限定套装</button><button type="button" class="bw-chip" data-filter-cat="豪华版礼盒" data-cat-groups="official" data-cat-plats="Switch 2,Switch,PS5">豪华版礼盒</button><button type="button" class="bw-chip" data-filter-cat="色纸" data-cat-groups="official" data-cat-plats="Switch 2,Switch,PS5">色纸</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bw-grid" id="bw-finder-grid">
+        
+      <article class="bw-fcard" data-group="free" data-cat="亚克力立牌" data-plats="Switch 2,Switch,PS5" data-q="animate アニメイト 亚克力立牌 亚克力立牌 2 件套（百姬、鬼助）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">亚克力立牌</span>
+          
+          <img src="img/shop/shop_animate-01.webp" alt="亚克力立牌 2 件套（百姬、鬼助）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Animate</div>
+          <div class="bw-fcard-orig">アニメイト</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">亚克力立牌 2 件套（百姬、鬼助）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=101&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=57&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.animate-onlineshop.jp/pd/3591159/" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.animate-onlineshop.jp/pd/3591158/" target="_blank" rel="noopener noreferrer">PS5 限定特装版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="亚克力卡／筷架" data-plats="Switch 2,Switch,PS5" data-q="sofmap ソフマップ 亚克力卡／筷架 新绘亚克力卡（百姬）＋ 玻璃筷架（鬼助）  须选标题标明「ソフマップ特典」的商品页，否则仅附鬼助筷架 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">亚克力卡／筷架</span>
+          
+          <img src="img/shop/shop_sofmap.webp" alt="新绘亚克力卡（百姬）＋ 玻璃筷架（鬼助）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Sofmap</div>
+          <div class="bw-fcard-orig">ソフマップ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">新绘亚克力卡（百姬）＋ 玻璃筷架（鬼助）</div>
+          
+          <div class="bw-fcard-note">须选标题标明「ソフマップ特典」的商品页，否则仅附鬼助筷架</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://a.sofmap.com/search_result.aspx?keyword=%9eO%91%ba%90%b3%89%f6%8a%ef%e6%9d&amp;product_type=ALL&amp;order_by=&amp;gid=002110020110" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://a.sofmap.com/search_result.aspx?keyword=%9eO%91%ba%90%b3%89%f6%8a%ef%e6%9d&amp;product_type=ALL&amp;order_by=&amp;gid=002110020010" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://a.sofmap.com/search_result.aspx?keyword=%9eO%91%ba%90%b3%89%f6%8a%ef%e6%9d&amp;product_type=ALL&amp;order_by=&amp;gid=002110020090" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="亚克力立牌" data-plats="Switch 2,Switch,PS5" data-q="trader トレーダー 亚克力立牌 新绘亚克力立牌（弓弦叶）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">亚克力立牌</span>
+          
+          <img src="img/shop/shop_trader.webp" alt="新绘亚克力立牌（弓弦叶）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">TRADER</div>
+          <div class="bw-fcard-orig">トレーダー</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">新绘亚克力立牌（弓弦叶）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.trader.co.jp/shop/shopbrand.html?search=&amp;sort=order&amp;prize1=(ns2%C6%C3%C9%D5)%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD&amp;originalcode1=%B8%C2%C4%EA" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.trader.co.jp/shop/shopbrand.html?search=&amp;sort=order&amp;prize1=(ns%C6%C3%C9%D5)%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD&amp;originalcode1=%B8%C2%C4%EA" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.trader.co.jp/shop/shopbrand.html?search=&amp;sort=order&amp;prize1=(ps5%C6%C3%C9%D5)%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD&amp;originalcode1=%B8%C2%C4%EA" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="亚克力立牌" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo 亚克力立牌 新绘亚克力立牌（绀菊）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">亚克力立牌</span>
+          
+          <img src="img/shop/shop_wondergoo-01.webp" alt="新绘亚克力立牌（绀菊）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">WonderGOO</div>
+          <div class="bw-fcard-orig">WonderGOO</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">新绘亚克力立牌（绀菊）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 2 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">PS5 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹／壁纸" data-plats="Switch 2,Switch,PS5" data-q="日亚 amazon.co.jp a4 透明文件夹／壁纸 和纸风 a4 透明文件夹 ＋ 电子壁纸（pc＆手机）  须选【amazon.co.jp限定】含特典商品页，无特典版不附 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">A4 透明文件夹／壁纸</span>
+          
+          <img src="img/shop/shop_amazon-01.webp" alt="和纸风 A4 透明文件夹 ＋ 电子壁纸（PC＆手机）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">日亚</div>
+          <div class="bw-fcard-orig">Amazon.co.jp</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">和纸风 A4 透明文件夹 ＋ 电子壁纸（PC＆手机）</div>
+          
+          <div class="bw-fcard-note">须选【Amazon.co.jp限定】含特典商品页，无特典版不附</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.amazon.co.jp/dp/B0HJ54XCJG" target="_blank" rel="noopener noreferrer">Switch 2 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.amazon.co.jp/dp/B0HJ4XMV1V" target="_blank" rel="noopener noreferrer">Switch 2 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4ZSB9G" target="_blank" rel="noopener noreferrer">Switch 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4SB489" target="_blank" rel="noopener noreferrer">Switch 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.amazon.co.jp/dp/B0HJ4X7F98" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.amazon.co.jp/dp/B0HJ4YQ9NM" target="_blank" rel="noopener noreferrer">PS5 限定版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="筷架／钥匙扣" data-plats="Switch 2,Switch,PS5" data-q="乐天 books 楽天ブックス 筷架／钥匙扣 玻璃筷架（岚丸）＋ 亚克力钥匙扣  须确认标题同时列出筷架与钥匙扣，部分页面仅附岚丸筷架 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">筷架／钥匙扣</span>
+          
+          <img src="img/shop/shop_rakuten-books.webp" alt="玻璃筷架（岚丸）＋ 亚克力钥匙扣" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">乐天 Books</div>
+          <div class="bw-fcard-orig">楽天ブックス</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">玻璃筷架（岚丸）＋ 亚克力钥匙扣</div>
+          
+          <div class="bw-fcard-note">须确认标题同时列出筷架与钥匙扣，部分页面仅附岚丸筷架</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://books.rakuten.co.jp/search?sitem=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;g=006519&amp;l-id=search-l-genre-2" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/search?sitem=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;g=006514&amp;l-id=search-l-genre-2" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://books.rakuten.co.jp/search?sitem=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;g=006515&amp;l-id=search-l-genre-2" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="PP 拼装存钱罐" data-plats="Switch 2,Switch,PS5" data-q="geo ゲオ pp 拼装存钱罐 pp 拼装存钱罐（绀菊）  网店核对当日维护中，链接暂指官网 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">PP 拼装存钱罐</span>
+          
+          <img src="img/shop/shop_geo.webp" alt="PP 拼装存钱罐（绀菊）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">GEO</div>
+          <div class="bw-fcard-orig">ゲオ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">PP 拼装存钱罐（绀菊）</div>
+          
+          <div class="bw-fcard-note">网店核对当日维护中，链接暂指官网</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2 is-maintenance" data-plat="Switch 2" href="https://oboromuramasakaikitan.marv.jp/shoplist/" target="_blank" rel="noopener noreferrer">Switch 2（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-maintenance" data-plat="Switch" href="https://oboromuramasakaikitan.marv.jp/shoplist/" target="_blank" rel="noopener noreferrer">Switch（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-maintenance" data-plat="PS5" href="https://oboromuramasakaikitan.marv.jp/shoplist/" target="_blank" rel="noopener noreferrer">PS5（官网备选·原页维护中）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="PP 拼装存钱罐" data-plats="Switch 2,Switch,PS5" data-q="joshin joshin pp 拼装存钱罐 pp 拼装存钱罐（弓弦叶）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">PP 拼装存钱罐</span>
+          
+          <img src="img/shop/shop_joshin.webp" alt="PP 拼装存钱罐（弓弦叶）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Joshin</div>
+          <div class="bw-fcard-orig">Joshin</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">PP 拼装存钱罐（弓弦叶）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://joshinweb.jp/srhzs.html?QK=%81ySwitch2%81z%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://joshinweb.jp/srhzs.html?QK=%81ySwitch%81z%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://joshinweb.jp/srhzs.html?QK=%81yPS5%81z%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="亚克力御守吊饰" data-plats="Switch 2,Switch,PS5" data-q="浅草マッハ！！ 浅草マッハ！！ 亚克力御守吊饰 亚克力御守吊饰   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">亚克力御守吊饰</span>
+          
+          <img src="img/shop/shop_asakusa-mach.webp" alt="亚克力御守吊饰" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">浅草マッハ！！</div>
+          <div class="bw-fcard-orig">浅草マッハ！！</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">亚克力御守吊饰</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.shopping.yahoo.co.jp/asakusa-mach/search.html?p=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;strcid=5baca55f23a&amp;sc_i=shopping-pc-web-result-storesch-cat_nrw-slctc" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.shopping.yahoo.co.jp/asakusa-mach/search.html?p=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;strcid=a5cba5f3a5&amp;sc_i=shopping-pc-web-result-storesch-cat_nrw-slctc" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.shopping.yahoo.co.jp/asakusa-mach/search.html?p=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;strcid=aa2eda7c555&amp;sc_i=shopping-pc-web-result-storesch-cat_nrw-slctc" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="卡套" data-plats="Switch 2,Switch,PS5" data-q="amiami あみあみ 卡套 主视觉卡套   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">卡套</span>
+          
+          <img src="img/shop/shop_amiami.webp" alt="主视觉卡套" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">AmiAmi</div>
+          <div class="bw-fcard-orig">あみあみ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">主视觉卡套</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://slist.amiami.jp/top/search/list?s_cate_tag=9&amp;s_keywords=%E3%80%90%E3%81%82%E3%81%BF%E3%81%82%E3%81%BF%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E3%80%91Nintendo+Switch+%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;s_st_condition_flg=1&amp;s_st_list_backorder_available=1&amp;s_st_list_newitem_available=1&amp;s_st_list_preorder_available=1&amp;pagemax=60&amp;s_originaltitle_id=41373" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://slist.amiami.jp/top/search/list?s_cate_tag=9&amp;s_keywords=%E3%80%90%E3%81%82%E3%81%BF%E3%81%82%E3%81%BF%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E3%80%91Nintendo+Switch+%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;s_st_condition_flg=1&amp;s_st_list_backorder_available=1&amp;s_st_list_newitem_available=1&amp;s_st_list_preorder_available=1&amp;pagemax=60&amp;s_originaltitle_id=41373" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://slist.amiami.jp/top/search/list?s_keywords=%E3%80%90%E3%81%82%E3%81%BF%E3%81%82%E3%81%BF%E9%99%90%E5%AE%9A%E7%89%B9%E5%85%B8%E3%80%91PS5+%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;submit_btn=&amp;s_st_list_preorder_available=1&amp;s_st_list_backorder_available=1&amp;s_st_list_newitem_available=1&amp;s_st_condition_flg=1&amp;pagemax=60" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="6PW 照片卡" data-plats="Switch 2,Switch,PS5" data-q="gamers ゲーマーズ 6pw 照片卡 6pw 照片卡（阿恋＆百姬）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">6PW 照片卡</span>
+          
+          <img src="img/shop/shop_gamers.webp" alt="6PW 照片卡（阿恋＆百姬）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Gamers</div>
+          <div class="bw-fcard-orig">ゲーマーズ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">6PW 照片卡（阿恋＆百姬）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.gamers.co.jp/products/list.php?mode=search&amp;smt=%E3%80%90NS2%E3%80%91%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/products/list.php?mode=search&amp;smt=%E3%80%90NS%E3%80%91%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.gamers.co.jp/products/list.php?mode=search&amp;smt=%E3%80%90PS5%E3%80%91%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="L 判相卡" data-plats="Switch 2,Switch,PS5" data-q="stella worth ステラワース l 判相卡 l 判相卡 3 枚套装（鬼助、权兵卫、岚丸）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">L 判相卡</span>
+          
+          <img src="img/shop/shop_stellaworth.webp" alt="L 判相卡 3 枚套装（鬼助、权兵卫、岚丸）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Stella Worth</div>
+          <div class="bw-fcard-orig">ステラワース</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">L 判相卡 3 枚套装（鬼助、权兵卫、岚丸）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.stellaworth.co.jp/shop/item_list.php?nkw=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D&amp;lc=QjZ3S3iSFZ2&amp;sc=CY8HhHVhTCk&amp;st=0&amp;so=0&amp;ei=0" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item_list.php?nkw=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D&amp;lc=QjZ3S3iSFZ2&amp;sc=WKreaeoaera&amp;st=0&amp;so=0&amp;ei=0" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.stellaworth.co.jp/shop/item_list.php?nkw=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D&amp;lc=QjZ3S3iSFZ2&amp;sc=4F2i5iS5iz9&amp;st=0&amp;so=0&amp;ei=0" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch 2,Switch,PS5" data-q="お宝創庫集团 お宝創庫グループ 圆形徽章 圆形徽章（直径 57 mm）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">圆形徽章</span>
+          
+          <img src="img/shop/shop_otakarasouko.webp" alt="圆形徽章（直径 57 mm）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">お宝創庫集团</div>
+          <div class="bw-fcard-orig">お宝創庫グループ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">圆形徽章（直径 57 mm）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.ec.otakarasouko.com/shop/shopbrand.html?search=%8E%BD%8E%B2%8E%AF%8E%C12%A1%CB%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%20%B4%CC%A5%D0%A5%C3%A5%B8" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shop/shopbrand.html?search=Switch%A1%CB%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%20%B4%CC%A5%D0%A5%C3%A5%B8" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.ec.otakarasouko.com/shop/shopbrand.html?search=PS5%A1%CB%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%20%B4%CC%A5%D0%A5%C3%A5%B8" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="明信片" data-plats="Switch 2,Switch,PS5" data-q="neowing neowing 明信片 明信片 2 枚套装   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">明信片</span>
+          
+          <img src="img/shop/shop_neowing.webp" alt="明信片 2 枚套装" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Neowing</div>
+          <div class="bw-fcard-orig">Neowing</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">明信片 2 枚套装</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.neowing.co.jp/tokuten/games-oboromuramasakaikitan-MARV-31055" target="_blank" rel="noopener noreferrer">Switch 2 特典专题页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/tokuten/games-oboromuramasakaikitan-MARV-31055" target="_blank" rel="noopener noreferrer">Switch 特典专题页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.neowing.co.jp/tokuten/games-oboromuramasakaikitan-MARV-31055" target="_blank" rel="noopener noreferrer">PS5 特典专题页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="透明明信片" data-plats="Switch 2,Switch,PS5" data-q="よろずやショップ びっく宝島 よろずやショップ びっく宝島 透明明信片 透明明信片 3 枚套装（鬼助、百姬、罗邪鬼）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">透明明信片</span>
+          
+          <img src="img/shop/shop_beak-takarajima.webp" alt="透明明信片 3 枚套装（鬼助、百姬、罗邪鬼）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">よろずやショップ びっく宝島</div>
+          <div class="bw-fcard-orig">よろずやショップ びっく宝島</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">透明明信片 3 枚套装（鬼助、百姬、罗邪鬼）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://beak-takarajima.celosia.co.jp/shop/shopbrand.html?search=%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%A1%A1%A1%DASwitch2%A1%DB" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shop/shopbrand.html?search=%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%A1%A1%A1%DASwitch%A1%DB" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://beak-takarajima.celosia.co.jp/shop/shopbrand.html?search=%DB%B0%C2%BC%C0%B5%B2%F8%B4%F1%EB%FD%A1%A1PS5" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="玻璃筷架" data-plats="Switch 2,Switch,PS5" data-q="友都八喜 ヨドバシカメラ 玻璃筷架 透明玻璃筷架（百姬）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">玻璃筷架</span>
+          
+          <img src="img/shop/shop_yodobashi.webp" alt="透明玻璃筷架（百姬）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">友都八喜</div>
+          <div class="bw-fcard-orig">ヨドバシカメラ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">透明玻璃筷架（百姬）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.yodobashi.com/category/140007/140008/500000282028/500000282030/?word=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.yodobashi.com/category/140007/140008/269036/269014/?word=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.yodobashi.com/category/140007/140008/500000144001/500000144000/?word=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="玻璃筷架" data-plats="Switch 2,Switch,PS5" data-q="bic camera · kojima ビックカメラ／コジマ 玻璃筷架 透明玻璃筷架（鬼助）  集团共通特典，sofmap 亦附此款 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">玻璃筷架</span>
+          <span class="bw-fcard-tag">2 店同款</span>
+          <img src="img/shop/shop_biccamera.webp" alt="透明玻璃筷架（鬼助）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Bic Camera · Kojima</div>
+          <div class="bw-fcard-orig">ビックカメラ／コジマ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">透明玻璃筷架（鬼助）</div>
+          
+          <div class="bw-fcard-note">集团共通特典，Sofmap 亦附此款</div>
+          <div class="bw-plat-bar is-multi"><div class="bw-plat-shop-row"><span class="bw-plat-shop-label">Bic Camera</span><div class="bw-plat-row-pills"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.biccamera.com/bc/category/001/210/115/010/?q=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.biccamera.com/bc/category/001/210/117/010/?q=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.biccamera.com/bc/category/001/210/129/010/?q=%9EO%91%BA%90%B3%89%F6%8A%EF%E6%9D" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div></div><div class="bw-plat-shop-row"><span class="bw-plat-shop-label">Kojima</span><div class="bw-plat-row-pills"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.kojima.net/ec/prod_list.html?cate=nintendo_switch2_software&amp;keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.kojima.net/ec/prod_list.html?cate=nintendo_switch_software&amp;keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.kojima.net/ec/prod_list.html?cate=ps5_software&amp;keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div></div></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="玻璃筷架" data-plats="Switch 2,Switch,PS5" data-q="山田电机 ヤマダデンキ 玻璃筷架 透明玻璃筷架（阿恋）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">玻璃筷架</span>
+          
+          <img src="img/shop/shop_yamada.webp" alt="透明玻璃筷架（阿恋）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">山田电机</div>
+          <div class="bw-fcard-orig">ヤマダデンキ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">透明玻璃筷架（阿恋）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.yamada-denkiweb.com/search/%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A/?category=213%3A213016%3A213016002" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.yamada-denkiweb.com/search/%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A/?category=213%3A213001%3A213001002" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.yamada-denkiweb.com/search/%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A/?category=213%3A213014%3A213014002" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="玻璃筷架" data-plats="Switch 2,Switch,PS5" data-q="古本市场／furuichi 古本市場／ふるいち 玻璃筷架 透明玻璃筷架（权兵卫）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">玻璃筷架</span>
+          
+          <img src="img/shop/shop_furuichi.webp" alt="透明玻璃筷架（权兵卫）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">古本市场／Furuichi</div>
+          <div class="bw-fcard-orig">古本市場／ふるいち</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">透明玻璃筷架（权兵卫）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.furu1.net/news/news_newarrivals/oboro" target="_blank" rel="noopener noreferrer">Switch 2 预约专题页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.furu1.net/news/news_newarrivals/oboro" target="_blank" rel="noopener noreferrer">Switch 预约专题页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.furu1.net/news/news_newarrivals/oboro" target="_blank" rel="noopener noreferrer">PS5 预约专题页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="玻璃筷架" data-plats="Switch 2,Switch,PS5" data-q="edion エディオン 玻璃筷架 透明玻璃筷架（罗邪鬼）   switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">玻璃筷架</span>
+          
+          <img src="img/shop/shop_edion.webp" alt="透明玻璃筷架（罗邪鬼）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">EDION</div>
+          <div class="bw-fcard-orig">エディオン</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">透明玻璃筷架（罗邪鬼）</div>
+          
+          
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.edion.com/item_list.html?keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9Aswitch2" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.edion.com/item_list.html?keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9ASW&amp;%24csrfToken=xQqkT3%2F%2FkBVT7QzjIc63LgoYSCXgO1oY1YyAsQRRF1g%3D" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.edion.com/item_list.html?keyword=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9APS5&amp;%24csrfToken=VcUXQ9cbQdjHxRN43OAaBSPXUwQ9NEvM1o7JGbgvKzc%3D" target="_blank" rel="noopener noreferrer">PS5 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="限定套装" data-plats="Switch 2,Switch,PS5" data-q="animate アニメイト 限定套装 animate 限定套装（亚克力立牌 4 件套（阿恋、权兵卫、岚丸、罗邪鬼）＋ a3 多功能布 3 件套）｜通常版 11,308／限定特装版 13,508 日元（含税） 亚克力立牌 4 件套（阿恋、权兵卫、岚丸、罗邪鬼）；a3 多功能布 3 件套；另附免费特典：亚克力立牌 2 件套（百姬、鬼助） 同步附带免费特典（百姬、鬼助立牌 2 件套），合计集齐六主角立牌 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">限定套装</span>
+          <span class="bw-fcard-tag">+4,730 日元</span>
+          <img src="img/shop/shop_animate_paid_combo.webp" alt="Animate 限定套装（亚克力立牌 4 件套（阿恋、权兵卫、岚丸、罗邪鬼）＋ A3 多功能布 3 件套）｜通常版 11,308／限定特装版 13,508 日元（含税）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Animate</div>
+          <div class="bw-fcard-orig">アニメイト</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">Animate 限定套装（亚克力立牌 4 件套（阿恋、权兵卫、岚丸、罗邪鬼）＋ A3 多功能布 3 件套）｜通常版 11,308／限定特装版 13,508 日元（含税）</div>
+          <div class="bw-fcard-specs">亚克力立牌 4 件套（阿恋、权兵卫、岚丸、罗邪鬼）；A3 多功能布 3 件套；另附免费特典：亚克力立牌 2 件套（百姬、鬼助）</div>
+          <div class="bw-fcard-note">同步附带免费特典（百姬、鬼助立牌 2 件套），合计集齐六主角立牌</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=101&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener noreferrer">Switch 2 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/products/list.php?sci=0&amp;smt=%E6%9C%A7%E6%9D%91%E6%AD%A3%E6%80%AA%E5%A5%87%E8%AD%9A&amp;ss=9&amp;sl=40&amp;nf=1&amp;spc=6&amp;scc=57&amp;ssy=&amp;ssm=&amp;sey=&amp;sem=" target="_blank" rel="noopener noreferrer">Switch 检索入口<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.animate-onlineshop.jp/pd/3591166/" target="_blank" rel="noopener noreferrer">PS5 通常版套装<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.animate-onlineshop.jp/pd/3591165/" target="_blank" rel="noopener noreferrer">PS5 限定版套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="限定套装" data-plats="Switch 2,Switch,PS5" data-q="日亚 amazon.co.jp 限定套装 【amazon.co.jp 限定】周边套装（挂轴风布海报（阿恋）、亚克力场景摆件、香草社美食明信片 3 款套、木制书签 6 款套，附胧千两箱风收纳盒）｜通常版 14,278／限定特装版 16,478 日元（含税） 挂轴风布海报（阿恋）；亚克力场景摆件；香草社美食（ヴァニラ飯）明信片 3 款套；木制书签 6 款套；原创设计盒「胧千两箱风」 同捆免费特典（和纸风 a4 文件夹＋电子壁纸）；日亚页面标注下单后不可取消 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">限定套装</span>
+          <span class="bw-fcard-tag">+7,700 日元</span>
+          <img src="img/shop/shop_amazon_paid_combo.webp" alt="【Amazon.co.jp 限定】周边套装（挂轴风布海报（阿恋）、亚克力场景摆件、香草社美食明信片 3 款套、木制书签 6 款套，附胧千两箱风收纳盒）｜通常版 14,278／限定特装版 16,478 日元（含税）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">日亚</div>
+          <div class="bw-fcard-orig">Amazon.co.jp</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">【Amazon.co.jp 限定】周边套装（挂轴风布海报（阿恋）、亚克力场景摆件、香草社美食明信片 3 款套、木制书签 6 款套，附胧千两箱风收纳盒）｜通常版 14,278／限定特装版 16,478 日元（含税）</div>
+          <div class="bw-fcard-specs">挂轴风布海报（阿恋）；亚克力场景摆件；香草社美食（ヴァニラ飯）明信片 3 款套；木制书签 6 款套；原创设计盒「胧千两箱风」</div>
+          <div class="bw-fcard-note">同捆免费特典（和纸风 A4 文件夹＋电子壁纸）；日亚页面标注下单后不可取消</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.amazon.co.jp/dp/B0HJ54QP2N" target="_blank" rel="noopener noreferrer">Switch 2 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://www.amazon.co.jp/dp/B0HJ4ZD95T" target="_blank" rel="noopener noreferrer">Switch 2 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ52S7QF" target="_blank" rel="noopener noreferrer">Switch 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4YC1JT" target="_blank" rel="noopener noreferrer">Switch 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.amazon.co.jp/dp/B0HJ4VKPSS" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://www.amazon.co.jp/dp/B0HJ53WRRJ" target="_blank" rel="noopener noreferrer">PS5 限定版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="限定套装" data-plats="Switch 2,Switch,PS5" data-q="ebten エビテン（カドスト） 限定套装 famitsu dx pack（b2 挂轴、茶碗（155 mm／800 cc）、天然木筷（230 mm）、筷袋（252×41 mm））｜通常版 13,728／限定特装版 15,928 日元（含税） b2 挂轴（折叠发运、配分段挂杆）；原创茶碗（口径 155 mm×高 85 mm／800 cc）；原创天然木筷（230 mm）；原创筷袋（折合 252×41 mm） 经角川官方商城（カドスト）销售；另可选配原声 cd（+3,520 日元）组合 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">限定套装</span>
+          <span class="bw-fcard-tag">+7,150 日元</span>
+          <img src="img/shop/shop_ebiten-01.webp" alt="Famitsu DX Pack（B2 挂轴、茶碗（155 mm／800 cc）、天然木筷（230 mm）、筷袋（252×41 mm））｜通常版 13,728／限定特装版 15,928 日元（含税）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">ebten</div>
+          <div class="bw-fcard-orig">エビテン（カドスト）</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">Famitsu DX Pack（B2 挂轴、茶碗（155 mm／800 cc）、天然木筷（230 mm）、筷袋（252×41 mm））｜通常版 13,728／限定特装版 15,928 日元（含税）</div>
+          <div class="bw-fcard-specs">B2 挂轴（折叠发运、配分段挂杆）；原创茶碗（口径 155 mm×高 85 mm／800 cc）；原创天然木筷（230 mm）；原创筷袋（折合 252×41 mm）</div>
+          <div class="bw-fcard-note">经角川官方商城（カドスト）销售；另可选配原声 CD（+3,520 日元）组合</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027020460/" target="_blank" rel="noopener noreferrer">Switch 2 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027020436/" target="_blank" rel="noopener noreferrer">Switch 2 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015027020468/" target="_blank" rel="noopener noreferrer">Switch 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015027020444/" target="_blank" rel="noopener noreferrer">Switch 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027020452/" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027020428/" target="_blank" rel="noopener noreferrer">PS5 限定版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="限定套装" data-plats="Switch 2,Switch,PS5" data-q="ebten エビテン（カドスト） 限定套装 famitsu dx pack 双 3d 水晶套装（dx pack 4 项＋3d 水晶「鬼助」「百姬」各 50×80×50 mm，附发光底座 ×2）｜通常版 25,828／限定特装版 28,028 日元（含税） famitsu dx pack 全部 4 项；3d 水晶「鬼助」（约 50×80×50 mm）；3d 水晶「百姬」（约 50×80×50 mm）；led 发光底座 ×2（需自备 5 号电池） 另可选单水晶版（鬼助／百姬，+13,200 日元）及原声 cd 组合，售完即止 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">限定套装</span>
+          <span class="bw-fcard-tag">+19,250 日元</span>
+          <img src="img/shop/shop_ebiten-02.webp" alt="Famitsu DX Pack 双 3D 水晶套装（DX Pack 4 项＋3D 水晶「鬼助」「百姬」各 50×80×50 mm，附发光底座 ×2）｜通常版 25,828／限定特装版 28,028 日元（含税）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">ebten</div>
+          <div class="bw-fcard-orig">エビテン（カドスト）</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">Famitsu DX Pack 双 3D 水晶套装（DX Pack 4 项＋3D 水晶「鬼助」「百姬」各 50×80×50 mm，附发光底座 ×2）｜通常版 25,828／限定特装版 28,028 日元（含税）</div>
+          <div class="bw-fcard-specs">Famitsu DX Pack 全部 4 项；3D 水晶「鬼助」（约 50×80×50 mm）；3D 水晶「百姬」（约 50×80×50 mm）；LED 发光底座 ×2（需自备 5 号电池）</div>
+          <div class="bw-fcard-note">另可选单水晶版（鬼助／百姬，+13,200 日元）及原声 CD 组合，售完即止</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027020457/" target="_blank" rel="noopener noreferrer">Switch 2 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch2" data-plat="Switch 2" href="https://store.kadokawa.co.jp/shop/g/g7015027020433/" target="_blank" rel="noopener noreferrer">Switch 2 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015027020465/" target="_blank" rel="noopener noreferrer">Switch 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015027020441/" target="_blank" rel="noopener noreferrer">Switch 限定版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027020449/" target="_blank" rel="noopener noreferrer">PS5 通常版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5" data-plat="PS5" href="https://store.kadokawa.co.jp/shop/g/g7015027020425/" target="_blank" rel="noopener noreferrer">PS5 限定版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="限定套装" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo 限定套装 wondergoo 限定套装（新绘 b2 挂轴 a（绀菊）、亚克力立牌 a（绀菊）＆ b（弓弦叶）、徽章 2 款套）｜通常版 13,178／限定特装版 15,378 日元（含税） 新绘 b2 挂轴 a（绀菊）；亚克力立牌 a（绀菊）；亚克力立牌 b（弓弦叶）；徽章 2 款套（绀菊、弓弦叶）；含免费特典：新绘亚克力立牌（绀菊） 含免费绀菊新绘立牌；网店刊登价含运费及手续费，加价为相对官方定价差额 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">限定套装</span>
+          <span class="bw-fcard-tag">+6,600 日元</span>
+          <img src="img/shop/shop_wondergoo-02.webp" alt="WonderGOO 限定套装（新绘 B2 挂轴 A（绀菊）、亚克力立牌 A（绀菊）＆ B（弓弦叶）、徽章 2 款套）｜通常版 13,178／限定特装版 15,378 日元（含税）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">WonderGOO</div>
+          <div class="bw-fcard-orig">WonderGOO</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">WonderGOO 限定套装（新绘 B2 挂轴 A（绀菊）、亚克力立牌 A（绀菊）＆ B（弓弦叶）、徽章 2 款套）｜通常版 13,178／限定特装版 15,378 日元（含税）</div>
+          <div class="bw-fcard-specs">新绘 B2 挂轴 A（绀菊）；亚克力立牌 A（绀菊）；亚克力立牌 B（弓弦叶）；徽章 2 款套（绀菊、弓弦叶）；含免费特典：新绘亚克力立牌（绀菊）</div>
+          <div class="bw-fcard-note">含免费绀菊新绘立牌；网店刊登价含运费及手续费，加价为相对官方定价差额</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 2 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">PS5 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="限定套装" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo 限定套装 百姬＆绀菊套装（含 wondergoo 限定套装全项＋b2 挂轴 b（百姬）、亚克力立牌 c（百姬）、徽章（百姬））｜通常版 16,478／限定特装版 18,678 日元（含税） wondergoo 限定套装全部内容（含免费绀菊新绘立牌）；b2 挂轴 b（百姬）；亚克力立牌 c（百姬）；徽章（百姬） 较限定套装再加 3,300 日元；+9,900 日元为含运费手续费刊登价相对官方定价差额 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">限定套装</span>
+          <span class="bw-fcard-tag">+9,900 日元</span>
+          <img src="img/shop/shop_wondergoo-03.webp" alt="百姬＆绀菊套装（含 WonderGOO 限定套装全项＋B2 挂轴 B（百姬）、亚克力立牌 C（百姬）、徽章（百姬））｜通常版 16,478／限定特装版 18,678 日元（含税）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">WonderGOO</div>
+          <div class="bw-fcard-orig">WonderGOO</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">百姬＆绀菊套装（含 WonderGOO 限定套装全项＋B2 挂轴 B（百姬）、亚克力立牌 C（百姬）、徽章（百姬））｜通常版 16,478／限定特装版 18,678 日元（含税）</div>
+          <div class="bw-fcard-specs">WonderGOO 限定套装全部内容（含免费绀菊新绘立牌）；B2 挂轴 B（百姬）；亚克力立牌 C（百姬）；徽章（百姬）</div>
+          <div class="bw-fcard-note">较限定套装再加 3,300 日元；+9,900 日元为含运费手续费刊登价相对官方定价差额</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 2 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">Switch 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://www.wonder.co.jp/benefit/game/detail/?id=30403" target="_blank" rel="noopener noreferrer">PS5 特典介绍页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="official" data-cat="豪华版礼盒" data-plats="Switch 2,Switch,PS5" data-q="marvelous 官方 マーベラス公式 豪华版礼盒 《胧村正怪奇谭》限定特装版（游戏实体本体＋特制画集《丽画撰集》＋特制收纳盒）｜8,778 日元（含税） 对应平台游戏实体本体；特制画集《朧村正怪奇譚 -麗画撰集-》；特制收纳盒 可与各日本店铺原创特典及付费限定套装叠加选购；switch 2 版为钥匙卡形态 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">豪华版礼盒</span>
+          <span class="bw-fcard-tag">+2,200 日元</span>
+          <img src="img/official/pkg_ps5_limited.webp" alt="《胧村正怪奇谭》限定特装版（游戏实体本体＋特制画集《丽画撰集》＋特制收纳盒）｜8,778 日元（含税）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Marvelous 官方</div>
+          <div class="bw-fcard-orig">マーベラス公式</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">《胧村正怪奇谭》限定特装版（游戏实体本体＋特制画集《丽画撰集》＋特制收纳盒）｜8,778 日元（含税）</div>
+          <div class="bw-fcard-specs">对应平台游戏实体本体；特制画集《朧村正怪奇譚 -麗画撰集-》；特制收纳盒</div>
+          <div class="bw-fcard-note">可与各日本店铺原创特典及付费限定套装叠加选购；Switch 2 版为钥匙卡形态</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://oboromuramasakaikitan.marv.jp/#product" target="_blank" rel="noopener noreferrer">Switch 2 官网详情<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://oboromuramasakaikitan.marv.jp/#product" target="_blank" rel="noopener noreferrer">Switch 官网详情<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://oboromuramasakaikitan.marv.jp/#product" target="_blank" rel="noopener noreferrer">PS5 官网详情<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="official" data-cat="色纸" data-plats="Switch 2,Switch,PS5" data-q="marvelous 亚洲中文官网 マーベラス繁中公式サイト 色纸 《胧村正怪奇谭》典藏色纸（a／b／c 共 3 款，随购买渠道附其中 1 款）｜一般版 1,290 twd／298 hkd；限定特装版 1,690 twd／398 hkd  横向对照：港台指定店铺预购特典，样式随渠道而异，不计入 22 家日本店铺；日版实体亦内置简繁中文字幕 switch 2 switch ps5">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">色纸</span>
+          
+          <img src="img/official/tc_shikishi_abc.webp" alt="《胧村正怪奇谭》典藏色纸（A／B／C 共 3 款，随购买渠道附其中 1 款）｜一般版 1,290 TWD／298 HKD；限定特装版 1,690 TWD／398 HKD" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Marvelous 亚洲中文官网</div>
+          <div class="bw-fcard-orig">マーベラス繁中公式サイト</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">《胧村正怪奇谭》典藏色纸（A／B／C 共 3 款，随购买渠道附其中 1 款）｜一般版 1,290 TWD／298 HKD；限定特装版 1,690 TWD／398 HKD</div>
+          
+          <div class="bw-fcard-note">横向对照：港台指定店铺预购特典，样式随渠道而异，不计入 22 家日本店铺；日版实体亦内置简繁中文字幕</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch2 is-official" data-plat="Switch 2" href="https://oboromuramasakaikitan.marv.jp/tc/#product" target="_blank" rel="noopener noreferrer">Switch 2 繁中官网<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://oboromuramasakaikitan.marv.jp/tc/#product" target="_blank" rel="noopener noreferrer">Switch 繁中官网<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-ps5 is-official" data-plat="PS5" href="https://oboromuramasakaikitan.marv.jp/tc/#product" target="_blank" rel="noopener noreferrer">PS5 繁中官网<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      </div>
+      
+      <div class="bw-unverified-box">
+        <strong>链接核验状态提醒（核对日期：2026-12-28）</strong>
+        <ul>
+          <li><strong>GEO（ゲオ）— PS5</strong>：2026-12-28 PS5 抽检返回 HTTP 403 且页面明示服务器维护中（サーバメンテナンスに伴うサービスご提供停止のご案内），依策略熔断停手，网页端暂回退官网说明页</li><li><strong>GEO（ゲオ）— Switch 2</strong>：2026-12-28 同域名因 PS5 抽检维护页已熔断，Switch 2 未单独探活，网页端同步标为维护中并暂回退官网说明页</li><li><strong>GEO（ゲオ）— Switch</strong>：2026-12-28 同域名因 PS5 抽检维护页已熔断，Switch 未单独探活，网页端同步标为维护中并暂回退官网说明页</li><li><strong>Joshin</strong>：2026-12-28 PS5 抽检返回 HTTP 403（Access Denied），依防反爬原则立即熔断，Switch 2 与 Switch 未探活；保留官网原始三平台链接，实时库存待人工复核</li><li><strong>Bic Camera（ビックカメラ）</strong>：2026-12-28 PS5 抽检返回 HTTP 403 拦截，Switch 2 与 Switch 未探活；特典内容与同款关系已由官网图样 SHA-256 及同集团 Kojima 页交叉确认，实时库存待人工复核</li><li><strong>EDION（エディオン）</strong>：2026-12-28 PS5 抽检返回 HTTP 403 等待页，依防反爬原则立即熔断，Switch 2 与 Switch 未探活；保留官网原始三平台链接，实时库存待人工复核</li><li><strong>山田电机（ヤマダデンキ）</strong>：2026-12-28 PS5 抽检返回 HTTP 403 访问限制，依防反爬原则立即熔断，Switch 2 与 Switch 未探活；保留官网原始三平台链接，实时库存待人工复核</li><li><strong>Animate（アニメイト）部分 SKU</strong>：首次检索页核实 PS5 限定套装为 11,308／13,508 日元（含税），但复核访问触发 Queue-it 排队页；部分外部缓存另见 13,068 日元，且 Switch 2／Switch 暂挂官方检索入口，建议结算页人工确认</li><li><strong>WonderGOO 官方网店</strong>：特典介绍页可正常访问，但官方网店商品集合页（shinseidowondergoo.com）返回 HTTP 429 限流，各平台实时库存及含包装手续费定价待人工复核</li><li><strong>日亚（Amazon.co.jp）个别免费特典 SKU</strong>：全部 12 枚免费／套装 ASIN 已由日亚页面内置变体表核实，但无登录／非日区环境访问个别免费特典 ASIN 时可能展示通用视图，下单前请确认标题中含【Amazon.co.jp限定】特典标示</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="bw-view-downloads" class="bw-view">
+    <div class="bw-downloads">
+      <div class="bw-dl-header">
+        <div>
+          <h2>宣传图下载 · 完整长图与分模块套图</h2>
+          <p>适合转发保存的完整一图流长图，以及按板块独立排版的套图（点击图片可放大预览）</p>
+        </div>
+        <div class="bw-chips" id="bw-dl-chips">
+          <button type="button" class="bw-chip" data-dl-filter="all" data-active="true">全部 (5)</button>
+          <button type="button" class="bw-chip" data-dl-filter="long">完整长图 (1)</button>
+          <button type="button" class="bw-chip" data-dl-filter="module">分模块套图 (4)</button>
+        </div>
+      </div>
+
+      
+      <div class="bw-gallery-card" data-dl-kind="long">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag">完整长图</span>胧村正怪奇谭（朧村正怪奇譚） · 完整一图流长图</span>
+          <a class="bw-link-btn" href="oboro-muramasa-kaikitan-shop-bonus-long.webp" download>下载完整长图</a>
+        </div>
+        <img src="oboro-muramasa-kaikitan-shop-bonus-long.webp" alt="胧村正怪奇谭（朧村正怪奇譚） 店铺特典完整长图" loading="lazy">
+      </div>
+
+      
+      <div class="bw-gallery-card" data-dl-kind="module">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag is-mod">分模块套图 01 / 04</span>概览与选购速览</span>
+          <a class="bw-link-btn" href="modules/01-overview.webp" download>下载此页</a>
+        </div>
+        <img src="modules/01-overview.webp" alt="概览与选购速览" loading="lazy">
+      </div>
+
+      <div class="bw-gallery-card" data-dl-kind="module">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag is-mod">分模块套图 02 / 04</span>店铺原创特典（21 家渠道）</span>
+          <a class="bw-link-btn" href="modules/02-shop-original-bonus.webp" download>下载此页</a>
+        </div>
+        <img src="modules/02-shop-original-bonus.webp" alt="店铺原创特典（21 家渠道）" loading="lazy">
+      </div>
+
+      <div class="bw-gallery-card" data-dl-kind="module">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag is-mod">分模块套图 03 / 04</span>店铺限定套装（4 家 · 6 款）</span>
+          <a class="bw-link-btn" href="modules/03-paid-limited-bundles.webp" download>下载此页</a>
+        </div>
+        <img src="modules/03-paid-limited-bundles.webp" alt="店铺限定套装（4 家 · 6 款）" loading="lazy">
+      </div>
+
+      <div class="bw-gallery-card" data-dl-kind="module">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag is-mod">分模块套图 04 / 04</span>官方限定特装版与地区对照</span>
+          <a class="bw-link-btn" href="modules/04-limited-box-and-notes.webp" download>下载此页</a>
+        </div>
+        <img src="modules/04-limited-box-and-notes.webp" alt="官方限定特装版与地区对照" loading="lazy">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bw-lightbox" id="bw-lightbox" role="dialog" aria-modal="true" aria-label="图片预览">
+  <button type="button" class="bw-lightbox-close" id="bw-lb-close" aria-label="关闭">×</button>
+  <img id="bw-lb-img" src="" alt="">
+  <div class="bw-lightbox-caption" id="bw-lb-cap"></div>
+</div>
+
+<script id="bonus-web-shell-js">
+(function () {
+  document.documentElement.classList.add('bonus-web-mode');
+  document.body.classList.add('bonus-web-mode');
+
+  var outer = document.getElementById('bw-canvas-outer');
+  var box = document.getElementById('bw-canvas-box');
+  function fitCanvas() {
+    if (!outer || !box) return;
+    var vw = Math.min(window.innerWidth, document.documentElement.clientWidth || window.innerWidth);
+    if (vw < 1100) {
+      var scale = vw / 1080;
+      box.style.transform = 'scale(' + scale + ')';
+      box.style.marginLeft = '0px';
+      outer.style.justifyContent = 'flex-start';
+      outer.style.height = Math.ceil(box.scrollHeight * scale) + 'px';
+    } else {
+      box.style.transform = '';
+      outer.style.justifyContent = 'center';
+      outer.style.height = 'auto';
+    }
+  }
+  window.addEventListener('resize', fitCanvas);
+  window.addEventListener('load', fitCanvas);
+  if (typeof ResizeObserver !== 'undefined' && box) {
+    new ResizeObserver(fitCanvas).observe(box);
+  }
+  fitCanvas();
+
+  var tabs = Array.from(document.querySelectorAll('.bw-tab'));
+  function activateView(name) {
+    if (name === 'modules' || name === 'long') name = 'downloads';
+    var target = document.getElementById('bw-view-' + name);
+    if (!target) name = 'showcase';
+    tabs.forEach(function (t) {
+      t.setAttribute('aria-selected', t.dataset.view === name ? 'true' : 'false');
+    });
+    document.querySelectorAll('.bw-view').forEach(function (v) {
+      v.classList.toggle('active', v.id === 'bw-view-' + name);
+    });
+    if (name === 'showcase') requestAnimationFrame(fitCanvas);
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      activateView(t.dataset.view);
+      history.replaceState(null, '', '#' + t.dataset.view);
+    });
+  });
+
+  var initHash = (location.hash || '').replace(/^#/, '');
+  if (initHash && (document.getElementById('bw-view-' + initHash) || initHash === 'modules' || initHash === 'long')) {
+    activateView(initHash);
+  } else if (window.innerWidth < 1100) {
+    activateView('finder');
+  } else {
+    activateView('showcase');
+  }
+
+  // Platform + Group + Category filtering
+  var activePlat = 'all';
+  var activeGroup = 'all';
+  var activeCat = 'all';
+  var searchInput = document.getElementById('bw-search');
+  var countEl = document.getElementById('bw-count');
+  var cards = Array.from(document.querySelectorAll('.bw-fcard'));
+  var catBtns = Array.from(document.querySelectorAll('[data-filter-cat]'));
+
+  function syncCatChips() {
+    var activeStillVisible = activeCat === 'all';
+    catBtns.forEach(function (btn) {
+      var val = btn.dataset.filterCat;
+      if (val === 'all') { btn.style.display = ''; return; }
+      var groups = (btn.dataset.catGroups || '').split(',').filter(Boolean);
+      var plats = (btn.dataset.catPlats || '').split(',').filter(Boolean);
+      var okG = activeGroup === 'all' || groups.indexOf(activeGroup) !== -1;
+      var okP = activePlat === 'all' || plats.indexOf(activePlat) !== -1;
+      var vis = okG && okP;
+      btn.style.display = vis ? '' : 'none';
+      if (vis && val === activeCat) activeStillVisible = true;
+    });
+    if (!activeStillVisible) {
+      activeCat = 'all';
+      catBtns.forEach(function (b) { b.dataset.active = b.dataset.filterCat === 'all' ? 'true' : 'false'; });
+    }
+  }
+
+  function applyFilter() {
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (c) {
+      var plats = (c.dataset.plats || '').split(',').filter(Boolean);
+      var okP = activePlat === 'all' || plats.indexOf(activePlat) !== -1;
+      var okG = activeGroup === 'all' || c.dataset.group === activeGroup;
+      var okC = activeCat === 'all' || c.dataset.cat === activeCat;
+      var okQ = !q || (c.dataset.q || '').indexOf(q) !== -1;
+      var vis = okP && okG && okC && okQ;
+      c.style.display = vis ? '' : 'none';
+      if (vis) {
+        shown++;
+        c.querySelectorAll('.bw-plat-pill').forEach(function (pill) {
+          if (activePlat === 'all') {
+            pill.classList.remove('is-dimmed', 'is-focused');
+          } else {
+            var match = pill.dataset.plat === activePlat;
+            pill.classList.toggle('is-focused', match);
+            pill.classList.toggle('is-dimmed', !match);
+          }
+        });
+      }
+    });
+    if (countEl) countEl.textContent = '显示 ' + shown + ' / ' + cards.length + ' 张卡';
+  }
+
+  document.querySelectorAll('[data-filter-plat]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activePlat = btn.dataset.filterPlat;
+      document.querySelectorAll('[data-filter-plat]').forEach(function (b) {
+        b.dataset.active = b === btn ? 'true' : 'false';
+      });
+      syncCatChips();
+      applyFilter();
+    });
+  });
+  document.querySelectorAll('[data-filter-group]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeGroup = btn.dataset.filterGroup;
+      document.querySelectorAll('[data-filter-group]').forEach(function (b) {
+        b.dataset.active = b === btn ? 'true' : 'false';
+      });
+      syncCatChips();
+      applyFilter();
+    });
+  });
+  catBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeCat = btn.dataset.filterCat;
+      catBtns.forEach(function (b) {
+        b.dataset.active = b === btn ? 'true' : 'false';
+      });
+      applyFilter();
+    });
+  });
+  if (searchInput) searchInput.addEventListener('input', applyFilter);
+
+  // Download view sub-filter
+  document.querySelectorAll('[data-dl-filter]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var kind = btn.dataset.dlFilter;
+      document.querySelectorAll('[data-dl-filter]').forEach(function (b) {
+        b.dataset.active = b === btn ? 'true' : 'false';
+      });
+      document.querySelectorAll('[data-dl-kind]').forEach(function (card) {
+        card.style.display = (kind === 'all' || card.dataset.dlKind === kind) ? '' : 'none';
+      });
+    });
+  });
+
+  // Lightbox
+  var lb = document.getElementById('bw-lightbox');
+  var lbImg = document.getElementById('bw-lb-img');
+  var lbCap = document.getElementById('bw-lb-cap');
+  var lbClose = document.getElementById('bw-lb-close');
+  function closeLb() { if (lb) lb.classList.remove('open'); }
+  document.addEventListener('click', function (e) {
+    var img = e.target && e.target.tagName === 'IMG' ? e.target : null;
+    if (!img || img.id === 'bw-lb-img' || img.closest('a')) return;
+    if (img.naturalWidth < 60 && img.naturalHeight < 60) return;
+    lbImg.src = img.currentSrc || img.src;
+    lbCap.textContent = img.alt || '';
+    lbCap.style.display = lbCap.textContent ? '' : 'none';
+    lb.classList.add('open');
+  });
+  if (lbClose) lbClose.addEventListener('click', closeLb);
+  if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+})();
+</script>
+
+</body>
+</html>
