@@ -3,8 +3,8 @@ title: PS4《血源诅咒》白金攻略
 published: 2026-11-18
 updated: 2026-11-18
 description: PS4《血源诅咒》白金攻略：本体 34 杯与老猎人 DLC 6 杯、三结局存档备份、26 件武器、9 件工具、圣杯地牢女王与可错过奖杯清单；PS5 向下兼容游玩同样适用。
-tags: [血源诅咒, 动作角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [血源诅咒, 动作角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

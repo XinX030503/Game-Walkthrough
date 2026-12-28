@@ -33,6 +33,27 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		],
 	});
 
+	const platinumArchiveUrl = `/archive/?category=${encodeURIComponent("白金攻略")}`;
+	links.push({
+		name: "白金攻略",
+		url: "#",
+		icon: "material-symbols:trophy-outline",
+		children: [
+			{
+				name: "全部攻略",
+				url: platinumArchiveUrl,
+			},
+			{
+				name: "PS4 / PS5",
+				url: `${platinumArchiveUrl}&tag=${encodeURIComponent("PS4 / PS5")}`,
+			},
+			{
+				name: "PS Vita",
+				url: `${platinumArchiveUrl}&tag=PSVita`,
+			},
+		],
+	});
+
 	// 店铺特典（独立专题主题，与游戏攻略区分）
 	links.push({
 		name: "店铺特典",

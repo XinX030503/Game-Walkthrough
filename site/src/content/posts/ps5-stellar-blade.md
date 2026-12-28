@@ -3,8 +3,8 @@ title: PS5《剑星》白金攻略
 published: 2026-11-29
 updated: 2026-11-29
 description: PS5《剑星》白金攻略：本体 43 杯、21 个隐藏杯、两个不可逆封锁点、三条结局与莉莉好感分歧、49 个罐子/89 处营地/67 条孽奇拔资料全收集，新游戏+追加两杯另列。
-tags: [剑星, Stellar Blade, 动作角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [剑星, Stellar Blade, 动作角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

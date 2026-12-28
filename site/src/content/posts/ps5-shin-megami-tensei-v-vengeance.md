@@ -3,8 +3,8 @@ title: PS5《真·女神转生Ⅴ Vengeance》白金攻略
 published: 2026-12-01
 updated: 2026-12-01
 description: PS5《真·女神转生Ⅴ Vengeance》白金攻略：本体 48 杯、六种结局与七轮白金路线、16 项隐藏杯、可错过封锁点、恶魔全书 100%、三场隐藏强敌与虚拟训练连续战清单。
-tags: [真·女神转生Ⅴ, "Shin Megami Tensei V Vengeance", 角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [真·女神转生Ⅴ, "Shin Megami Tensei V Vengeance", 角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

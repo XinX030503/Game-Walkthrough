@@ -420,13 +420,17 @@ const navTitle = siteConfig.navbar.title || siteConfig.title;
     });
 
     function markActiveNav() {
-        const path = location.pathname;
+        const currentUrl = new URL(location.href);
+        currentUrl.searchParams.sort();
         document.querySelectorAll(".mobile-menu-item[data-nav-href]").forEach((item) => {
             const href = item.getAttribute("data-nav-href");
             let active = false;
             if (href) {
                 try {
-                    active = new URL(href, location.href).pathname === path;
+                    const targetUrl = new URL(href, location.href);
+                    targetUrl.searchParams.sort();
+                    active = targetUrl.pathname === currentUrl.pathname &&
+                        targetUrl.searchParams.toString() === currentUrl.searchParams.toString();
                 } catch {
                     active = false;
                 }

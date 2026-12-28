@@ -3,8 +3,8 @@ title: PS5《Ib 恐怖美术馆》白金攻略
 published: 2026-12-01
 updated: 2026-12-01
 description: PS5《Ib 恐怖美术馆》白金攻略：本体仅 4 枚金杯、没有白金，三个随机惊吓事件、真·格尔蒂纳展 150 件全收集、二周目隐藏迷宫 43 件、两个周目路线与结局存档点清单。
-tags: [Ib, 恐怖美术馆, 恐怖解谜, 攻略, 奖杯]
-category: 游戏攻略
+tags: [Ib, 恐怖美术馆, 恐怖解谜, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

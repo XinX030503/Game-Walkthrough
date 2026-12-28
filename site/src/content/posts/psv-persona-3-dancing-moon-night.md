@@ -3,8 +3,8 @@ title: PS Vita《女神异闻录3 月夜热舞》白金攻略
 published: 2026-12-01
 updated: 2026-12-01
 description: PS Vita《女神异闻录3 月夜热舞》白金攻略：42 杯、64 个 COMMU 社群事件、7 间房间探索与 21 张伊丽 P 卡片、25 曲共舞伴舞、服装眼镜配件收集、KING CRAZY 与自订游玩全解锁。
-tags: [女神异闻录3 月夜热舞, "Persona 3: Dancing in Moonlight", 节奏游戏, 攻略, 奖杯]
-category: 游戏攻略
+tags: [女神异闻录3 月夜热舞, "Persona 3: Dancing in Moonlight", 节奏游戏, 攻略, 奖杯, PSVita]
+category: 白金攻略
 pinned: true
 ---
 

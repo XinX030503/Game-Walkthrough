@@ -3,8 +3,8 @@ title: PS5《空之轨迹 the 2nd》白金攻略
 published: 2026-11-18
 updated: 2026-11-18
 description: PS5《空之轨迹 the 2nd》白金攻略：本体 49 项奖杯、全 BP 章节流程、可错过奖杯与永久封锁区域、全委托／宝箱／图鉴／书籍／料理／钓鱼清单与三周目路线。
-tags: [空之轨迹, 角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [空之轨迹, 角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

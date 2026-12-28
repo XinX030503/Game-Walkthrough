@@ -3,8 +3,8 @@ title: PS5《八方旅人2》白金攻略
 published: 2026-11-29
 updated: 2026-11-30
 description: PS5 本体版全 33 项奖杯白金攻略：流程顺序、12 职业与 16 项 EX 技能、100 地点、67 条支线、异界之门与最终章详细打法。
-tags: [八方旅人, 角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [八方旅人, 角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

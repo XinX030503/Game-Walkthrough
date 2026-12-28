@@ -4,7 +4,7 @@ published: 2026-12-01
 updated: 2026-12-01
 description: PS Vita《Fate/stay night [Realta Nua]》白金攻略：本体 30 杯、Fate／UBW／HF 三周目路线与 5 个结局、40 个 Bad End 与老虎道场印章、改造手術与武器辞典、Flowchart 全既读的可错过奖杯与存档补救点。
 tags: ["Fate/stay night [Realta Nua]", 视觉小说, 攻略, 奖杯, PSVita]
-category: 游戏攻略
+category: 白金攻略
 pinned: true
 ---
 

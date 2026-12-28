@@ -3,8 +3,8 @@ title: PS4《AI：梦境档案 涅槃肇始》白金攻略
 published: 2026-12-01
 updated: 2026-12-01
 description: PS4《AI：梦境档案 涅槃肇始》白金攻略：本体 49 杯、龙木/瑞希双线流程图分支、7 处 VR 无失误、13 个梦界 65 颗隐藏眼珠、8 种成年眼珠仔与三等舱密室密码。
-tags: ["AI：梦境档案", "AI: The Somnium Files", 悬疑推理, 攻略, 奖杯]
-category: 游戏攻略
+tags: ["AI：梦境档案", "AI: The Somnium Files", 悬疑推理, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

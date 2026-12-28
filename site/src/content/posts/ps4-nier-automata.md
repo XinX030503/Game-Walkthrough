@@ -3,8 +3,8 @@ title: PS4《尼尔：机械纪元》白金攻略
 published: 2026-11-30
 updated: 2026-11-30
 description: PS4《尼尔：机械纪元》白金攻略：本体 48 杯、A 至 Z 全结局、Ending Y 可错过点、39 把武器与 3 枚 Powerup Part S、17 个 Pod 程序与奖杯商店用法。
-tags: [尼尔, "NieR:Automata", 动作角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [尼尔, "NieR:Automata", 动作角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

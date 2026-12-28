@@ -3,8 +3,8 @@ title: PS5《如龙8外传 夏威夷海盗》攻略
 published: 2026-11-18
 updated: 2026-11-18
 description: PS5 本体版全 62 项奖杯攻略：推荐流程、能力与战斗计数、恶魔旌旗、海盗斗技场与亚门、65 种财宝及 31 条支线清单。
-tags: [如龙, 动作冒险, 攻略, 奖杯]
-category: 游戏攻略
+tags: [如龙, 动作冒险, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

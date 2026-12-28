@@ -3,8 +3,8 @@ title: PS5《空洞骑士：丝之歌》白金攻略
 published: 2026-12-13
 updated: 2026-12-13
 description: PS5《空洞骑士：丝之歌》白金攻略：本体 34 杯、三幕流程与不可逆分支、51 件工具/28 张地图/20 块面具碎片全收集、猎人日志与蘑菇先生、5 小时速通与 30 小时 100% 双时限杯，另附免费 DLC《Sea of Sorrow》4 个铜杯。
-tags: [空洞骑士, "Hollow Knight: Silksong", 类银河恶魔城, 攻略, 奖杯]
-category: 游戏攻略
+tags: [空洞骑士, "Hollow Knight: Silksong", 类银河恶魔城, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

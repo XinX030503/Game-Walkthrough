@@ -3,8 +3,8 @@ title: PS4《幽灵诡计 幻影侦探》白金攻略
 published: 2026-12-13
 updated: 2026-12-13
 description: PS4《幽灵诡计 幻影侦探》白金攻略：本体 30 杯、17 章＋最终章流程、7 项章节挑战与 3 项累计杯的触发步骤，含零死亡挑战、失败杯、存档读档与 3 幅 5×5 幽灵拼图要点。
-tags: [幽灵诡计, "Ghost Trick", 文字冒险, 攻略, 奖杯]
-category: 游戏攻略
+tags: [幽灵诡计, "Ghost Trick", 文字冒险, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

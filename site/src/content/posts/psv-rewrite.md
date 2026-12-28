@@ -4,7 +4,7 @@ published: 2026-12-01
 updated: 2026-12-01
 description: PS Vita《Rewrite》白金攻略：本体 43 杯、五条角色线与 MOON／Terra 解锁顺序、21 个素材与 31 个任务、108 名朋友、全地图 Complete、スクモン冠军与おっぱいEND 的可错过奖杯清单。
 tags: [Rewrite, 视觉小说, 攻略, 奖杯, PSVita]
-category: 游戏攻略
+category: 白金攻略
 pinned: true
 ---
 

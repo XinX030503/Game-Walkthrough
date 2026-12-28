@@ -3,8 +3,8 @@ title: PS4《女神异闻录4 黄金版》白金攻略
 published: 2026-11-30
 updated: 2026-11-30
 description: PS4《女神异闻录4 黄金版》白金攻略：本体 50 杯、两周目路线、23 条社群与 32 本书、理世 250 条战斗导航、玛丽与真结局、玛格丽特挑战及可错过奖杯清单。
-tags: [女神异闻录4, Persona 4 Golden, 角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [女神异闻录4, Persona 4 Golden, 角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

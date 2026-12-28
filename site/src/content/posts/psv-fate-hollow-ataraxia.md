@@ -4,7 +4,7 @@ published: 2026-12-01
 updated: 2026-12-01
 description: PS Vita《Fate/hollow ataraxia》白金攻略：本体 54 杯、夜之圣杯战争 1～7 章与 49 个旗标、クイズ道场全对与两款小游戏、29 轮白金流程与 True End 后 ECLIPSE／后日谈补完。
 tags: ["Fate/hollow ataraxia", 视觉小说, 攻略, 奖杯, PSVita]
-category: 游戏攻略
+category: 白金攻略
 pinned: true
 ---
 

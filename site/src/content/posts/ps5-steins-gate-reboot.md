@@ -3,8 +3,8 @@ title: PS5《命运石之门 RE:BOOT》白金攻略
 published: 2026-11-27
 updated: 2026-11-27
 description: PS5《命运石之门 RE:BOOT》白金攻略：本体 41 杯、7 个结局与真结局旗标、113 张 CG、邮件回复与电话事件、雷NET 与手机壁纸收集，以及全流程存档与分支规划。
-tags: [命运石之门, STEINS;GATE, 视觉小说, 攻略, 奖杯]
-category: 游戏攻略
+tags: [命运石之门, STEINS;GATE, 视觉小说, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

@@ -3,8 +3,8 @@ title: PS5《吸血鬼幸存者》白金攻略
 published: 2026-11-18
 updated: 2026-11-18
 description: PS5《吸血鬼幸存者》白金攻略：本体 41 杯、五张地图等级门槛与血战守关、棺材与 11 件标准神器、藏品 1.0 解锁西格玛女王、单局 10 万击杀与福地最终烟花。
-tags: [吸血鬼幸存者, Roguelike, 攻略, 奖杯]
-category: 游戏攻略
+tags: [吸血鬼幸存者, Roguelike, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

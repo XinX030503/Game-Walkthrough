@@ -3,8 +3,8 @@ title: PS4《女神异闻录3 携带版》白金攻略
 published: 2026-11-30
 updated: 2026-11-30
 description: PS4《女神异闻录3 携带版》白金攻略：本体 36 杯、男女主角双周目路线、22 条社群与人格面具全书 100%、收割者 / 伊莉莎白 / 玛格丽特挑战打法及可错过清单。
-tags: [女神异闻录3, Persona 3 Portable, 角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [女神异闻录3, Persona 3 Portable, 角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

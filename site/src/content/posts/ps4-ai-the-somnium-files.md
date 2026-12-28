@@ -3,8 +3,8 @@ title: PS4《AI：梦境档案》白金攻略
 published: 2026-12-01
 updated: 2026-12-01
 description: PS4《AI：梦境档案》白金攻略：本体 45 杯、梦界篇四大分歧与五条路线图、13 个隐藏道具、相簿 27 项、5 场狙击与 4 次訊問零失误、BOSS 办公室全调查与杂项彩蛋杯。
-tags: ["AI：梦境档案", "AI: The Somnium Files", 悬疑推理, 攻略, 奖杯]
-category: 游戏攻略
+tags: ["AI：梦境档案", "AI: The Somnium Files", 悬疑推理, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

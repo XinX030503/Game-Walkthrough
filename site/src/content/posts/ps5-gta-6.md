@@ -3,8 +3,8 @@ title: PS5《GTA VI》白金攻略
 published: 2026-11-24
 updated: 2026-11-24
 description: PS5《GTA VI》白金攻略：本体 55 杯、五章主线流程、35 项 100% 清单、8 条陌生人任务线、可错过与隐藏奖杯、Randy 愿望清单车辆及各类计数杯清扫。
-tags: [GTA6, 开放世界, 攻略, 奖杯]
-category: 游戏攻略
+tags: [GTA6, 开放世界, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

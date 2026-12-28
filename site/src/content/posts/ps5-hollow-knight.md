@@ -3,8 +3,8 @@ title: PS5《空洞骑士》白金攻略
 published: 2026-12-13
 updated: 2026-12-13
 description: PS5《空洞骑士》白金攻略：本体 35 杯、112% 完成度构成、全护符与幼虫点位、格林剧团分支、神居五门与无上辐光拆解。
-tags: [空洞骑士, "Hollow Knight", 银河恶魔城, 攻略, 奖杯]
-category: 游戏攻略
+tags: [空洞骑士, "Hollow Knight", 银河恶魔城, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

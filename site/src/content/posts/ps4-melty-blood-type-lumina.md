@@ -3,8 +3,8 @@ title: PS4《月姬格斗：TYPE LUMINA》白金攻略
 published: 2026-11-30
 updated: 2026-11-30
 description: PS4《月姬格斗：TYPE LUMINA》白金攻略：本体 40 杯、14 条初始角色故事解锁头目连战、B 剧情路线刷 Clear Rate 100%、Hard 无接关故事打法与全部隐藏杯获取要点。
-tags: [月姬格斗, "MELTY BLOOD: TYPE LUMINA", 格斗, 攻略, 奖杯]
-category: 游戏攻略
+tags: [月姬格斗, "MELTY BLOOD: TYPE LUMINA", 格斗, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

@@ -4,7 +4,7 @@ published: 2026-11-18
 updated: 2026-12-20
 description: PS Vita《WHITE ALBUM2》白金攻略：IC/CC/CODA 章节路线图、CC 六结局与 CODA 四结局选择路线、31 项奖杯条件与收集顺序。
 tags: [WHITE ALBUM2, 视觉小说, 攻略, 奖杯, PSVita]
-category: 游戏攻略
+category: 白金攻略
 pinned: true
 ---
 

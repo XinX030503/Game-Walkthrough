@@ -3,8 +3,8 @@ title: PS Vita《海市蜃楼之馆》白金攻略
 published: 2026-12-01
 updated: 2026-12-01
 description: PS Vita《海市蜃楼之馆》白金攻略：13 杯、本篇 8 结局与两处限时选项、真结局两面旗标、Back Door 章节选择、外传 / 现代篇 / 短篇集全奖杯路线与可错过杯补救。
-tags: [海市蜃楼之馆, "The House in Fata Morgana", 视觉小说, 攻略, 奖杯]
-category: 游戏攻略
+tags: [海市蜃楼之馆, "The House in Fata Morgana", 视觉小说, 攻略, 奖杯, PSVita]
+category: 白金攻略
 pinned: true
 ---
 

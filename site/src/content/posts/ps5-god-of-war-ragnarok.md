@@ -3,8 +3,8 @@ title: PS5《战神：诸神黄昏》白金攻略
 published: 2026-11-29
 updated: 2026-11-29
 description: PS5《战神：诸神黄昏》白金攻略：本体 36 杯、23 个隐藏杯、17 章主线、九界全收集（古物/诗篇/花朵/诺伦宝箱/渡鸦/圣物/盾牌）、大坑狩猎与狂战士墓碑、葛娜与赫罗夫国王、英灵殿 DLC 另列。
-tags: [战神, 战神诸神黄昏, God of War, 动作冒险, 攻略, 奖杯]
-category: 游戏攻略
+tags: [战神, 战神诸神黄昏, God of War, 动作冒险, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

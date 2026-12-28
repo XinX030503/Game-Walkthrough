@@ -3,8 +3,8 @@ title: PS4《奥丁领域：里普特拉西尔》白金攻略
 published: 2026-11-29
 updated: 2026-11-29
 description: PS4《奥丁领域：里普特拉西尔》白金攻略：本体 48 杯，五本角色书流程、终焉选人与祝福分支、五人全魔晶技能、60 项莫瑞料理、全文本档案与世界狭缝 30 战。
-tags: [奥丁领域, Odin Sphere, 动作角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [奥丁领域, Odin Sphere, 动作角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

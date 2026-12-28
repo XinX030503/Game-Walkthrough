@@ -3,8 +3,8 @@ title: PS4《凯瑟琳 FULL BODY》白金攻略
 published: 2026-11-29
 updated: 2026-11-29
 description: PS4《凯瑟琳 FULL BODY》白金攻略：本体 56 杯，13 个结局、7 位客人的烦恼、32 条酒类小知识、60 个整夜金评价、四座巴别塔与长发公主表里 128 关，含存档分流与琳线首轮路线。
-tags: [凯瑟琳, Catherine, 解谜, 攻略, 奖杯]
-category: 游戏攻略
+tags: [凯瑟琳, Catherine, 解谜, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

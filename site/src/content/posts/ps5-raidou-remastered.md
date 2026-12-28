@@ -3,8 +3,8 @@ title: PS5《葛叶雷道重制版：超力兵团奇谭》白金攻略
 published: 2026-11-30
 updated: 2026-11-30
 description: PS5《葛叶雷道重制版：超力兵团奇谭》白金攻略：本体 42 杯、两轮白金路线、45 件追加委托、20 处石榴、127 只恶魔病历、46 把武器与可错过奖杯清单。
-tags: [葛叶雷道, "RAIDOU Remastered", 动作角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [葛叶雷道, "RAIDOU Remastered", 动作角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

@@ -3,8 +3,8 @@ title: PS4《月姬 -A piece of blue glass moon-》白金攻略
 published: 2026-12-01
 updated: 2026-12-01
 description: PS4《月姬 -A piece of blue glass moon-》白金攻略：本体 30 杯、三条主线结局与 21 个 Bad End、25 堂希耶尔老师课程、可错过点与全选项 Flowchart 对照。
-tags: [月姬, "A piece of blue glass moon", 视觉小说, 攻略, 奖杯]
-category: 游戏攻略
+tags: [月姬, "A piece of blue glass moon", 视觉小说, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

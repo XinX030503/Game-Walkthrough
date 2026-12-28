@@ -3,8 +3,8 @@ title: PS5《哈迪斯》白金攻略
 published: 2026-11-18
 updated: 2026-11-18
 description: PS5《哈迪斯》白金攻略：本体 50 杯、10 次成功逃脱主线、16 热度契约配置、25 个信物与 6 个伴偶、全部预言与时机敏感奖杯清单。
-tags: [哈迪斯, Roguelike, 攻略, 奖杯]
-category: 游戏攻略
+tags: [哈迪斯, Roguelike, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

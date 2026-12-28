@@ -3,8 +3,8 @@ title: PS5《死亡空间 重制版》白金攻略
 published: 2026-12-13
 updated: 2026-12-13
 description: PS5《死亡空间 重制版》白金攻略：本体 48 杯、9 个隐藏杯、三周目路线、7 个 RIG 与 21 个武器升级、13 张原理图、12 枚 NG+ 神印碎片与另一种结局，附可错过清单与不可能模式要点。
-tags: [死亡空间, Dead Space, 生存恐怖, 攻略, 奖杯]
-category: 游戏攻略
+tags: [死亡空间, Dead Space, 生存恐怖, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

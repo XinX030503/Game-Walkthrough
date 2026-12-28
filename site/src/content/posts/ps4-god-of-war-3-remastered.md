@@ -3,8 +3,8 @@ title: PS4《战神 III 重制版》白金攻略
 published: 2026-11-29
 updated: 2026-12-03
 description: PS4《战神 III 重制版》白金攻略：本体 35 杯、两轮路线规划、可错过奖杯清单、按主线地点清扫的三类收集品与 10 件 Godly Possessions、Claws of Hades 九魂灵、七项奥林匹斯挑战与 Titan 难度通关。
-tags: [战神, God of War, 动作冒险, 攻略, 奖杯]
-category: 游戏攻略
+tags: [战神, God of War, 动作冒险, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

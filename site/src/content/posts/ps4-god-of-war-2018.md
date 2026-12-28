@@ -3,8 +3,8 @@ title: PS4《战神》白金攻略
 published: 2026-11-29
 updated: 2026-11-29
 description: PS4《战神》（God of War, 2018）白金攻略：本体 37 杯、一周目即可白金，九界之湖与支线收集、可错过奖杯、差事与三条龙、国度试炼、女武神女王与迷雾回响刷取路线。
-tags: [战神, God of War, 动作冒险, 攻略, 奖杯]
-category: 游戏攻略
+tags: [战神, God of War, 动作冒险, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 

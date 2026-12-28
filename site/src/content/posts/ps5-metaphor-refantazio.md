@@ -3,8 +3,8 @@ title: PS5《暗喻幻想：ReFantazio》白金攻略
 published: 2026-11-21
 updated: 2026-12-13
 description: PS5《暗喻幻想：ReFantazio》白金攻略：本体 44 杯、两周目路线、10 项易错过奖杯、50 个黄金虫点位，附 xinx_030503 账号 28/44 缺 16 杯的二周目补杯专项。
-tags: [暗喻幻想, ReFantazio, 角色扮演, 攻略, 奖杯]
-category: 游戏攻略
+tags: [暗喻幻想, ReFantazio, 角色扮演, 攻略, 奖杯, PS4 / PS5]
+category: 白金攻略
 pinned: true
 ---
 
