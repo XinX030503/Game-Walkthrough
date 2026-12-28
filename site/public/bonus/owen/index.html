@@ -1,0 +1,2997 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>大秽（大穢） | 实体版店铺特典专区</title>
+  <style>
+    :root {
+      --bg-void: #0b0f14;
+      --bg-deep: #11171f;
+      --bg-panel: #161d26;
+      --bg-panel-hi: #1c2530;
+      --washi: #f6f0e2;
+      --washi-deep: #ece3cf;
+      --crimson: #d30000;
+      --crimson-bright: #ef2336;
+      --crimson-soft: rgba(211, 0, 0, 0.18);
+      --gold: #dfb468;
+      --accent: #dfb468;
+      --gold-soft: rgba(223, 180, 104, 0.16);
+      --teal-ok: #64d2b2;
+      --teal-soft: rgba(100, 210, 178, 0.16);
+      --ink-main: #f2f6f5;
+      --ink-body: #d9e3e1;
+      --ink-muted: #a6b7b7;
+      --ink-dim: #95a7a9;
+      --line-dark: rgba(217, 227, 225, 0.16);
+      --line-gold: rgba(223, 180, 104, 0.38);
+      --line-crimson: rgba(239, 35, 54, 0.48);
+      --font-serif: "STZhongsong", "STSong", "Noto Serif SC", "Songti SC", "SimSun", serif;
+      --font-sans: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Yu Gothic", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 1080px;
+      background: var(--bg-void);
+      color: var(--ink-body);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a.source-link {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    #sheet {
+      width: 1080px;
+      background:
+        radial-gradient(ellipse 900px 420px at 82% 2%, rgba(211, 0, 0, 0.14), transparent 72%),
+        radial-gradient(ellipse 700px 500px at 10% 35%, rgba(36, 62, 78, 0.22), transparent 70%),
+        linear-gradient(180deg, #0b0f14 0%, #0e1319 48%, #0a0d12 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #sheet::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url("img/official/bg_asfalt.webp") repeat;
+      opacity: 0.20;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    #sheet > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ============ MODULE CHROME (hidden in full long image) ============ */
+    .mod-chrome-top,
+    .mod-chrome-bottom {
+      display: none;
+    }
+
+    body.export-module .mod-chrome-top[data-module-hidden="false"] {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 30px 18px;
+      background: linear-gradient(90deg, #10151c 0%, #161d26 60%, #1b1115 100%);
+      border-bottom: 1px solid var(--line-crimson);
+    }
+
+    body.export-module .mod-chrome-bottom[data-module-hidden="false"] {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 30px 24px;
+      background: #090c10;
+      border-top: 1px solid var(--line-dark);
+      font-size: 15.5px;
+      color: var(--ink-muted);
+    }
+
+    body.export-module [data-module-hidden="true"] {
+      display: none !important;
+    }
+
+    body.export-module main[data-empty="true"] {
+      display: none !important;
+    }
+
+    .mod-top-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .mod-top-logo {
+      height: 44px;
+      width: auto;
+      display: block;
+    }
+
+    .mod-top-titles {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .mod-top-game {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--ink-main);
+      letter-spacing: 0.05em;
+    }
+
+    .mod-top-sub {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.03em;
+    }
+
+    .mod-page-pill {
+      padding: 7px 16px;
+      border: 1px solid var(--line-crimson);
+      background: rgba(211, 0, 0, 0.18);
+      color: #ffd6da;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      border-radius: 4px;
+    }
+
+    /* ============ MODULE 01: COVER / HERO / OVERVIEW ============ */
+    .hero-module {
+      position: relative;
+      padding: 32px 30px 30px;
+      overflow: hidden;
+    }
+
+    .hero-backdrop {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(100deg, rgba(11, 15, 20, 0.94) 0%, rgba(11, 15, 20, 0.80) 56%, rgba(11, 15, 20, 0.88) 100%),
+        linear-gradient(180deg, rgba(11, 15, 20, 0.15) 0%, rgba(11, 15, 20, 0.96) 94%),
+        url("img/official/bg_2560_0.webp") center top / cover no-repeat;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-kicker-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .hero-kicker-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .camellia-dot {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .hero-kicker-right {
+      font-size: 15px;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 272px;
+      gap: 26px;
+      align-items: start;
+      margin-bottom: 22px;
+    }
+
+    .hero-lockup {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    .hero-calligraphy {
+      width: 92px;
+      height: auto;
+      flex-shrink: 0;
+      filter: drop-shadow(0 6px 18px rgba(211, 0, 0, 0.38));
+    }
+
+    .hero-title-group {
+      padding-top: 2px;
+    }
+
+    .hero-eyebrow {
+      font-size: 15.5px;
+      letter-spacing: 0.14em;
+      color: #ff989f;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .hero-h1 {
+      font-family: var(--font-serif);
+      font-size: 44px;
+      line-height: 1.16;
+      color: #ffffff;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+
+    .hero-h1 .accent {
+      color: var(--crimson-bright);
+    }
+
+    .hero-sub {
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--ink-body);
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 13px;
+      border-radius: 4px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      border: 1px solid var(--line-dark);
+      background: rgba(22, 29, 38, 0.9);
+      color: var(--ink-main);
+    }
+
+    .tag-crimson {
+      border-color: var(--line-crimson);
+      background: rgba(211, 0, 0, 0.22);
+      color: #ffe0e3;
+    }
+
+    .tag-teal {
+      border-color: rgba(100, 210, 178, 0.55);
+      background: rgba(100, 210, 178, 0.18);
+      color: #c2fae8;
+    }
+
+    .tag-gold {
+      border-color: var(--line-gold);
+      background: rgba(223, 180, 104, 0.16);
+      color: #f8e3b6;
+    }
+
+    .summary-panel {
+      background: rgba(16, 22, 30, 0.92);
+      border: 1px solid var(--line-dark);
+      border-left: 4px solid var(--crimson);
+      border-radius: 6px;
+      padding: 15px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .summary-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 15.5px;
+      line-height: 1.55;
+    }
+
+    .summary-label {
+      flex-shrink: 0;
+      width: 78px;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 15px;
+      letter-spacing: 0.03em;
+    }
+
+    .summary-val {
+      color: var(--ink-main);
+    }
+
+    .summary-val .hl-teal {
+      color: #93f0d5;
+      font-weight: 700;
+    }
+
+    .summary-val .hl-red {
+      color: #ffa8b0;
+      font-weight: 700;
+    }
+
+    .hero-cover-frame {
+      position: relative;
+      padding: 12px;
+      background: linear-gradient(160deg, rgba(28, 37, 48, 0.92), rgba(14, 18, 24, 0.96));
+      border: 1px solid var(--line-gold);
+      border-radius: 8px;
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-cover-frame::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgba(211, 0, 0, 0.35);
+      border-radius: 5px;
+      pointer-events: none;
+    }
+
+    .hero-cover-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+    }
+
+    .hero-cover-caption {
+      margin-top: 9px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--ink-muted);
+      letter-spacing: 0.03em;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .kpi-card {
+      background: rgba(18, 24, 33, 0.94);
+      border: 1px solid var(--line-dark);
+      border-top: 3px solid var(--crimson);
+      border-radius: 6px;
+      padding: 13px 16px;
+    }
+
+    .kpi-card.gold {
+      border-top-color: var(--gold);
+    }
+
+    .kpi-num {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.18;
+      margin-bottom: 4px;
+    }
+
+    .kpi-num span {
+      font-size: 15.5px;
+      font-family: var(--font-sans);
+      color: var(--gold);
+      font-weight: 700;
+      margin-left: 3px;
+    }
+
+    .kpi-label {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    /* Quick Picks block (Fixed inside 01-overview) */
+    .quick-picks {
+      background: linear-gradient(180deg, rgba(24, 30, 40, 0.96) 0%, rgba(16, 20, 27, 0.97) 100%);
+      border: 1px solid var(--line-gold);
+      border-radius: 8px;
+      padding: 18px 20px 20px;
+    }
+
+    .qp-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--line-dark);
+      gap: 12px;
+    }
+
+    .qp-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .qp-title {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.06em;
+    }
+
+    .qp-title .first-char {
+      color: var(--crimson-bright);
+    }
+
+    .qp-ai-badge {
+      padding: 5px 12px;
+      border-radius: 4px;
+      background: rgba(223, 180, 104, 0.18);
+      border: 1px solid var(--line-gold);
+      color: #fae7be;
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .qp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .qp-item {
+      background: rgba(11, 15, 20, 0.78);
+      border: 1px solid rgba(217, 227, 225, 0.12);
+      border-left: 3px solid var(--gold);
+      border-radius: 5px;
+      padding: 13px 15px;
+    }
+
+    .qp-item-label {
+      font-size: 17px;
+      font-weight: 700;
+      color: #f8e3b6;
+      margin-bottom: 6px;
+    }
+
+    .qp-item-desc {
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--ink-body);
+    }
+
+    /* ============ SHOWA SEAL CHAPTER DIVIDER ============ */
+    .seal-divider {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 8px 30px;
+    }
+
+    .seal-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--line-crimson), var(--line-gold), transparent);
+    }
+
+    .seal-center {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-serif);
+      font-size: 14px;
+      letter-spacing: 0.2em;
+      color: var(--ink-muted);
+    }
+
+    .seal-center img {
+      width: 15px;
+      height: 15px;
+      opacity: 0.9;
+    }
+
+    /* ============ SECTION LAYOUT ============ */
+    .section-module {
+      padding: 26px 30px 30px;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--line-dark);
+      gap: 16px;
+    }
+
+    .sec-head-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sec-icon {
+      width: 26px;
+      height: 26px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+    }
+
+    .sec-title .first-char {
+      color: var(--crimson-bright);
+    }
+
+    .sec-sub {
+      font-size: 15px;
+      color: var(--ink-muted);
+      margin-top: 5px;
+      line-height: 1.45;
+    }
+
+    .sec-count-badge {
+      flex-shrink: 0;
+      padding: 6px 14px;
+      border: 1px solid var(--line-crimson);
+      background: var(--crimson-soft);
+      color: #ffdce0;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 4px;
+      letter-spacing: 0.03em;
+    }
+
+    /* ============ UNIFIED 5-PART CARD ARCHITECTURE ============ */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .bonus-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-panel);
+      border: 1px solid var(--line-dark);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.36);
+    }
+
+    .bonus-card.featured-newart {
+      border-color: rgba(239, 35, 54, 0.48);
+    }
+
+    .bonus-card.bundle-card {
+      border-color: var(--line-gold);
+    }
+
+    /* Part 1: Image Stage + Top-Left Category Badge + Optional Top-Right Status Pill */
+    .card-media {
+      position: relative;
+      background: var(--washi);
+      padding: 52px 12px 14px; /* >=44px top safe zone so badges NEVER cover images */
+      border-bottom: 2px solid #2b231c;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 274px;
+    }
+
+    .bundle-card .card-media {
+      min-height: 320px;
+      padding: 52px 14px 14px;
+    }
+
+    .card-badge-cat {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 3;
+      padding: 5px 10px;
+      border-radius: 4px;
+      background: #1b1716;
+      border: 1px solid rgba(211, 0, 0, 0.78);
+      color: #fff8ec;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      line-height: 1.25;
+      max-width: 63%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-badge-status {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 3;
+      padding: 5px 9px;
+      border-radius: 4px;
+      background: var(--crimson);
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1.25;
+    }
+
+    .card-badge-status.muted {
+      background: #47505b;
+      color: #eff4f6;
+    }
+
+    .card-badge-status.amber {
+      background: #8e5914;
+      color: #fff6e4;
+    }
+
+    .card-badge-status.teal {
+      background: #1a6e59;
+      color: #ebfff9;
+    }
+
+    .card-single-img {
+      width: 100%;
+      height: 214px;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Multi-image showcase inside warm washi stage */
+    .media-trio {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      grid-template-rows: 103px 103px;
+      gap: 8px;
+    }
+
+    .media-trio .trio-main {
+      grid-row: 1 / span 2;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #f6f0e2;
+      border: 1px solid rgba(43, 35, 28, 0.14);
+      border-radius: 4px;
+    }
+
+    .media-trio .trio-sub {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #f6f0e2;
+      border: 1px solid rgba(43, 35, 28, 0.14);
+      border-radius: 4px;
+    }
+
+    .media-bundle-3 {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      grid-template-rows: 128px 128px;
+      gap: 8px;
+    }
+
+    .media-bundle-3 img:first-child {
+      grid-row: 1 / span 2;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #f6f0e2;
+      border: 1px solid rgba(43, 35, 28, 0.14);
+      border-radius: 4px;
+    }
+
+    .media-bundle-3 img:not(:first-child) {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #f6f0e2;
+      border: 1px solid rgba(43, 35, 28, 0.14);
+      border-radius: 4px;
+    }
+
+    .media-bundle-4 {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .media-bundle-4 img {
+      width: 100%;
+      height: 128px;
+      object-fit: contain;
+      background: #f6f0e2;
+      border: 1px solid rgba(43, 35, 28, 0.14);
+      border-radius: 4px;
+    }
+
+    /* Card Text Body (Parts 2, 3, 4, 5 strictly aligned) */
+    .card-body {
+      padding: 15px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    /* Part 2: Main Title (Mainland familiar shop name) */
+    .card-shop {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.26;
+      margin-bottom: 3px;
+    }
+
+    .card-shop.long-shop-name {
+      font-size: 19.5px;
+    }
+
+    .bundle-card .card-shop {
+      font-size: 25px;
+    }
+
+    /* Part 3: Subtitle (Original JP/foreign shop name) */
+    .card-shop-orig {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.35;
+      letter-spacing: 0.01em;
+    }
+
+    /* Part 4: Thin Divider + Highlighted Product Detail */
+    .card-divider {
+      height: 1px;
+      background: linear-gradient(90deg, var(--line-crimson), var(--line-dark) 82%);
+      margin: 11px 0 10px;
+    }
+
+    .card-detail {
+      font-size: 17.5px;
+      font-weight: 700;
+      color: #f8dd9d;
+      line-height: 1.48;
+    }
+
+    .bundle-price-line {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+
+    .bundle-name {
+      font-size: 19px;
+      font-weight: 700;
+      color: #fae1a5;
+    }
+
+    .bundle-price-tag {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffa6ae;
+    }
+
+    .bundle-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 2px;
+      font-weight: 500;
+      color: var(--ink-main);
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .bundle-list li {
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .bundle-list li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--crimson-bright);
+    }
+
+    .bundle-list li.stack-bonus {
+      color: #b5f2de;
+    }
+
+    .bundle-list li.stack-bonus::before {
+      content: "＋";
+      color: var(--teal-ok);
+      font-weight: 700;
+    }
+
+    /* Part 5: Optional Bottom Extra Note */
+    .card-note {
+      margin-top: auto;
+      padding-top: 11px;
+      font-size: 15px;
+      line-height: 1.5;
+      color: #c2d0d0;
+    }
+
+    /* ============ EDITORIAL SUPPORT PANELS (Non-card grid fillers) ============ */
+    .grid-notice-panel {
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(165deg, #171e28 0%, #131217 100%);
+      border: 1px solid var(--line-gold);
+      border-radius: 8px;
+      padding: 18px 17px;
+      justify-content: space-between;
+    }
+
+    .panel-kicker {
+      font-size: 13.5px;
+      letter-spacing: 0.12em;
+      color: #ff8e97;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .panel-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      color: #ffffff;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .notice-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 15px;
+      line-height: 1.52;
+      color: var(--ink-body);
+    }
+
+    .notice-list li strong {
+      color: #f8e3b6;
+    }
+
+    .panel-foot-tag {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 5px;
+      background: rgba(211, 0, 0, 0.14);
+      border: 1px solid rgba(239, 35, 54, 0.36);
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: #ffe0e3;
+    }
+
+    /* Bundle comparison matrix panel (fills 4th slot in 2x2 grid cleanly without large whitespace) */
+    .bundle-matrix-panel {
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(165deg, #161d26 0%, #12151c 100%);
+      border: 1px solid var(--line-gold);
+      border-radius: 8px;
+      padding: 20px 20px;
+      justify-content: space-between;
+    }
+
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+      margin-bottom: 16px;
+      font-size: 15.5px;
+    }
+
+    .matrix-table th {
+      text-align: left;
+      padding: 10px 8px;
+      color: var(--gold);
+      font-size: 14.5px;
+      border-bottom: 1px solid var(--line-gold);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .matrix-table td {
+      padding: 15px 8px;
+      border-bottom: 1px solid var(--line-dark);
+      color: var(--ink-main);
+      vertical-align: top;
+      line-height: 1.48;
+    }
+
+    .matrix-table td.price-col {
+      font-weight: 700;
+      color: #ffa6ae;
+      white-space: nowrap;
+    }
+
+    .matrix-table td.char-col {
+      font-weight: 700;
+      color: #f8e3b6;
+      white-space: nowrap;
+    }
+
+    .matrix-notes {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      padding: 15px 16px;
+      border-radius: 6px;
+      background: rgba(11, 15, 20, 0.65);
+      border: 1px solid var(--line-dark);
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--ink-body);
+    }
+
+    .matrix-notes strong {
+      color: #f8e3b6;
+    }
+
+    /* ============ MODULE 04: LANGUAGE & VERIFICATION PANEL ============ */
+    .verify-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .verify-box {
+      background: rgba(18, 24, 33, 0.94);
+      border: 1px solid var(--line-dark);
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+
+    .verify-box.lang-box {
+      border-left: 4px solid var(--teal-ok);
+    }
+
+    .verify-box.audit-box {
+      border-left: 4px solid var(--crimson);
+    }
+
+    .verify-box h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      color: #ffffff;
+      margin-bottom: 11px;
+      letter-spacing: 0.04em;
+    }
+
+    .verify-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--ink-body);
+    }
+
+    .verify-list li strong {
+      color: #ffffff;
+    }
+
+    .verify-list li .ok-tag {
+      color: #93f0d5;
+      font-weight: 700;
+    }
+
+    .verify-list li .warn-tag {
+      color: #ffb5bc;
+      font-weight: 700;
+    }
+
+    /* ============ FULL ATMOSPHERIC FOOTER ============ */
+    .site-footer {
+      background: linear-gradient(180deg, #0b0e13 0%, #07090c 100%);
+      border-top: 1px solid var(--line-crimson);
+      padding: 24px 30px 28px;
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 16px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .footer-brand-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-brand-left img.dc-logo {
+      height: 32px;
+      width: auto;
+      display: block;
+    }
+
+    .footer-brand-left img.adelta-logo {
+      height: 30px;
+      width: auto;
+      display: block;
+    }
+
+    .footer-brand-meta {
+      font-size: 14.5px;
+      color: var(--ink-body);
+      text-align: right;
+      line-height: 1.55;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .footer-disclaimer {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      text-wrap: pretty;
+    }
+
+    body.bonus-web-mode .card-note {
+      margin-top: 8px;
+      padding-top: 6px;
+    }
+
+    /* ============ RESPONSIVE 360px SINGLE-COLUMN MOBILE VIEW (standalone preview only; web mode uses scaled canvas + responsive finder) ============ */
+    @media (max-width: 720px) {
+      html:not(.bonus-web-mode),
+      body:not(.bonus-web-mode),
+      body:not(.bonus-web-mode) #sheet {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      body:not(.bonus-web-mode) .hero-module,
+      body:not(.bonus-web-mode) .section-module,
+      body:not(.bonus-web-mode) .site-footer {
+        padding: 18px 14px 22px;
+      }
+      body:not(.bonus-web-mode) .seal-divider {
+        padding: 6px 14px;
+      }
+      body:not(.bonus-web-mode) .hero-kicker-bar,
+      body:not(.bonus-web-mode) .sec-head,
+      body:not(.bonus-web-mode) .qp-head,
+      body:not(.bonus-web-mode) .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      body:not(.bonus-web-mode) .hero-grid,
+      body:not(.bonus-web-mode) .kpi-strip,
+      body:not(.bonus-web-mode) .qp-grid,
+      body:not(.bonus-web-mode) .grid-3,
+      body:not(.bonus-web-mode) .grid-2,
+      body:not(.bonus-web-mode) .verify-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+      }
+      body:not(.bonus-web-mode) .bonus-card,
+      body:not(.bonus-web-mode) .grid-notice-panel,
+      body:not(.bonus-web-mode) .bundle-matrix-panel,
+      body:not(.bonus-web-mode) .verify-box {
+        min-width: 0;
+        max-width: 100%;
+      }
+      body:not(.bonus-web-mode) .matrix-table {
+        table-layout: fixed;
+        width: 100%;
+        font-size: 12px;
+      }
+      body:not(.bonus-web-mode) .matrix-table th,
+      body:not(.bonus-web-mode) .matrix-table td {
+        white-space: normal;
+        word-break: keep-all;
+        overflow-wrap: break-word;
+        padding: 8px 4px;
+      }
+      body:not(.bonus-web-mode) .matrix-table th:nth-child(1),
+      body:not(.bonus-web-mode) .matrix-table td:nth-child(1) { width: 22%; }
+      body:not(.bonus-web-mode) .matrix-table th:nth-child(2),
+      body:not(.bonus-web-mode) .matrix-table td:nth-child(2) { width: 15%; }
+      body:not(.bonus-web-mode) .matrix-table th:nth-child(3),
+      body:not(.bonus-web-mode) .matrix-table td:nth-child(3) { width: 35%; }
+      body:not(.bonus-web-mode) .matrix-table th:nth-child(4),
+      body:not(.bonus-web-mode) .matrix-table td:nth-child(4) { width: 28%; }
+      body:not(.bonus-web-mode) .matrix-table td.price-col {
+        white-space: nowrap;
+      }
+      body:not(.bonus-web-mode) .matrix-table td.char-col {
+        white-space: nowrap;
+      }
+      body:not(.bonus-web-mode) .verify-box h3 {
+        font-size: 17px;
+        text-wrap: balance;
+      }
+      body:not(.bonus-web-mode) .qp-item-desc,
+      body:not(.bonus-web-mode) .card-note,
+      body:not(.bonus-web-mode) .footer-disclaimer,
+      body:not(.bonus-web-mode) .sec-sub,
+      body:not(.bonus-web-mode) .verify-list li {
+        text-wrap: pretty;
+      }
+      body:not(.bonus-web-mode) .kpi-strip {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+      body:not(.bonus-web-mode) .hero-lockup {
+        gap: 12px;
+      }
+      body:not(.bonus-web-mode) .hero-calligraphy {
+        width: 58px;
+      }
+      body:not(.bonus-web-mode) .hero-h1 {
+        font-size: 22.5px;
+      }
+      body:not(.bonus-web-mode) .hero-sub {
+        font-size: 13.5px;
+      }
+      body:not(.bonus-web-mode) .hero-cover-frame {
+        max-width: 240px;
+        margin: 0 auto;
+      }
+      body:not(.bonus-web-mode) .tag {
+        font-size: 12.5px;
+        padding: 4px 9px;
+      }
+      body:not(.bonus-web-mode) .summary-row {
+        flex-direction: column;
+        gap: 2px;
+        font-size: 13.5px;
+      }
+      body:not(.bonus-web-mode) .summary-label {
+        width: auto;
+        font-size: 13px;
+      }
+      body:not(.bonus-web-mode) .kpi-num {
+        font-size: 22px;
+      }
+      body:not(.bonus-web-mode) .kpi-label {
+        font-size: 12.5px;
+        text-wrap: balance;
+      }
+      body:not(.bonus-web-mode) .qp-title {
+        font-size: 19px;
+      }
+      body:not(.bonus-web-mode) .qp-ai-badge {
+        font-size: 12px;
+      }
+      body:not(.bonus-web-mode) .qp-item-label {
+        font-size: 14.5px;
+      }
+      body:not(.bonus-web-mode) .qp-item-desc {
+        font-size: 13.5px;
+      }
+      body:not(.bonus-web-mode) .sec-title {
+        font-size: 21px;
+      }
+      body:not(.bonus-web-mode) .sec-sub,
+      body:not(.bonus-web-mode) .sec-count-badge {
+        font-size: 13px;
+      }
+      body:not(.bonus-web-mode) .card-media,
+      body:not(.bonus-web-mode) .bundle-card .card-media {
+        min-height: 230px;
+        padding: 48px 10px 12px;
+      }
+      body:not(.bonus-web-mode) .card-badge-cat,
+      body:not(.bonus-web-mode) .card-badge-status {
+        font-size: 11.5px;
+        padding: 4px 5px;
+      }
+      body:not(.bonus-web-mode) .card-shop,
+      body:not(.bonus-web-mode) .card-shop.long-shop-name,
+      body:not(.bonus-web-mode) .bundle-card .card-shop {
+        font-size: 19px;
+      }
+      body:not(.bonus-web-mode) .card-shop-orig {
+        font-size: 13px;
+      }
+      body:not(.bonus-web-mode) .card-detail,
+      body:not(.bonus-web-mode) .bundle-name,
+      body:not(.bonus-web-mode) .bundle-price-tag {
+        font-size: 15px;
+      }
+      body:not(.bonus-web-mode) .bundle-list,
+      body:not(.bonus-web-mode) .card-note,
+      body:not(.bonus-web-mode) .notice-list,
+      body:not(.bonus-web-mode) .matrix-notes,
+      body:not(.bonus-web-mode) .verify-list {
+        font-size: 13.5px;
+      }
+      body:not(.bonus-web-mode) .footer-brand-meta {
+        text-align: left;
+        font-size: 12.5px;
+      }
+      body:not(.bonus-web-mode) .footer-disclaimer {
+        font-size: 12.5px;
+      }
+    }
+  </style>
+<link rel="icon" href="/favicon/firefly-32.png" type="image/png">
+
+<style id="bonus-web-shell-css">
+  html.bonus-web-mode {
+    width: 100% !important;
+    min-height: 100%;
+    background: #090b11 !important;
+  }
+  body.bonus-web-mode {
+    width: 100% !important;
+    min-height: 100vh;
+    margin: 0 !important;
+    overflow-x: hidden;
+    background: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.05), transparent 45%), #090b11 !important;
+  }
+
+  /* Sticky Top Navigation Bar */
+  .bw-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    width: 100%;
+    background: rgba(11, 14, 22, 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #f3f6ff;
+    font-family: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  }
+  .bw-topbar-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 14px;
+  }
+  .bw-nav-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .bw-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.06);
+    color: #eef2ff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.18s, border-color 0.18s;
+  }
+  .bw-link-btn:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+  .bw-link-btn.secondary {
+    color: #a9b6d3;
+    background: transparent;
+  }
+
+  .bw-tabs {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .bw-tab {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: #c2cde6;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s;
+    white-space: nowrap;
+  }
+  .bw-tab:hover { color: #ffffff; }
+  .bw-tab[aria-selected="true"] {
+    background: #dfb468;
+    color: #0b0d14;
+  }
+
+  .bw-stage-wrap {
+    width: 100%;
+    padding: 18px 0 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .bw-view { display: none; width: 100%; }
+  .bw-view.active { display: block; }
+
+  /* Scaled Canvas Host for 「特典总览」 */
+  .bw-canvas-outer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .bw-canvas-scale-box {
+    width: 1080px;
+    min-width: 1080px;
+    flex: 0 0 1080px;
+    transform-origin: top left;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  @media (max-width: 1110px) {
+    .bw-stage-wrap { padding-top: 8px; }
+    .bw-canvas-scale-box { border-radius: 0; box-shadow: none; }
+  }
+  @media (max-width: 640px) {
+    .bw-topbar-inner { padding: 8px 12px; gap: 8px; }
+    .bw-tabs { width: 100%; border-radius: 12px; justify-content: space-between; gap: 2px; }
+    .bw-tab { flex: 1 1 0; text-align: center; padding: 7px 6px; font-size: 12.5px; }
+  }
+
+  /* Showcase card shop links & injected multi-platform purchase bar */
+  body.bonus-web-mode a.source-link {
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.28);
+    padding-bottom: 1px;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  body.bonus-web-mode a.source-link:hover {
+    border-bottom-style: solid;
+    border-bottom-color: currentColor;
+  }
+  body.bonus-web-mode .bw-canvas-scale-box .shop-zh,
+  body.bonus-web-mode .bw-canvas-scale-box [data-card-shop] {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+  }
+  body.bonus-web-mode .bw-canvas-scale-box img {
+    cursor: zoom-in;
+  }
+
+  /* Synchronized Multi-Platform Link Pills (Shared by 特典总览 & 筛选速查) */
+  .bw-plat-bar {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .bw-plat-bar.is-compact {
+    margin-top: auto;
+    padding-top: 9px;
+    gap: 5px;
+  }
+  .bw-plat-bar.is-multi {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+  .bw-plat-shop-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .bw-plat-shop-label {
+    font-size: 11px;
+    font-weight: 800;
+    color: #9eb0d1;
+    min-width: 60px;
+    flex-shrink: 0;
+  }
+  .bw-plat-row-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: 1;
+  }
+  .bw-plat-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.07);
+    color: #e6eeff;
+    transition: transform 0.12s, background 0.15s, border-color 0.15s, opacity 0.15s;
+    white-space: nowrap;
+  }
+  .bw-plat-bar.is-compact .bw-plat-pill {
+    font-size: 11px;
+    padding: 3px 7px;
+  }
+  a.bw-plat-pill:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.18);
+  }
+  .bw-plat-pill .bw-arr {
+    font-size: 0.85em;
+    opacity: 0.78;
+  }
+  .bw-plat-pill.plat-ps5 {
+    background: rgba(0, 128, 255, 0.16);
+    border-color: rgba(56, 176, 255, 0.45);
+    color: #8fd3ff;
+  }
+  .bw-plat-pill.plat-ps4 {
+    background: rgba(79, 70, 229, 0.18);
+    border-color: rgba(129, 140, 248, 0.48);
+    color: #b7c2ff;
+  }
+  .bw-plat-pill.plat-switch2 {
+    background: rgba(255, 58, 92, 0.16);
+    border-color: rgba(255, 92, 122, 0.48);
+    color: #ff9eb0;
+  }
+  .bw-plat-pill.plat-switch {
+    background: rgba(249, 115, 22, 0.16);
+    border-color: rgba(251, 146, 60, 0.48);
+    color: #fdba74;
+  }
+  .bw-plat-pill.plat-pc {
+    background: rgba(46, 230, 122, 0.14);
+    border-color: rgba(46, 230, 122, 0.42);
+    color: #8ef5b8;
+  }
+  .bw-plat-pill.plat-xbox {
+    background: rgba(34, 197, 94, 0.15);
+    border-color: rgba(74, 222, 128, 0.45);
+    color: #86efac;
+  }
+  .bw-plat-pill.plat-other {
+    background: rgba(168, 85, 247, 0.15);
+    border-color: rgba(192, 132, 252, 0.42);
+    color: #e2c6ff;
+  }
+  .bw-plat-pill.is-coming-soon {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.12);
+    color: #7c89a3;
+    cursor: default;
+  }
+  .bw-plat-pill.is-maintenance {
+    background: rgba(245, 158, 11, 0.14);
+    border-color: rgba(245, 158, 11, 0.42);
+    color: #fcd34d;
+  }
+  .bw-plat-pill.is-store-finder,
+  .bw-plat-pill.is-official {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.22);
+    color: #dce5fa;
+  }
+  .bw-plat-pill.is-dimmed { opacity: 0.34; }
+  .bw-plat-pill.is-focused { box-shadow: 0 0 0 1.5px currentColor; }
+
+  /* 「筛选速查」：按平台与商品种类速查（桌面/手机全响应） */
+  .bw-finder {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 14px 16px 32px;
+    color: #edf2ff;
+    font-family: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  }
+  .bw-section-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 14px;
+    margin-bottom: 14px;
+  }
+  .bw-section-banner h2 {
+    font-size: 20px;
+    font-weight: 900;
+    color: #ffffff;
+  }
+  .bw-section-banner span {
+    font-size: 13px;
+    color: #9baac7;
+  }
+
+  .bw-overview-card {
+    background: linear-gradient(135deg, #131724 0%, #0e111b 100%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .bw-overview-top { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  .bw-overview-cover {
+    width: 96px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: #0a0c12;
+  }
+  .bw-overview-cover img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+  .bw-overview-info { flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; }
+  .bw-overview-kicker { font-size: 12px; font-weight: 800; letter-spacing: 1px; color: #dfb468; }
+  .bw-overview-title { font-size: 22px; font-weight: 900; line-height: 1.25; color: #ffffff; }
+  .bw-overview-sub { font-size: 13px; color: #9baac7; }
+  .bw-overview-meta { font-size: 13.5px; color: #dce5fa; line-height: 1.5; }
+  .bw-overview-stats { display: flex; flex-wrap: wrap; gap: 8px; }
+  .bw-stat-pill {
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 12.5px;
+    color: #d6e0f5;
+  }
+  .bw-stat-pill strong { color: #dfb468; font-weight: 800; }
+
+  .bw-quickpick {
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-left: 3px solid #dfb468;
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .bw-qp-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+  .bw-qp-title { font-size: 15px; font-weight: 800; color: #ffffff; }
+  .bw-qp-ai {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(0, 200, 255, 0.15);
+    border: 1px solid rgba(0, 200, 255, 0.4);
+    color: #8ee7ff;
+  }
+  .bw-qp-list { list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; line-height: 1.55; color: #d6e0f5; }
+  .bw-qp-list strong { color: #dfb468; }
+
+  .bw-finder-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding: 15px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .bw-search-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .bw-search-input {
+    flex: 1 1 200px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(9, 12, 20, 0.85);
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+  }
+  .bw-search-input:focus { border-color: #dfb468; }
+  .bw-count-badge { font-size: 13px; color: #a9b6d3; }
+  .bw-filter-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .bw-filter-label {
+    font-size: 12px;
+    font-weight: 800;
+    color: #8f9fbd;
+    padding-top: 5px;
+    min-width: 58px;
+    flex-shrink: 0;
+  }
+  .bw-chips { display: flex; flex-wrap: wrap; gap: 7px; flex: 1; }
+  .bw-chip {
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    color: #d6e0f5;
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .bw-chip[data-active="true"] {
+    background: #dfb468;
+    color: #0b0d14;
+    border-color: transparent;
+  }
+  .bw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(305px, 1fr)); gap: 16px; }
+  @media (max-width: 420px) {
+    .bw-grid { grid-template-columns: 1fr; }
+    .bw-finder { padding: 10px 12px 28px; }
+  }
+
+  .bw-fcard {
+    display: flex;
+    flex-direction: column;
+    background: #141824;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .bw-fcard-media {
+    position: relative;
+    height: 195px;
+    background: #0d1018;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 44px 14px 12px;
+  }
+  .bw-fcard-media img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; }
+  .bw-fcard-cat {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 3px 10px;
+    border-radius: 6px;
+    background: #dfb468;
+    color: #090b10;
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .bw-fcard-tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: rgba(0, 200, 255, 0.16);
+    border: 1px solid rgba(0, 200, 255, 0.45);
+    color: #7ee3ff;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+  .bw-fcard-body { padding: 14px 16px 15px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .bw-fcard-shop { font-size: 17.5px; font-weight: 800; line-height: 1.38; color: #ffffff; }
+  .bw-fcard-orig { font-size: 13px; color: #95a4c2; line-height: 1.4; }
+  .bw-fcard-div { height: 1px; background: rgba(255, 255, 255, 0.1); margin: 4px 0; }
+  .bw-fcard-detail { font-size: 15px; font-weight: 700; color: #dfb468; line-height: 1.45; }
+  .bw-fcard-specs { font-size: 13px; color: #c7d2eb; line-height: 1.5; }
+  .bw-fcard-note { font-size: 13px; color: #a6b7d8; line-height: 1.48; }
+
+  .bw-unverified-box {
+    margin-top: 22px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 12.5px;
+    color: #9baac7;
+    line-height: 1.6;
+  }
+  .bw-unverified-box strong { color: #dce5fa; }
+  .bw-unverified-box ul { margin-top: 6px; padding-left: 18px; }
+
+  /* Unified 「图片下载」 Section (完整长图 + 分模块套图) */
+  .bw-downloads {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    color: #edf2ff;
+    font-family: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  }
+  .bw-dl-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .bw-dl-header h2 { font-size: 18px; font-weight: 900; color: #ffffff; }
+  .bw-dl-header p { font-size: 13px; color: #9baac7; margin-top: 4px; }
+  .bw-gallery-card {
+    background: #141824;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .bw-gallery-head {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .bw-dl-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-right: 8px;
+    background: #dfb468;
+    color: #090b10;
+  }
+  .bw-dl-tag.is-mod {
+    background: rgba(0, 200, 255, 0.18);
+    color: #8ee7ff;
+  }
+  .bw-gallery-card img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+
+  /* Lightbox */
+  .bw-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(5, 7, 12, 0.92);
+    backdrop-filter: blur(8px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .bw-lightbox.open { display: flex; }
+  .bw-lightbox img { max-width: 94vw; max-height: 88vh; object-fit: contain; border-radius: 8px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7); }
+  .bw-lightbox-close {
+    position: fixed;
+    top: 16px;
+    right: 20px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(15, 18, 28, 0.85);
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+  }
+  .bw-lightbox-caption {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(15, 18, 28, 0.88);
+    color: #e2e9fc;
+    font-size: 13px;
+    max-width: 90vw;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+</style>
+
+</head>
+<body>
+
+<header class="bw-topbar" role="banner">
+  <div class="bw-topbar-inner">
+    <div class="bw-nav-left">
+      <a class="bw-link-btn" href="/bonus/">← 店铺特典</a>
+      <a class="bw-link-btn secondary" href="/">Chacha的印象空间</a>
+    </div>
+    <div class="bw-tabs" role="tablist" aria-label="视图切换">
+      <button type="button" class="bw-tab" role="tab" data-view="showcase" aria-selected="true">特典总览</button>
+      <button type="button" class="bw-tab" role="tab" data-view="finder" aria-selected="false">筛选速查 (13)</button>
+      <button type="button" class="bw-tab" role="tab" data-view="downloads" aria-selected="false">图片下载 (5)</button>
+    </div>
+  </div>
+</header>
+<div class="bw-stage-wrap">
+  <div id="bw-view-showcase" class="bw-view active">
+    <div class="bw-canvas-outer" id="bw-canvas-outer">
+      <div class="bw-canvas-scale-box" id="bw-canvas-box">
+
+  <div id="sheet">
+    <!-- Standalone Module Top Header (shown only when exporting individual module PNGs) -->
+    <div id="mod-chrome-top" class="mod-chrome-top" data-module-hidden="true">
+      <div class="mod-top-left">
+        <img class="mod-top-logo" src="img/official/logo_s.webp" alt="大秽官方徽标" />
+        <div class="mod-top-titles">
+          <div class="mod-top-game">Nintendo Switch《大秽》（大穢）店铺特典全览</div>
+          <div class="mod-top-sub">2026年12月24日已发售 · Nintendo Switch · 数据核对截至 2026-12-28</div>
+        </div>
+      </div>
+      <div id="mod-page-pill" class="mod-page-pill">01 / 04</div>
+    </div>
+
+    <!-- ==================== MODULE 01: OVERVIEW & QUICK PICKS ==================== -->
+    <section class="hero-module" data-module="01-overview" data-module-title="作品总览与选购速览" data-module-cover="true">
+      <div class="hero-backdrop"></div>
+      <div class="hero-inner">
+        <div class="hero-kicker-bar">
+          <div class="hero-kicker-left">
+            <img class="camellia-dot" src="img/official/d30000.webp" alt="" />
+            <span>SHOWA × ISOLATED ISLAND · MYSTERY HORROR BL NOVEL</span>
+          </div>
+          <div class="hero-kicker-right">官方渠道核对基准：2026-12-28</div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="hero-lockup">
+              <img class="hero-calligraphy" src="img/official/logo.webp" alt="大穢官方书法标志" />
+              <div class="hero-title-group">
+                <div class="hero-eyebrow">NINTENDO SWITCH 实体版特典攻略</div>
+                <h1 class="hero-h1"><span class="accent">《大秽》</span>店铺特典全览</h1>
+                <div class="hero-sub">dramatic create（HuneX）发行 · 原作 ADELTA（黑泽凛子）</div>
+              </div>
+            </div>
+
+            <div class="hero-tags">
+              <span class="tag tag-crimson">2026年12月24日 已发售</span>
+              <span class="tag">Nintendo Switch</span>
+              <span class="tag tag-gold">CERO D（17+）</span>
+            </div>
+
+            <div class="summary-panel">
+              <div class="summary-row">
+                <span class="summary-label">官方定价</span>
+                <span class="summary-val">普通版（实体／下载同价）<strong>8,580 日元（含税）</strong>／7,800 日元（不含税）；三家付费套装售价 11,110～24,860 日元（含税）。</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">收录范围</span>
+                <span class="summary-val">日本官网全 9 家渠道（无多店同款重复），另附官网简中页公布的杰仕登亚洲实体版首发特典作横向对照。</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">发售提醒</span>
+                <span class="summary-val">本作已于 2026-12-24 正式发售，<span class="hl-red">部分渠道特典已结束、无货或下架，下单前请留意各卡标注与原页库存。</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-cover-frame">
+            <img class="hero-cover-img" src="img/official/cover_jp.webp" alt="Nintendo Switch《大秽》日版实体封面（黑泽凛子新绘）" />
+            <div class="hero-cover-caption">日版实体封面（HAC-P-BW22A）</div>
+          </div>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-num">9<span>家</span></div>
+            <div class="kpi-label">日本官网收录渠道（去重）</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-num">8<span>家</span></div>
+            <div class="kpi-label">免费店铺原创特典渠道</div>
+          </div>
+          <div class="kpi-card gold">
+            <div class="kpi-num">3 家 · 3<span>款</span></div>
+            <div class="kpi-label">付费限定套装（均含专属新绘）</div>
+          </div>
+          <div class="kpi-card gold">
+            <div class="kpi-num">1<span>家</span></div>
+            <div class="kpi-label">附录对照：亚洲代理首发特典</div>
+          </div>
+        </div>
+
+        <div class="quick-picks" data-quick-picks="true">
+          <div class="qp-head">
+            <div class="qp-title-wrap">
+              <img class="camellia-dot" src="img/official/d30000.webp" alt="" />
+              <h2 class="qp-title"><span class="first-char">选</span>购速览</h2>
+            </div>
+            <span class="qp-ai-badge">仅代表 AI 总结 · 依据公开资料整理，非作者个人推荐</span>
+          </div>
+          <div class="qp-grid">
+            <div class="qp-item">
+              <div class="qp-item-label">免加价最丰富（有明推）</div>
+              <div class="qp-item-desc">看 <strong>Animate 普通版</strong>（8,580 日元）：含 2 项有明新绘和纸周边（徽章＋A4 文件夹）与 10 枚事件迷你照片卡，实核有货。</div>
+            </div>
+            <div class="qp-item">
+              <div class="qp-item-label">高性价比付费套装（新桥推）</div>
+              <div class="qp-item-desc">看 <strong>Stella Worth 套装</strong>（11,110 日元，加 2,530 日元）：含新桥新绘 5 件套与全员 L 判相卡 12 枚，原页备份显示在售。</div>
+            </div>
+            <div class="qp-item">
+              <div class="qp-item-label">亚克力摆件党（青海推）</div>
+              <div class="qp-item-desc">看 <strong>ebten DX Pack</strong>（13,530 日元，加 4,950 日元）：含青海新绘亚克力画板＋徽章＋4 款亚克力卡＋明信片，角川官店有货。</div>
+            </div>
+            <div class="qp-item">
+              <div class="qp-item-label">全员周边／高配收藏党</div>
+              <div class="qp-item-desc">看 <strong>Animate 限定套装</strong>（24,860 日元，加 16,280 日元）：含镜面画框、11 人拍照立牌与折扇，叠加全 3 项通常特典，实核有货。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="seal-divider" data-module-divider="true">
+      <div class="seal-line"></div>
+      <div class="seal-center"><img src="img/official/d30000.webp" alt="" /><span>昭和三十年 · 大江島</span><img src="img/official/d30000.webp" alt="" /></div>
+      <div class="seal-line"></div>
+    </div>
+
+    <main>
+      <!-- ==================== MODULE 02: FREE ORIGINAL SHOP BONUSES ==================== -->
+      <section class="section-module" data-module="02-shop-original-bonus" data-module-title="店铺原创免费特典（日本 8 家）">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <img class="sec-icon" src="img/official/d30000.webp" alt="" />
+            <div>
+              <h2 class="sec-title"><span class="first-char">店</span>铺原创特典（免费附赠）</h2>
+              <div class="sec-sub">购入 Nintendo Switch 日版普通版（含税 8,580 日元）随单附赠，送完即止；点击店名直达原页</div>
+            </div>
+          </div>
+          <div class="sec-count-badge">日本 8 家渠道 · 2 家含新绘</div>
+        </div>
+
+        <div class="grid-3">
+          <!-- 1. Animate Free -->
+          <article class="bonus-card featured-newart" data-card="true" data-card-key="animate-free">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>徽章／文件夹／照片卡</span>
+              <span class="card-badge-status">含新绘 · 3项</span>
+              <div class="media-trio">
+                <img class="trio-main" src="img/shop/ani_02_01.webp" alt="Animate通常特典：有明新绘和纸A4透明文件夹" />
+                <img class="trio-sub" src="img/shop/ani_01_01.webp" alt="Animate通常特典：有明新绘56mm和纸圆形徽章" />
+                <img class="trio-sub" src="img/shop/ani_06.webp" alt="Animate通常特典：10枚游戏事件迷你照片卡套装" />
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.animate-onlineshop.jp/pd/3593420/" target="_blank" rel="noopener">Animate</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>アニメイト</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>新绘和纸圆形徽章（56mm，有明）＋新绘和纸 A4 透明文件夹（有明）＋迷你照片卡 10 枚套装</div>
+              <div class="card-note" data-card-note>普通版与限定套装均附带；12/28 实核有货且 3 项特典均未结束（送完即止）</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593420/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer">Switch Animate 限定套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- 2. Stella Worth Free -->
+          <article class="bonus-card featured-newart" data-card="true" data-card-key="stella-free">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>2L 判相卡</span>
+              <span class="card-badge-status">含新绘</span>
+              <img class="card-single-img" src="img/shop/stella_01_02.webp" alt="Stella Worth无偿特典：新桥新绘2L判相卡" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.stellaworth.co.jp/shop/item.php?item_id=YdhTXVXhXHH" target="_blank" rel="noopener">Stella Worth</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>ステラワース</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>新绘 2L 判相卡（新桥）</div>
+              <div class="card-note" data-card-note>附特典普通版与ステラセット均附带，备份在售</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=YdhTXVXhXHH" target="_blank" rel="noopener noreferrer">Switch 附特典普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer">Switch ステラセット<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- 3. AmiAmi -->
+          <article class="bonus-card" data-card="true" data-card-key="amiami-free">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>圆形徽章</span>
+              <span class="card-badge-status amber">4 款套装</span>
+              <img class="card-single-img" src="img/shop/ami_01.webp" alt="AmiAmi店铺特典：4款主视觉57mm圆形徽章套装" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.amiami.jp/top/detail/detail?scode=GAME-0035059" target="_blank" rel="noopener">AmiAmi</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>あみあみ</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>圆形徽章 4 款套装（直径 57mm，主视觉）</div>
+              <div class="card-note" data-card-note>12/28 实核有货（含税 8,580 日元，同地址含分店限购 3 件），限定徽章特典正常附带</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amiami.jp/top/detail/detail?scode=GAME-0035059" target="_blank" rel="noopener noreferrer">Switch 附特典版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- 4. Otakarasouko -->
+          <article class="bonus-card" data-card="true" data-card-key="otakara-free">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>圆形徽章</span>
+              <span class="card-badge-status muted">原链接 404</span>
+              <img class="card-single-img" src="img/shop/otakara_01.webp" alt="お宝創庫店铺特典：竹芝57mm圆形徽章" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener">お宝創庫</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>お宝創庫オンラインストア</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>圆形徽章（直径 57mm，竹芝）</div>
+              <div class="card-note" data-card-note>12/28 实核原链 404，店名改链官网说明</div>
+            
+            <div class="bw-plat-bar is-compact"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 原链接已失效（404）</span><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener noreferrer">官网特典说明<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- 5. Yorozuya Beak Takarajima -->
+          <article class="bonus-card" data-card="true" data-card-key="yorozuya-free">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>透明明信片</span>
+              <span class="card-badge-status muted">网店售罄</span>
+              <img class="card-single-img" src="img/shop/yoro_01.webp" alt="よろずやショップびっく宝島特典：汐留与丰洲透明明信片2枚套装" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop long-shop-name" data-card-shop><a class="source-link" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007325/gamesoft/page1/recommend/" target="_blank" rel="noopener">よろずやショップびっく宝島</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>よろずやショップびっく宝島</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>透明明信片 2 枚套装（汐留・丰洲）</div>
+              <div class="card-note" data-card-note>店页含税 8,580 日元，网店已售罄，可咨询补货</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007325/gamesoft/page1/recommend/" target="_blank" rel="noopener noreferrer">Switch 附特典版（网店已售罄）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- 6. Amazon.co.jp -->
+          <article class="bonus-card" data-card="true" data-card-key="amazon-free">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>数字壁纸（下载码）</span>
+              <span class="card-badge-status muted">目前无货</span>
+              <img class="card-single-img" src="img/shop/amazon_01.webp" alt="日亚限定特典：Switch版主视觉手机与PC数字壁纸" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.amazon.co.jp/dp/B0HJ4VTW6N" target="_blank" rel="noopener">日亚</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>Amazon.co.jp</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>数字壁纸（手机・PC 用，主视觉）</div>
+              <div class="card-note" data-card-note>须选【Amazon.co.jp限定】且由日亚自营销售并发货；需预登邮箱收码（发售日起 1 年有效）；12/28 实核无货</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4VTW6N" target="_blank" rel="noopener noreferrer">Switch 日亚限定页（目前无货）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- 7. Neowing -->
+          <article class="bonus-card" data-card="true" data-card-key="neowing-free">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>A4 插画卡</span>
+              <span class="card-badge-status muted">特典已结束</span>
+              <img class="card-single-img" src="img/shop/neo_02.webp" alt="Neowing店铺特典：大崎A4插画卡" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.neowing.co.jp/product/HAC-P-BW22A" target="_blank" rel="noopener">Neowing</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>Neowing</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>A4 插画卡（大崎）</div>
+              <div class="card-note" data-card-note>截至 2026-12-28 店页已标注「特典終了」（特典已发完）</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BW22A" target="_blank" rel="noopener noreferrer">Switch 商品页（特典已结束）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- 8. WonderGOO -->
+          <article class="bonus-card" data-card="true" data-card-key="wondergoo-free">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>明信片</span>
+              <span class="card-badge-status teal">实为 2 款套装</span>
+              <img class="card-single-img" src="img/shop/wg_01.webp" alt="WonderGOO店铺特典：2款主视觉明信片套装" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.wonder.co.jp/benefit/game/detail/?id=30424" target="_blank" rel="noopener">WonderGOO</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>WonderGOO</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>明信片 2 款套装（主视觉）</div>
+              <div class="card-note" data-card-note>官网简写为明信片，店页标题与实图均为 2 款套装；预约限定、送完即止</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30424" target="_blank" rel="noopener noreferrer">Switch 特典详情页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- Slot 9: Editorial Live Stock & Channel Notes Panel (balances 3x3 grid) -->
+          <aside class="grid-notice-panel">
+            <div>
+              <div class="panel-kicker">LIVE CHECK · 2026-12-28</div>
+              <div class="panel-title">发售后免费特典状态速报</div>
+              <ul class="notice-list">
+                <li><strong>实核有货：</strong>Animate 普通版（3 项特典均在）、AmiAmi（附 4 款徽章）、Stella Worth 附特典普通版。</li>
+                <li><strong>无货／已结束：</strong>日亚实核无货；びっく宝島网店已售罄（可咨询补货）；Neowing 特典结束；お宝創庫原链 404。</li>
+                <li><strong>跨页确认：</strong>WonderGOO 实为 2 款明信片套装，标注预约限定、送完即止。</li>
+                <li><strong>ebten 去向：</strong>第 9 家渠道 ebten 仅推付费 DX Pack，无免费普通版特典（见下页）。</li>
+              </ul>
+            </div>
+            <div class="panel-foot-tag">提示：本作已于 12/24 发售，下单前请务必核实购物车仍附特典项。</div>
+          </aside>
+        </div>
+      </section>
+
+      <div class="seal-divider" data-module-divider="true">
+        <div class="seal-line"></div>
+        <div class="seal-center"><img src="img/official/d30000.webp" alt="" /><span>店舗限定セット</span><img src="img/official/d30000.webp" alt="" /></div>
+        <div class="seal-line"></div>
+      </div>
+
+      <!-- ==================== MODULE 03: PAID LIMITED BUNDLES ==================== -->
+      <section class="section-module" data-module="03-paid-limited-bundles" data-module-title="店铺限定套装（付费同捆 3 家 3 款）">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <img class="sec-icon" src="img/official/d30000.webp" alt="" />
+            <div>
+              <h2 class="sec-title"><span class="first-char">店</span>铺限定套装（付费同捆版）</h2>
+              <div class="sec-sub">均含 Switch 实体本体（普通版含税 8,580 日元）及专属新绘周边；右上角标示较普通版差价</div>
+            </div>
+          </div>
+          <div class="sec-count-badge">3 家 · 3 款付费套装</div>
+        </div>
+
+        <div class="grid-2">
+          <!-- Bundle 1: Animate Limited Set -->
+          <article class="bonus-card bundle-card" data-card="true" data-card-key="animate-paid-bundle">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>A5 镜面亚克力画框／立牌／折扇</span>
+              <span class="card-badge-status">加价 +16,280 日元</span>
+              <div class="media-bundle-3">
+                <img src="img/shop/ani_03_01.webp" alt="Animate限定套装：有明新绘A5镜面亚克力画框" />
+                <img src="img/shop/ani_04.webp" alt="Animate限定套装：11名角色亚克力拍照立牌套装（立牌与手持棒两用：大崎、有明、新桥、青海、日出、汐留、竹芝、市场前、丰洲、船野、台场静马）" />
+                <img src="img/shop/ani_05.webp" alt="Animate限定套装：大崎与台场静马折扇" />
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener">Animate</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>アニメイト</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>
+                <div class="bundle-price-line">
+                  <span class="bundle-name">Animate 限定套装（アニメイト限定セット）</span>
+                  <span class="bundle-price-tag">含税 24,860 日元</span>
+                </div>
+                <ul class="bundle-list">
+                  <li>新绘 A5 镜面亚克力画框（有明）</li>
+                  <li>亚克力拍照立牌 11 个（立牌／手持棒两用，全员立绘）</li>
+                  <li>折扇（大崎＆台场静马）</li>
+                  <li class="stack-bonus">叠加附赠 Animate 通常特典全 3 项（和纸徽章 56mm＋A4 文件夹＋迷你照片卡 10 枚）</li>
+                </ul>
+              </div>
+              <div class="card-note" data-card-note>含游戏本体，12/28 实核有货，限定特典与 3 项通常特典均正常附带且未结束</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer">Switch Animate 限定套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- Bundle 2: Stella Set -->
+          <article class="bonus-card bundle-card" data-card="true" data-card-key="stella-paid-bundle">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>B3 布海报／立牌／相卡等</span>
+              <span class="card-badge-status">加价 +2,530 日元</span>
+              <div class="media-bundle-4">
+                <img src="img/shop/stella_02_02.webp" alt="Stella Worth套装：新桥新绘B3布海报" />
+                <img src="img/shop/stella_03_02.webp" alt="Stella Worth套装：新桥新绘亚克力立牌与57mm圆形徽章" />
+                <img src="img/shop/stella_04_01.webp" alt="Stella Worth套装：新桥新绘A4透明文件夹" />
+                <img src="img/shop/stella_06_02.webp" alt="Stella Worth套装：12枚全员L判相卡套装（大崎、有明、新桥、青海、日出、汐留、竹芝、市场前、丰洲、船野、台场静马、新木场＆品川）" />
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener">Stella Worth</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>ステラワース</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>
+                <div class="bundle-price-line">
+                  <span class="bundle-name">Stella Worth 套装（ステラセット）</span>
+                  <span class="bundle-price-tag">含税 11,110 日元</span>
+                </div>
+                <ul class="bundle-list">
+                  <li>L 判相卡 12 枚套装（全员角色）</li>
+                  <li>新绘 B3 布海报（新桥）＋新绘 A4 透明文件夹（新桥）</li>
+                  <li>新绘亚克力立牌（新桥）＋新绘 57mm 圆形徽章（新桥）</li>
+                  <li class="stack-bonus">叠加附赠无偿特典「新绘 2L 判相卡（新桥）」</li>
+                </ul>
+              </div>
+              <div class="card-note" data-card-note>不含税 10,100 日元，备份显示在售；早期预约迷你相卡已结束</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer">Switch ステラセット<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- Bundle 3: ebten DX Pack -->
+          <article class="bonus-card bundle-card" data-card="true" data-card-key="ebten-paid-bundle">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>亚克力画板／徽章／亚克力卡</span>
+              <span class="card-badge-status">加价 +4,950 日元</span>
+              <div class="media-bundle-4">
+                <img src="img/shop/ebten_02_01.webp" alt="ebten DX Pack：青海新绘亚克力画板（约170×120mm）" />
+                <img src="img/shop/ebten_01_01.webp" alt="ebten DX Pack：青海新绘57mm圆形徽章" />
+                <img src="img/shop/ebten_03_01.webp" alt="ebten DX Pack：4款主视觉亚克力卡套装" />
+                <img src="img/shop/ebten_04.webp" alt="ebten DX Pack：Switch版主视觉明信片（约100×148mm）" />
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://store.kadokawa.co.jp/shop/g/g7015026122401/" target="_blank" rel="noopener">ebten</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>エビテン[ebten]（カドスト）</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>
+                <div class="bundle-price-line">
+                  <span class="bundle-name">ebten DX Pack（ebten DXパック）</span>
+                  <span class="bundle-price-tag">含税 13,530 日元</span>
+                </div>
+                <ul class="bundle-list">
+                  <li>新绘亚克力画板（青海，约 170×120mm）</li>
+                  <li>新绘圆形徽章（青海，直径 57mm）</li>
+                  <li>亚克力卡 4 款套装（Switch 版及 PC 版主视觉）</li>
+                  <li>明信片（约 100×148mm，Switch 版主视觉）</li>
+                </ul>
+              </div>
+              <div class="card-note" data-card-note>经角川官方商城（カドスト）下单，截至 2026-12-28 有货；无单独免费普通版特典</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015026122401/" target="_blank" rel="noopener noreferrer">Switch ebten DX Pack<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- Slot 4: Paid Bundle Comparison Matrix (balances 2x2 grid tightly) -->
+          <aside class="bundle-matrix-panel">
+            <div>
+              <div class="panel-kicker">BUNDLE COMPARISON · 三大新绘套装对照</div>
+              <div class="panel-title">新绘角色、差价与库存速查</div>
+              <table class="matrix-table">
+                <thead>
+                  <tr>
+                    <th>渠道</th>
+                    <th>新绘</th>
+                    <th>含税总价（加价）</th>
+                    <th>12/28 状态</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Stella Worth</strong></td>
+                    <td class="char-col">新桥</td>
+                    <td class="price-col"><span class="nowrap">11,110 日元</span><br/><span class="nowrap">(+2,530)</span></td>
+                    <td>备份在售<span class="nowrap">（6 项）</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>ebten</strong></td>
+                    <td class="char-col">青海</td>
+                    <td class="price-col"><span class="nowrap">13,530 日元</span><br/><span class="nowrap">(+4,950)</span></td>
+                    <td>官店有货<span class="nowrap">（4 项）</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Animate</strong></td>
+                    <td class="char-col">有明</td>
+                    <td class="price-col"><span class="nowrap">24,860 日元</span><br/><span class="nowrap">(+16,280)</span></td>
+                    <td>实核有货<span class="nowrap">（6 项）</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="matrix-notes">
+              <div><strong>加价基准：</strong>差额均按 Switch 普通版含税价 8,580 日元计算。</div>
+              <div><strong>叠加确认：</strong>Animate 限定套装与 Stella Worth 套装均实核包含各自通常免费特典，无需重复买普通版。</div>
+              <div><strong>官网图样勘误：</strong>官网 ebten 的画板与徽章图片 alt 标签互换，本图已按实图内容精准对齐。</div>
+              <div><strong>库存实核：</strong>截至 2026-12-28，三家付费限定套装的含税售价与在售状态均已完成逐店核实。</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <div class="seal-divider" data-module-divider="true">
+        <div class="seal-line"></div>
+        <div class="seal-center"><img src="img/official/d30000.webp" alt="" /><span>早期予約・購入備考</span><img src="img/official/d30000.webp" alt="" /></div>
+        <div class="seal-line"></div>
+      </div>
+
+      <!-- ==================== MODULE 04: EARLY BOOKING, ASIA EDITION & NOTES ==================== -->
+      <section class="section-module" data-module="04-limited-box-and-notes" data-module-title="早期预约・亚洲版对照与购前备注" data-module-include-footer="true">
+        <div class="sec-head">
+          <div class="sec-head-left">
+            <img class="sec-icon" src="img/official/d30000.webp" alt="" />
+            <div>
+              <h2 class="sec-title"><span class="first-char">早</span>期预约・亚洲版对照与购前备注</h2>
+              <div class="sec-sub">收录已结束的早期预约特典、官网简体中文页公布的亚洲实体版首发特典，及各渠道实核状态与差异说明</div>
+            </div>
+          </div>
+          <div class="sec-count-badge">2 项补充特典</div>
+        </div>
+
+        <div class="grid-2">
+          <!-- Card 1: Stella Worth Early Booking (Ended) -->
+          <article class="bonus-card" data-card="true" data-card-key="stella-early-booking">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>迷你相卡</span>
+              <span class="card-badge-status muted">早期预约 · 已结束</span>
+              <img class="card-single-img" src="img/shop/stella_05_01.webp" alt="Stella Worth早期预约特典：新桥新绘86×54mm迷你相卡" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener">Stella Worth</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>ステラワース</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>早期预约特典：新绘迷你相卡（86×54mm，新桥）</div>
+              <div class="card-note" data-card-note>早期预约限定，商品页已明确标注发放结束</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener noreferrer">官网特典说明（早约已结束）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+
+          <!-- Card 2: JUSTDAN Asia Chinese Edition First-Print Bonus -->
+          <article class="bonus-card" data-card="true" data-card-key="justdan-asia-firstprint">
+            <div class="card-media">
+              <span class="card-badge-cat" data-card-category>明信片</span>
+              <span class="card-badge-status teal">亚洲中文版首发</span>
+              <img class="card-single-img" src="img/shop/justdan_01.webp" alt="杰仕登亚洲中文实体版首发特典：3枚精美明信片套装" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.igamers.com.tw/zh-TW/products/4580302151878" target="_blank" rel="noopener">杰仕登网店</a></h3>
+              <div class="card-shop-orig" data-card-shop-orig>JUSTDAN 網路商店</div>
+              <div class="card-divider"></div>
+              <div class="card-detail" data-card-detail>亚洲中文实体版首发特典：精美明信片 3 枚套装（本体 NT$1,590）</div>
+              <div class="card-note" data-card-note>源自官网简中页，仅限亚洲代理实体版首发预购；截至 2026-12-28 杰仕登网店本体已售完</div>
+            
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.igamers.com.tw/zh-TW/products/4580302151878" target="_blank" rel="noopener noreferrer">Switch 亚洲中文版（已售完）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          </div>
+          </article>
+        </div>
+
+        <div class="verify-grid">
+          <div class="verify-box lang-box">
+            <h3>12/28 库存与特典状态汇总</h3>
+            <ul class="verify-list">
+              <li><span class="ok-tag">实核有货渠道：</span>Animate 普通版／限定套装（含税 24,860 日元，叠加 3 项通常特典）、AmiAmi、Stella Worth、ebten。</li>
+              <li><span class="warn-tag">无货／已售罄：</span>日亚实核目前无货；びっく宝島网店已售罄（可咨询补货）；杰仕登网店本体已售完。</li>
+              <li><span class="warn-tag">已结束／失效：</span>Neowing 标注特典结束；Stella 早期预约特典已结束；お宝創庫原链 404（页面丢失）。</li>
+            </ul>
+          </div>
+
+          <div class="verify-box audit-box">
+            <h3>跨页校对差异与下单注意事项</h3>
+            <ul class="verify-list">
+              <li><strong>WonderGOO：</strong>官网简写为「ポストカード」，店页标题与实图确认是 2 款明信片套装（预约限定、送完即止）。</li>
+              <li><strong>ebten 图样勘误：</strong>官网页中青海新绘亚克力画板与圆形徽章的图片 alt 标签存在互换，本图已按实图精准对应。</li>
+              <li><strong>日亚发码条件：</strong>须选购【Amazon.co.jp限定】且由日亚自营销售发货，并提前登记邮箱，壁纸下载期为发售日起 1 年。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Full Atmospheric Footer (included in long image & final standalone module) -->
+    <footer class="site-footer" data-module-footer="true">
+      <div class="footer-top">
+        <div class="footer-brand-left">
+          <img class="adelta-logo" src="img/official/adelta_bk.webp" alt="ADELTA" />
+          <img class="dc-logo" src="img/official/dramaticcreate.webp" alt="dramatic create" />
+        </div>
+        <div class="footer-brand-meta">
+          <div>信息来源：dramatic create 官网（dramaticcreate.com/owen/purchase.html）及各合作店铺页</div>
+          <div>核对日期：2026年12月28日 · 适用平台：Nintendo Switch（HAC-P-BW22A）</div>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        ©adelta/dramatic create · Nintendo Switch 为任天堂商标。所有示例图与价格均采集自官方及合作店铺公开页面，库存、售价及附赠条件请以下单时原页为准。封面「选购速览」仅代表 AI 依据公开资料的整理总结，不代表作者个人推荐。
+      </div>
+    </footer>
+
+    <!-- Standalone Module Bottom Bar (shown on non-footer modules only) -->
+    <div id="mod-chrome-bottom" class="mod-chrome-bottom" data-module-hidden="true">
+      <div id="mod-bot-note">来源：dramaticcreate.com/owen/purchase.html · 数据核对截至 2026-12-28</div>
+      <div id="mod-bot-right">Nintendo Switch《大秽》店铺特典全览</div>
+    </div>
+  </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="bw-view-finder" class="bw-view">
+    <div class="bw-finder">
+      <section class="bw-overview-card">
+        <div class="bw-overview-top">
+          <div class="bw-overview-cover"><img src="img/official/cover_jp.webp" alt="大秽（大穢）"></div>
+          <div class="bw-overview-info">
+            <div class="bw-overview-kicker">dramatic create（HuneX）／原作：ADELTA</div>
+            <h1 class="bw-overview-title">大秽（大穢） 店铺特典</h1>
+            <div class="bw-overview-sub">Nintendo Switch『大穢』</div>
+            <div class="bw-overview-meta">发售：2026年12月24日（已发售）</div>
+            <div class="bw-overview-meta">范围：Nintendo Switch 日版实体版（另附亚洲代理首发对照）</div>
+          </div>
+        </div>
+        <div class="bw-overview-stats">
+          <span class="bw-stat-pill"><strong>9</strong> 家特典渠道</span>
+          <span class="bw-stat-pill"><strong>8</strong> 家免费（8 卡）</span>
+          <span class="bw-stat-pill"><strong>3</strong> 家付费（3 款）</span>
+          <span class="bw-stat-pill"><strong>2</strong> 项官方特典</span>
+        </div>
+        
+      <div class="bw-quickpick">
+        <div class="bw-qp-head">
+          <span class="bw-qp-title">选购速览</span>
+          <span class="bw-qp-ai">仅代表 AI 总结 · 非作者个人推荐</span>
+        </div>
+        <ul class="bw-qp-list">
+          <li><strong>免加价最丰富（有明推）</strong>：看 Animate 普通版（8,580 日元）：含 2 项有明新绘和纸周边（徽章＋A4 文件夹）与 10 枚迷你照片卡，实核有货。</li><li><strong>高性价比套装（新桥推）</strong>：看 Stella Worth 套装（11,110 日元，加 2,530 日元）：含新桥新绘 5 件套与全员 L 判相卡 12 枚，备份显示在售。</li><li><strong>亚克力摆件党（青海推）</strong>：看 ebten DX Pack（13,530 日元，加 4,950 日元）：含青海新绘亚克力画板＋徽章＋4 款亚克力卡＋明信片，角川官店有货。</li><li><strong>全员收藏／高配党</strong>：看 Animate 限定套装（24,860 日元，加 16,280 日元）：含镜面画框、11 人拍照立牌与折扇，并叠加全 3 项通常特典，实核有货。</li>
+        </ul>
+      </div>
+      </section>
+
+      <div class="bw-section-banner">
+        <h2>筛选速查 · 按平台与商品种类</h2>
+        <span>与「特典总览」数据同步，选择平台后可直接跳转对应版本的店铺商品页</span>
+      </div>
+
+      <div class="bw-finder-controls">
+        <div class="bw-search-row">
+          <input id="bw-search" class="bw-search-input" type="search" placeholder="搜索店铺、商品种类或平台…">
+          <span id="bw-count" class="bw-count-badge">显示 13 / 13 张卡</span>
+        </div>
+        
+        <div class="bw-filter-row">
+          <span class="bw-filter-label">适用平台</span>
+          <div class="bw-chips" id="bw-plat-chips">
+            <button type="button" class="bw-chip" data-filter-plat="all" data-active="true">全部平台</button><button type="button" class="bw-chip" data-filter-plat="Switch">Switch</button>
+          </div>
+        </div>
+        <div class="bw-filter-row">
+          <span class="bw-filter-label">特典分组</span>
+          <div class="bw-chips" id="bw-group-chips">
+            <button type="button" class="bw-chip" data-filter-group="all" data-active="true">全部 (13)</button>
+            <button type="button" class="bw-chip" data-filter-group="free">免费特典 (8 卡 / 8 家)</button>
+            <button type="button" class="bw-chip" data-filter-group="paid">付费套装 (3 款 / 3 家)</button>
+            <button type="button" class="bw-chip" data-filter-group="official">官方豪华 / 先购 (2)</button>
+          </div>
+        </div>
+        
+        <div class="bw-filter-row">
+          <span class="bw-filter-label">商品种类</span>
+          <div class="bw-chips" id="bw-cat-chips">
+            <button type="button" class="bw-chip" data-filter-cat="all" data-active="true">全品类</button><button type="button" class="bw-chip" data-filter-cat="徽章／文件夹／照片卡" data-cat-groups="free" data-cat-plats="Switch">徽章／文件夹／照片卡</button><button type="button" class="bw-chip" data-filter-cat="2L 判相卡" data-cat-groups="free" data-cat-plats="Switch">2L 判相卡</button><button type="button" class="bw-chip" data-filter-cat="圆形徽章" data-cat-groups="free" data-cat-plats="Switch">圆形徽章</button><button type="button" class="bw-chip" data-filter-cat="透明明信片" data-cat-groups="free" data-cat-plats="Switch">透明明信片</button><button type="button" class="bw-chip" data-filter-cat="数字壁纸（下载码）" data-cat-groups="free" data-cat-plats="Switch">数字壁纸（下载码）</button><button type="button" class="bw-chip" data-filter-cat="A4 插画卡" data-cat-groups="free" data-cat-plats="Switch">A4 插画卡</button><button type="button" class="bw-chip" data-filter-cat="明信片" data-cat-groups="free,official" data-cat-plats="Switch">明信片</button><button type="button" class="bw-chip" data-filter-cat="A5 镜面亚克力画框／立牌／折扇" data-cat-groups="paid" data-cat-plats="Switch">A5 镜面亚克力画框／立牌／折扇</button><button type="button" class="bw-chip" data-filter-cat="B3 布海报／立牌／相卡等" data-cat-groups="paid" data-cat-plats="Switch">B3 布海报／立牌／相卡等</button><button type="button" class="bw-chip" data-filter-cat="亚克力画板／徽章／亚克力卡" data-cat-groups="paid" data-cat-plats="Switch">亚克力画板／徽章／亚克力卡</button><button type="button" class="bw-chip" data-filter-cat="迷你相卡" data-cat-groups="official" data-cat-plats="Switch">迷你相卡</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bw-grid" id="bw-finder-grid">
+        
+      <article class="bw-fcard" data-group="free" data-cat="徽章／文件夹／照片卡" data-plats="Switch" data-q="animate アニメイト 徽章／文件夹／照片卡 新绘和纸圆形徽章（56mm，有明）＋新绘和纸 a4 透明文件夹（有明）＋迷你照片卡 10 枚套装  普通版与限定套装均附带；2026-12-28 人工实核有货且 3 项特典均未结束（送完即止） switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">徽章／文件夹／照片卡</span>
+          
+          <img src="img/shop/ani_02_01.webp" alt="新绘和纸圆形徽章（56mm，有明）＋新绘和纸 A4 透明文件夹（有明）＋迷你照片卡 10 枚套装" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Animate</div>
+          <div class="bw-fcard-orig">アニメイト</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">新绘和纸圆形徽章（56mm，有明）＋新绘和纸 A4 透明文件夹（有明）＋迷你照片卡 10 枚套装</div>
+          
+          <div class="bw-fcard-note">普通版与限定套装均附带；2026-12-28 人工实核有货且 3 项特典均未结束（送完即止）</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593420/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer">Switch Animate 限定套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="2L 判相卡" data-plats="Switch" data-q="stella worth ステラワース 2l 判相卡 新绘 2l 判相卡（新桥）  附特典普通版与ステラセット均附带，备份在售 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">2L 判相卡</span>
+          
+          <img src="img/shop/stella_01_02.webp" alt="新绘 2L 判相卡（新桥）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Stella Worth</div>
+          <div class="bw-fcard-orig">ステラワース</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">新绘 2L 判相卡（新桥）</div>
+          
+          <div class="bw-fcard-note">附特典普通版与ステラセット均附带，备份在售</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=YdhTXVXhXHH" target="_blank" rel="noopener noreferrer">Switch 附特典普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer">Switch ステラセット<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch" data-q="amiami あみあみ 圆形徽章 圆形徽章 4 款套装（直径 57mm，主视觉）  2026-12-28 人工实核有货（含税 8,580 日元，同地址含分店合并限购 3 件），限定徽章特典正常附带 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">圆形徽章</span>
+          
+          <img src="img/shop/ami_01.webp" alt="圆形徽章 4 款套装（直径 57mm，主视觉）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">AmiAmi</div>
+          <div class="bw-fcard-orig">あみあみ</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">圆形徽章 4 款套装（直径 57mm，主视觉）</div>
+          
+          <div class="bw-fcard-note">2026-12-28 人工实核有货（含税 8,580 日元，同地址含分店合并限购 3 件），限定徽章特典正常附带</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amiami.jp/top/detail/detail?scode=GAME-0035059" target="_blank" rel="noopener noreferrer">Switch 附特典版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch" data-q="お宝創庫 お宝創庫オンラインストア 圆形徽章 圆形徽章（直径 57mm，竹芝）  2026-12-28 实核原链接 404，页面丢失 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">圆形徽章</span>
+          
+          <img src="img/shop/otakara_01.webp" alt="圆形徽章（直径 57mm，竹芝）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">お宝創庫</div>
+          <div class="bw-fcard-orig">お宝創庫オンラインストア</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">圆形徽章（直径 57mm，竹芝）</div>
+          
+          <div class="bw-fcard-note">2026-12-28 实核原链接 404，页面丢失</div>
+          <div class="bw-plat-bar"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 原链接已失效（404）</span><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener noreferrer">官网特典说明<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="透明明信片" data-plats="Switch" data-q="よろずやショップびっく宝島 よろずやショップびっく宝島 透明明信片 透明明信片 2 枚套装（汐留・丰洲）  店页含税 8,580 日元，网店已售罄，可咨询补货 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">透明明信片</span>
+          
+          <img src="img/shop/yoro_01.webp" alt="透明明信片 2 枚套装（汐留・丰洲）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">よろずやショップびっく宝島</div>
+          <div class="bw-fcard-orig">よろずやショップびっく宝島</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">透明明信片 2 枚套装（汐留・丰洲）</div>
+          
+          <div class="bw-fcard-note">店页含税 8,580 日元，网店已售罄，可咨询补货</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007325/gamesoft/page1/recommend/" target="_blank" rel="noopener noreferrer">Switch 附特典版（网店已售罄）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="数字壁纸（下载码）" data-plats="Switch" data-q="日亚 amazon.co.jp 数字壁纸（下载码） 数字壁纸（手机・pc 用，主视觉）  须选【amazon.co.jp限定】且由日亚自营销售发货；需预先登记邮箱收码（发售日起 1 年有效）；2026-12-28 实核目前无货 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">数字壁纸（下载码）</span>
+          
+          <img src="img/shop/amazon_01.webp" alt="数字壁纸（手机・PC 用，主视觉）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">日亚</div>
+          <div class="bw-fcard-orig">Amazon.co.jp</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">数字壁纸（手机・PC 用，主视觉）</div>
+          
+          <div class="bw-fcard-note">须选【Amazon.co.jp限定】且由日亚自营销售发货；需预先登记邮箱收码（发售日起 1 年有效）；2026-12-28 实核目前无货</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4VTW6N" target="_blank" rel="noopener noreferrer">Switch 日亚限定页（目前无货）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="A4 插画卡" data-plats="Switch" data-q="neowing neowing a4 插画卡 a4 插画卡（大崎）  截至 2026-12-28 店页已标注「特典終了」（特典已发完） switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">A4 插画卡</span>
+          
+          <img src="img/shop/neo_02.webp" alt="A4 插画卡（大崎）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Neowing</div>
+          <div class="bw-fcard-orig">Neowing</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">A4 插画卡（大崎）</div>
+          
+          <div class="bw-fcard-note">截至 2026-12-28 店页已标注「特典終了」（特典已发完）</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BW22A" target="_blank" rel="noopener noreferrer">Switch 商品页（特典已结束）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="free" data-cat="明信片" data-plats="Switch" data-q="wondergoo wondergoo 明信片 明信片 2 款套装（主视觉）  官网简写为明信片，店页标题与实图均为 2 款套装；预约限定、送完即止 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">明信片</span>
+          
+          <img src="img/shop/wg_01.webp" alt="明信片 2 款套装（主视觉）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">WonderGOO</div>
+          <div class="bw-fcard-orig">WonderGOO</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">明信片 2 款套装（主视觉）</div>
+          
+          <div class="bw-fcard-note">官网简写为明信片，店页标题与实图均为 2 款套装；预约限定、送完即止</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30424" target="_blank" rel="noopener noreferrer">Switch 特典详情页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="A5 镜面亚克力画框／立牌／折扇" data-plats="Switch" data-q="animate アニメイト a5 镜面亚克力画框／立牌／折扇 animate 限定套装（アニメイト限定セット）：含税 24,860 日元 新绘 a5 镜面亚克力画框（有明）；亚克力拍照立牌 11 个（立牌／手持棒两用，全员立绘）；折扇（大崎＆台场静马）；叠加附赠 animate 通常特典全 3 项（有明新绘和纸徽章 56mm＋和纸 a4 文件夹＋迷你照片卡 10 枚） 含游戏本体；2026-12-28 人工实核有货，限定特典与 3 项通常特典均正常附带且未结束 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">A5 镜面亚克力画框／立牌／折扇</span>
+          <span class="bw-fcard-tag">+16,280 日元</span>
+          <img src="img/shop/ani_03_01.webp" alt="Animate 限定套装（アニメイト限定セット）：含税 24,860 日元" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Animate</div>
+          <div class="bw-fcard-orig">アニメイト</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">Animate 限定套装（アニメイト限定セット）：含税 24,860 日元</div>
+          <div class="bw-fcard-specs">新绘 A5 镜面亚克力画框（有明）；亚克力拍照立牌 11 个（立牌／手持棒两用，全员立绘）；折扇（大崎＆台场静马）；叠加附赠 Animate 通常特典全 3 项（有明新绘和纸徽章 56mm＋和纸 A4 文件夹＋迷你照片卡 10 枚）</div>
+          <div class="bw-fcard-note">含游戏本体；2026-12-28 人工实核有货，限定特典与 3 项通常特典均正常附带且未结束</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer">Switch Animate 限定套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="B3 布海报／立牌／相卡等" data-plats="Switch" data-q="stella worth ステラワース b3 布海报／立牌／相卡等 stella worth 套装（ステラセット）：含税 11,110 日元 l 判相卡 12 枚套装（全员角色）；新绘 b3 布海报（新桥）；新绘亚克力立牌（新桥）＋新绘 57mm 圆形徽章（新桥）；新绘 a4 透明文件夹（新桥）；叠加附赠无偿特典「新绘 2l 判相卡（新桥）」 含游戏本体，不含税 10,100 日元，备份显示在售；早期预约迷你相卡已结束 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">B3 布海报／立牌／相卡等</span>
+          <span class="bw-fcard-tag">+2,530 日元</span>
+          <img src="img/shop/stella_03_02.webp" alt="Stella Worth 套装（ステラセット）：含税 11,110 日元" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Stella Worth</div>
+          <div class="bw-fcard-orig">ステラワース</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">Stella Worth 套装（ステラセット）：含税 11,110 日元</div>
+          <div class="bw-fcard-specs">L 判相卡 12 枚套装（全员角色）；新绘 B3 布海报（新桥）；新绘亚克力立牌（新桥）＋新绘 57mm 圆形徽章（新桥）；新绘 A4 透明文件夹（新桥）；叠加附赠无偿特典「新绘 2L 判相卡（新桥）」</div>
+          <div class="bw-fcard-note">含游戏本体，不含税 10,100 日元，备份显示在售；早期预约迷你相卡已结束</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer">Switch ステラセット<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="paid" data-cat="亚克力画板／徽章／亚克力卡" data-plats="Switch" data-q="ebten エビテン[ebten]（カドスト） 亚克力画板／徽章／亚克力卡 ebten dx pack（ebten dxパック）：含税 13,530 日元 新绘亚克力画板（青海，约 170×120mm）；新绘圆形徽章（青海，直径 57mm）；亚克力卡 4 款套装（switch 版及 pc 版主视觉）；明信片（约 100×148mm，主视觉） 含游戏本体，经角川官方商城（カドスト）下单，截至 2026-12-28 有货；无单独免费普通版特典 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">亚克力画板／徽章／亚克力卡</span>
+          <span class="bw-fcard-tag">+4,950 日元</span>
+          <img src="img/shop/ebten_02_01.webp" alt="ebten DX Pack（ebten DXパック）：含税 13,530 日元" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">ebten</div>
+          <div class="bw-fcard-orig">エビテン[ebten]（カドスト）</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">ebten DX Pack（ebten DXパック）：含税 13,530 日元</div>
+          <div class="bw-fcard-specs">新绘亚克力画板（青海，约 170×120mm）；新绘圆形徽章（青海，直径 57mm）；亚克力卡 4 款套装（Switch 版及 PC 版主视觉）；明信片（约 100×148mm，主视觉）</div>
+          <div class="bw-fcard-note">含游戏本体，经角川官方商城（カドスト）下单，截至 2026-12-28 有货；无单独免费普通版特典</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015026122401/" target="_blank" rel="noopener noreferrer">Switch ebten DX Pack<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="official" data-cat="迷你相卡" data-plats="Switch" data-q="stella worth ステラワース 迷你相卡 早期预约特典：新绘迷你相卡（86×54mm，新桥）  早期预约限定，商品页已明确标注发放结束 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">迷你相卡</span>
+          
+          <img src="img/shop/stella_05_01.webp" alt="早期预约特典：新绘迷你相卡（86×54mm，新桥）" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">Stella Worth</div>
+          <div class="bw-fcard-orig">ステラワース</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">早期预约特典：新绘迷你相卡（86×54mm，新桥）</div>
+          
+          <div class="bw-fcard-note">早期预约限定，商品页已明确标注发放结束</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener noreferrer">官网特典说明（早约已结束）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="bw-fcard" data-group="official" data-cat="明信片" data-plats="Switch" data-q="杰仕登网店 justdan 網路商店 明信片 亚洲中文实体版首发特典：精美明信片 3 枚套装  源自官网简体中文版产品页（本体 nt$1,590），仅限亚洲代理实体版首发预购；截至 2026-12-28 杰仕登网店本体已售完 switch">
+        <div class="bw-fcard-media">
+          <span class="bw-fcard-cat">明信片</span>
+          
+          <img src="img/shop/justdan_01.webp" alt="亚洲中文实体版首发特典：精美明信片 3 枚套装" loading="lazy">
+        </div>
+        <div class="bw-fcard-body">
+          <div class="bw-fcard-shop">杰仕登网店</div>
+          <div class="bw-fcard-orig">JUSTDAN 網路商店</div>
+          <div class="bw-fcard-div"></div>
+          <div class="bw-fcard-detail">亚洲中文实体版首发特典：精美明信片 3 枚套装</div>
+          
+          <div class="bw-fcard-note">源自官网简体中文版产品页（本体 NT$1,590），仅限亚洲代理实体版首发预购；截至 2026-12-28 杰仕登网店本体已售完</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.igamers.com.tw/zh-TW/products/4580302151878" target="_blank" rel="noopener noreferrer">Switch 亚洲中文版（已售完）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      </div>
+      
+      <div class="bw-unverified-box">
+        <strong>链接核验状态提醒（核对日期：2026-12-28）</strong>
+        <ul>
+          <li><strong>お宝創庫网店</strong>：2026-12-28 自动与人工双重确认返回 404，页面丢失</li><li><strong>よろずやショップびっく宝島</strong>：网店明确标注已售罄（×売り切れ），补货与线下库存需联系店家咨询</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="bw-view-downloads" class="bw-view">
+    <div class="bw-downloads">
+      <div class="bw-dl-header">
+        <div>
+          <h2>宣传图下载 · 完整长图与分模块套图</h2>
+          <p>适合转发保存的完整一图流长图，以及按板块独立排版的套图（点击图片可放大预览）</p>
+        </div>
+        <div class="bw-chips" id="bw-dl-chips">
+          <button type="button" class="bw-chip" data-dl-filter="all" data-active="true">全部 (5)</button>
+          <button type="button" class="bw-chip" data-dl-filter="long">完整长图 (1)</button>
+          <button type="button" class="bw-chip" data-dl-filter="module">分模块套图 (4)</button>
+        </div>
+      </div>
+
+      
+      <div class="bw-gallery-card" data-dl-kind="long">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag">完整长图</span>大秽（大穢） · 完整一图流长图</span>
+          <a class="bw-link-btn" href="owen-shop-bonus-long.webp" download>下载完整长图</a>
+        </div>
+        <img src="owen-shop-bonus-long.webp" alt="大秽（大穢） 店铺特典完整长图" loading="lazy">
+      </div>
+
+      
+      <div class="bw-gallery-card" data-dl-kind="module">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag is-mod">分模块套图 01 / 04</span>作品总览与选购速览</span>
+          <a class="bw-link-btn" href="modules/01-overview.webp" download>下载此页</a>
+        </div>
+        <img src="modules/01-overview.webp" alt="作品总览与选购速览" loading="lazy">
+      </div>
+
+      <div class="bw-gallery-card" data-dl-kind="module">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag is-mod">分模块套图 02 / 04</span>店铺原创免费特典（日本 8 家）</span>
+          <a class="bw-link-btn" href="modules/02-shop-original-bonus.webp" download>下载此页</a>
+        </div>
+        <img src="modules/02-shop-original-bonus.webp" alt="店铺原创免费特典（日本 8 家）" loading="lazy">
+      </div>
+
+      <div class="bw-gallery-card" data-dl-kind="module">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag is-mod">分模块套图 03 / 04</span>店铺限定套装（付费同捆 3 家 3 款）</span>
+          <a class="bw-link-btn" href="modules/03-paid-limited-bundles.webp" download>下载此页</a>
+        </div>
+        <img src="modules/03-paid-limited-bundles.webp" alt="店铺限定套装（付费同捆 3 家 3 款）" loading="lazy">
+      </div>
+
+      <div class="bw-gallery-card" data-dl-kind="module">
+        <div class="bw-gallery-head">
+          <span><span class="bw-dl-tag is-mod">分模块套图 04 / 04</span>早期预约・亚洲版对照与购前备注</span>
+          <a class="bw-link-btn" href="modules/04-limited-box-and-notes.webp" download>下载此页</a>
+        </div>
+        <img src="modules/04-limited-box-and-notes.webp" alt="早期预约・亚洲版对照与购前备注" loading="lazy">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bw-lightbox" id="bw-lightbox" role="dialog" aria-modal="true" aria-label="图片预览">
+  <button type="button" class="bw-lightbox-close" id="bw-lb-close" aria-label="关闭">×</button>
+  <img id="bw-lb-img" src="" alt="">
+  <div class="bw-lightbox-caption" id="bw-lb-cap"></div>
+</div>
+
+<script id="bonus-web-shell-js">
+(function () {
+  document.documentElement.classList.add('bonus-web-mode');
+  document.body.classList.add('bonus-web-mode');
+
+  var outer = document.getElementById('bw-canvas-outer');
+  var box = document.getElementById('bw-canvas-box');
+  function fitCanvas() {
+    if (!outer || !box) return;
+    var vw = Math.min(window.innerWidth, document.documentElement.clientWidth || window.innerWidth);
+    if (vw < 1100) {
+      var scale = vw / 1080;
+      box.style.transform = 'scale(' + scale + ')';
+      box.style.marginLeft = '0px';
+      outer.style.justifyContent = 'flex-start';
+      outer.style.height = Math.ceil(box.scrollHeight * scale) + 'px';
+    } else {
+      box.style.transform = '';
+      outer.style.justifyContent = 'center';
+      outer.style.height = 'auto';
+    }
+  }
+  window.addEventListener('resize', fitCanvas);
+  window.addEventListener('load', fitCanvas);
+  if (typeof ResizeObserver !== 'undefined' && box) {
+    new ResizeObserver(fitCanvas).observe(box);
+  }
+  fitCanvas();
+
+  var tabs = Array.from(document.querySelectorAll('.bw-tab'));
+  function activateView(name) {
+    if (name === 'modules' || name === 'long') name = 'downloads';
+    var target = document.getElementById('bw-view-' + name);
+    if (!target) name = 'showcase';
+    tabs.forEach(function (t) {
+      t.setAttribute('aria-selected', t.dataset.view === name ? 'true' : 'false');
+    });
+    document.querySelectorAll('.bw-view').forEach(function (v) {
+      v.classList.toggle('active', v.id === 'bw-view-' + name);
+    });
+    if (name === 'showcase') requestAnimationFrame(fitCanvas);
+  }
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      activateView(t.dataset.view);
+      history.replaceState(null, '', '#' + t.dataset.view);
+    });
+  });
+
+  var initHash = (location.hash || '').replace(/^#/, '');
+  if (initHash && (document.getElementById('bw-view-' + initHash) || initHash === 'modules' || initHash === 'long')) {
+    activateView(initHash);
+  } else if (window.innerWidth < 1100) {
+    activateView('finder');
+  } else {
+    activateView('showcase');
+  }
+
+  // Platform + Group + Category filtering
+  var activePlat = 'all';
+  var activeGroup = 'all';
+  var activeCat = 'all';
+  var searchInput = document.getElementById('bw-search');
+  var countEl = document.getElementById('bw-count');
+  var cards = Array.from(document.querySelectorAll('.bw-fcard'));
+  var catBtns = Array.from(document.querySelectorAll('[data-filter-cat]'));
+
+  function syncCatChips() {
+    var activeStillVisible = activeCat === 'all';
+    catBtns.forEach(function (btn) {
+      var val = btn.dataset.filterCat;
+      if (val === 'all') { btn.style.display = ''; return; }
+      var groups = (btn.dataset.catGroups || '').split(',').filter(Boolean);
+      var plats = (btn.dataset.catPlats || '').split(',').filter(Boolean);
+      var okG = activeGroup === 'all' || groups.indexOf(activeGroup) !== -1;
+      var okP = activePlat === 'all' || plats.indexOf(activePlat) !== -1;
+      var vis = okG && okP;
+      btn.style.display = vis ? '' : 'none';
+      if (vis && val === activeCat) activeStillVisible = true;
+    });
+    if (!activeStillVisible) {
+      activeCat = 'all';
+      catBtns.forEach(function (b) { b.dataset.active = b.dataset.filterCat === 'all' ? 'true' : 'false'; });
+    }
+  }
+
+  function applyFilter() {
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (c) {
+      var plats = (c.dataset.plats || '').split(',').filter(Boolean);
+      var okP = activePlat === 'all' || plats.indexOf(activePlat) !== -1;
+      var okG = activeGroup === 'all' || c.dataset.group === activeGroup;
+      var okC = activeCat === 'all' || c.dataset.cat === activeCat;
+      var okQ = !q || (c.dataset.q || '').indexOf(q) !== -1;
+      var vis = okP && okG && okC && okQ;
+      c.style.display = vis ? '' : 'none';
+      if (vis) {
+        shown++;
+        c.querySelectorAll('.bw-plat-pill').forEach(function (pill) {
+          if (activePlat === 'all') {
+            pill.classList.remove('is-dimmed', 'is-focused');
+          } else {
+            var match = pill.dataset.plat === activePlat;
+            pill.classList.toggle('is-focused', match);
+            pill.classList.toggle('is-dimmed', !match);
+          }
+        });
+      }
+    });
+    if (countEl) countEl.textContent = '显示 ' + shown + ' / ' + cards.length + ' 张卡';
+  }
+
+  document.querySelectorAll('[data-filter-plat]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activePlat = btn.dataset.filterPlat;
+      document.querySelectorAll('[data-filter-plat]').forEach(function (b) {
+        b.dataset.active = b === btn ? 'true' : 'false';
+      });
+      syncCatChips();
+      applyFilter();
+    });
+  });
+  document.querySelectorAll('[data-filter-group]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeGroup = btn.dataset.filterGroup;
+      document.querySelectorAll('[data-filter-group]').forEach(function (b) {
+        b.dataset.active = b === btn ? 'true' : 'false';
+      });
+      syncCatChips();
+      applyFilter();
+    });
+  });
+  catBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeCat = btn.dataset.filterCat;
+      catBtns.forEach(function (b) {
+        b.dataset.active = b === btn ? 'true' : 'false';
+      });
+      applyFilter();
+    });
+  });
+  if (searchInput) searchInput.addEventListener('input', applyFilter);
+
+  // Download view sub-filter
+  document.querySelectorAll('[data-dl-filter]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var kind = btn.dataset.dlFilter;
+      document.querySelectorAll('[data-dl-filter]').forEach(function (b) {
+        b.dataset.active = b === btn ? 'true' : 'false';
+      });
+      document.querySelectorAll('[data-dl-kind]').forEach(function (card) {
+        card.style.display = (kind === 'all' || card.dataset.dlKind === kind) ? '' : 'none';
+      });
+    });
+  });
+
+  // Lightbox
+  var lb = document.getElementById('bw-lightbox');
+  var lbImg = document.getElementById('bw-lb-img');
+  var lbCap = document.getElementById('bw-lb-cap');
+  var lbClose = document.getElementById('bw-lb-close');
+  function closeLb() { if (lb) lb.classList.remove('open'); }
+  document.addEventListener('click', function (e) {
+    var img = e.target && e.target.tagName === 'IMG' ? e.target : null;
+    if (!img || img.id === 'bw-lb-img' || img.closest('a')) return;
+    if (img.naturalWidth < 60 && img.naturalHeight < 60) return;
+    lbImg.src = img.currentSrc || img.src;
+    lbCap.textContent = img.alt || '';
+    lbCap.style.display = lbCap.textContent ? '' : 'none';
+    lb.classList.add('open');
+  });
+  if (lbClose) lbClose.addEventListener('click', closeLb);
+  if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+})();
+</script>
+
+</body>
+</html>

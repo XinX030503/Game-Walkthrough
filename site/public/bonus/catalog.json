@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-28T10:19:30.439Z",
+  "updatedAt": "2026-12-28T11:52:44.555Z",
   "entries": [
+    {
+      "slug": "owen",
+      "title": "大秽（大穢）",
+      "titleOriginal": "Nintendo Switch『大穢』",
+      "publisher": "dramatic create（HuneX）／原作：ADELTA",
+      "officialUrl": "https://dramaticcreate.com/owen/purchase.html",
+      "checkedOn": "2026-12-28",
+      "releaseDisplay": "2026年12月24日（已发售）",
+      "scope": "Nintendo Switch 日版实体版（另附亚洲代理首发对照）",
+      "uniqueChannels": 9,
+      "freeShops": 8,
+      "freeCards": 8,
+      "paidShops": 3,
+      "paidCount": 3,
+      "officialCount": 2,
+      "totalCards": 13,
+      "platforms": [
+        "Switch"
+      ],
+      "accentColor": "#dfb468",
+      "coverImage": "img/official/cover_jp.webp",
+      "moduleCount": 4,
+      "updatedAt": "2026-12-28T11:52:44.554Z"
+    },
     {
       "slug": "p4re",
       "title": "女神异闻录 4 Revival",
