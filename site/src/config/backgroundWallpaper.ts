@@ -39,23 +39,20 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 桌面背景图片（支持单张或多张随机）
 		// desktop: "assets/images/DesktopWallpaper/d1.avif",
 		desktop: [
-			"assets/images/ChachaWallpaper/desktop/setsuna-birthday.webp",
-			"assets/images/ChachaWallpaper/desktop/persona3-blue.webp",
 			"assets/images/ChachaWallpaper/desktop/saber-fountain.webp",
-			"assets/images/ChachaWallpaper/desktop/persona-train.webp",
 			"assets/images/ChachaWallpaper/desktop/persona-memoria.webp",
-			"assets/images/ChachaWallpaper/desktop/aigis-golden-wide.webp",
-			"assets/images/ChachaWallpaper/desktop/persona-dinner.webp",
 			"assets/images/ChachaWallpaper/desktop/aigis-day-dream.webp",
+			"/assets/wallpapers/persona-official/a1-p3r-key-visual.jpg",
+			"/assets/wallpapers/persona-official/a2-p3r-makoto.jpg",
+			"/assets/wallpapers/persona-official/a3-p3r-sees-chibi.jpg",
 		],
-		// 移动背景图片（支持单张或多张随机）
-		// mobile: "assets/images/MobileWallpaper/m1.avif",
 		mobile: [
-			"assets/images/ChachaWallpaper/mobile/aigis-snow.webp",
-			"assets/images/ChachaWallpaper/mobile/blonde-braids.webp",
-			"assets/images/ChachaWallpaper/mobile/pink-fox.webp",
-			"assets/images/ChachaWallpaper/mobile/red-hair-blue-eyes.webp",
-			"assets/images/ChachaWallpaper/mobile/green-hat.webp",
+			"/assets/wallpapers/persona-official/b1-p3r-makoto.jpg",
+			"/assets/wallpapers/persona-official/b2-p3r-aegis.jpg",
+			"/assets/wallpapers/persona-official/b3-p3r-makoto-aegis-chibi.jpg",
+			"/assets/wallpapers/persona-official/b4-p3r-sees-chibi.jpg",
+			"/assets/wallpapers/persona-official/b5-p3r-sees-boys.jpg",
+			"/assets/wallpapers/persona-official/b6-p3r-sees-girls.jpg",
 		],
 		// 背景视频播放地址
 		// 支持单个视频路径（字符串）或多个视频循环（数组，参考上面壁纸配置）

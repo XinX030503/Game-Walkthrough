@@ -17,3 +17,10 @@ Chacha，单机党，喷喷苦手，喜欢 JRPG 和 AVG。欢迎扩列！
 ## 版权说明
 
 除特别注明外，本站内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议。
+
+### 官方壁纸出处
+
+- 《女神异闻录 3 Reload》主视觉、结城理与 Aegis 插画来自 [Atlus Persona Channel 官方壁纸](https://p-ch.jp/news/15777/)。
+- S.E.E.S. Q 版插画来自 [Atlus Persona Channel 的 S.E.E.S. 壁纸](https://p-ch.jp/news/21686/)。
+
+官方壁纸版权归 Atlus 与世嘉所有（©ATLUS. ©SEGA.），不在本站的 CC 许可范围内。
