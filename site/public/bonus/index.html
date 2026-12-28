@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>实体版店铺特典档案馆 | Chacha的印象空间</title>
+<link rel="icon" href="/favicon/firefly-32.png" type="image/png">
+<style>
+  :root {
+    --bg: #0a0c12;
+    --bg-card: #131722;
+    --border: rgba(255, 255, 255, 0.1);
+    --ink: #f4f7ff;
+    --sub: #b4c0dc;
+    --muted: #7f8da9;
+    --accent: #f5c518;
+    --font: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+    --mono: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: var(--font);
+    color: var(--ink);
+    background-color: var(--bg);
+    background-image:
+      radial-gradient(circle at 12% 10%, rgba(245, 197, 24, 0.11), transparent 36%),
+      radial-gradient(circle at 88% 18%, rgba(0, 200, 255, 0.1), transparent 34%),
+      linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: auto, auto, 32px 32px, 32px 32px;
+  }
+  a { color: inherit; }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(10, 12, 18, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    font-size: 15px;
+  }
+  .brand-pill {
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #090b10;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 900;
+    letter-spacing: 1px;
+  }
+  .back-blog {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.05);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--sub);
+    transition: background 0.16s, color 0.16s;
+  }
+  .back-blog:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 40px 20px 72px;
+  }
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 30px;
+  }
+  .hero-kicker {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  .hero h1 {
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    line-height: 1.2;
+  }
+  .hero p {
+    margin-top: 10px;
+    max-width: 640px;
+    color: var(--sub);
+    font-size: 14.5px;
+    line-height: 1.65;
+  }
+  .hero-metrics { display: flex; gap: 12px; flex-wrap: wrap; }
+  .metric {
+    padding: 10px 16px;
+    border-radius: 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    min-width: 118px;
+  }
+  .metric strong { display: block; font-size: 24px; font-weight: 900; color: var(--accent); line-height: 1.1; }
+  .metric span { font-size: 12px; color: var(--muted); }
+
+  .search-bar { margin-bottom: 24px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .search-input {
+    flex: 1 1 260px;
+    max-width: 460px;
+    padding: 11px 16px;
+    border-radius: 11px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: var(--bg-card);
+    color: var(--ink);
+    font-size: 14px;
+    outline: none;
+  }
+  .search-input:focus { border-color: var(--accent); }
+  .search-hint { font-size: 13px; color: var(--muted); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 22px; }
+  @media (max-width: 420px) { .grid { grid-template-columns: 1fr; } }
+  .hub-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+  }
+  .hub-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--card-accent);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  }
+  .hub-cover {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 220px;
+    background: radial-gradient(circle at 50% 30%, rgba(255, 255, 255, 0.08), rgba(8, 10, 16, 0.95));
+    padding: 18px;
+    text-decoration: none;
+    overflow: hidden;
+  }
+  .hub-cover img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.55)); }
+  .hub-cover-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: rgba(10, 12, 18, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--sub);
+  }
+  .hub-card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .hub-title-row h2 { font-size: 20px; font-weight: 900; line-height: 1.3; }
+  .hub-title-row h2 a { text-decoration: none; }
+  .hub-title-row h2 a:hover { color: var(--card-accent); }
+  .hub-orig { margin-top: 3px; font-size: 12.5px; color: var(--muted); }
+  .hub-meta-line { font-size: 13px; color: var(--sub); line-height: 1.5; }
+  .hub-stats { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 4px; }
+  .hub-stat {
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 12px;
+    color: var(--sub);
+  }
+  .hub-stat strong { color: var(--card-accent); font-weight: 800; }
+  .hub-actions { margin-top: auto; padding-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .hub-btn-primary {
+    flex: 1 1 150px;
+    text-align: center;
+    padding: 9px 14px;
+    border-radius: 10px;
+    background: var(--card-accent);
+    color: #090b10;
+    font-size: 13.5px;
+    font-weight: 800;
+    text-decoration: none;
+  }
+  .hub-btn-sub {
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: var(--ink);
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .hub-btn-sub:hover { background: rgba(255, 255, 255, 0.14); }
+  .hub-foot { margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+  .site-footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-pill">BONUS</span>
+        <span>实体版店铺特典档案馆</span>
+      </div>
+      <a class="back-blog" href="/">← 返回 Chacha的印象空间</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="hero-kicker">SHOP BONUS ARCHIVE</div>
+        <h1>实体版店铺特典档案馆</h1>
+        <p>独立于游戏攻略专栏之外的日本实体版店铺特典合集。每部作品保留各自官网视觉风格，支持点击直达原始店铺商品页、按品类筛选速查，以及保存分模块套图与完整长图。</p>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric"><strong>1</strong><span>已收录作品</span></div>
+        <div class="metric"><strong>22</strong><span>累计特典渠道</span></div>
+      </div>
+    </section>
+
+    <div class="search-bar">
+      <input id="hub-search" class="search-input" type="search" placeholder="搜索作品名、发行商或平台…">
+      <span id="hub-count" class="search-hint">共 1 部作品</span>
+    </div>
+
+    <section class="grid" id="hub-grid">
+      
+      <article class="hub-card" data-q="女神异闻录 4 revival ペルソナ４ リバイバル atlus（アトラス） 日本地区实体版（playstation 5 / nintendo switch 2） ps5 版 2027年2月18日 ｜ switch 2 版 2027年5月20日" style="--card-accent: #fff300">
+        <a class="hub-cover" href="/bonus/p4re/">
+          <img src="/bonus/p4re/img/package-ps5.webp" alt="女神异闻录 4 Revival" loading="lazy">
+          <span class="hub-cover-badge">ATLUS（アトラス）</span>
+        </a>
+        <div class="hub-card-body">
+          <div class="hub-title-row">
+            <h2><a href="/bonus/p4re/">女神异闻录 4 Revival</a></h2>
+            <div class="hub-orig">ペルソナ４ リバイバル</div>
+          </div>
+          <div class="hub-meta-line">发售：PS5 版 2027年2月18日 ｜ Switch 2 版 2027年5月20日</div>
+          <div class="hub-meta-line">范围：日本地区实体版（PlayStation 5 / Nintendo Switch 2）</div>
+          <div class="hub-stats">
+            <span class="hub-stat"><strong>22</strong> 家特典渠道</span>
+            <span class="hub-stat"><strong>20</strong> 家免费（18 卡）</span>
+            <span class="hub-stat"><strong>3</strong> 家付费（6 款）</span>
+            <span class="hub-stat"><strong>2</strong> 项官方特典</span>
+          </div>
+          <div class="hub-actions">
+            <a class="hub-btn-primary" href="/bonus/p4re/">进入特典交互页 →</a>
+            <a class="hub-btn-sub" href="/bonus/p4re/#finder">筛选速查</a>
+            <a class="hub-btn-sub" href="/bonus/p4re/#modules">模块分图</a>
+          </div>
+          <div class="hub-foot">核对日期：2026-12-27 · 共 26 张展示卡</div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="site-footer">
+      <div>说明：本专区所有特典图样、商品名称与发售信息均整理自厂商官网及各销售渠道公开页面，图片版权归原厂商与各店铺所有；页面内「选购速览」仅代表 AI 总结，不代表作者个人推荐。价格、库存与预约资格请以跳转后的店铺商品页为准。</div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('hub-search');
+      var count = document.getElementById('hub-count');
+      var cards = Array.from(document.querySelectorAll('.hub-card'));
+      if (!input) return;
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        var shown = 0;
+        cards.forEach(function (c) {
+          var vis = !q || (c.dataset.q || '').indexOf(q) !== -1;
+          c.style.display = vis ? '' : 'none';
+          if (vis) shown++;
+        });
+        count.textContent = '显示 ' + shown + ' / ' + cards.length + ' 部作品';
+      });
+    })();
+  </script>
+</body>
+</html>

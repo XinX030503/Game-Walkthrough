@@ -33,6 +33,14 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		],
 	});
 
+	// 店铺特典（独立专题主题，与游戏攻略区分）
+	links.push({
+		name: "店铺特典",
+		url: "/bonus/",
+		external: true,
+		icon: "material-symbols:shopping-bag",
+	});
+
 	// 关于
 	links.push(LinkPresets.About);
 
