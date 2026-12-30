@@ -178,6 +178,7 @@ body.export-module:has([data-module-cover][data-module-hidden="false"]) #mod-bot
   }
   .bw-view { display: none; width: 100%; }
   .bw-view.active { display: block; }
+  body:has(#bw-view-downloads.active) .bw-stock-note { display: none; }
 
   /* Scaled Canvas Host for 「特典总览」 */
   .bw-canvas-outer {
@@ -1902,7 +1903,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       <div class="bw-dl-header">
         <div>
           <h2>宣传图下载 · 完整长图与分模块套图</h2>
-          <p>适合转发保存的完整一图流长图，以及按板块独立排版的套图（点击图片可放大预览）</p>
+          <p>适合转发保存的完整长图和分模块套图，汇总店铺、特典内容和对应平台。点击图片可放大预览。</p>
         </div>
         <div class="bw-chips" id="bw-dl-chips">
           <button type="button" class="bw-chip" data-dl-filter="all" data-active="true">全部 (5)</button>
@@ -1915,42 +1916,42 @@ document.addEventListener('DOMContentLoaded',()=>{
       <div class="bw-gallery-card" data-dl-kind="long">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag">完整长图</span>弹丸论破2×2 · 完整一图流长图</span>
-          <a class="bw-link-btn" href="danganronpa-2x2-shop-bonus-long.webp" download>下载完整长图</a>
+          <a class="bw-link-btn" href="danganronpa-2x2-share-shop-bonus-long.webp" download>下载完整长图</a>
         </div>
-        <img src="danganronpa-2x2-shop-bonus-long.webp" alt="弹丸论破2×2 店铺特典完整长图" loading="lazy">
+        <img src="danganronpa-2x2-share-shop-bonus-long.webp" alt="弹丸论破2×2 店铺特典完整长图" loading="lazy">
       </div>
 
       
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 01 / 04</span>封面总览</span>
-          <a class="bw-link-btn" href="modules/01-overview.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/01-share-overview.webp" download>下载此页</a>
         </div>
-        <img src="modules/01-overview.webp" alt="封面总览" loading="lazy">
+        <img src="modules/01-share-overview.webp" alt="封面总览" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 02 / 04</span>店铺原创特典</span>
-          <a class="bw-link-btn" href="modules/02-shop-original-bonus.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/02-share-shop-original-bonus.webp" download>下载此页</a>
         </div>
-        <img src="modules/02-shop-original-bonus.webp" alt="店铺原创特典" loading="lazy">
+        <img src="modules/02-share-shop-original-bonus.webp" alt="店铺原创特典" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 03 / 04</span>店铺限定套装</span>
-          <a class="bw-link-btn" href="modules/03-paid-limited-bundles.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/03-share-paid-limited-bundles.webp" download>下载此页</a>
         </div>
-        <img src="modules/03-paid-limited-bundles.webp" alt="店铺限定套装" loading="lazy">
+        <img src="modules/03-share-paid-limited-bundles.webp" alt="店铺限定套装" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 04 / 04</span>官方与地区特典</span>
-          <a class="bw-link-btn" href="modules/04-official-and-region-bonus.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/04-share-official-and-region-bonus.webp" download>下载此页</a>
         </div>
-        <img src="modules/04-official-and-region-bonus.webp" alt="官方与地区特典" loading="lazy">
+        <img src="modules/04-share-official-and-region-bonus.webp" alt="官方与地区特典" loading="lazy">
       </div>
     </div>
   </div>
