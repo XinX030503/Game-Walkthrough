@@ -1697,6 +1697,31 @@
   }
 </style>
 
+<style data-bonus-stock-style>.bw-stock-note{flex:1 1 100%;width:100%;font-size:12px;line-height:1.5;color:#b9c5de;max-width:100%}.bw-stock-note strong{color:#eef2ff}.bonus-stock-summary{margin:12px auto 0;padding:9px 14px;border-radius:10px;border:1px solid rgba(128,140,160,.35);background:rgba(128,140,160,.12);font-size:12.5px;line-height:1.6;color:inherit;text-align:left;max-width:100%;box-sizing:border-box}.bonus-stock-summary strong{font-weight:800}@media(max-width:640px){.bw-stock-note{width:100%;font-size:11.5px}.bonus-stock-summary{font-size:12px;padding:8px 10px}}</style>
+<style>
+  .bw-plat-pill { max-width:100%; white-space:normal; overflow-wrap:anywhere; }
+  .bw-plat-row-pills, .bw-fcard, .bw-fcard-body { min-width:0; }
+  .bw-plat-pill .bw-check { flex:none; font-size:.93em; font-weight:800; line-height:1.35; color:#ffe091; border-left:1px solid #ffd56b66; padding-left:.4em; margin-left:.15em; }
+  .bw-plat-pill[data-stock="broken"] .bw-check { color:#ffb5bb; border-color:#ff909b66; }
+  .bw-stock-help { color:#f6d795; font-size:12px; line-height:1.55; margin-top:5px; }
+  .folio .bw-stock-help { font-size:18px; margin-top:8px; }
+  .bw-only-pending { display:inline-flex; align-items:center; gap:6px; color:#ffdf93; font-size:13px; cursor:pointer; padding:5px 0; }
+  .bw-only-pending input { width:16px; height:16px; margin:0; accent-color:#ffdb78; }
+  .bw-fcard .bw-plat-pill[hidden], .bw-plat-shop-row:not(:has(.bw-plat-pill:not([hidden]))) { display:none; }
+  body:has(#bw-view-downloads.active) .bw-stock-note { display:none; }
+  #bw-canvas-box .bonus-stock-summary { background:#17233d; color:#eef3ff; font-size:18px; margin:0 auto 12px; width:96%; position:relative; z-index:3; }
+  #bw-canvas-box .bw-stock-help { font-size:17px; }
+  .bw-plat-pill[data-stock="available"] .bw-check { color:#a8f5c2; border-color:#8fceaa66; }
+  .bw-plat-pill[data-stock="unavailable"] .bw-check { color:#ffb5bb; border-color:#ff909b66; }
+  .bw-plat-pill.is-coming-soon[data-stock] { color:#ccd5ed; }
+  .bw-plat-pill { flex-wrap:wrap; }
+  #bw-canvas-box .bw-plat-pill { font-size:15px; }
+  .bw-plat-shop-row:not(:has(.bw-plat-pill:not([hidden]))) { display:none; }
+
+  #bw-canvas-box .bw-stock-help {color:#813c1b}
+  #bw-canvas-box .bw-plat-pill {background:#233651;color:#fff}
+  #bw-canvas-box .bw-plat-shop-label {color:#1f3352}
+ </style>
 </head>
 <body>
 
@@ -1711,6 +1736,8 @@
       <button type="button" class="bw-tab" role="tab" data-view="finder" aria-selected="false">筛选速查 (25)</button>
       <button type="button" class="bw-tab" role="tab" data-view="downloads" aria-selected="false">图片下载 (5)</button>
     </div>
+
+    <div class="bw-stock-note" data-bonus-stock-note>库存核对 2026-12-30　可预约或购买 33 · 暂缺 0 · 待核 17 · 链接失效 0</div>
   </div>
 </header>
 <div class="bw-stage-wrap">
@@ -1731,6 +1758,7 @@
 
   <!-- ================= MODULE 01: OVERVIEW COVER ================= -->
   <header class="hero" data-module="01-overview" data-module-title="主题介绍与选购速览" data-module-cover="true">
+<div class="bonus-stock-summary" data-bonus-stock-summary><strong>库存状态说明</strong>　2026-12-30 按网址去重，共 50 个购买及查询入口。可预约或购买 33 · 暂缺 0 · 待核 17 · 链接失效 0。 另有 11 个未提供商品链接的版本，单独标为待核。<br>「待核」表示未能确认库存。暂缺含预约结束或特典已发完，具体以店铺商品页为准。</div>
     <div class="hero-visual">
       <img class="hero-kv" src="img/keyvis.webp" alt="WHITE ALBUM2 Visual Enhanced 官方主视觉插画">
       <div class="hero-veil"></div>
@@ -1817,10 +1845,10 @@
           <strong>声明：</strong>以下选购速览<strong>仅代表 AI 总结</strong>（区分官网归类与店铺实查结果整理），<strong>非作者个人推荐</strong>，请以各店铺实时页面为准。
         </div>
         <ul class="qp-list">
-          <li><em class="rose">冲着新绘插画买</em>：官网归类全版本通用看 <strong>Gamers</strong>（双平台 4 款已核实）；豪华版限定看 <strong>Sofmap</strong>（双平台带特典已核实 ¥13,270 含税），两家新绘图样均待公开。</li>
-          <li><em>偏爱大尺寸 B2 挂轴</em>：官网归类全版本通用有<strong>蜜瓜书店</strong>、<strong>TRADER</strong>（双平台 4 款均已核实）及 <strong>Getchu</strong>（待直访核实）；豪华版限定另有 <strong>Sofmap</strong> 与 <strong>WonderGOO</strong>。</li>
+          <li><em class="rose">冲着新绘插画买</em>：官网归类全版本通用看 <strong>Gamers</strong>；豪华版限定看 <strong>Sofmap</strong>。</li>
+          <li><em>偏爱大尺寸 B2 挂轴</em>：官网归类全版本通用有<strong>蜜瓜书店</strong>、<strong>TRADER</strong>及 <strong>Getchu</strong>；豪华版限定另有 <strong>Sofmap</strong> 与 <strong>WonderGOO</strong>。</li>
           <li><em>追求豪华配置与亲签机会</em>：<strong>豪华版</strong>（官网定价 ¥13,970）即含复制色纸（数量限定部分亲签）；想要 4 人签名复制原画与改编原声 CD 可看 <strong>AQUAPLUS 官方网店</strong>限定套装（官网定价 ¥32,780）。</li>
-          <li><em>同类轻周边对比</em>：A4 插画布（<strong>中京マイコン</strong>暂核 Win 版／<strong>Bookmate</strong>、<strong>FANZA</strong> 待核）；A4 文件夹（<strong>Neowing</strong> 双平台已核／<strong>GEO</strong> 待挂直链）；贴纸（<strong>乐天 Books</strong> 暂核 Switch 版／<strong>友都八喜</strong>待核）。</li>
+          <li><em>同类轻周边对比</em>：A4 插画布看中京マイコン、Bookmate 和 FANZA，A4 文件夹看 Neowing 和 GEO，贴纸看乐天 Books 和友都八喜。</li>
         </ul>
       </section>
     </div>
@@ -1858,9 +1886,9 @@
             <div class="shop-ja" data-card-shop-orig>ゲーマーズ</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>中村毅新绘 A5 亚克力板<span class="nowrap">「小木曾雪菜」</span></div>
-            <div class="note" data-card-note>新绘图样准备中，待官方后续公开</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/pn/pd/10974004/" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/pn/pd/10974005/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.gamers.co.jp/pn/pd/10974006/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.gamers.co.jp/pn/pd/10974007/" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+            <div class="note" data-card-note>中村毅新绘</div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/pn/pd/10974004/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/pn/pd/10974005/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.gamers.co.jp/pn/pd/10974006/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.gamers.co.jp/pn/pd/10974007/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -1879,8 +1907,8 @@
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>B2 挂轴</div>
             <div class="note" data-card-note>区分带特典与无特典商品，下单须选带特典页</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://trader.co.jp/shopdetail/000000012184/trader_tvgame/page1/product/" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://trader.co.jp/shopdetail/000000012185/trader_tvgame/page1/product/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://trader.co.jp/shopdetail/000000012171/trader_pcgame/page1/product/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://trader.co.jp/shopdetail/000000012173/trader_pcgame/page1/product/" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://trader.co.jp/shopdetail/000000012184/trader_tvgame/page1/product/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://trader.co.jp/shopdetail/000000012185/trader_tvgame/page1/product/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://trader.co.jp/shopdetail/000000012171/trader_pcgame/page1/product/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://trader.co.jp/shopdetail/000000012173/trader_pcgame/page1/product/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -1899,8 +1927,9 @@
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>B2 挂轴</div>
             <div class="note" data-card-note>站内另含跨店商品，下单请认准自家 B2 挂轴页</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031868" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031869" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031870" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031871" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031868" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031869" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031870" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031871" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -1918,8 +1947,9 @@
             <div class="shop-ja" data-card-shop-orig>げっちゅ屋</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>B2 挂轴</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.getchu.com/php/search.phtml?search_keyword=Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.getchu.com/php/search.phtml?search_keyword=Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-stock-help">库存待核 · 需在店铺确认年龄后核实。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.getchu.com/php/search.phtml?search_keyword=Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.getchu.com/php/search.phtml?search_keyword=Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -1938,8 +1968,9 @@
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>A3 挂轴</div>
             <div class="note" data-card-note>区分无特典页，须选带特典页；图稿与 BEEP 同图</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.suruga-ya.jp/product/detail/109005404" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.suruga-ya.jp/product/detail/109005403" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.suruga-ya.jp/product/detail/145085458" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.suruga-ya.jp/product/detail/145085459" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.suruga-ya.jp/product/detail/109005404" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.suruga-ya.jp/product/detail/109005403" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.suruga-ya.jp/product/detail/145085458" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.suruga-ya.jp/product/detail/145085459" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -1958,8 +1989,8 @@
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>A5 亚克力板</div>
             <div class="note" data-card-note>区分带特典与无特典商品，下单须选带特典页</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://7net.omni7.jp/detail/2190056740" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://7net.omni7.jp/detail/2190056741" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://7net.omni7.jp/detail/2190056742" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://7net.omni7.jp/detail/2190056743" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://7net.omni7.jp/detail/2190056740" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://7net.omni7.jp/detail/2190056741" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://7net.omni7.jp/detail/2190056742" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://7net.omni7.jp/detail/2190056743" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -1977,8 +2008,9 @@
             <div class="shop-ja" data-card-shop-orig>ブックメイト</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>A4 插画布</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://bookmate-net.com/ec/search?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://bookmate-net.com/ec/search?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-stock-help">库存待核 · 需在店铺确认年龄后核实。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://bookmate-net.com/ec/search?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://bookmate-net.com/ec/search?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -1996,8 +2028,9 @@
             <div class="shop-ja" data-card-shop-orig>FANZA通販</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>A4 插画布</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.dmm.co.jp/search/=/searchstr=WHITE%20ALBUM2%20Visual%20Enhanced/limit=30/sort=rankprofile" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.dmm.co.jp/search/=/searchstr=WHITE%20ALBUM2%20Visual%20Enhanced/limit=30/sort=rankprofile" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-stock-help">库存待核 · 需在店铺确认年龄后核实。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.dmm.co.jp/search/=/searchstr=WHITE%20ALBUM2%20Visual%20Enhanced/limit=30/sort=rankprofile" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.dmm.co.jp/search/=/searchstr=WHITE%20ALBUM2%20Visual%20Enhanced/limit=30/sort=rankprofile" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2015,9 +2048,10 @@
             <div class="shop-ja" data-card-shop-orig>中京マイコン</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>A4 插画布</div>
-            <div class="note" data-card-note>区分无特典页；目前仅核实 Windows 版，Switch 版待核实</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://chukyo-my.com/products/detail/395" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://chukyo-my.com/products/detail/394" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 待核实</span></div>
+            <div class="note" data-card-note>请选带特典版。</div>
+
+            <div class="bw-stock-help">库存待核 · 需在店铺确认年龄后核实。未找到该平台的特典商品直链，适用版本待核。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://chukyo-my.com/products/detail/395" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://chukyo-my.com/products/detail/394" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Switch<span class="bw-check">待核</span></span></div>
           </div>
         </article>
 
@@ -2035,9 +2069,10 @@
             <div class="shop-ja" data-card-shop-orig>ゲオ</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>A4 透明文件夹</div>
-            <div class="note" data-card-note>官网暂未挂出本作直达预约页</div>
-          
-            <div class="bw-plat-bar is-compact"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 暂未挂直链</span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 暂未挂直链</span></div>
+
+
+            <div class="bw-stock-help">库存待核 · 未找到该平台的特典商品直链，适用版本待核。</div>
+            <div class="bw-plat-bar is-compact"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Switch<span class="bw-check">待核</span></span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
           </div>
         </article>
 
@@ -2055,8 +2090,8 @@
             <div class="shop-ja" data-card-shop-orig>Neowing</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>A4 透明文件夹</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/APAQ-12113" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BYA5A" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.neowing.co.jp/product/APAQ-12115" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.neowing.co.jp/product/APAQ-12116" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/APAQ-12113" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BYA5A" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.neowing.co.jp/product/APAQ-12115" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.neowing.co.jp/product/APAQ-12116" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2074,8 +2109,9 @@
             <div class="shop-ja" data-card-shop-orig>ヨドバシカメラ</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>贴纸</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.yodobashi.com/?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.yodobashi.com/?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+            <div class="bw-stock-help">库存待核 · 连接失败，未能读取库存。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.yodobashi.com/?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="连接失败，未能读取库存" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.yodobashi.com/?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="连接失败，未能读取库存" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2093,9 +2129,10 @@
             <div class="shop-ja" data-card-shop-orig>楽天ブックス</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>贴纸</div>
-            <div class="note" data-card-note>Switch 普通版、豪华版均须选限定特典页，Windows 版待核实</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/rb/18960299/" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/rb/18960298/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 待核实</span></div>
+            <div class="note" data-card-note>选乐天 Books 限定特典版。</div>
+
+            <div class="bw-stock-help">库存待核 · 网店仅找到 Switch 版对应特典。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/rb/18960299/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/rb/18960298/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="网店仅找到 Switch 版对应特典" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
           </div>
         </article>
 
@@ -2113,9 +2150,10 @@
             <div class="shop-ja" data-card-shop-orig>お宝創庫グループ</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>徽章（57 mm）</div>
-            <div class="note" data-card-note>目前仅核实 Switch 普通版与豪华版带徽章，Windows 版待核实</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shopdetail/000000868488/" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shopdetail/000000868487/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 待核实</span></div>
+            <div class="note" data-card-note>日本国内运费 550 日元起。</div>
+
+            <div class="bw-stock-help">库存待核 · 网店仅找到 Switch 版对应特典。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shopdetail/000000868488/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shopdetail/000000868487/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="网店仅找到 Switch 版对应特典" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
           </div>
         </article>
 
@@ -2133,9 +2171,10 @@
             <div class="shop-ja" data-card-shop-orig>BEEP</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>BEEP 特制徽章</div>
-            <div class="note" data-card-note>官网暂未挂直达预约页；图稿与骏河屋同图</div>
-          
-            <div class="bw-plat-bar is-compact"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 暂未挂直链</span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 暂未挂直链</span></div>
+            <div class="note" data-card-note>与骏河屋共用图稿。</div>
+
+            <div class="bw-stock-help">库存待核 · 未找到该平台的特典商品直链，适用版本待核。</div>
+            <div class="bw-plat-bar is-compact"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Switch<span class="bw-check">待核</span></span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
           </div>
         </article>
 
@@ -2153,9 +2192,9 @@
             <div class="shop-ja" data-card-shop-orig>Amazon.co.jp</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>透明杯垫</div>
-            <div class="note" data-card-note>须选<span class="nowrap">【Amazon.co.jp限定】</span>页（双平台豪华版已核实，普通版待核实）</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HX9F4SYY" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 普通版待核</span><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.amazon.co.jp/dp/B0HX9FJNSY" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 普通版待核</span></div>
+            <div class="note" data-card-note>选【Amazon.co.jp限定】透明杯垫版。</div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HX9F4SYY" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HX981CWG" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.amazon.co.jp/dp/B0HX9FJNSY" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.amazon.co.jp/dp/B0HX9BMD7Z" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2173,9 +2212,10 @@
             <div class="shop-ja" data-card-shop-orig>あみあみ</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>卡套</div>
-            <div class="note" data-card-note>须选带特典商品页（官网检索页可见双平台 4 款）</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://slist.amiami.jp/top/search/list?s_st_list_preorder_available=1&amp;s_st_list_store_bonus=1&amp;s_sortkey=&amp;s_keywords=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://slist.amiami.jp/top/search/list?s_st_list_preorder_available=1&amp;s_st_list_store_bonus=1&amp;s_sortkey=&amp;s_keywords=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+            <div class="note" data-card-note>选带特典版。</div>
+
+            <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://slist.amiami.jp/top/search/list?s_st_list_preorder_available=1&amp;s_st_list_store_bonus=1&amp;s_sortkey=&amp;s_keywords=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://slist.amiami.jp/top/search/list?s_st_list_preorder_available=1&amp;s_st_list_store_bonus=1&amp;s_sortkey=&amp;s_keywords=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2193,9 +2233,10 @@
             <div class="shop-ja" data-card-shop-orig>よろずやショップびっく宝島</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>亚克力卡</div>
-            <div class="note" data-card-note>须选带特典页，保证至 2 月上旬；Windows 已核实，Switch 待核实</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007553/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007552/" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 待核实</span></div>
+            <div class="note" data-card-note>选带特典版。</div>
+
+            <div class="bw-stock-help">店铺标注的特典保证期限为 2 月上旬。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007553/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007552/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007550/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007549/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2213,9 +2254,10 @@
             <div class="shop-ja" data-card-shop-orig>古川電気WEB SHOP</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>塑料卡</div>
-            <div class="note" data-card-note>区分无特典页；目前仅核实 Windows 版，Switch 版待核实</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.furukawadenki.net/catalogue/win-ban-white-album2-visual-enhanced-puremiamuedeishiyon_14539/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.furukawadenki.net/catalogue/win-ban-white-album2-visual-enhanced-tong-chang-ban_14538/" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 待核实</span></div>
+            <div class="note" data-card-note>选带特典版。</div>
+
+            <div class="bw-stock-help">库存待核 · 网店仅找到 Windows 版对应特典。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.furukawadenki.net/catalogue/win-ban-white-album2-visual-enhanced-puremiamuedeishiyon_14539/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.furukawadenki.net/catalogue/win-ban-white-album2-visual-enhanced-tong-chang-ban_14538/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="网店仅找到 Windows 版对应特典" data-stock="pending">Switch<span class="bw-check">待核</span></span></div>
           </div>
         </article>
 
@@ -2227,7 +2269,7 @@
           <ul>
             <li><strong>须选带特典商品页</strong>：TRADER、Seven Net、骏河屋、中京マイコン、古川电气、日亚等均区分带特典与无特典商品页，下单务必核对标题。</li>
             <li><strong>示例图为所用图稿</strong>：官网预览图标示「画像は使用素材です」，成品以各店公布为准；<strong>骏河屋</strong>与 <strong>BEEP</strong> 共用图稿但品类不同。</li>
-            <li><strong>单平台与直达页状态</strong>：部分店铺实查暂仅见单平台带特典直页，GEO、BEEP 官网暂未挂本作直达页，请以各店最新上架为准。</li>
+
           </ul>
         </aside>
 
@@ -2265,9 +2307,10 @@
             <div class="shop-ja" data-card-shop-orig>ソフマップ</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>中村毅新绘 B2 挂轴<span class="nowrap">「冬马和纱」</span></div>
-            <div class="note" data-card-note>区分无特典页（带特典实查 <span class="nowrap">¥13,270 含税</span>）；新绘图样待公开</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://a.sofmap.com/product_detail.aspx?sku=80054903" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://a.sofmap.com/product_detail.aspx?sku=80054902" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+            <div class="note" data-card-note>中村毅新绘，选带特典豪华版。</div>
+
+            <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://a.sofmap.com/product_detail.aspx?sku=80054903" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://a.sofmap.com/product_detail.aspx?sku=80054902" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2286,9 +2329,9 @@
             <div class="shop-ja" data-card-shop-orig>WonderGOO</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>B2 挂轴</div>
-            <div class="note" data-card-note>检索页可见双平台带特典豪华版，下单须选带特典页</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://shinseidowondergoo.com/search?type=product&amp;options%5Bprefix%5D=last&amp;options%5Bunavailable_products%5D=last&amp;q=%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E7%89%B9%E5%85%B8+WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 豪华版检索<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://shinseidowondergoo.com/search?type=product&amp;options%5Bprefix%5D=last&amp;options%5Bunavailable_products%5D=last&amp;q=%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E7%89%B9%E5%85%B8+WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 豪华版检索<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+            <div class="note" data-card-note>选带特典豪华版。新星堂网店 15,070 日元，含 1,100 日元包装费。</div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://shinseidowondergoo.com/products/a996802270382" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://shinseidowondergoo.com/products/a996802270351" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
 
@@ -2307,9 +2350,10 @@
             <div class="shop-ja" data-card-shop-orig>PCショップ アリスネット</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>QUO 预付卡</div>
-            <div class="note" data-card-note>目前仅核实 Windows 豪华版带特典（JAN: 4996802270351），Switch 版待核实</div>
-          
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.alice-kobe.com/shopdetail/000000016887/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 待核实</span></div>
+            <div class="note" data-card-note>Windows 豪华版（JAN 4996802270351）</div>
+
+            <div class="bw-stock-help">库存待核 · 未找到该平台的特典商品直链，适用版本待核。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.alice-kobe.com/shopdetail/000000016887/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Switch<span class="bw-check">待核</span></span></div>
           </div>
         </article>
 
@@ -2320,8 +2364,8 @@
           </div>
           <ul>
             <li><strong>普通版不附带</strong>：本组 3 家店铺的特典仅随豪华版（Premium Edition）附赠，购买普通版无法获得。</li>
-            <li><strong>实售价以店铺为准</strong>：官网豪华版定价为 ¥13,970（含税），各店实际售价可能存在折扣（如 Sofmap 带特典双平台直页实查均为 <strong>¥13,270 含税</strong>）。</li>
-            <li><strong>核实差异提醒</strong>：アリスネット目前仅核实到 Windows 豪华版带特典商品页，Switch 版请以店铺后续上架为准。</li>
+
+
           </ul>
         </aside>
 
@@ -2349,8 +2393,9 @@
             <div class="shop-ja" data-card-shop-orig>ラムタラメディアワールドアキバ</div>
             <div class="card-rule"></div>
             <div class="bonus" data-card-detail>特典内容筹备中（适用版本未定）</div>
-          
-            <div class="bw-plat-bar is-compact"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 筹备中</span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 筹备中</span></div>
+
+            <div class="bw-stock-help">库存待核 · 官网未明确特典适用版本。</div>
+            <div class="bw-plat-bar is-compact"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="官网未明确特典适用版本" data-stock="pending">Switch<span class="bw-check">待核</span></span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="官网未明确特典适用版本" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
           </div>
         </article>
 
@@ -2360,8 +2405,8 @@
             <span class="notice-en">COMING SOON</span>
           </div>
           <ul>
-            <li><strong>Lammtarra 秋叶原</strong>（ラムタラメディアワールドアキバ）的特典品项与适用版本在官网仍标示为「企画中（未定）」，店铺暂未上架本作。</li>
-            <li>至此，官网已公开的全部 <strong>23 家</strong>店铺特典收录完毕（全版本通用 19 家 + 豪华版限定 3 家 + 筹备中 1 家），后续新增请留意官方更新。</li>
+            <li><strong>Lammtarra 秋叶原</strong>（ラムタラメディアワールドアキバ）的特典品项与适用版本在官网仍标示为「企画中（未定）」。</li>
+            <li>至此，官网已公开的全部 <strong>23 家</strong>店铺特典收录完毕（全版本通用 19 家 + 豪华版限定 3 家 + 筹备中 1 家）。</li>
           </ul>
         </aside>
 
@@ -2406,8 +2451,8 @@
               <li><strong>15 周年 Live Fes 改期公演影像</strong>：DVD 2 枚＆Blu-ray Disc 2 枚（收录昼夜两场，另收录出演者专为本碟录制的演后访谈；DVD 与 BD 内容相同）</li>
               <li><strong>实体版游戏本体</strong>（Nintendo Switch / Windows 任选平台）</li>
             </ul>
-            <div class="note" data-card-note>一般实体渠道发行，实售价格与是否叠加店铺特典以所选店铺商品页为准（如 Sofmap 带特典实查 <span class="nowrap">¥13,270 含税</span>）</div>
-          
+
+
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://aquaplus.jp/wa2ve/#premium" target="_blank" rel="noopener noreferrer">Switch 官方详情<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc is-official" data-plat="Windows" href="https://aquaplus.jp/wa2ve/#premium" target="_blank" rel="noopener noreferrer">Windows 官方详情<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
@@ -2432,8 +2477,8 @@
               <li><strong>中村毅新绘烫印签名复制原画</strong>（A4 插画尺寸，附带序列号黄铜铭牌；米泽圆、生天目仁美、丸户史明、中村毅 4 人签名，数量限定部分改为亲笔签名）</li>
               <li><strong>改编原声 CD</strong>《WHITE ALBUM2 Arrange Soundtrack -Afterglow-》<span class="nowrap">（新编曲全 10 曲）</span></li>
             </ul>
-            <div class="note" data-card-note>仅 AQUAPLUS STORE 限定发售，不附带第三方店铺特典；复制原画样图当前为 NOW PRINTING</div>
-          
+            <div class="note" data-card-note>仅 AQUAPLUS STORE 发售，不附第三方店铺特典。</div>
+
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://aquaplus.jp/wa2ve/#limited" target="_blank" rel="noopener noreferrer">Switch 官方详情<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc is-official" data-plat="Windows" href="https://aquaplus.jp/wa2ve/#limited" target="_blank" rel="noopener noreferrer">Windows 官方详情<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
         </article>
@@ -2454,12 +2499,12 @@
         <div class="ft-en">NOTES &amp; SOURCE</div>
       </div>
       <ul>
-        <li>官网特典页未区分 Nintendo Switch 与 Windows 平台，但实查部分店铺区分无特典与带特典商品页，或目前仅核实到单平台带特典商品，下单须选带特典页。</li>
-        <li>官网展示的店铺特典预览图标示「画像は使用素材です」（使用素材示意图），并非最终实物效果图，成品样式、实售价与库存以各店铺公布为准。</li>
-        <li>Gamers 与 Sofmap 的中村毅新绘特典图样尚在准备中；骏河屋（A3 挂轴）与 BEEP（特制徽章）共用同一张图稿但特典品类不同。</li>
+        <li>部分店铺同时提供带特典版与无特典版，请按商品名称区分。</li>
+        <li>官网展示的店铺特典预览图标示「画像は使用素材です」（使用素材示意图），并非最终实物效果图，成品样式以实物为准。</li>
+        <li>骏河屋（A3 挂轴）与 BEEP（特制徽章）共用同一张图稿但特典品类不同。</li>
       </ul>
       <div class="footer-meta">
-        <span>信息来源：aquaplus.jp/wa2ve/ ｜ 核对日期：2026-12-28</span>
+        <span>信息来源：aquaplus.jp/wa2ve/</span>
         <span class="footer-quote">WHITE ALBUM2 — Visual Enhanced</span>
       </div>
     </div>
@@ -2467,7 +2512,7 @@
 
   <!-- Module Mode Bottom Chrome (hidden in full long PNG & on Page 04) -->
   <div id="mod-chrome-bottom" class="mod-chrome-bottom" data-module-hidden="true">
-    <span id="mod-bot-note">信息来源：aquaplus.jp/wa2ve/ ｜ 核对日期：2026-12-28</span>
+    <span id="mod-bot-note">信息来源：aquaplus.jp/wa2ve/</span>
     <span id="mod-bot-right" class="mod-bot-right">WHITE ALBUM2 Visual Enhanced</span>
   </div>
 
@@ -2492,33 +2537,34 @@
         <div class="bw-overview-stats">
           <span class="bw-stat-pill"><strong>23</strong> 家特典渠道</span>
           <span class="bw-stat-pill"><strong>22</strong> 家免费（22 卡）</span>
-          
+
           <span class="bw-stat-pill"><strong>1</strong> 家筹备中</span>
           <span class="bw-stat-pill"><strong>2</strong> 项官方特典</span>
         </div>
-        
+
       <div class="bw-quickpick">
         <div class="bw-qp-head">
           <span class="bw-qp-title">选购速览</span>
           <span class="bw-qp-ai">仅代表 AI 总结 · 非作者个人推荐</span>
         </div>
         <ul class="bw-qp-list">
-          <li><strong>冲着新绘插画买</strong>：官网归类全版本通用看 Gamers（双平台 4 款已核实，新绘「小木曾雪菜」A5 亚克力板）；豪华版限定看 Sofmap（双平台带特典已核实 ¥13,270 含税，新绘「冬马和纱」B2 挂轴），图样均待公开。</li><li><strong>偏爱大尺寸 B2 挂轴</strong>：官网归类全版本通用有蜜瓜书店、TRADER（两店双平台 4 款均已核实）及 Getchu（待直访核实）；豪华版限定另有 Sofmap 与 WonderGOO。</li><li><strong>追求豪华配置与亲签机会</strong>：豪华版（官网定价 ¥13,970）即含复制色纸（数量限定部分亲签）；想要 4 人签名复制原画与改编原声 CD 可看 AQUAPLUS 官方网店限定套装（官网定价 ¥32,780）。</li><li><strong>同类轻周边对比</strong>：A4 插画布（中京マイコン暂核 Windows 版／Bookmate、FANZA 待核）；A4 文件夹（Neowing 双平台已核／GEO 待挂直链）；贴纸（乐天 Books 暂核 Switch 版／友都八喜待核）。</li>
+          <li><strong>冲着新绘插画买</strong>：官网归类全版本通用看 Gamers；豪华版限定看 Sofmap，图样均待公开。</li><li><strong>偏爱大尺寸 B2 挂轴</strong>：官网归类全版本通用有蜜瓜书店、TRADER及 Getchu；豪华版限定另有 Sofmap 与 WonderGOO。</li><li><strong>追求豪华配置与亲签机会</strong>：豪华版（官网定价 ¥13,970）即含复制色纸（数量限定部分亲签）；想要 4 人签名复制原画与改编原声 CD 可看 AQUAPLUS 官方网店限定套装（官网定价 ¥32,780）。</li><li><strong>同类轻周边对比</strong>：A4 插画布看中京マイコン、Bookmate 和 FANZA，A4 文件夹看 Neowing 和 GEO，贴纸看乐天 Books 和友都八喜。</li>
         </ul>
       </div>
       </section>
 
       <div class="bw-section-banner">
         <h2>筛选速查 · 按平台与商品种类</h2>
-        <span>与「特典总览」数据同步，选择平台后可直接跳转对应版本的店铺商品页</span>
+        <span>按平台和版本查看特典，勾选「只看库存待核」可单独查看未确认的入口。</span>
       </div>
 
       <div class="bw-finder-controls">
         <div class="bw-search-row">
           <input id="bw-search" class="bw-search-input" type="search" placeholder="搜索店铺、商品种类或平台…">
+          <label class="bw-only-pending"><input type="checkbox" id="bw-only-pending">只看库存待核</label>
           <span id="bw-count" class="bw-count-badge">显示 25 / 25 张卡</span>
         </div>
-        
+
         <div class="bw-filter-row">
           <span class="bw-filter-label">适用平台</span>
           <div class="bw-chips" id="bw-plat-chips">
@@ -2530,12 +2576,12 @@
           <div class="bw-chips" id="bw-group-chips">
             <button type="button" class="bw-chip" data-filter-group="all" data-active="true">全部 (25)</button>
             <button type="button" class="bw-chip" data-filter-group="free">免费特典 (22 卡 / 22 家)</button>
-            
+
             <button type="button" class="bw-chip" data-filter-group="tba">筹备中 (1)</button>
             <button type="button" class="bw-chip" data-filter-group="official">官方豪华 / 先购 (2)</button>
           </div>
         </div>
-        
+
         <div class="bw-filter-row">
           <span class="bw-filter-label">商品种类</span>
           <div class="bw-chips" id="bw-cat-chips">
@@ -2545,11 +2591,11 @@
       </div>
 
       <div class="bw-grid" id="bw-finder-grid">
-        
-      <article class="bw-fcard" data-group="free" data-cat="A5 亚克力板" data-plats="Switch,Windows" data-q="gamers ゲーマーズ a5 亚克力板 中村毅新绘 a5 亚克力板「小木曾雪菜」  新绘图样准备中，待官方后续公开 switch windows">
+
+      <article class="bw-fcard" data-group="free" data-cat="A5 亚克力板" data-plats="Switch,Windows" data-q="a5 亚克力板 gamers ゲーマーズ 中村毅新绘 a5 亚克力板「小木曾雪菜」 中村毅新绘 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A5 亚克力板</span>
-          
+
           <img src="img/shop/kakioroshi.webp" alt="中村毅新绘 A5 亚克力板「小木曾雪菜」" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2557,16 +2603,16 @@
           <div class="bw-fcard-orig">ゲーマーズ</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">中村毅新绘 A5 亚克力板「小木曾雪菜」</div>
-          
-          <div class="bw-fcard-note">新绘图样准备中，待官方后续公开</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/pn/pd/10974004/" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/pn/pd/10974005/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.gamers.co.jp/pn/pd/10974006/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.gamers.co.jp/pn/pd/10974007/" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">中村毅新绘</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/pn/pd/10974004/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.gamers.co.jp/pn/pd/10974005/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.gamers.co.jp/pn/pd/10974006/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.gamers.co.jp/pn/pd/10974007/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="trader トレーダー b2 挂轴 b2 挂轴  区分带特典与无特典商品，下单须选带特典页 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="b2 挂轴 trader トレーダー b2 挂轴 区分带特典与无特典商品，下单须选带特典页 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">B2 挂轴</span>
-          
+
           <img src="img/shop/trader.webp" alt="B2 挂轴" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2574,16 +2620,16 @@
           <div class="bw-fcard-orig">トレーダー</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">B2 挂轴</div>
-          
+
           <div class="bw-fcard-note">区分带特典与无特典商品，下单须选带特典页</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://trader.co.jp/shopdetail/000000012184/trader_tvgame/page1/product/" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://trader.co.jp/shopdetail/000000012185/trader_tvgame/page1/product/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://trader.co.jp/shopdetail/000000012171/trader_pcgame/page1/product/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://trader.co.jp/shopdetail/000000012173/trader_pcgame/page1/product/" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://trader.co.jp/shopdetail/000000012184/trader_tvgame/page1/product/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://trader.co.jp/shopdetail/000000012185/trader_tvgame/page1/product/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://trader.co.jp/shopdetail/000000012171/trader_pcgame/page1/product/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://trader.co.jp/shopdetail/000000012173/trader_pcgame/page1/product/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="蜜瓜书店 メロンブックス b2 挂轴 b2 挂轴  站内另含跨店商品，下单请认准自家 b2 挂轴页 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="b2 挂轴 蜜瓜书店 メロンブックス b2 挂轴 站内另含跨店商品，下单请认准自家 b2 挂轴页 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">B2 挂轴</span>
-          
+
           <img src="img/shop/melonbooks.webp" alt="B2 挂轴" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2591,16 +2637,17 @@
           <div class="bw-fcard-orig">メロンブックス</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">B2 挂轴</div>
-          
+
           <div class="bw-fcard-note">站内另含跨店商品，下单请认准自家 B2 挂轴页</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031868" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031869" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031870" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031871" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031868" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031869" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031870" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.melonbooks.co.jp/detail/detail.php?product_id=4031871" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="getchu げっちゅ屋 b2 挂轴 b2 挂轴   switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="b2 挂轴 getchu げっちゅ屋 b2 挂轴 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">B2 挂轴</span>
-          
+
           <img src="img/shop/getchu.webp" alt="B2 挂轴" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2608,16 +2655,17 @@
           <div class="bw-fcard-orig">げっちゅ屋</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">B2 挂轴</div>
-          
-          
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.getchu.com/php/search.phtml?search_keyword=Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.getchu.com/php/search.phtml?search_keyword=Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+          <div class="bw-stock-help">库存待核 · 需在店铺确认年龄后核实。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.getchu.com/php/search.phtml?search_keyword=Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.getchu.com/php/search.phtml?search_keyword=Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A3 挂轴" data-plats="Switch,Windows" data-q="骏河屋 駿河屋 a3 挂轴 a3 挂轴  区分无特典页，须选带特典页；图稿与 beep 同图 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="A3 挂轴" data-plats="Switch,Windows" data-q="a3 挂轴 骏河屋 駿河屋 a3 挂轴 区分无特典页，须选带特典页；图稿与 beep 同图 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A3 挂轴</span>
-          
+
           <img src="img/shop/suruga-ya.webp" alt="A3 挂轴" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2625,16 +2673,17 @@
           <div class="bw-fcard-orig">駿河屋</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">A3 挂轴</div>
-          
+
           <div class="bw-fcard-note">区分无特典页，须选带特典页；图稿与 BEEP 同图</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.suruga-ya.jp/product/detail/109005404" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.suruga-ya.jp/product/detail/109005403" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.suruga-ya.jp/product/detail/145085458" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.suruga-ya.jp/product/detail/145085459" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.suruga-ya.jp/product/detail/109005404" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.suruga-ya.jp/product/detail/109005403" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.suruga-ya.jp/product/detail/145085458" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.suruga-ya.jp/product/detail/145085459" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A5 亚克力板" data-plats="Switch,Windows" data-q="seven net セブンネットショッピング a5 亚克力板 a5 亚克力板  区分带特典与无特典商品，下单须选带特典页 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="A5 亚克力板" data-plats="Switch,Windows" data-q="a5 亚克力板 seven net セブンネットショッピング a5 亚克力板 区分带特典与无特典商品，下单须选带特典页 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A5 亚克力板</span>
-          
+
           <img src="img/shop/7net.webp" alt="A5 亚克力板" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2642,16 +2691,16 @@
           <div class="bw-fcard-orig">セブンネットショッピング</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">A5 亚克力板</div>
-          
+
           <div class="bw-fcard-note">区分带特典与无特典商品，下单须选带特典页</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://7net.omni7.jp/detail/2190056740" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://7net.omni7.jp/detail/2190056741" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://7net.omni7.jp/detail/2190056742" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://7net.omni7.jp/detail/2190056743" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://7net.omni7.jp/detail/2190056740" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://7net.omni7.jp/detail/2190056741" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://7net.omni7.jp/detail/2190056742" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://7net.omni7.jp/detail/2190056743" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 插画布" data-plats="Switch,Windows" data-q="bookmate ブックメイト a4 插画布 a4 插画布   switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="A4 插画布" data-plats="Switch,Windows" data-q="a4 插画布 bookmate ブックメイト a4 插画布 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 插画布</span>
-          
+
           <img src="img/shop/bookmate.webp" alt="A4 插画布" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2659,16 +2708,17 @@
           <div class="bw-fcard-orig">ブックメイト</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">A4 插画布</div>
-          
-          
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://bookmate-net.com/ec/search?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://bookmate-net.com/ec/search?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+          <div class="bw-stock-help">库存待核 · 需在店铺确认年龄后核实。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://bookmate-net.com/ec/search?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://bookmate-net.com/ec/search?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 插画布" data-plats="Switch,Windows" data-q="fanza 网店 fanza通販 a4 插画布 a4 插画布   switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="A4 插画布" data-plats="Switch,Windows" data-q="a4 插画布 fanza 网店 fanza通販 a4 插画布 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 插画布</span>
-          
+
           <img src="img/shop/fanza.webp" alt="A4 插画布" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2676,16 +2726,17 @@
           <div class="bw-fcard-orig">FANZA通販</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">A4 插画布</div>
-          
-          
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.dmm.co.jp/search/=/searchstr=WHITE%20ALBUM2%20Visual%20Enhanced/limit=30/sort=rankprofile" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.dmm.co.jp/search/=/searchstr=WHITE%20ALBUM2%20Visual%20Enhanced/limit=30/sort=rankprofile" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+          <div class="bw-stock-help">库存待核 · 需在店铺确认年龄后核实。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.dmm.co.jp/search/=/searchstr=WHITE%20ALBUM2%20Visual%20Enhanced/limit=30/sort=rankprofile" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.dmm.co.jp/search/=/searchstr=WHITE%20ALBUM2%20Visual%20Enhanced/limit=30/sort=rankprofile" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 插画布" data-plats="Windows,Switch" data-q="中京マイコン 中京マイコン a4 插画布 a4 插画布  区分无特典页；目前仅核实 windows 版，switch 版待核实 windows switch">
+      <article class="bw-fcard" data-group="free" data-cat="A4 插画布" data-plats="Windows,Switch" data-q="a4 插画布 中京マイコン 中京マイコン a4 插画布 请选带特典版。 windows switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 插画布</span>
-          
+
           <img src="img/shop/chukyo-my.webp" alt="A4 插画布" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2693,16 +2744,17 @@
           <div class="bw-fcard-orig">中京マイコン</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">A4 插画布</div>
-          
-          <div class="bw-fcard-note">区分无特典页；目前仅核实 Windows 版，Switch 版待核实</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://chukyo-my.com/products/detail/395" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://chukyo-my.com/products/detail/394" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 待核实</span></div>
+
+          <div class="bw-fcard-note">请选带特典版。</div>
+          <div class="bw-stock-help">库存待核 · 需在店铺确认年龄后核实。未找到该平台的特典商品直链，适用版本待核。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://chukyo-my.com/products/detail/395" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://chukyo-my.com/products/detail/394" target="_blank" rel="noopener noreferrer" title="需在店铺确认年龄后核实" data-stock="pending">Windows 普通版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Switch<span class="bw-check">待核</span></span></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch,Windows" data-q="geo ゲオ a4 透明文件夹 a4 透明文件夹  官网暂未挂出本作直达预约页 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch,Windows" data-q="a4 透明文件夹 geo ゲオ a4 透明文件夹 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
-          
+
           <img src="img/shop/geo.webp" alt="A4 透明文件夹" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2710,16 +2762,17 @@
           <div class="bw-fcard-orig">ゲオ</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">A4 透明文件夹</div>
-          
-          <div class="bw-fcard-note">官网暂未挂出本作直达预约页</div>
-          <div class="bw-plat-bar"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 暂未挂直链</span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 暂未挂直链</span></div>
+
+
+          <div class="bw-stock-help">库存待核 · 未找到该平台的特典商品直链，适用版本待核。</div>
+            <div class="bw-plat-bar"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Switch<span class="bw-check">待核</span></span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch,Windows" data-q="neowing neowing a4 透明文件夹 a4 透明文件夹   switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch,Windows" data-q="a4 透明文件夹 neowing neowing a4 透明文件夹 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
-          
+
           <img src="img/shop/neowing.webp" alt="A4 透明文件夹" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2727,16 +2780,16 @@
           <div class="bw-fcard-orig">Neowing</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">A4 透明文件夹</div>
-          
-          
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/APAQ-12113" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BYA5A" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.neowing.co.jp/product/APAQ-12115" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.neowing.co.jp/product/APAQ-12116" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/APAQ-12113" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BYA5A" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.neowing.co.jp/product/APAQ-12115" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.neowing.co.jp/product/APAQ-12116" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="贴纸" data-plats="Switch,Windows" data-q="友都八喜 ヨドバシカメラ 贴纸 贴纸   switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="贴纸" data-plats="Switch,Windows" data-q="贴纸 友都八喜 ヨドバシカメラ 贴纸 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">贴纸</span>
-          
+
           <img src="img/shop/yodobashi.webp" alt="贴纸" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2744,16 +2797,17 @@
           <div class="bw-fcard-orig">ヨドバシカメラ</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">贴纸</div>
-          
-          
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.yodobashi.com/?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.yodobashi.com/?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+          <div class="bw-stock-help">库存待核 · 连接失败，未能读取库存。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.yodobashi.com/?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="连接失败，未能读取库存" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.yodobashi.com/?word=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="连接失败，未能读取库存" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="贴纸" data-plats="Switch,Windows" data-q="乐天 books 楽天ブックス 贴纸 贴纸  switch 普通版、豪华版均须选限定特典页，windows 版待核实 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="贴纸" data-plats="Switch,Windows" data-q="贴纸 乐天 books 楽天ブックス 贴纸 选乐天 books 限定特典版。 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">贴纸</span>
-          
+
           <img src="img/shop/rakuten.webp" alt="贴纸" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2761,16 +2815,17 @@
           <div class="bw-fcard-orig">楽天ブックス</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">贴纸</div>
-          
-          <div class="bw-fcard-note">Switch 普通版、豪华版均须选限定特典页，Windows 版待核实</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/rb/18960299/" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/rb/18960298/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 待核实</span></div>
+
+          <div class="bw-fcard-note">选乐天 Books 限定特典版。</div>
+          <div class="bw-stock-help">库存待核 · 网店仅找到 Switch 版对应特典。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/rb/18960299/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://books.rakuten.co.jp/rb/18960298/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="网店仅找到 Switch 版对应特典" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="徽章" data-plats="Switch,Windows" data-q="お宝創庫集团 お宝創庫グループ 徽章 徽章（57 mm）  目前仅核实 switch 普通版与豪华版带徽章，windows 版待核实 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="徽章" data-plats="Switch,Windows" data-q="徽章 お宝創庫集团 お宝創庫グループ 徽章（57 mm） 日本国内运费 550 日元起。 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章</span>
-          
+
           <img src="img/shop/otakarasouko.webp" alt="徽章（57 mm）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2778,16 +2833,17 @@
           <div class="bw-fcard-orig">お宝創庫グループ</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">徽章（57 mm）</div>
-          
-          <div class="bw-fcard-note">目前仅核实 Switch 普通版与豪华版带徽章，Windows 版待核实</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shopdetail/000000868488/" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shopdetail/000000868487/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 待核实</span></div>
+
+          <div class="bw-fcard-note">日本国内运费 550 日元起。</div>
+          <div class="bw-stock-help">库存待核 · 网店仅找到 Switch 版对应特典。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shopdetail/000000868488/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shopdetail/000000868487/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="网店仅找到 Switch 版对应特典" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="徽章" data-plats="Switch,Windows" data-q="beep beep 徽章 beep 特制徽章  官网暂未挂直达预约页；图稿与骏河屋同图 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="徽章" data-plats="Switch,Windows" data-q="徽章 beep beep beep 特制徽章 与骏河屋共用图稿。 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章</span>
-          
+
           <img src="img/shop/beep.webp" alt="BEEP 特制徽章" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2795,16 +2851,17 @@
           <div class="bw-fcard-orig">BEEP</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">BEEP 特制徽章</div>
-          
-          <div class="bw-fcard-note">官网暂未挂直达预约页；图稿与骏河屋同图</div>
-          <div class="bw-plat-bar"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 暂未挂直链</span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 暂未挂直链</span></div>
+
+          <div class="bw-fcard-note">与骏河屋共用图稿。</div>
+          <div class="bw-stock-help">库存待核 · 未找到该平台的特典商品直链，适用版本待核。</div>
+            <div class="bw-plat-bar"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Switch<span class="bw-check">待核</span></span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="透明杯垫" data-plats="Switch,Windows" data-q="日亚 amazon.co.jp 透明杯垫 透明杯垫  须选【amazon.co.jp限定】页（双平台豪华版已核实，普通版待核实） switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="透明杯垫" data-plats="Switch,Windows" data-q="透明杯垫 日亚 amazon.co.jp 透明杯垫 选【amazon.co.jp限定】透明杯垫版。 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">透明杯垫</span>
-          
+
           <img src="img/shop/amazon.webp" alt="透明杯垫" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2812,16 +2869,16 @@
           <div class="bw-fcard-orig">Amazon.co.jp</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">透明杯垫</div>
-          
-          <div class="bw-fcard-note">须选【Amazon.co.jp限定】页（双平台豪华版已核实，普通版待核实）</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HX9F4SYY" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 普通版待核</span><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.amazon.co.jp/dp/B0HX9FJNSY" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 普通版待核</span></div>
+
+          <div class="bw-fcard-note">选【Amazon.co.jp限定】透明杯垫版。</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HX9F4SYY" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HX981CWG" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.amazon.co.jp/dp/B0HX9FJNSY" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.amazon.co.jp/dp/B0HX9BMD7Z" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="卡套" data-plats="Switch,Windows" data-q="amiami あみあみ 卡套 卡套  须选带特典商品页（官网检索页可见双平台 4 款） switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="卡套" data-plats="Switch,Windows" data-q="卡套 amiami あみあみ 卡套 选带特典版。 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">卡套</span>
-          
+
           <img src="img/shop/amiami.webp" alt="卡套" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2829,16 +2886,17 @@
           <div class="bw-fcard-orig">あみあみ</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">卡套</div>
-          
-          <div class="bw-fcard-note">须选带特典商品页（官网检索页可见双平台 4 款）</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://slist.amiami.jp/top/search/list?s_st_list_preorder_available=1&amp;s_st_list_store_bonus=1&amp;s_sortkey=&amp;s_keywords=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 检索页<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://slist.amiami.jp/top/search/list?s_st_list_preorder_available=1&amp;s_st_list_store_bonus=1&amp;s_sortkey=&amp;s_keywords=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 检索页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">选带特典版。</div>
+          <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://slist.amiami.jp/top/search/list?s_st_list_preorder_available=1&amp;s_st_list_store_bonus=1&amp;s_sortkey=&amp;s_keywords=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://slist.amiami.jp/top/search/list?s_st_list_preorder_available=1&amp;s_st_list_store_bonus=1&amp;s_sortkey=&amp;s_keywords=WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 检索页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="亚克力卡" data-plats="Windows,Switch" data-q="びっく宝島 よろずやショップびっく宝島 亚克力卡 亚克力卡  须选带特典页，保证至 2 月上旬；windows 已核实，switch 待核实 windows switch">
+      <article class="bw-fcard" data-group="free" data-cat="亚克力卡" data-plats="Windows,Switch" data-q="亚克力卡 びっく宝島 よろずやショップびっく宝島 亚克力卡 选带特典版。 windows switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力卡</span>
-          
+
           <img src="img/shop/beak-takarajima.webp" alt="亚克力卡" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2846,16 +2904,17 @@
           <div class="bw-fcard-orig">よろずやショップびっく宝島</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">亚克力卡</div>
-          
-          <div class="bw-fcard-note">须选带特典页，保证至 2 月上旬；Windows 已核实，Switch 待核实</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007553/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007552/" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 待核实</span></div>
+
+          <div class="bw-fcard-note">选带特典版。</div>
+          <div class="bw-stock-help">店铺标注的特典保证期限为 2 月上旬。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007553/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007552/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007550/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007549/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="塑料卡" data-plats="Windows,Switch" data-q="古川电气网店 古川電気web shop 塑料卡 塑料卡  区分无特典页；目前仅核实 windows 版，switch 版待核实 windows switch">
+      <article class="bw-fcard" data-group="free" data-cat="塑料卡" data-plats="Windows,Switch" data-q="塑料卡 古川电气网店 古川電気web shop 塑料卡 选带特典版。 windows switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">塑料卡</span>
-          
+
           <img src="img/shop/furukawadenki.webp" alt="塑料卡" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2863,16 +2922,17 @@
           <div class="bw-fcard-orig">古川電気WEB SHOP</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">塑料卡</div>
-          
-          <div class="bw-fcard-note">区分无特典页；目前仅核实 Windows 版，Switch 版待核实</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.furukawadenki.net/catalogue/win-ban-white-album2-visual-enhanced-puremiamuedeishiyon_14539/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.furukawadenki.net/catalogue/win-ban-white-album2-visual-enhanced-tong-chang-ban_14538/" target="_blank" rel="noopener noreferrer">Windows 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 待核实</span></div>
+
+          <div class="bw-fcard-note">选带特典版。</div>
+          <div class="bw-stock-help">库存待核 · 网店仅找到 Windows 版对应特典。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.furukawadenki.net/catalogue/win-ban-white-album2-visual-enhanced-puremiamuedeishiyon_14539/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.furukawadenki.net/catalogue/win-ban-white-album2-visual-enhanced-tong-chang-ban_14538/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 普通版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="网店仅找到 Windows 版对应特典" data-stock="pending">Switch<span class="bw-check">待核</span></span></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="sofmap ソフマップ b2 挂轴 中村毅新绘 b2 挂轴「冬马和纱」  区分无特典页（带特典实查 ¥13,270 含税）；新绘图样待公开 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="b2 挂轴 sofmap ソフマップ 中村毅新绘 b2 挂轴「冬马和纱」 中村毅新绘，选带特典豪华版。 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">B2 挂轴</span>
-          
+
           <img src="img/shop/kakioroshi.webp" alt="中村毅新绘 B2 挂轴「冬马和纱」" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2880,16 +2940,17 @@
           <div class="bw-fcard-orig">ソフマップ</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">中村毅新绘 B2 挂轴「冬马和纱」</div>
-          
-          <div class="bw-fcard-note">区分无特典页（带特典实查 ¥13,270 含税）；新绘图样待公开</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://a.sofmap.com/product_detail.aspx?sku=80054903" target="_blank" rel="noopener noreferrer">Switch 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://a.sofmap.com/product_detail.aspx?sku=80054902" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">中村毅新绘，选带特典豪华版。</div>
+          <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://a.sofmap.com/product_detail.aspx?sku=80054903" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://a.sofmap.com/product_detail.aspx?sku=80054902" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Windows 豪华版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="wondergoo wondergoo b2 挂轴 b2 挂轴  检索页可见双平台带特典豪华版，下单须选带特典页 switch windows">
+      <article class="bw-fcard" data-group="free" data-cat="B2 挂轴" data-plats="Switch,Windows" data-q="b2 挂轴 wondergoo wondergoo b2 挂轴 选带特典豪华版。新星堂网店 15,070 日元，含 1,100 日元包装费。 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">B2 挂轴</span>
-          
+
           <img src="img/shop/wondergoo.webp" alt="B2 挂轴" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2897,16 +2958,16 @@
           <div class="bw-fcard-orig">WonderGOO</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">B2 挂轴</div>
-          
-          <div class="bw-fcard-note">检索页可见双平台带特典豪华版，下单须选带特典页</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://shinseidowondergoo.com/search?type=product&amp;options%5Bprefix%5D=last&amp;options%5Bunavailable_products%5D=last&amp;q=%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E7%89%B9%E5%85%B8+WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Switch 豪华版检索<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://shinseidowondergoo.com/search?type=product&amp;options%5Bprefix%5D=last&amp;options%5Bunavailable_products%5D=last&amp;q=%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E7%89%B9%E5%85%B8+WHITE+ALBUM2+Visual+Enhanced" target="_blank" rel="noopener noreferrer">Windows 豪华版检索<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">选带特典豪华版。新星堂网店 15,070 日元，含 1,100 日元包装费。</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://shinseidowondergoo.com/products/a996802270382" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://shinseidowondergoo.com/products/a996802270351" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="QUO 预付卡" data-plats="Windows,Switch" data-q="アリスネット pcショップ アリスネット quo 预付卡 quo 预付卡  目前仅核实 windows 豪华版带特典（jan: 4996802270351），switch 版待核实 windows switch">
+      <article class="bw-fcard" data-group="free" data-cat="QUO 预付卡" data-plats="Windows,Switch" data-q="quo 预付卡 アリスネット pcショップ アリスネット quo 预付卡 windows 豪华版（jan 4996802270351） windows switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">QUO 预付卡</span>
-          
+
           <img src="img/shop/alicenet.webp" alt="QUO 预付卡" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2914,16 +2975,17 @@
           <div class="bw-fcard-orig">PCショップ アリスネット</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">QUO 预付卡</div>
-          
-          <div class="bw-fcard-note">目前仅核实 Windows 豪华版带特典（JAN: 4996802270351），Switch 版待核实</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.alice-kobe.com/shopdetail/000000016887/" target="_blank" rel="noopener noreferrer">Windows 豪华版<span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 待核实</span></div>
+
+          <div class="bw-fcard-note">Windows 豪华版（JAN 4996802270351）</div>
+          <div class="bw-stock-help">库存待核 · 未找到该平台的特典商品直链，适用版本待核。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-pc" data-plat="Windows" href="https://www.alice-kobe.com/shopdetail/000000016887/" target="_blank" rel="noopener noreferrer" data-stock="available">Windows 豪华版<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="未找到该平台的特典商品直链，适用版本待核" data-stock="pending">Switch<span class="bw-check">待核</span></span></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="tba" data-cat="待公布" data-plats="Switch,Windows" data-q="lammtarra 秋叶原 ラムタラメディアワールドアキバ 待公布 特典内容筹备中（适用版本未定）   switch windows">
+      <article class="bw-fcard" data-group="tba" data-cat="待公布" data-plats="Switch,Windows" data-q="待公布 lammtarra 秋叶原 ラムタラメディアワールドアキバ 特典内容筹备中（适用版本未定） switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">待公布</span>
-          
+
           <img src="img/shop/lammtarra.webp" alt="特典内容筹备中（适用版本未定）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2931,16 +2993,17 @@
           <div class="bw-fcard-orig">ラムタラメディアワールドアキバ</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">特典内容筹备中（适用版本未定）</div>
-          
-          
-          <div class="bw-plat-bar"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 筹备中</span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows">Windows 筹备中</span></div>
+
+
+          <div class="bw-stock-help">库存待核 · 官网未明确特典适用版本。</div>
+            <div class="bw-plat-bar"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch" title="官网未明确特典适用版本" data-stock="pending">Switch<span class="bw-check">待核</span></span><span class="bw-plat-pill plat-pc is-coming-soon" data-plat="Windows" title="官网未明确特典适用版本" data-stock="pending">Windows<span class="bw-check">待核</span></span></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="豪华版套装" data-plats="Switch,Windows" data-q="aquaplus 官方 アクアプラス 豪华版套装 premium edition（官网定价 ¥13,970 含税） 新绘特制包装盒（官网同捆示意图展示为 nintendo switch 版）；米泽圆＆生天目仁美 烫印签名复制色纸（数量限定部分改为亲笔签名）；视觉图册（收录大量历年绘制插画）；15 周年 live fes 改期公演影像：dvd 2 枚＆blu-ray disc 2 枚（收录昼夜两场，另收录出演者专为本碟录制的演后访谈；dvd 与 bd 内容相同）；实体版游戏本体（nintendo switch / windows 任选平台） 一般实体渠道发行，实售价格与是否叠加店铺特典以所选店铺商品页为准（如 sofmap 带特典实查 ¥13,270 含税） switch windows">
+      <article class="bw-fcard" data-group="official" data-cat="豪华版套装" data-plats="Switch,Windows" data-q="豪华版套装 aquaplus 官方 アクアプラス premium edition（官网定价 ¥13,970 含税） 新绘特制包装盒（官网同捆示意图展示为 nintendo switch 版）；米泽圆＆生天目仁美 烫印签名复制色纸（数量限定部分改为亲笔签名）；视觉图册（收录大量历年绘制插画）；15 周年 live fes 改期公演影像：dvd 2 枚＆blu-ray disc 2 枚（收录昼夜两场，另收录出演者专为本碟录制的演后访谈；dvd 与 bd 内容相同）；实体版游戏本体（nintendo switch / windows 任选平台） switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">豪华版套装</span>
-          
+
           <img src="img/included.webp" alt="Premium Edition（官网定价 ¥13,970 含税）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2949,15 +3012,15 @@
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">Premium Edition（官网定价 ¥13,970 含税）</div>
           <div class="bw-fcard-specs">新绘特制包装盒（官网同捆示意图展示为 Nintendo Switch 版）；米泽圆＆生天目仁美 烫印签名复制色纸（数量限定部分改为亲笔签名）；视觉图册（收录大量历年绘制插画）；15 周年 Live Fes 改期公演影像：DVD 2 枚＆Blu-ray Disc 2 枚（收录昼夜两场，另收录出演者专为本碟录制的演后访谈；DVD 与 BD 内容相同）；实体版游戏本体（Nintendo Switch / Windows 任选平台）</div>
-          <div class="bw-fcard-note">一般实体渠道发行，实售价格与是否叠加店铺特典以所选店铺商品页为准（如 Sofmap 带特典实查 ¥13,270 含税）</div>
+
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://aquaplus.jp/wa2ve/#premium" target="_blank" rel="noopener noreferrer">Switch 官方详情<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc is-official" data-plat="Windows" href="https://aquaplus.jp/wa2ve/#premium" target="_blank" rel="noopener noreferrer">Windows 官方详情<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="限定套装" data-plats="Switch,Windows" data-q="aquaplus 官方网店 aquaplus store 限定套装 aquaplus limited set（官网定价 ¥32,780 含税） 包含 premium edition 全部内容（同捆复制色纸同样具备亲笔签名机会）；中村毅新绘烫印签名复制原画（a4 插画尺寸，附带序列号黄铜铭牌；米泽圆、生天目仁美、丸户史明、中村毅 4 人签名，数量限定部分改为亲笔签名）；改编原声 cd《white album2 arrange soundtrack -afterglow-》（新编曲全 10 曲） 仅 aquaplus store 限定发售，不附带第三方店铺特典；复制原画样图当前为 now printing switch windows">
+      <article class="bw-fcard" data-group="official" data-cat="限定套装" data-plats="Switch,Windows" data-q="限定套装 aquaplus 官方网店 aquaplus store aquaplus limited set（官网定价 ¥32,780 含税） 包含 premium edition 全部内容（同捆复制色纸同样具备亲笔签名机会）；中村毅新绘烫印签名复制原画（a4 插画尺寸，附带序列号黄铜铭牌；米泽圆、生天目仁美、丸户史明、中村毅 4 人签名，数量限定部分改为亲笔签名）；改编原声 cd《white album2 arrange soundtrack -afterglow-》（新编曲全 10 曲） 仅 aquaplus store 发售，不附第三方店铺特典。 switch windows">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">限定套装</span>
-          
+
           <img src="img/now_printing.webp" alt="AQUAPLUS Limited Set（官网定价 ¥32,780 含税）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2966,28 +3029,25 @@
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">AQUAPLUS Limited Set（官网定价 ¥32,780 含税）</div>
           <div class="bw-fcard-specs">包含 Premium Edition 全部内容（同捆复制色纸同样具备亲笔签名机会）；中村毅新绘烫印签名复制原画（A4 插画尺寸，附带序列号黄铜铭牌；米泽圆、生天目仁美、丸户史明、中村毅 4 人签名，数量限定部分改为亲笔签名）；改编原声 CD《WHITE ALBUM2 Arrange Soundtrack -Afterglow-》（新编曲全 10 曲）</div>
-          <div class="bw-fcard-note">仅 AQUAPLUS STORE 限定发售，不附带第三方店铺特典；复制原画样图当前为 NOW PRINTING</div>
+          <div class="bw-fcard-note">仅 AQUAPLUS STORE 发售，不附第三方店铺特典。</div>
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://aquaplus.jp/wa2ve/#limited" target="_blank" rel="noopener noreferrer">Switch 官方详情<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-pc is-official" data-plat="Windows" href="https://aquaplus.jp/wa2ve/#limited" target="_blank" rel="noopener noreferrer">Windows 官方详情<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
       </div>
-      
+
       <div class="bw-unverified-box">
-        <strong>链接核验状态提醒（核对日期：2026-12-28）</strong>
-        <ul>
-          <li><strong>AmiAmi（4 款商品详情直链）</strong>：官网已提供带特典检索入口并可见 Switch / Windows 普通版与豪华版共 4 款，各商品详情直链待核实</li><li><strong>GEO</strong>：厂商已列出特典品项但仅挂首页；店铺首页直访返回 403，尚未核实本作直达商品页</li><li><strong>BEEP / Lammtarra 秋叶原</strong>：厂商仅挂首页，BEEP 站内暂未找到本作直达页；Lammtarra 品项与适用版本仍为「企画中（未定）」</li><li><strong>友都八喜（ヨドバシカメラ）</strong>：厂商已列出贴纸特典；店铺检索页实测超时，具体带特典商品详情待核实</li><li><strong>Getchu / Bookmate / FANZA 网店</strong>：厂商已列出对应特典；店铺入口均停在年龄确认页，具体平台与带特典商品详情待直访核实</li><li><strong>中京マイコン / アリスネット / 古川电气网店 / びっく宝島（Switch 版）</strong>：四家均已核实 Windows 版带特典直页（中京 394/395、アリスネット 000000016887、古川 _14538/_14539、びっく宝島 000000007552/7553），Switch 版带特典商品仍待核实</li><li><strong>乐天 Books / お宝創庫集团（Windows 版）</strong>：两家均已核实 Switch 普通版与豪华版带特典直页（乐天 Books 18960298/18960299、お宝創庫 000000868487/868488），Windows 版带特典商品仍待核实</li><li><strong>日亚（双平台普通版）</strong>：已核实双平台豪华版杯垫直页（Switch: B0HX9F4SYY / Windows: B0HX9FJNSY），两平台普通版杯垫商品详情仍待核实</li><li><strong>WonderGOO（双平台商品直页）</strong>：检索页可见双平台带特典豪华版，抽查两条商品直页均返回 429</li><li><strong>AQUAPLUS STORE（限定套装下单入口）</strong>：限定套装规格与官网定价（¥32,780 含税）已由厂商页确认，官方网店实际下单入口实测超时待核实</li>
-        </ul>
+        <strong>库存核对说明 · 2026-12-30</strong><ul><li>「待核」入口可打开原链接自行确认。链接失效或访问受限均不代表缺货。</li><li>购买前请核对商品标题、平台、版本和特典款式。</li></ul>
       </div>
     </div>
   </div>
 
-  
+
   <div id="bw-view-downloads" class="bw-view">
     <div class="bw-downloads">
       <div class="bw-dl-header">
         <div>
           <h2>宣传图下载 · 完整长图与分模块套图</h2>
-          <p>适合转发保存的完整一图流长图，以及按板块独立排版的套图（点击图片可放大预览）</p>
+          <p>分享图汇总店铺、特典和适用平台。点击图片可放大预览。</p>
         </div>
         <div class="bw-chips" id="bw-dl-chips">
           <button type="button" class="bw-chip" data-dl-filter="all" data-active="true">全部 (5)</button>
@@ -2996,46 +3056,46 @@
         </div>
       </div>
 
-      
+
       <div class="bw-gallery-card" data-dl-kind="long">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag">完整长图</span>WHITE ALBUM2 Visual Enhanced · 完整一图流长图</span>
-          <a class="bw-link-btn" href="wa2ve-shop-bonus-long.webp" download>下载完整长图</a>
+          <a class="bw-link-btn" href="wa2ve-share-shop-bonus-long.webp" download>下载完整长图</a>
         </div>
-        <img src="wa2ve-shop-bonus-long.webp" alt="WHITE ALBUM2 Visual Enhanced 店铺特典完整长图" loading="lazy">
+        <img src="wa2ve-share-shop-bonus-long.webp" alt="WHITE ALBUM2 Visual Enhanced 店铺特典完整长图" loading="lazy">
       </div>
 
-      
+
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 01 / 04</span>主题介绍与选购速览</span>
-          <a class="bw-link-btn" href="modules/01-overview.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/01-share-overview.webp" download>下载此页</a>
         </div>
-        <img src="modules/01-overview.webp" alt="主题介绍与选购速览" loading="lazy">
+        <img src="modules/01-share-overview.webp" alt="主题介绍与选购速览" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 02 / 04</span>全版本通用店铺特典（19 家）</span>
-          <a class="bw-link-btn" href="modules/02-shop-original-bonus.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/02-share-shop-original-bonus.webp" download>下载此页</a>
         </div>
-        <img src="modules/02-shop-original-bonus.webp" alt="全版本通用店铺特典（19 家）" loading="lazy">
+        <img src="modules/02-share-shop-original-bonus.webp" alt="全版本通用店铺特典（19 家）" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
-          <span><span class="bw-dl-tag is-mod">分模块套图 03 / 04</span>豪华版限定特典（3 家）与筹备中店铺（1 家）</span>
-          <a class="bw-link-btn" href="modules/03-edition-exclusive.webp" download>下载此页</a>
+          <span><span class="bw-dl-tag is-mod">分模块套图 03 / 04</span>豪华版限定特典（3 家）与其他店铺（1 家）</span>
+          <a class="bw-link-btn" href="modules/03-share-edition-exclusive.webp" download>下载此页</a>
         </div>
-        <img src="modules/03-edition-exclusive.webp" alt="豪华版限定特典（3 家）与筹备中店铺（1 家）" loading="lazy">
+        <img src="modules/03-share-edition-exclusive.webp" alt="豪华版限定特典（3 家）与其他店铺（1 家）" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 04 / 04</span>官方限定版本套装与备注来源</span>
-          <a class="bw-link-btn" href="modules/04-official-editions-and-notes.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/04-share-official-editions-and-notes.webp" download>下载此页</a>
         </div>
-        <img src="modules/04-official-editions-and-notes.webp" alt="官方限定版本套装与备注来源" loading="lazy">
+        <img src="modules/04-share-official-editions-and-notes.webp" alt="官方限定版本套装与备注来源" loading="lazy">
       </div>
     </div>
   </div>
@@ -3109,6 +3169,8 @@
   var activePlat = 'all';
   var activeGroup = 'all';
   var activeCat = 'all';
+  var pendingFilter = document.getElementById('bw-only-pending');
+  if (pendingFilter) pendingFilter.addEventListener('change', applyFilter);
   var searchInput = document.getElementById('bw-search');
   var countEl = document.getElementById('bw-count');
   var cards = Array.from(document.querySelectorAll('.bw-fcard'));
@@ -3142,7 +3204,14 @@
       var okG = activeGroup === 'all' || c.dataset.group === activeGroup;
       var okC = activeCat === 'all' || c.dataset.cat === activeCat;
       var okQ = !q || (c.dataset.q || '').indexOf(q) !== -1;
-      var vis = okP && okG && okC && okQ;
+      var onlyPending = pendingFilter && pendingFilter.checked;
+      var matching = false;
+      c.querySelectorAll('.bw-plat-pill').forEach(function (pill) {
+        var platformMatches = activePlat === 'all' || pill.dataset.plat === activePlat;
+        pill.hidden = onlyPending && (!platformMatches || pill.dataset.stock !== 'pending');
+        if (!pill.hidden && platformMatches) matching = true;
+      });
+      var vis = okP && okG && okC && okQ && (!onlyPending || matching);
       c.style.display = vis ? '' : 'none';
       if (vis) {
         shown++;

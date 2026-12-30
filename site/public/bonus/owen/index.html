@@ -1867,6 +1867,27 @@
   }
 </style>
 
+<style data-bonus-stock-style>.bw-stock-note{flex:1 1 100%;width:100%;font-size:12px;line-height:1.5;color:#b9c5de;max-width:100%}.bw-stock-note strong{color:#eef2ff}.bonus-stock-summary{margin:12px auto 0;padding:9px 14px;border-radius:10px;border:1px solid rgba(128,140,160,.35);background:rgba(128,140,160,.12);font-size:12.5px;line-height:1.6;color:inherit;text-align:left;max-width:100%;box-sizing:border-box}.bonus-stock-summary strong{font-weight:800}@media(max-width:640px){.bw-stock-note{width:100%;font-size:11.5px}.bonus-stock-summary{font-size:12px;padding:8px 10px}}</style>
+<style>
+  .bw-plat-pill { max-width:100%; white-space:normal; overflow-wrap:anywhere; }
+  .bw-plat-row-pills, .bw-fcard, .bw-fcard-body { min-width:0; }
+  .bw-plat-pill .bw-check { flex:none; font-size:.93em; font-weight:800; line-height:1.35; color:#ffe091; border-left:1px solid #ffd56b66; padding-left:.4em; margin-left:.15em; }
+  .bw-plat-pill[data-stock="broken"] .bw-check { color:#ffb5bb; border-color:#ff909b66; }
+  .bw-stock-help { color:#f6d795; font-size:12px; line-height:1.55; margin-top:5px; }
+  .folio .bw-stock-help { font-size:18px; margin-top:8px; }
+  .bw-only-pending { display:inline-flex; align-items:center; gap:6px; color:#ffdf93; font-size:13px; cursor:pointer; padding:5px 0; }
+  .bw-only-pending input { width:16px; height:16px; margin:0; accent-color:#ffdb78; }
+  .bw-fcard .bw-plat-pill[hidden], .bw-plat-shop-row:not(:has(.bw-plat-pill:not([hidden]))) { display:none; }
+  body:has(#bw-view-downloads.active) .bw-stock-note { display:none; }
+  #bw-canvas-box .bonus-stock-summary { background:#17233d; color:#eef3ff; font-size:18px; margin:0 auto 12px; width:96%; position:relative; z-index:3; }
+  #bw-canvas-box .bw-stock-help { font-size:17px; }
+  .bw-plat-pill[data-stock="available"] .bw-check { color:#a8f5c2; border-color:#8fceaa66; }
+  .bw-plat-pill[data-stock="unavailable"] .bw-check { color:#ffb5bb; border-color:#ff909b66; }
+  .bw-plat-pill.is-coming-soon[data-stock] { color:#ccd5ed; }
+  .bw-plat-pill { flex-wrap:wrap; }
+  #bw-canvas-box .bw-plat-pill { font-size:15px; }
+  .bw-plat-shop-row:not(:has(.bw-plat-pill:not([hidden]))) { display:none; }
+ </style>
 </head>
 <body>
 
@@ -1881,6 +1902,8 @@
       <button type="button" class="bw-tab" role="tab" data-view="finder" aria-selected="false">筛选速查 (13)</button>
       <button type="button" class="bw-tab" role="tab" data-view="downloads" aria-selected="false">图片下载 (5)</button>
     </div>
+
+    <div class="bw-stock-note" data-bonus-stock-note>库存核对 2026-12-30　可预约或购买 6 · 暂缺 3 · 待核 3 · 链接失效 0</div>
   </div>
 </header>
 <div class="bw-stage-wrap">
@@ -1895,7 +1918,7 @@
         <img class="mod-top-logo" src="img/official/logo_s.webp" alt="大秽官方徽标" />
         <div class="mod-top-titles">
           <div class="mod-top-game">Nintendo Switch《大秽》（大穢）店铺特典全览</div>
-          <div class="mod-top-sub">2026年12月24日已发售 · Nintendo Switch · 数据核对截至 2026-12-28</div>
+          <div class="mod-top-sub">2026年12月24日已发售 · Nintendo Switch</div>
         </div>
       </div>
       <div id="mod-page-pill" class="mod-page-pill">01 / 04</div>
@@ -1903,6 +1926,7 @@
 
     <!-- ==================== MODULE 01: OVERVIEW & QUICK PICKS ==================== -->
     <section class="hero-module" data-module="01-overview" data-module-title="作品总览与选购速览" data-module-cover="true">
+<div class="bonus-stock-summary" data-bonus-stock-summary><strong>库存状态说明</strong>　2026-12-30 按网址去重，共 12 个购买及查询入口。可预约或购买 6 · 暂缺 3 · 待核 3 · 链接失效 0。<br>「待核」表示未能确认库存。暂缺含预约结束或特典已发完，具体以店铺商品页为准。</div>
       <div class="hero-backdrop"></div>
       <div class="hero-inner">
         <div class="hero-kicker-bar">
@@ -1910,7 +1934,7 @@
             <img class="camellia-dot" src="img/official/d30000.webp" alt="" />
             <span>SHOWA × ISOLATED ISLAND · MYSTERY HORROR BL NOVEL</span>
           </div>
-          <div class="hero-kicker-right">官方渠道核对基准：2026-12-28</div>
+          <div class="hero-kicker-right">Nintendo Switch</div>
         </div>
 
         <div class="hero-grid">
@@ -1940,8 +1964,8 @@
                 <span class="summary-val">日本官网全 9 家渠道（无多店同款重复），另附官网简中页公布的杰仕登亚洲实体版首发特典作横向对照。</span>
               </div>
               <div class="summary-row">
-                <span class="summary-label">发售提醒</span>
-                <span class="summary-val">本作已于 2026-12-24 正式发售，<span class="hl-red">部分渠道特典已结束、无货或下架，下单前请留意各卡标注与原页库存。</span></span>
+                <span class="summary-label">版本区别</span>
+                <span class="summary-val">店铺特典对应实体版，<span class="hl-red">下载版不含实体周边。</span></span>
               </div>
             </div>
           </div>
@@ -1982,19 +2006,19 @@
           <div class="qp-grid">
             <div class="qp-item">
               <div class="qp-item-label">免加价最丰富（有明推）</div>
-              <div class="qp-item-desc">看 <strong>Animate 普通版</strong>（8,580 日元）：含 2 项有明新绘和纸周边（徽章＋A4 文件夹）与 10 枚事件迷你照片卡，实核有货。</div>
+              <div class="qp-item-desc">看 <strong>Animate 普通版</strong>（8,580 日元）：含 2 项有明新绘和纸周边（徽章＋A4 文件夹）与 10 枚事件迷你照片卡。</div>
             </div>
             <div class="qp-item">
               <div class="qp-item-label">高性价比付费套装（新桥推）</div>
-              <div class="qp-item-desc">看 <strong>Stella Worth 套装</strong>（11,110 日元，加 2,530 日元）：含新桥新绘 5 件套与全员 L 判相卡 12 枚，原页备份显示在售。</div>
+              <div class="qp-item-desc">看 <strong>Stella Worth 套装</strong>（11,110 日元，加 2,530 日元）：含新桥新绘 5 件套与全员 L 判相卡 12 枚。</div>
             </div>
             <div class="qp-item">
               <div class="qp-item-label">亚克力摆件党（青海推）</div>
-              <div class="qp-item-desc">看 <strong>ebten DX Pack</strong>（13,530 日元，加 4,950 日元）：含青海新绘亚克力画板＋徽章＋4 款亚克力卡＋明信片，角川官店有货。</div>
+              <div class="qp-item-desc">看 <strong>ebten DX Pack</strong>（13,530 日元，加 4,950 日元）：含青海新绘亚克力画板＋徽章＋4 款亚克力卡＋明信片。</div>
             </div>
             <div class="qp-item">
               <div class="qp-item-label">全员周边／高配收藏党</div>
-              <div class="qp-item-desc">看 <strong>Animate 限定套装</strong>（24,860 日元，加 16,280 日元）：含镜面画框、11 人拍照立牌与折扇，叠加全 3 项通常特典，实核有货。</div>
+              <div class="qp-item-desc">看 <strong>Animate 限定套装</strong>（24,860 日元，加 16,280 日元）：含镜面画框、11 人拍照立牌与折扇，叠加全 3 项通常特典。</div>
             </div>
           </div>
         </div>
@@ -2015,7 +2039,7 @@
             <img class="sec-icon" src="img/official/d30000.webp" alt="" />
             <div>
               <h2 class="sec-title"><span class="first-char">店</span>铺原创特典（免费附赠）</h2>
-              <div class="sec-sub">购入 Nintendo Switch 日版普通版（含税 8,580 日元）随单附赠，送完即止；点击店名直达原页</div>
+              <div class="sec-sub">购入 Nintendo Switch 日版普通版（含税 8,580 日元）随单附赠</div>
             </div>
           </div>
           <div class="sec-count-badge">日本 8 家渠道 · 2 家含新绘</div>
@@ -2038,9 +2062,9 @@
               <div class="card-shop-orig" data-card-shop-orig>アニメイト</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>新绘和纸圆形徽章（56mm，有明）＋新绘和纸 A4 透明文件夹（有明）＋迷你照片卡 10 枚套装</div>
-              <div class="card-note" data-card-note>普通版与限定套装均附带；12/28 实核有货且 3 项特典均未结束（送完即止）</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593420/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer">Switch Animate 限定套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>普通版与限定套装均附带。</div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593420/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch Animate 限定套装<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2056,9 +2080,10 @@
               <div class="card-shop-orig" data-card-shop-orig>ステラワース</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>新绘 2L 判相卡（新桥）</div>
-              <div class="card-note" data-card-note>附特典普通版与ステラセット均附带，备份在售</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=YdhTXVXhXHH" target="_blank" rel="noopener noreferrer">Switch 附特典普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer">Switch ステラセット<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>附特典普通版与 Stella Worth 套装均附带。</div>
+
+            <div class="bw-stock-help">再贩版不含发售纪念抽奖资格。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=YdhTXVXhXHH" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 附特典普通版<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=CY8HhTXCCdH&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 再贩套装<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2074,9 +2099,10 @@
               <div class="card-shop-orig" data-card-shop-orig>あみあみ</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>圆形徽章 4 款套装（直径 57mm，主视觉）</div>
-              <div class="card-note" data-card-note>12/28 实核有货（含税 8,580 日元，同地址含分店限购 3 件），限定徽章特典正常附带</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amiami.jp/top/detail/detail?scode=GAME-0035059" target="_blank" rel="noopener noreferrer">Switch 附特典版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+            <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amiami.jp/top/detail/detail?scode=GAME-0035059" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 附特典版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2084,7 +2110,7 @@
           <article class="bonus-card" data-card="true" data-card-key="otakara-free">
             <div class="card-media">
               <span class="card-badge-cat" data-card-category>圆形徽章</span>
-              <span class="card-badge-status muted">原链接 404</span>
+
               <img class="card-single-img" src="img/shop/otakara_01.webp" alt="お宝創庫店铺特典：竹芝57mm圆形徽章" />
             </div>
             <div class="card-body">
@@ -2092,9 +2118,10 @@
               <div class="card-shop-orig" data-card-shop-orig>お宝創庫オンラインストア</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>圆形徽章（直径 57mm，竹芝）</div>
-              <div class="card-note" data-card-note>12/28 实核原链 404，店名改链官网说明</div>
-            
-            <div class="bw-plat-bar is-compact"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 原链接已失效（404）</span><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener noreferrer">官网特典说明<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>网店专卖，日本国内运费 550 日元起。</div>
+
+            <div class="bw-stock-help">该入口为未付款订单重新上架的徽章版。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shop/shopdetail.html?brandcode=000000869208&amp;search=%C2%E7%E3%D2&amp;sort=" target="_blank" rel="noopener noreferrer" data-stock="unavailable">Switch 徽章版<span class="bw-check">暂缺</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2102,7 +2129,7 @@
           <article class="bonus-card" data-card="true" data-card-key="yorozuya-free">
             <div class="card-media">
               <span class="card-badge-cat" data-card-category>透明明信片</span>
-              <span class="card-badge-status muted">网店售罄</span>
+
               <img class="card-single-img" src="img/shop/yoro_01.webp" alt="よろずやショップびっく宝島特典：汐留与丰洲透明明信片2枚套装" />
             </div>
             <div class="card-body">
@@ -2110,9 +2137,9 @@
               <div class="card-shop-orig" data-card-shop-orig>よろずやショップびっく宝島</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>透明明信片 2 枚套装（汐留・丰洲）</div>
-              <div class="card-note" data-card-note>店页含税 8,580 日元，网店已售罄，可咨询补货</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007325/gamesoft/page1/recommend/" target="_blank" rel="noopener noreferrer">Switch 附特典版（网店已售罄）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007325/gamesoft/page1/recommend/" target="_blank" rel="noopener noreferrer" data-stock="unavailable">Switch 附特典版<span class="bw-check">暂缺</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2120,7 +2147,7 @@
           <article class="bonus-card" data-card="true" data-card-key="amazon-free">
             <div class="card-media">
               <span class="card-badge-cat" data-card-category>数字壁纸（下载码）</span>
-              <span class="card-badge-status muted">目前无货</span>
+
               <img class="card-single-img" src="img/shop/amazon_01.webp" alt="日亚限定特典：Switch版主视觉手机与PC数字壁纸" />
             </div>
             <div class="card-body">
@@ -2128,9 +2155,9 @@
               <div class="card-shop-orig" data-card-shop-orig>Amazon.co.jp</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>数字壁纸（手机・PC 用，主视觉）</div>
-              <div class="card-note" data-card-note>须选【Amazon.co.jp限定】且由日亚自营销售并发货；需预登邮箱收码（发售日起 1 年有效）；12/28 实核无货</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4VTW6N" target="_blank" rel="noopener noreferrer">Switch 日亚限定页（目前无货）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>须选日亚自营销售并发货的【Amazon.co.jp限定】版，提前登记邮箱。</div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4VTW6N" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 日亚限定页<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2138,7 +2165,7 @@
           <article class="bonus-card" data-card="true" data-card-key="neowing-free">
             <div class="card-media">
               <span class="card-badge-cat" data-card-category>A4 插画卡</span>
-              <span class="card-badge-status muted">特典已结束</span>
+
               <img class="card-single-img" src="img/shop/neo_02.webp" alt="Neowing店铺特典：大崎A4插画卡" />
             </div>
             <div class="card-body">
@@ -2146,9 +2173,10 @@
               <div class="card-shop-orig" data-card-shop-orig>Neowing</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>A4 插画卡（大崎）</div>
-              <div class="card-note" data-card-note>截至 2026-12-28 店页已标注「特典終了」（特典已发完）</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BW22A" target="_blank" rel="noopener noreferrer">Switch 商品页（特典已结束）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+            <div class="bw-stock-help">本体可购，店铺已标明插画卡特典结束。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BW22A" target="_blank" rel="noopener noreferrer" data-stock="unavailable">Switch 商品页<span class="bw-check">特典结束</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2164,25 +2192,26 @@
               <div class="card-shop-orig" data-card-shop-orig>WonderGOO</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>明信片 2 款套装（主视觉）</div>
-              <div class="card-note" data-card-note>官网简写为明信片，店页标题与实图均为 2 款套装；预约限定、送完即止</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30424" target="_blank" rel="noopener noreferrer">Switch 特典详情页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>预约限定。</div>
+
+            <div class="bw-stock-help">库存待核 · 网店未找到对应特典款。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30424" target="_blank" rel="noopener noreferrer" title="网店未找到对应特典款" data-stock="pending">Switch 特典详情页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
           <!-- Slot 9: Editorial Live Stock & Channel Notes Panel (balances 3x3 grid) -->
           <aside class="grid-notice-panel">
             <div>
-              <div class="panel-kicker">LIVE CHECK · 2026-12-28</div>
-              <div class="panel-title">发售后免费特典状态速报</div>
+              <div class="panel-kicker">SHOP BONUS</div>
+              <div class="panel-title">店铺特典选购提示</div>
               <ul class="notice-list">
-                <li><strong>实核有货：</strong>Animate 普通版（3 项特典均在）、AmiAmi（附 4 款徽章）、Stella Worth 附特典普通版。</li>
-                <li><strong>无货／已结束：</strong>日亚实核无货；びっく宝島网店已售罄（可咨询补货）；Neowing 特典结束；お宝創庫原链 404。</li>
-                <li><strong>跨页确认：</strong>WonderGOO 实为 2 款明信片套装，标注预约限定、送完即止。</li>
+                <li><strong>有明：</strong>Animate 的普通版和限定套装都含和纸徽章、文件夹与迷你照片卡。</li>
+                <li><strong>徽章：</strong>AmiAmi 为 4 款套装，お宝創庫 为竹芝单款。</li>
+                <li><strong>跨页确认：</strong>WonderGOO 实为 2 款明信片套装，标注预约限定。</li>
                 <li><strong>ebten 去向：</strong>第 9 家渠道 ebten 仅推付费 DX Pack，无免费普通版特典（见下页）。</li>
               </ul>
             </div>
-            <div class="panel-foot-tag">提示：本作已于 12/24 发售，下单前请务必核实购物车仍附特典项。</div>
+            <div class="panel-foot-tag">适用平台为 Nintendo Switch。</div>
           </aside>
         </div>
       </section>
@@ -2234,9 +2263,9 @@
                   <li class="stack-bonus">叠加附赠 Animate 通常特典全 3 项（和纸徽章 56mm＋A4 文件夹＋迷你照片卡 10 枚）</li>
                 </ul>
               </div>
-              <div class="card-note" data-card-note>含游戏本体，12/28 实核有货，限定特典与 3 项通常特典均正常附带且未结束</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer">Switch Animate 限定套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>含游戏本体及 3 项通常特典。</div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch Animate 限定套装<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2253,7 +2282,7 @@
               </div>
             </div>
             <div class="card-body">
-              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener">Stella Worth</a></h3>
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.stellaworth.co.jp/shop/item.php?item_id=CY8HhTXCCdH&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener">Stella Worth</a></h3>
               <div class="card-shop-orig" data-card-shop-orig>ステラワース</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>
@@ -2268,9 +2297,10 @@
                   <li class="stack-bonus">叠加附赠无偿特典「新绘 2L 判相卡（新桥）」</li>
                 </ul>
               </div>
-              <div class="card-note" data-card-note>不含税 10,100 日元，备份显示在售；早期预约迷你相卡已结束</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer">Switch ステラセット<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>含通常特典。</div>
+
+            <div class="bw-stock-help">再贩版不含发售纪念抽奖资格。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=CY8HhTXCCdH&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 再贩套装<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2302,9 +2332,9 @@
                   <li>明信片（约 100×148mm，Switch 版主视觉）</li>
                 </ul>
               </div>
-              <div class="card-note" data-card-note>经角川官方商城（カドスト）下单，截至 2026-12-28 有货；无单独免费普通版特典</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015026122401/" target="_blank" rel="noopener noreferrer">Switch ebten DX Pack<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>仅 DX Pack 附带。</div>
+
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015026122401/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch ebten DX Pack<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
 
@@ -2312,14 +2342,14 @@
           <aside class="bundle-matrix-panel">
             <div>
               <div class="panel-kicker">BUNDLE COMPARISON · 三大新绘套装对照</div>
-              <div class="panel-title">新绘角色、差价与库存速查</div>
+              <div class="panel-title">新绘角色与套装差价</div>
               <table class="matrix-table">
                 <thead>
                   <tr>
                     <th>渠道</th>
                     <th>新绘</th>
                     <th>含税总价（加价）</th>
-                    <th>12/28 状态</th>
+                    <th>特典项数</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -2327,28 +2357,28 @@
                     <td><strong>Stella Worth</strong></td>
                     <td class="char-col">新桥</td>
                     <td class="price-col"><span class="nowrap">11,110 日元</span><br/><span class="nowrap">(+2,530)</span></td>
-                    <td>备份在售<span class="nowrap">（6 项）</span></td>
+                    <td>6 项</td>
                   </tr>
                   <tr>
                     <td><strong>ebten</strong></td>
                     <td class="char-col">青海</td>
                     <td class="price-col"><span class="nowrap">13,530 日元</span><br/><span class="nowrap">(+4,950)</span></td>
-                    <td>官店有货<span class="nowrap">（4 项）</span></td>
+                    <td>4 项</td>
                   </tr>
                   <tr>
                     <td><strong>Animate</strong></td>
                     <td class="char-col">有明</td>
                     <td class="price-col"><span class="nowrap">24,860 日元</span><br/><span class="nowrap">(+16,280)</span></td>
-                    <td>实核有货<span class="nowrap">（6 项）</span></td>
+                    <td>6 项</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <div class="matrix-notes">
               <div><strong>加价基准：</strong>差额均按 Switch 普通版含税价 8,580 日元计算。</div>
-              <div><strong>叠加确认：</strong>Animate 限定套装与 Stella Worth 套装均实核包含各自通常免费特典，无需重复买普通版。</div>
-              <div><strong>官网图样勘误：</strong>官网 ebten 的画板与徽章图片 alt 标签互换，本图已按实图内容精准对齐。</div>
-              <div><strong>库存实核：</strong>截至 2026-12-28，三家付费限定套装的含税售价与在售状态均已完成逐店核实。</div>
+              <div><strong>叠加确认：</strong>Animate 限定套装与 Stella Worth 套装均包含各自通常免费特典，无需重复买普通版。</div>
+
+
             </div>
           </aside>
         </div>
@@ -2367,7 +2397,7 @@
             <img class="sec-icon" src="img/official/d30000.webp" alt="" />
             <div>
               <h2 class="sec-title"><span class="first-char">早</span>期预约・亚洲版对照与购前备注</h2>
-              <div class="sec-sub">收录已结束的早期预约特典、官网简体中文页公布的亚洲实体版首发特典，及各渠道实核状态与差异说明</div>
+              <div class="sec-sub">收录早期预约特典及亚洲实体版首发特典。</div>
             </div>
           </div>
           <div class="sec-count-badge">2 项补充特典</div>
@@ -2378,16 +2408,16 @@
           <article class="bonus-card" data-card="true" data-card-key="stella-early-booking">
             <div class="card-media">
               <span class="card-badge-cat" data-card-category>迷你相卡</span>
-              <span class="card-badge-status muted">早期预约 · 已结束</span>
+
               <img class="card-single-img" src="img/shop/stella_05_01.webp" alt="Stella Worth早期预约特典：新桥新绘86×54mm迷你相卡" />
             </div>
             <div class="card-body">
-              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener">Stella Worth</a></h3>
+              <h3 class="card-shop" data-card-shop><a class="source-link" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener">Stella Worth</a></h3>
               <div class="card-shop-orig" data-card-shop-orig>ステラワース</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>早期预约特典：新绘迷你相卡（86×54mm，新桥）</div>
-              <div class="card-note" data-card-note>早期预约限定，商品页已明确标注发放结束</div>
-            
+              <div class="card-note" data-card-note>早期预约限定。</div>
+
             <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener noreferrer">官网特典说明（早约已结束）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
@@ -2404,28 +2434,29 @@
               <div class="card-shop-orig" data-card-shop-orig>JUSTDAN 網路商店</div>
               <div class="card-divider"></div>
               <div class="card-detail" data-card-detail>亚洲中文实体版首发特典：精美明信片 3 枚套装（本体 NT$1,590）</div>
-              <div class="card-note" data-card-note>源自官网简中页，仅限亚洲代理实体版首发预购；截至 2026-12-28 杰仕登网店本体已售完</div>
-            
-            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.igamers.com.tw/zh-TW/products/4580302151878" target="_blank" rel="noopener noreferrer">Switch 亚洲中文版（已售完）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+              <div class="card-note" data-card-note>限亚洲代理实体版首发预购。</div>
+
+            <div class="bw-stock-help">库存待核 · 连接失败，未能读取库存。</div>
+            <div class="bw-plat-bar is-compact"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.igamers.com.tw/zh-TW/products/4580302151878" target="_blank" rel="noopener noreferrer" title="连接失败，未能读取库存" data-stock="pending">Switch 亚洲中文版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
           </div>
           </article>
         </div>
 
         <div class="verify-grid">
           <div class="verify-box lang-box">
-            <h3>12/28 库存与特典状态汇总</h3>
+            <h3>日版与亚洲中文版</h3>
             <ul class="verify-list">
-              <li><span class="ok-tag">实核有货渠道：</span>Animate 普通版／限定套装（含税 24,860 日元，叠加 3 项通常特典）、AmiAmi、Stella Worth、ebten。</li>
-              <li><span class="warn-tag">无货／已售罄：</span>日亚实核目前无货；びっく宝島网店已售罄（可咨询补货）；杰仕登网店本体已售完。</li>
-              <li><span class="warn-tag">已结束／失效：</span>Neowing 标注特典结束；Stella 早期预约特典已结束；お宝創庫原链 404（页面丢失）。</li>
+              <li>日版的早期预约迷你相卡属于 Stella Worth 预约特典。</li>
+              <li>杰仕登的首发明信片对应亚洲中文版，与日版店铺特典分开收录。</li>
+
             </ul>
           </div>
 
           <div class="verify-box audit-box">
-            <h3>跨页校对差异与下单注意事项</h3>
+            <h3>领取条件</h3>
             <ul class="verify-list">
-              <li><strong>WonderGOO：</strong>官网简写为「ポストカード」，店页标题与实图确认是 2 款明信片套装（预约限定、送完即止）。</li>
-              <li><strong>ebten 图样勘误：</strong>官网页中青海新绘亚克力画板与圆形徽章的图片 alt 标签存在互换，本图已按实图精准对应。</li>
+              <li><strong>WonderGOO：</strong>官网简写为「ポストカード」，店页标题与实图确认是 2 款明信片套装（预约限定）。</li>
+
               <li><strong>日亚发码条件：</strong>须选购【Amazon.co.jp限定】且由日亚自营销售发货，并提前登记邮箱，壁纸下载期为发售日起 1 年。</li>
             </ul>
           </div>
@@ -2442,17 +2473,17 @@
         </div>
         <div class="footer-brand-meta">
           <div>信息来源：dramatic create 官网（dramaticcreate.com/owen/purchase.html）及各合作店铺页</div>
-          <div>核对日期：2026年12月28日 · 适用平台：Nintendo Switch（HAC-P-BW22A）</div>
+          <div>适用平台：Nintendo Switch（HAC-P-BW22A）</div>
         </div>
       </div>
       <div class="footer-disclaimer">
-        ©adelta/dramatic create · Nintendo Switch 为任天堂商标。所有示例图与价格均采集自官方及合作店铺公开页面，库存、售价及附赠条件请以下单时原页为准。封面「选购速览」仅代表 AI 依据公开资料的整理总结，不代表作者个人推荐。
+        ©adelta/dramatic create · Nintendo Switch 为任天堂商标。所有示例图与价格均采集自官方及合作店铺公开页面。封面「选购速览」仅代表 AI 依据公开资料的整理总结，不代表作者个人推荐。
       </div>
     </footer>
 
     <!-- Standalone Module Bottom Bar (shown on non-footer modules only) -->
     <div id="mod-chrome-bottom" class="mod-chrome-bottom" data-module-hidden="true">
-      <div id="mod-bot-note">来源：dramaticcreate.com/owen/purchase.html · 数据核对截至 2026-12-28</div>
+      <div id="mod-bot-note">来源：dramaticcreate.com/owen/purchase.html</div>
       <div id="mod-bot-right">Nintendo Switch《大秽》店铺特典全览</div>
     </div>
   </div>
@@ -2478,32 +2509,33 @@
           <span class="bw-stat-pill"><strong>9</strong> 家特典渠道</span>
           <span class="bw-stat-pill"><strong>8</strong> 家免费（8 卡）</span>
           <span class="bw-stat-pill"><strong>3</strong> 家付费（3 款）</span>
-          
+
           <span class="bw-stat-pill"><strong>2</strong> 项官方特典</span>
         </div>
-        
+
       <div class="bw-quickpick">
         <div class="bw-qp-head">
           <span class="bw-qp-title">选购速览</span>
           <span class="bw-qp-ai">仅代表 AI 总结 · 非作者个人推荐</span>
         </div>
         <ul class="bw-qp-list">
-          <li><strong>免加价最丰富（有明推）</strong>：看 Animate 普通版（8,580 日元）：含 2 项有明新绘和纸周边（徽章＋A4 文件夹）与 10 枚迷你照片卡，实核有货。</li><li><strong>高性价比套装（新桥推）</strong>：看 Stella Worth 套装（11,110 日元，加 2,530 日元）：含新桥新绘 5 件套与全员 L 判相卡 12 枚，备份显示在售。</li><li><strong>亚克力摆件党（青海推）</strong>：看 ebten DX Pack（13,530 日元，加 4,950 日元）：含青海新绘亚克力画板＋徽章＋4 款亚克力卡＋明信片，角川官店有货。</li><li><strong>全员收藏／高配党</strong>：看 Animate 限定套装（24,860 日元，加 16,280 日元）：含镜面画框、11 人拍照立牌与折扇，并叠加全 3 项通常特典，实核有货。</li>
+          <li><strong>免加价最丰富（有明推）</strong>：看 Animate 普通版（8,580 日元）：含 2 项有明新绘和纸周边（徽章＋A4 文件夹）与 10 枚迷你照片卡。</li><li><strong>高性价比套装（新桥推）</strong>：看 Stella Worth 套装（11,110 日元，加 2,530 日元）：含新桥新绘 5 件套与全员 L 判相卡 12 枚。</li><li><strong>亚克力摆件党（青海推）</strong>：看 ebten DX Pack（13,530 日元，加 4,950 日元）：含青海新绘亚克力画板＋徽章＋4 款亚克力卡＋明信片。</li><li><strong>全员收藏／高配党</strong>：看 Animate 限定套装（24,860 日元，加 16,280 日元）：含镜面画框、11 人拍照立牌与折扇，并叠加全 3 项通常特典。</li>
         </ul>
       </div>
       </section>
 
       <div class="bw-section-banner">
         <h2>筛选速查 · 按平台与商品种类</h2>
-        <span>与「特典总览」数据同步，选择平台后可直接跳转对应版本的店铺商品页</span>
+        <span>按平台和版本查看特典，勾选「只看库存待核」可单独查看未确认的入口。</span>
       </div>
 
       <div class="bw-finder-controls">
         <div class="bw-search-row">
           <input id="bw-search" class="bw-search-input" type="search" placeholder="搜索店铺、商品种类或平台…">
+          <label class="bw-only-pending"><input type="checkbox" id="bw-only-pending">只看库存待核</label>
           <span id="bw-count" class="bw-count-badge">显示 13 / 13 张卡</span>
         </div>
-        
+
         <div class="bw-filter-row">
           <span class="bw-filter-label">适用平台</span>
           <div class="bw-chips" id="bw-plat-chips">
@@ -2516,11 +2548,11 @@
             <button type="button" class="bw-chip" data-filter-group="all" data-active="true">全部 (13)</button>
             <button type="button" class="bw-chip" data-filter-group="free">免费特典 (8 卡 / 8 家)</button>
             <button type="button" class="bw-chip" data-filter-group="paid">付费套装 (3 款 / 3 家)</button>
-            
+
             <button type="button" class="bw-chip" data-filter-group="official">官方豪华 / 先购 (2)</button>
           </div>
         </div>
-        
+
         <div class="bw-filter-row">
           <span class="bw-filter-label">商品种类</span>
           <div class="bw-chips" id="bw-cat-chips">
@@ -2530,11 +2562,11 @@
       </div>
 
       <div class="bw-grid" id="bw-finder-grid">
-        
-      <article class="bw-fcard" data-group="free" data-cat="徽章／文件夹／照片卡" data-plats="Switch" data-q="animate アニメイト 徽章／文件夹／照片卡 新绘和纸圆形徽章（56mm，有明）＋新绘和纸 a4 透明文件夹（有明）＋迷你照片卡 10 枚套装  普通版与限定套装均附带；2026-12-28 人工实核有货且 3 项特典均未结束（送完即止） switch">
+
+      <article class="bw-fcard" data-group="free" data-cat="徽章／文件夹／照片卡" data-plats="Switch" data-q="徽章／文件夹／照片卡 animate アニメイト 新绘和纸圆形徽章（56mm，有明）＋新绘和纸 a4 透明文件夹（有明）＋迷你照片卡 10 枚套装 普通版与限定套装均附带。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章／文件夹／照片卡</span>
-          
+
           <img src="img/shop/ani_02_01.webp" alt="新绘和纸圆形徽章（56mm，有明）＋新绘和纸 A4 透明文件夹（有明）＋迷你照片卡 10 枚套装" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2542,16 +2574,16 @@
           <div class="bw-fcard-orig">アニメイト</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">新绘和纸圆形徽章（56mm，有明）＋新绘和纸 A4 透明文件夹（有明）＋迷你照片卡 10 枚套装</div>
-          
-          <div class="bw-fcard-note">普通版与限定套装均附带；2026-12-28 人工实核有货且 3 项特典均未结束（送完即止）</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593420/" target="_blank" rel="noopener noreferrer">Switch 普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer">Switch Animate 限定套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">普通版与限定套装均附带。</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593420/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 普通版<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch Animate 限定套装<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="2L 判相卡" data-plats="Switch" data-q="stella worth ステラワース 2l 判相卡 新绘 2l 判相卡（新桥）  附特典普通版与ステラセット均附带，备份在售 switch">
+      <article class="bw-fcard" data-group="free" data-cat="2L 判相卡" data-plats="Switch" data-q="2l 判相卡 stella worth ステラワース 新绘 2l 判相卡（新桥） 附特典普通版与 stella worth 套装均附带。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">2L 判相卡</span>
-          
+
           <img src="img/shop/stella_01_02.webp" alt="新绘 2L 判相卡（新桥）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2559,16 +2591,17 @@
           <div class="bw-fcard-orig">ステラワース</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">新绘 2L 判相卡（新桥）</div>
-          
-          <div class="bw-fcard-note">附特典普通版与ステラセット均附带，备份在售</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=YdhTXVXhXHH" target="_blank" rel="noopener noreferrer">Switch 附特典普通版<span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer">Switch ステラセット<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">附特典普通版与 Stella Worth 套装均附带。</div>
+          <div class="bw-stock-help">再贩版不含发售纪念抽奖资格。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=YdhTXVXhXHH" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 附特典普通版<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=CY8HhTXCCdH&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 再贩套装<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch" data-q="amiami あみあみ 圆形徽章 圆形徽章 4 款套装（直径 57mm，主视觉）  2026-12-28 人工实核有货（含税 8,580 日元，同地址含分店合并限购 3 件），限定徽章特典正常附带 switch">
+      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch" data-q="圆形徽章 amiami あみあみ 圆形徽章 4 款套装（直径 57mm，主视觉） switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">圆形徽章</span>
-          
+
           <img src="img/shop/ami_01.webp" alt="圆形徽章 4 款套装（直径 57mm，主视觉）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2576,16 +2609,17 @@
           <div class="bw-fcard-orig">あみあみ</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">圆形徽章 4 款套装（直径 57mm，主视觉）</div>
-          
-          <div class="bw-fcard-note">2026-12-28 人工实核有货（含税 8,580 日元，同地址含分店合并限购 3 件），限定徽章特典正常附带</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amiami.jp/top/detail/detail?scode=GAME-0035059" target="_blank" rel="noopener noreferrer">Switch 附特典版<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+          <div class="bw-stock-help">库存待核 · 店铺限制自动访问，未能核实库存。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amiami.jp/top/detail/detail?scode=GAME-0035059" target="_blank" rel="noopener noreferrer" title="店铺限制自动访问，未能核实库存" data-stock="pending">Switch 附特典版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch" data-q="お宝創庫 お宝創庫オンラインストア 圆形徽章 圆形徽章（直径 57mm，竹芝）  2026-12-28 实核原链接 404，页面丢失 switch">
+      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch" data-q="圆形徽章 お宝創庫 お宝創庫オンラインストア 圆形徽章（直径 57mm，竹芝） 网店专卖，日本国内运费 550 日元起。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">圆形徽章</span>
-          
+
           <img src="img/shop/otakara_01.webp" alt="圆形徽章（直径 57mm，竹芝）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2593,16 +2627,17 @@
           <div class="bw-fcard-orig">お宝創庫オンラインストア</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">圆形徽章（直径 57mm，竹芝）</div>
-          
-          <div class="bw-fcard-note">2026-12-28 实核原链接 404，页面丢失</div>
-          <div class="bw-plat-bar"><span class="bw-plat-pill plat-switch is-coming-soon" data-plat="Switch">Switch 原链接已失效（404）</span><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener noreferrer">官网特典说明<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">网店专卖，日本国内运费 550 日元起。</div>
+          <div class="bw-stock-help">该入口为未付款订单重新上架的徽章版。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.ec.otakarasouko.com/shop/shopdetail.html?brandcode=000000869208&amp;search=%C2%E7%E3%D2&amp;sort=" target="_blank" rel="noopener noreferrer" data-stock="unavailable">Switch 徽章版<span class="bw-check">暂缺</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="透明明信片" data-plats="Switch" data-q="よろずやショップびっく宝島 よろずやショップびっく宝島 透明明信片 透明明信片 2 枚套装（汐留・丰洲）  店页含税 8,580 日元，网店已售罄，可咨询补货 switch">
+      <article class="bw-fcard" data-group="free" data-cat="透明明信片" data-plats="Switch" data-q="透明明信片 よろずやショップびっく宝島 よろずやショップびっく宝島 透明明信片 2 枚套装（汐留・丰洲） switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">透明明信片</span>
-          
+
           <img src="img/shop/yoro_01.webp" alt="透明明信片 2 枚套装（汐留・丰洲）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2610,16 +2645,16 @@
           <div class="bw-fcard-orig">よろずやショップびっく宝島</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">透明明信片 2 枚套装（汐留・丰洲）</div>
-          
-          <div class="bw-fcard-note">店页含税 8,580 日元，网店已售罄，可咨询补货</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007325/gamesoft/page1/recommend/" target="_blank" rel="noopener noreferrer">Switch 附特典版（网店已售罄）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://beak-takarajima.celosia.co.jp/shopdetail/000000007325/gamesoft/page1/recommend/" target="_blank" rel="noopener noreferrer" data-stock="unavailable">Switch 附特典版<span class="bw-check">暂缺</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="数字壁纸（下载码）" data-plats="Switch" data-q="日亚 amazon.co.jp 数字壁纸（下载码） 数字壁纸（手机・pc 用，主视觉）  须选【amazon.co.jp限定】且由日亚自营销售发货；需预先登记邮箱收码（发售日起 1 年有效）；2026-12-28 实核目前无货 switch">
+      <article class="bw-fcard" data-group="free" data-cat="数字壁纸（下载码）" data-plats="Switch" data-q="数字壁纸（下载码） 日亚 amazon.co.jp 数字壁纸（手机・pc 用，主视觉） 须选日亚自营销售并发货的【amazon.co.jp限定】版，提前登记邮箱。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">数字壁纸（下载码）</span>
-          
+
           <img src="img/shop/amazon_01.webp" alt="数字壁纸（手机・PC 用，主视觉）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2627,16 +2662,16 @@
           <div class="bw-fcard-orig">Amazon.co.jp</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">数字壁纸（手机・PC 用，主视觉）</div>
-          
-          <div class="bw-fcard-note">须选【Amazon.co.jp限定】且由日亚自营销售发货；需预先登记邮箱收码（发售日起 1 年有效）；2026-12-28 实核目前无货</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4VTW6N" target="_blank" rel="noopener noreferrer">Switch 日亚限定页（目前无货）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">须选日亚自营销售并发货的【Amazon.co.jp限定】版，提前登记邮箱。</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.amazon.co.jp/dp/B0HJ4VTW6N" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 日亚限定页<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 插画卡" data-plats="Switch" data-q="neowing neowing a4 插画卡 a4 插画卡（大崎）  截至 2026-12-28 店页已标注「特典終了」（特典已发完） switch">
+      <article class="bw-fcard" data-group="free" data-cat="A4 插画卡" data-plats="Switch" data-q="a4 插画卡 neowing neowing a4 插画卡（大崎） switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 插画卡</span>
-          
+
           <img src="img/shop/neo_02.webp" alt="A4 插画卡（大崎）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2644,16 +2679,17 @@
           <div class="bw-fcard-orig">Neowing</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">A4 插画卡（大崎）</div>
-          
-          <div class="bw-fcard-note">截至 2026-12-28 店页已标注「特典終了」（特典已发完）</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BW22A" target="_blank" rel="noopener noreferrer">Switch 商品页（特典已结束）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+
+          <div class="bw-stock-help">本体可购，店铺已标明插画卡特典结束。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.neowing.co.jp/product/HAC-P-BW22A" target="_blank" rel="noopener noreferrer" data-stock="unavailable">Switch 商品页<span class="bw-check">特典结束</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="明信片" data-plats="Switch" data-q="wondergoo wondergoo 明信片 明信片 2 款套装（主视觉）  官网简写为明信片，店页标题与实图均为 2 款套装；预约限定、送完即止 switch">
+      <article class="bw-fcard" data-group="free" data-cat="明信片" data-plats="Switch" data-q="明信片 wondergoo wondergoo 明信片 2 款套装（主视觉） 预约限定。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">明信片</span>
-          
+
           <img src="img/shop/wg_01.webp" alt="明信片 2 款套装（主视觉）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2661,13 +2697,14 @@
           <div class="bw-fcard-orig">WonderGOO</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">明信片 2 款套装（主视觉）</div>
-          
-          <div class="bw-fcard-note">官网简写为明信片，店页标题与实图均为 2 款套装；预约限定、送完即止</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30424" target="_blank" rel="noopener noreferrer">Switch 特典详情页<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">预约限定。</div>
+          <div class="bw-stock-help">库存待核 · 网店未找到对应特典款。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.wonder.co.jp/benefit/game/detail/?id=30424" target="_blank" rel="noopener noreferrer" title="网店未找到对应特典款" data-stock="pending">Switch 特典详情页<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="A5 镜面亚克力画框／立牌／折扇" data-plats="Switch" data-q="animate アニメイト a5 镜面亚克力画框／立牌／折扇 animate 限定套装（アニメイト限定セット）：含税 24,860 日元 新绘 a5 镜面亚克力画框（有明）；亚克力拍照立牌 11 个（立牌／手持棒两用，全员立绘）；折扇（大崎＆台场静马）；叠加附赠 animate 通常特典全 3 项（有明新绘和纸徽章 56mm＋和纸 a4 文件夹＋迷你照片卡 10 枚） 含游戏本体；2026-12-28 人工实核有货，限定特典与 3 项通常特典均正常附带且未结束 switch">
+      <article class="bw-fcard" data-group="paid" data-cat="A5 镜面亚克力画框／立牌／折扇" data-plats="Switch" data-q="a5 镜面亚克力画框／立牌／折扇 +16,280 日元 animate アニメイト animate 限定套装（アニメイト限定セット）：含税 24,860 日元 新绘 a5 镜面亚克力画框（有明）；亚克力拍照立牌 11 个（立牌／手持棒两用，全员立绘）；折扇（大崎＆台场静马）；叠加附赠 animate 通常特典全 3 项（有明新绘和纸徽章 56mm＋和纸 a4 文件夹＋迷你照片卡 10 枚） 含游戏本体及 3 项通常特典。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A5 镜面亚克力画框／立牌／折扇</span>
           <span class="bw-fcard-tag">+16,280 日元</span>
@@ -2679,12 +2716,12 @@
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">Animate 限定套装（アニメイト限定セット）：含税 24,860 日元</div>
           <div class="bw-fcard-specs">新绘 A5 镜面亚克力画框（有明）；亚克力拍照立牌 11 个（立牌／手持棒两用，全员立绘）；折扇（大崎＆台场静马）；叠加附赠 Animate 通常特典全 3 项（有明新绘和纸徽章 56mm＋和纸 A4 文件夹＋迷你照片卡 10 枚）</div>
-          <div class="bw-fcard-note">含游戏本体；2026-12-28 人工实核有货，限定特典与 3 项通常特典均正常附带且未结束</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer">Switch Animate 限定套装<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-fcard-note">含游戏本体及 3 项通常特典。</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.animate-onlineshop.jp/pd/3593422/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch Animate 限定套装<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="B3 布海报／立牌／相卡等" data-plats="Switch" data-q="stella worth ステラワース b3 布海报／立牌／相卡等 stella worth 套装（ステラセット）：含税 11,110 日元 l 判相卡 12 枚套装（全员角色）；新绘 b3 布海报（新桥）；新绘亚克力立牌（新桥）＋新绘 57mm 圆形徽章（新桥）；新绘 a4 透明文件夹（新桥）；叠加附赠无偿特典「新绘 2l 判相卡（新桥）」 含游戏本体，不含税 10,100 日元，备份显示在售；早期预约迷你相卡已结束 switch">
+      <article class="bw-fcard" data-group="paid" data-cat="B3 布海报／立牌／相卡等" data-plats="Switch" data-q="b3 布海报／立牌／相卡等 +2,530 日元 stella worth ステラワース stella worth 套装（ステラセット）：含税 11,110 日元 l 判相卡 12 枚套装（全员角色）；新绘 b3 布海报（新桥）；新绘亚克力立牌（新桥）＋新绘 57mm 圆形徽章（新桥）；新绘 a4 透明文件夹（新桥）；叠加附赠无偿特典「新绘 2l 判相卡（新桥）」 含通常特典。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">B3 布海报／立牌／相卡等</span>
           <span class="bw-fcard-tag">+2,530 日元</span>
@@ -2696,12 +2733,13 @@
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">Stella Worth 套装（ステラセット）：含税 11,110 日元</div>
           <div class="bw-fcard-specs">L 判相卡 12 枚套装（全员角色）；新绘 B3 布海报（新桥）；新绘亚克力立牌（新桥）＋新绘 57mm 圆形徽章（新桥）；新绘 A4 透明文件夹（新桥）；叠加附赠无偿特典「新绘 2L 判相卡（新桥）」</div>
-          <div class="bw-fcard-note">含游戏本体，不含税 10,100 日元，备份显示在售；早期预约迷你相卡已结束</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=ortE6y66ymo&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer">Switch ステラセット<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-fcard-note">含通常特典。</div>
+          <div class="bw-stock-help">再贩版不含发售纪念抽奖资格。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.stellaworth.co.jp/shop/item.php?item_id=CY8HhTXCCdH&amp;category_id=QjZ3S3iSFZ2" target="_blank" rel="noopener noreferrer" data-stock="available">Switch 再贩套装<span class="bw-check">可预约</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="亚克力画板／徽章／亚克力卡" data-plats="Switch" data-q="ebten エビテン[ebten]（カドスト） 亚克力画板／徽章／亚克力卡 ebten dx pack（ebten dxパック）：含税 13,530 日元 新绘亚克力画板（青海，约 170×120mm）；新绘圆形徽章（青海，直径 57mm）；亚克力卡 4 款套装（switch 版及 pc 版主视觉）；明信片（约 100×148mm，主视觉） 含游戏本体，经角川官方商城（カドスト）下单，截至 2026-12-28 有货；无单独免费普通版特典 switch">
+      <article class="bw-fcard" data-group="paid" data-cat="亚克力画板／徽章／亚克力卡" data-plats="Switch" data-q="亚克力画板／徽章／亚克力卡 +4,950 日元 ebten エビテン[ebten]（カドスト） ebten dx pack（ebten dxパック）：含税 13,530 日元 新绘亚克力画板（青海，约 170×120mm）；新绘圆形徽章（青海，直径 57mm）；亚克力卡 4 款套装（switch 版及 pc 版主视觉）；明信片（约 100×148mm，主视觉） 仅 dx pack 附带。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力画板／徽章／亚克力卡</span>
           <span class="bw-fcard-tag">+4,950 日元</span>
@@ -2713,15 +2751,15 @@
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">ebten DX Pack（ebten DXパック）：含税 13,530 日元</div>
           <div class="bw-fcard-specs">新绘亚克力画板（青海，约 170×120mm）；新绘圆形徽章（青海，直径 57mm）；亚克力卡 4 款套装（Switch 版及 PC 版主视觉）；明信片（约 100×148mm，主视觉）</div>
-          <div class="bw-fcard-note">含游戏本体，经角川官方商城（カドスト）下单，截至 2026-12-28 有货；无单独免费普通版特典</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015026122401/" target="_blank" rel="noopener noreferrer">Switch ebten DX Pack<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+          <div class="bw-fcard-note">仅 DX Pack 附带。</div>
+          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://store.kadokawa.co.jp/shop/g/g7015026122401/" target="_blank" rel="noopener noreferrer" data-stock="available">Switch ebten DX Pack<span class="bw-check">可购</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="迷你相卡" data-plats="Switch" data-q="stella worth ステラワース 迷你相卡 早期预约特典：新绘迷你相卡（86×54mm，新桥）  早期预约限定，商品页已明确标注发放结束 switch">
+      <article class="bw-fcard" data-group="official" data-cat="迷你相卡" data-plats="Switch" data-q="迷你相卡 stella worth ステラワース 早期预约特典：新绘迷你相卡（86×54mm，新桥） 早期预约限定。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">迷你相卡</span>
-          
+
           <img src="img/shop/stella_05_01.webp" alt="早期预约特典：新绘迷你相卡（86×54mm，新桥）" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2729,16 +2767,16 @@
           <div class="bw-fcard-orig">ステラワース</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">早期预约特典：新绘迷你相卡（86×54mm，新桥）</div>
-          
-          <div class="bw-fcard-note">早期预约限定，商品页已明确标注发放结束</div>
+
+          <div class="bw-fcard-note">早期预约限定。</div>
           <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch is-official" data-plat="Switch" href="https://dramaticcreate.com/owen/purchase.html" target="_blank" rel="noopener noreferrer">官网特典说明（早约已结束）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="明信片" data-plats="Switch" data-q="杰仕登网店 justdan 網路商店 明信片 亚洲中文实体版首发特典：精美明信片 3 枚套装  源自官网简体中文版产品页（本体 nt$1,590），仅限亚洲代理实体版首发预购；截至 2026-12-28 杰仕登网店本体已售完 switch">
+      <article class="bw-fcard" data-group="official" data-cat="明信片" data-plats="Switch" data-q="明信片 杰仕登网店 justdan 網路商店 亚洲中文实体版首发特典：精美明信片 3 枚套装 限亚洲代理实体版首发预购。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">明信片</span>
-          
+
           <img src="img/shop/justdan_01.webp" alt="亚洲中文实体版首发特典：精美明信片 3 枚套装" loading="lazy">
         </div>
         <div class="bw-fcard-body">
@@ -2746,29 +2784,27 @@
           <div class="bw-fcard-orig">JUSTDAN 網路商店</div>
           <div class="bw-fcard-div"></div>
           <div class="bw-fcard-detail">亚洲中文实体版首发特典：精美明信片 3 枚套装</div>
-          
-          <div class="bw-fcard-note">源自官网简体中文版产品页（本体 NT$1,590），仅限亚洲代理实体版首发预购；截至 2026-12-28 杰仕登网店本体已售完</div>
-          <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.igamers.com.tw/zh-TW/products/4580302151878" target="_blank" rel="noopener noreferrer">Switch 亚洲中文版（已售完）<span class="bw-arr" aria-hidden="true">↗</span></a></div>
+
+          <div class="bw-fcard-note">限亚洲代理实体版首发预购。</div>
+          <div class="bw-stock-help">库存待核 · 连接失败，未能读取库存。</div>
+            <div class="bw-plat-bar"><a class="bw-plat-pill plat-switch" data-plat="Switch" href="https://www.igamers.com.tw/zh-TW/products/4580302151878" target="_blank" rel="noopener noreferrer" title="连接失败，未能读取库存" data-stock="pending">Switch 亚洲中文版<span class="bw-check">待核</span><span class="bw-arr" aria-hidden="true">↗</span></a></div>
         </div>
       </article>
       </div>
-      
+
       <div class="bw-unverified-box">
-        <strong>链接核验状态提醒（核对日期：2026-12-28）</strong>
-        <ul>
-          <li><strong>お宝創庫网店</strong>：2026-12-28 自动与人工双重确认返回 404，页面丢失</li><li><strong>よろずやショップびっく宝島</strong>：网店明确标注已售罄（×売り切れ），补货与线下库存需联系店家咨询</li>
-        </ul>
+        <strong>库存核对说明 · 2026-12-30</strong><ul><li>「待核」入口可打开原链接自行确认。链接失效或访问受限均不代表缺货。</li><li>购买前请核对商品标题、平台、版本和特典款式。</li></ul>
       </div>
     </div>
   </div>
 
-  
+
   <div id="bw-view-downloads" class="bw-view">
     <div class="bw-downloads">
       <div class="bw-dl-header">
         <div>
           <h2>宣传图下载 · 完整长图与分模块套图</h2>
-          <p>适合转发保存的完整一图流长图，以及按板块独立排版的套图（点击图片可放大预览）</p>
+          <p>分享图汇总店铺、特典和适用平台。点击图片可放大预览。</p>
         </div>
         <div class="bw-chips" id="bw-dl-chips">
           <button type="button" class="bw-chip" data-dl-filter="all" data-active="true">全部 (5)</button>
@@ -2777,46 +2813,46 @@
         </div>
       </div>
 
-      
+
       <div class="bw-gallery-card" data-dl-kind="long">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag">完整长图</span>大秽（大穢） · 完整一图流长图</span>
-          <a class="bw-link-btn" href="owen-shop-bonus-long.webp" download>下载完整长图</a>
+          <a class="bw-link-btn" href="owen-share-shop-bonus-long.webp" download>下载完整长图</a>
         </div>
-        <img src="owen-shop-bonus-long.webp" alt="大秽（大穢） 店铺特典完整长图" loading="lazy">
+        <img src="owen-share-shop-bonus-long.webp" alt="大秽（大穢） 店铺特典完整长图" loading="lazy">
       </div>
 
-      
+
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 01 / 04</span>作品总览与选购速览</span>
-          <a class="bw-link-btn" href="modules/01-overview.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/01-share-overview.webp" download>下载此页</a>
         </div>
-        <img src="modules/01-overview.webp" alt="作品总览与选购速览" loading="lazy">
+        <img src="modules/01-share-overview.webp" alt="作品总览与选购速览" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 02 / 04</span>店铺原创免费特典（日本 8 家）</span>
-          <a class="bw-link-btn" href="modules/02-shop-original-bonus.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/02-share-shop-original-bonus.webp" download>下载此页</a>
         </div>
-        <img src="modules/02-shop-original-bonus.webp" alt="店铺原创免费特典（日本 8 家）" loading="lazy">
+        <img src="modules/02-share-shop-original-bonus.webp" alt="店铺原创免费特典（日本 8 家）" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 03 / 04</span>店铺限定套装（付费同捆 3 家 3 款）</span>
-          <a class="bw-link-btn" href="modules/03-paid-limited-bundles.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/03-share-paid-limited-bundles.webp" download>下载此页</a>
         </div>
-        <img src="modules/03-paid-limited-bundles.webp" alt="店铺限定套装（付费同捆 3 家 3 款）" loading="lazy">
+        <img src="modules/03-share-paid-limited-bundles.webp" alt="店铺限定套装（付费同捆 3 家 3 款）" loading="lazy">
       </div>
 
       <div class="bw-gallery-card" data-dl-kind="module">
         <div class="bw-gallery-head">
           <span><span class="bw-dl-tag is-mod">分模块套图 04 / 04</span>早期预约・亚洲版对照与购前备注</span>
-          <a class="bw-link-btn" href="modules/04-limited-box-and-notes.webp" download>下载此页</a>
+          <a class="bw-link-btn" href="modules/04-share-limited-box-and-notes.webp" download>下载此页</a>
         </div>
-        <img src="modules/04-limited-box-and-notes.webp" alt="早期预约・亚洲版对照与购前备注" loading="lazy">
+        <img src="modules/04-share-limited-box-and-notes.webp" alt="早期预约・亚洲版对照与购前备注" loading="lazy">
       </div>
     </div>
   </div>
@@ -2890,6 +2926,8 @@
   var activePlat = 'all';
   var activeGroup = 'all';
   var activeCat = 'all';
+  var pendingFilter = document.getElementById('bw-only-pending');
+  if (pendingFilter) pendingFilter.addEventListener('change', applyFilter);
   var searchInput = document.getElementById('bw-search');
   var countEl = document.getElementById('bw-count');
   var cards = Array.from(document.querySelectorAll('.bw-fcard'));
@@ -2923,7 +2961,14 @@
       var okG = activeGroup === 'all' || c.dataset.group === activeGroup;
       var okC = activeCat === 'all' || c.dataset.cat === activeCat;
       var okQ = !q || (c.dataset.q || '').indexOf(q) !== -1;
-      var vis = okP && okG && okC && okQ;
+      var onlyPending = pendingFilter && pendingFilter.checked;
+      var matching = false;
+      c.querySelectorAll('.bw-plat-pill').forEach(function (pill) {
+        var platformMatches = activePlat === 'all' || pill.dataset.plat === activePlat;
+        pill.hidden = onlyPending && (!platformMatches || pill.dataset.stock !== 'pending');
+        if (!pill.hidden && platformMatches) matching = true;
+      });
+      var vis = okP && okG && okC && okQ && (!onlyPending || matching);
       c.style.display = vis ? '' : 'none';
       if (vis) {
         shown++;
