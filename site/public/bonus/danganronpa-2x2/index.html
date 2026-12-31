@@ -503,6 +503,8 @@ body.export-module:has([data-module-cover][data-module-hidden="false"]) #mod-bot
     font-weight: 600;
     cursor: pointer;
   }
+  #bw-more-cats { border-style: dashed; background: transparent; }
+  #bw-more-cats[hidden] { display: none; }
   .bw-chip[data-active="true"] {
     background: #ffec42;
     color: #0b0d14;
@@ -1090,10 +1092,6 @@ document.addEventListener('DOMContentLoaded',()=>{
   item.dataset.plats=[...new Set(keys)].join(',');
   item.dataset.q+=' '+[...item.querySelectorAll('.bw-plat-pill')].map(a=>a.textContent).join(' ').toLowerCase();
  });
- document.querySelectorAll('[data-cat-plats]').forEach(chip=>{
-  const matching=[...document.querySelectorAll('.bw-fcard')].filter(item=>item.dataset.cat===chip.dataset.filterCat);
-  chip.dataset.catPlats=[...new Set(matching.flatMap(el=>el.dataset.plats.split(',').filter(Boolean)))].join(',');
- });
 });
 </script>
       </div>
@@ -1164,14 +1162,14 @@ document.addEventListener('DOMContentLoaded',()=>{
         <div class="bw-filter-row">
           <span class="bw-filter-label">商品种类</span>
           <div class="bw-chips" id="bw-cat-chips">
-            <button type="button" class="bw-chip" data-filter-cat="all" data-active="true">全品类</button><button type="button" class="bw-chip" data-filter-cat="标记钥匙扣" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">标记钥匙扣</button><button type="button" class="bw-chip" data-filter-cat="亚克力立牌" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">亚克力立牌</button><button type="button" class="bw-chip" data-filter-cat="亚克力手机支架" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">亚克力手机支架</button><button type="button" class="bw-chip" data-filter-cat="卡套" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">卡套</button><button type="button" class="bw-chip" data-filter-cat="托特包" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">托特包</button><button type="button" class="bw-chip" data-filter-cat="亚克力筷架" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">亚克力筷架</button><button type="button" class="bw-chip" data-filter-cat="亚克力钥匙扣" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">亚克力钥匙扣</button><button type="button" class="bw-chip" data-filter-cat="徽章＋贴纸" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">徽章＋贴纸</button><button type="button" class="bw-chip" data-filter-cat="徽章" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">徽章</button><button type="button" class="bw-chip" data-filter-cat="迷你相卡" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">迷你相卡</button><button type="button" class="bw-chip" data-filter-cat="明信片" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">明信片</button><button type="button" class="bw-chip" data-filter-cat="贴纸" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">贴纸</button><button type="button" class="bw-chip" data-filter-cat="A4 透明文件夹" data-cat-groups="free" data-cat-plats="Switch 2,Switch,PS5">A4 透明文件夹</button><button type="button" class="bw-chip" data-filter-cat="亚克力场景摆件套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">亚克力场景摆件套装</button><button type="button" class="bw-chip" data-filter-cat="徽章套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">徽章套装</button><button type="button" class="bw-chip" data-filter-cat="立牌＋收纳包套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">立牌＋收纳包套装</button><button type="button" class="bw-chip" data-filter-cat="抱枕毯套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">抱枕毯套装</button><button type="button" class="bw-chip" data-filter-cat="立牌＋马克杯套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">立牌＋马克杯套装</button><button type="button" class="bw-chip" data-filter-cat="角色周边套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">角色周边套装</button><button type="button" class="bw-chip" data-filter-cat="16 款徽章套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">16 款徽章套装</button><button type="button" class="bw-chip" data-filter-cat="抱枕毯组合套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">抱枕毯组合套装</button><button type="button" class="bw-chip" data-filter-cat="角色周边与别针徽章" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">角色周边与别针徽章</button><button type="button" class="bw-chip" data-filter-cat="徽章与立牌套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">徽章与立牌套装</button><button type="button" class="bw-chip" data-filter-cat="立牌与场景套装" data-cat-groups="paid" data-cat-plats="Switch 2,Switch,PS5">立牌与场景套装</button><button type="button" class="bw-chip" data-filter-cat="数字道具" data-cat-groups="official" data-cat-plats="Switch 2,Switch,PS5">数字道具</button><button type="button" class="bw-chip" data-filter-cat="键帽吊饰" data-cat-groups="official" data-cat-plats="Switch 2,Switch,PS5">键帽吊饰</button><button type="button" class="bw-chip" data-filter-cat="金属徽章组" data-cat-groups="official" data-cat-plats="Switch 2,Switch,PS5">金属徽章组</button><button type="button" class="bw-chip" data-filter-cat="实体礼盒" data-cat-groups="official" data-cat-plats="Switch,Switch 2,PS5,Steam">实体礼盒</button><button type="button" class="bw-chip" data-filter-cat="双面吊牌" data-cat-groups="official" data-cat-plats="Switch,Switch 2,PS5,Steam">双面吊牌</button><button type="button" class="bw-chip" data-filter-cat="数字豪华版" data-cat-groups="official" data-cat-plats="Switch 2,Switch,PS5,Xbox,Steam,Epic">数字豪华版</button>
+            <button type="button" class="bw-chip" data-filter-cat="all" data-active="true">全品类</button><button type="button" class="bw-chip" data-filter-cat="吧唧">吧唧</button><button type="button" class="bw-chip" data-filter-cat="亚克力立牌">亚克力立牌</button><button type="button" class="bw-chip" data-filter-cat="明信片">明信片</button><button type="button" class="bw-chip" data-filter-cat="马克杯">马克杯</button><button type="button" class="bw-chip" data-filter-cat="钥匙扣">钥匙扣</button><button type="button" class="bw-chip" data-filter-cat="文件夹">文件夹</button><button type="button" class="bw-chip" data-filter-cat="相卡">相卡</button><button type="button" class="bw-chip" data-filter-cat="贴纸">贴纸</button><button type="button" class="bw-chip" data-filter-cat="亚克力卡">亚克力卡</button><button type="button" class="bw-chip" data-filter-cat="亚克力场景摆件">亚克力场景摆件</button><button type="button" class="bw-chip" data-filter-cat="手机支架">手机支架</button><button type="button" class="bw-chip" data-filter-cat="挂件">挂件</button><button type="button" class="bw-chip" data-filter-cat="随行杯">随行杯</button><button type="button" class="bw-chip" data-filter-cat="筷架">筷架</button><button type="button" class="bw-chip" data-filter-cat="毯子">毯子</button><button type="button" class="bw-chip" data-filter-cat="桌垫">桌垫</button><button type="button" class="bw-chip" data-filter-cat="帽子">帽子</button><button type="button" class="bw-chip" data-filter-cat="原声碟">原声碟</button><button type="button" class="bw-chip" data-filter-cat="数字内容">数字内容</button><button type="button" class="bw-chip" data-filter-cat="卡套">卡套</button><button type="button" class="bw-chip" data-filter-cat="小碟">小碟</button><button type="button" class="bw-chip" data-filter-cat="托特包">托特包</button><button type="button" class="bw-chip" data-filter-cat="收纳包">收纳包</button><button type="button" class="bw-chip" data-filter-cat="手办">手办</button><button type="button" class="bw-chip" id="bw-more-cats" aria-controls="bw-cat-chips" aria-expanded="false">更多品类</button>
           </div>
         </div>
       </div>
 
       <div class="bw-grid" id="bw-finder-grid">
         
-      <article class="bw-fcard" data-group="free" data-cat="标记钥匙扣" data-plats="Switch 2,Switch,PS5" data-q="日亚 amazon.co.jp 标记钥匙扣 标记钥匙扣 2 个装  选带钥匙扣的版本 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="钥匙扣" data-plats="Switch 2,Switch,PS5" data-q="日亚 amazon.co.jp 标记钥匙扣 标记钥匙扣 2 个装  选带钥匙扣的版本 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">标记钥匙扣</span>
           
@@ -1256,7 +1254,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="亚克力手机支架" data-plats="Switch 2,Switch,PS5" data-q="乐天 books 楽天ブックス 亚克力手机支架 亚克力手机支架  选「楽天ブックス限定特典」 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="手机支架" data-plats="Switch 2,Switch,PS5" data-q="乐天 books 楽天ブックス 亚克力手机支架 亚克力手机支架  选「楽天ブックス限定特典」 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力手机支架</span>
           
@@ -1309,7 +1307,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="亚克力筷架" data-plats="Switch 2,Switch,PS5" data-q="bookoff ブックオフ 亚克力筷架 亚克力筷架  预约页仅见无特典版，请先向门店确认。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="筷架" data-plats="Switch 2,Switch,PS5" data-q="bookoff ブックオフ 亚克力筷架 亚克力筷架  预约页仅见无特典版，请先向门店确认。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力筷架</span>
           
@@ -1326,7 +1324,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="亚克力钥匙扣" data-plats="Switch 2,Switch,PS5" data-q="蜜瓜书店 メロンブックス 亚克力钥匙扣 亚克力钥匙扣  店页目前仅列两款 switch 版 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="钥匙扣" data-plats="Switch 2,Switch,PS5" data-q="蜜瓜书店 メロンブックス 亚克力钥匙扣 亚克力钥匙扣  店页目前仅列两款 switch 版 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力钥匙扣</span>
           
@@ -1344,7 +1342,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="徽章＋贴纸" data-plats="Switch 2,Switch,PS5" data-q="neowing neowing 徽章＋贴纸 徽章（直径 76 mm）＋ 贴纸   switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="吧唧 贴纸" data-plats="Switch 2,Switch,PS5" data-q="neowing neowing 徽章＋贴纸 徽章（直径 76 mm）＋ 贴纸   switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章＋贴纸</span>
           
@@ -1361,7 +1359,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="徽章" data-plats="Switch 2,Switch,PS5" data-q="お宝創庫集团 お宝創庫グループ 徽章 徽章 2 枚套装（直径 32 mm）   switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="吧唧" data-plats="Switch 2,Switch,PS5" data-q="お宝創庫集团 お宝創庫グループ 徽章 徽章 2 枚套装（直径 32 mm）   switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章</span>
           
@@ -1378,7 +1376,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="迷你相卡" data-plats="Switch 2,Switch,PS5" data-q="stella worth ステラワース 迷你相卡 迷你相卡 2 枚套装（86 × 54 mm）  三平台均显示缺货 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="相卡" data-plats="Switch 2,Switch,PS5" data-q="stella worth ステラワース 迷你相卡 迷你相卡 2 枚套装（86 × 54 mm）  三平台均显示缺货 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">迷你相卡</span>
           
@@ -1448,7 +1446,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch 2,Switch,PS5" data-q="bic camera 网店 · kojima 网店 · 秋叶原 sofmap 网店 ビックカメラ.com／コジマネット／アキバ☆ソフマップ a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="文件夹" data-plats="Switch 2,Switch,PS5" data-q="bic camera 网店 · kojima 网店 · 秋叶原 sofmap 网店 ビックカメラ.com／コジマネット／アキバ☆ソフマップ a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
           <span class="bw-fcard-tag">3 店同款</span>
@@ -1466,7 +1464,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch 2,Switch,PS5" data-q="geo geo a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="文件夹" data-plats="Switch 2,Switch,PS5" data-q="geo geo a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
           
@@ -1484,7 +1482,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch 2,Switch,PS5" data-q="joshin 网店 joshin web ショップ a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="文件夹" data-plats="Switch 2,Switch,PS5" data-q="joshin 网店 joshin web ショップ a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
           
@@ -1502,7 +1500,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch 2,Switch,PS5" data-q="tsutaya tsutaya a4 透明文件夹 a4 透明文件夹  请向购买门店确认余量 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="文件夹" data-plats="Switch 2,Switch,PS5" data-q="tsutaya tsutaya a4 透明文件夹 a4 透明文件夹  请向购买门店确认余量 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
           
@@ -1520,7 +1518,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo a4 透明文件夹 a4 透明文件夹  网店标价 8,580 日元，三个平台均显示余量少。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="文件夹" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo a4 透明文件夹 a4 透明文件夹  网店标价 8,580 日元，三个平台均显示余量少。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
           
@@ -1537,7 +1535,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch 2,Switch,PS5" data-q="edion 网店 エディオンネットショップ a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="文件夹" data-plats="Switch 2,Switch,PS5" data-q="edion 网店 エディオンネットショップ a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
           
@@ -1555,7 +1553,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch 2,Switch,PS5" data-q="山田电机网店 ヤマダウェブコム a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="文件夹" data-plats="Switch 2,Switch,PS5" data-q="山田电机网店 ヤマダウェブコム a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
           
@@ -1573,7 +1571,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 透明文件夹" data-plats="Switch 2,Switch,PS5" data-q="友都八喜 ヨドバシカメラ a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
+      <article class="bw-fcard" data-group="free" data-cat="文件夹" data-plats="Switch 2,Switch,PS5" data-q="友都八喜 ヨドバシカメラ a4 透明文件夹 a4 透明文件夹   switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 透明文件夹</span>
           
@@ -1590,7 +1588,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="亚克力场景摆件套装" data-plats="Switch 2,Switch,PS5" data-q="amiami あみあみ 亚克力场景摆件套装 amiami pack 亚克力场景摆件；卡套 1 个 选「あみあみパック」。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="亚克力场景摆件 卡套" data-plats="Switch 2,Switch,PS5" data-q="amiami あみあみ 亚克力场景摆件套装 amiami pack 亚克力场景摆件；卡套 1 个 选「あみあみパック」。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力场景摆件套装</span>
           <span class="bw-fcard-tag">+2,200 日元</span>
@@ -1608,7 +1606,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="徽章套装" data-plats="Switch 2,Switch,PS5" data-q="gamers ゲーマーズ 徽章套装 gamers 限定版 直径 56 mm 徽章 6 款；亚克力立牌 1 个 选「ゲーマーズ限定版」。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 亚克力立牌" data-plats="Switch 2,Switch,PS5" data-q="gamers ゲーマーズ 徽章套装 gamers 限定版 直径 56 mm 徽章 6 款；亚克力立牌 1 个 选「ゲーマーズ限定版」。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章套装</span>
           <span class="bw-fcard-tag">+2,200 日元</span>
@@ -1625,7 +1623,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="立牌＋收纳包套装" data-plats="Switch 2,Switch,PS5" data-q="stella worth ステラワース 立牌＋收纳包套装 stella 套装 亚克力立牌 2 个（约 90 mm）；圆角长方形徽章 2 枚（44 × 70 mm）；扁平收纳包（135 × 135 mm）；迷你相卡 2 枚 三平台均显示缺货。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 亚克力立牌 相卡 收纳包" data-plats="Switch 2,Switch,PS5" data-q="stella worth ステラワース 立牌＋收纳包套装 stella 套装 亚克力立牌 2 个（约 90 mm）；圆角长方形徽章 2 枚（44 × 70 mm）；扁平收纳包（135 × 135 mm）；迷你相卡 2 枚 三平台均显示缺货。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">立牌＋收纳包套装</span>
           <span class="bw-fcard-tag">+3,300 日元</span>
@@ -1642,7 +1640,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="抱枕毯套装" data-plats="Switch 2,Switch,PS5" data-q="日亚 amazon.co.jp 抱枕毯套装 抱枕毯套装 抱枕毯 1 条；标记钥匙扣 2 个 三平台均显示缺货。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="钥匙扣 毯子" data-plats="Switch 2,Switch,PS5" data-q="日亚 amazon.co.jp 抱枕毯套装 抱枕毯套装 抱枕毯 1 条；标记钥匙扣 2 个 三平台均显示缺货。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">抱枕毯套装</span>
           <span class="bw-fcard-tag">+4,400 日元</span>
@@ -1659,7 +1657,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="立牌＋马克杯套装" data-plats="Switch 2,Switch,PS5" data-q="乐天 books 楽天ブックス 立牌＋马克杯套装 乐天 books 限定套装 亚克力立牌 5 款及马克杯；亚克力手机支架 1 个 选「楽天ブックス限定セット」。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="亚克力立牌 马克杯 手机支架" data-plats="Switch 2,Switch,PS5" data-q="乐天 books 楽天ブックス 立牌＋马克杯套装 乐天 books 限定套装 亚克力立牌 5 款及马克杯；亚克力手机支架 1 个 选「楽天ブックス限定セット」。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">立牌＋马克杯套装</span>
           <span class="bw-fcard-tag">+4,400 日元</span>
@@ -1676,7 +1674,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="角色周边套装" data-plats="Switch 2,Switch,PS5" data-q="spike chunsoft 商店（ebten） スパイク・チュンソフトストア 角色周边套装 famitsu dx pack 任选 1 位角色的立牌、亚克力卡和徽章；小碟 2 款（直径约 100 mm）及明信片 角川商城角色 16 选 1，部分款式缺货。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 亚克力立牌 明信片 亚克力卡 小碟" data-plats="Switch 2,Switch,PS5" data-q="spike chunsoft 商店（ebten） スパイク・チュンソフトストア 角色周边套装 famitsu dx pack 任选 1 位角色的立牌、亚克力卡和徽章；小碟 2 款（直径约 100 mm）及明信片 角川商城角色 16 选 1，部分款式缺货。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">角色周边套装</span>
           <span class="bw-fcard-tag">+4,400 日元</span>
@@ -1693,7 +1691,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="16 款徽章套装" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo 16 款徽章套装 徽章套装 徽章 16 款；a4 透明文件夹 1 个 标价含包装手续费。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 文件夹" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo 16 款徽章套装 徽章套装 徽章 16 款；a4 透明文件夹 1 个 标价含包装手续费。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">16 款徽章套装</span>
           <span class="bw-fcard-tag">+5,500 日元</span>
@@ -1710,7 +1708,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="抱枕毯组合套装" data-plats="Switch 2,Switch,PS5" data-q="日亚 amazon.co.jp 抱枕毯组合套装 超高校级的幸运套装 抱枕毯、随行杯及幻彩亚克力立牌；标记钥匙扣 2 个 两款 switch 版暂缺，ps5 仍有标价。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="亚克力立牌 钥匙扣 随行杯 毯子" data-plats="Switch 2,Switch,PS5" data-q="日亚 amazon.co.jp 抱枕毯组合套装 超高校级的幸运套装 抱枕毯、随行杯及幻彩亚克力立牌；标记钥匙扣 2 个 两款 switch 版暂缺，ps5 仍有标价。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">抱枕毯组合套装</span>
           <span class="bw-fcard-tag">+8,800 日元</span>
@@ -1727,7 +1725,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="角色周边与别针徽章" data-plats="Switch 2,Switch,PS5" data-q="spike chunsoft 商店（ebten） スパイク・チュンソフトストア 角色周边与别针徽章 famitsu dx pack ＋ 别针徽章 角色立牌、亚克力卡及徽章；小碟 2 款（直径约 100 mm）及明信片；别针徽章 5 款（约 35 mm）及烫印盒 角川商城角色 16 选 1，部分款式缺货。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 亚克力立牌 明信片 亚克力卡 小碟" data-plats="Switch 2,Switch,PS5" data-q="spike chunsoft 商店（ebten） スパイク・チュンソフトストア 角色周边与别针徽章 famitsu dx pack ＋ 别针徽章 角色立牌、亚克力卡及徽章；小碟 2 款（直径约 100 mm）及明信片；别针徽章 5 款（约 35 mm）及烫印盒 角川商城角色 16 选 1，部分款式缺货。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">角色周边与别针徽章</span>
           <span class="bw-fcard-tag">+8,800 日元</span>
@@ -1744,7 +1742,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="徽章与立牌套装" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo 徽章与立牌套装 wondergoo 限定套装 徽章 16 款、亚克力立牌 6 款；马克杯及 a4 透明文件夹 标价含包装手续费。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 亚克力立牌 马克杯 文件夹" data-plats="Switch 2,Switch,PS5" data-q="wondergoo wondergoo 徽章与立牌套装 wondergoo 限定套装 徽章 16 款、亚克力立牌 6 款；马克杯及 a4 透明文件夹 标价含包装手续费。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章与立牌套装</span>
           <span class="bw-fcard-tag">+12,100 日元</span>
@@ -1761,7 +1759,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="立牌与场景套装" data-plats="Switch 2,Switch,PS5" data-q="animate アニメイト 立牌与场景套装 animate 限定套装 游戏垫、a4 亚克力场景摆件 2 款；亚克力立牌 17 个，另附店铺特典立牌 2 个 三个平台的限定套装均已结束销售。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="paid" data-cat="亚克力立牌 亚克力场景摆件 桌垫" data-plats="Switch 2,Switch,PS5" data-q="animate アニメイト 立牌与场景套装 animate 限定套装 游戏垫、a4 亚克力场景摆件 2 款；亚克力立牌 17 个，另附店铺特典立牌 2 个 三个平台的限定套装均已结束销售。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">立牌与场景套装</span>
           <span class="bw-fcard-tag">+17,380 日元</span>
@@ -1778,7 +1776,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="数字道具" data-plats="Switch 2,Switch,PS5" data-q="spike chunsoft spike chunsoft 数字道具 黑白熊徽章 100 枚及收藏道具 3 款 徽章可用于游戏内的扭蛋机。 亚洲两款 switch 版可于 2027 年 1 月 14 日至 28 日在 nintendo eshop 免费领取。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="official" data-cat="数字内容" data-plats="Switch 2,Switch,PS5" data-q="spike chunsoft spike chunsoft 数字道具 黑白熊徽章 100 枚及收藏道具 3 款 徽章可用于游戏内的扭蛋机。 亚洲两款 switch 版可于 2027 年 1 月 14 日至 28 日在 nintendo eshop 免费领取。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">数字道具</span>
           
@@ -1796,7 +1794,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="键帽吊饰" data-plats="Switch 2,Switch,PS5" data-q="亚洲中文游戏零售商 spike chunsoft asia 键帽吊饰 《超级枪弹辩驳2×2》键帽吊饰 亚洲中文实体版 hk$338／nt$1,390 下单前请确认店铺仍有特典。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="official" data-cat="挂件" data-plats="Switch 2,Switch,PS5" data-q="亚洲中文游戏零售商 spike chunsoft asia 键帽吊饰 《超级枪弹辩驳2×2》键帽吊饰 亚洲中文实体版 hk$338／nt$1,390 下单前请确认店铺仍有特典。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">键帽吊饰</span>
           
@@ -1813,7 +1811,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="金属徽章组" data-plats="Switch 2,Switch,PS5" data-q="天猫杰仕登海外旗舰店 justdan 金属徽章组 天猫独家金属徽章组 可与亚洲版键帽吊饰一同领取。 需关注店铺并购买实体版，先到先得。 switch 2 switch ps5">
+      <article class="bw-fcard" data-group="official" data-cat="吧唧" data-plats="Switch 2,Switch,PS5" data-q="天猫杰仕登海外旗舰店 justdan 金属徽章组 天猫独家金属徽章组 可与亚洲版键帽吊饰一同领取。 需关注店铺并购买实体版，先到先得。 switch 2 switch ps5">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">金属徽章组</span>
           
@@ -1831,7 +1829,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="实体礼盒" data-plats="Switch,Switch 2,PS5,Steam" data-q="欧美游戏零售商 spike chunsoft / retail partners 实体礼盒 psycho tropical vacation package 游戏、双面渔夫帽、3 英寸手办 2 款；原声集及贝壳造型外盒 美区官店支持选择 steam 兑换卡版。 switch switch 2 ps5 steam">
+      <article class="bw-fcard" data-group="official" data-cat="帽子 原声碟 手办" data-plats="Switch,Switch 2,PS5,Steam" data-q="欧美游戏零售商 spike chunsoft / retail partners 实体礼盒 psycho tropical vacation package 游戏、双面渔夫帽、3 英寸手办 2 款；原声集及贝壳造型外盒 美区官店支持选择 steam 兑换卡版。 switch switch 2 ps5 steam">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">实体礼盒</span>
           
@@ -1849,7 +1847,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="双面吊牌" data-plats="Switch,Switch 2,PS5,Steam" data-q="spike chunsoft 欧美官店 spike chunsoft online store 双面吊牌 黑白熊双面编织吊牌（约 4 英寸） 限官方商店预购实体豪华礼盒。 数量有限，英区与欧盟店暂缺。 switch switch 2 ps5 steam">
+      <article class="bw-fcard" data-group="official" data-cat="挂件" data-plats="Switch,Switch 2,PS5,Steam" data-q="spike chunsoft 欧美官店 spike chunsoft online store 双面吊牌 黑白熊双面编织吊牌（约 4 英寸） 限官方商店预购实体豪华礼盒。 数量有限，英区与欧盟店暂缺。 switch switch 2 ps5 steam">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">双面吊牌</span>
           
@@ -1866,7 +1864,7 @@ document.addEventListener('DOMContentLoaded',()=>{
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="数字豪华版" data-plats="Switch 2,Switch,PS5,Xbox,Steam,Epic" data-q="官方数字商店 spike chunsoft 数字豪华版 游戏及数字豪华版应用程序 摄影棚、美术库、音乐库、角色库及试玩版；日本含税 10,780 日元；香港 hk$458／台湾 nt$1,890 不含实体店铺特典。 switch 2 switch ps5 xbox steam epic">
+      <article class="bw-fcard" data-group="official" data-cat="数字内容" data-plats="Switch 2,Switch,PS5,Xbox,Steam,Epic" data-q="官方数字商店 spike chunsoft 数字豪华版 游戏及数字豪华版应用程序 摄影棚、美术库、音乐库、角色库及试玩版；日本含税 10,780 日元；香港 hk$458／台湾 nt$1,890 不含实体店铺特典。 switch 2 switch ps5 xbox steam epic">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">数字豪华版</span>
           
@@ -2032,57 +2030,60 @@ document.addEventListener('DOMContentLoaded',()=>{
   var cards = Array.from(document.querySelectorAll('.bw-fcard'));
   var catBtns = Array.from(document.querySelectorAll('[data-filter-cat]'));
 
-  function syncCatChips() {
-    var activeStillVisible = activeCat === 'all';
-    catBtns.forEach(function (btn) {
-      var val = btn.dataset.filterCat;
-      if (val === 'all') { btn.style.display = ''; return; }
-      var groups = (btn.dataset.catGroups || '').split(',').filter(Boolean);
-      var plats = (btn.dataset.catPlats || '').split(',').filter(Boolean);
-      var okG = activeGroup === 'all' || groups.indexOf(activeGroup) !== -1;
-      var okP = activePlat === 'all' || plats.indexOf(activePlat) !== -1;
-      var vis = okG && okP;
-      btn.style.display = vis ? '' : 'none';
-      if (vis && val === activeCat) activeStillVisible = true;
-    });
-    if (!activeStillVisible) {
-      activeCat = 'all';
-      catBtns.forEach(function (b) { b.dataset.active = b.dataset.filterCat === 'all' ? 'true' : 'false'; });
-    }
-  }
+  var moreCats = document.getElementById('bw-more-cats');
+  var expanded = false;
+  if (moreCats) moreCats.addEventListener('click', function () {
+    expanded = !expanded;
+    applyFilter();
+  });
 
   function applyFilter() {
     var q = (searchInput && searchInput.value || '').trim().toLowerCase();
-    var shown = 0;
-    cards.forEach(function (c) {
-      var plats = (c.dataset.plats || '').split(',').filter(Boolean);
+    var onlyPending = pendingFilter && pendingFilter.checked;
+    var available = new Set();
+    var eligible = cards.filter(function (c) {
+      var plats = (c.dataset.plats || '').split(',');
       var okP = activePlat === 'all' || plats.indexOf(activePlat) !== -1;
       var okG = activeGroup === 'all' || c.dataset.group === activeGroup;
-      var okC = activeCat === 'all' || c.dataset.cat === activeCat;
-      var okQ = !q || (c.dataset.q || '').indexOf(q) !== -1;
-      var onlyPending = pendingFilter && pendingFilter.checked;
       var matching = false;
       c.querySelectorAll('.bw-plat-pill').forEach(function (pill) {
         var platformMatches = activePlat === 'all' || pill.dataset.plat === activePlat;
         pill.hidden = onlyPending && (!platformMatches || pill.dataset.stock !== 'pending');
         if (!pill.hidden && platformMatches) matching = true;
+        pill.classList.toggle('is-focused', activePlat !== 'all' && platformMatches);
+        pill.classList.toggle('is-dimmed', !platformMatches);
       });
-      var vis = okP && okG && okC && okQ && (!onlyPending || matching);
-      c.style.display = vis ? '' : 'none';
-      if (vis) {
-        shown++;
-        c.querySelectorAll('.bw-plat-pill').forEach(function (pill) {
-          if (activePlat === 'all') {
-            pill.classList.remove('is-dimmed', 'is-focused');
-          } else {
-            var match = pill.dataset.plat === activePlat;
-            pill.classList.toggle('is-focused', match);
-            pill.classList.toggle('is-dimmed', !match);
-          }
-        });
-      }
+      var ok = okP && okG && (!onlyPending || matching);
+      if (ok) c.dataset.cat.split(' ').forEach(function (id) { available.add(id); });
+      return ok;
     });
-    if (countEl) countEl.textContent = '显示 ' + shown + ' / ' + cards.length + ' 张卡';
+
+    // Only offer categories present in this exact platform/group/stock selection.
+    if (!available.has(activeCat)) activeCat = 'all';
+    var limit = 8;
+    var collapsible = moreCats && available.size > limit + 2;
+    var rank = 0;
+    var hiddenCount = 0;
+    catBtns.forEach(function (btn) {
+      var id = btn.dataset.filterCat;
+      var present = available.has(id);
+      if (present) rank++;
+      var overflow = collapsible && !expanded && rank > limit && id !== activeCat;
+      if (present && overflow) hiddenCount++;
+      btn.style.display = id === 'all' || (present && !overflow) ? '' : 'none';
+      btn.dataset.active = id === activeCat ? 'true' : 'false';
+    });
+    if (moreCats) {
+      moreCats.hidden = !collapsible;
+      moreCats.setAttribute('aria-expanded', String(expanded));
+      moreCats.textContent = expanded ? '收起品类' : '更多品类 +' + hiddenCount;
+    }
+    var visible = new Set(eligible.filter(function (c) {
+      var okC = activeCat === 'all' || c.dataset.cat.split(' ').includes(activeCat);
+      return okC && (!q || c.dataset.cat.toLowerCase().includes(q) || (c.dataset.q || '').indexOf(q) !== -1);
+    }));
+    cards.forEach(function (c) { c.style.display = visible.has(c) ? '' : 'none'; });
+    if (countEl) countEl.textContent = '显示 ' + visible.size + ' / ' + cards.length + ' 张卡';
   }
 
   document.querySelectorAll('[data-filter-plat]').forEach(function (btn) {
@@ -2091,7 +2092,6 @@ document.addEventListener('DOMContentLoaded',()=>{
       document.querySelectorAll('[data-filter-plat]').forEach(function (b) {
         b.dataset.active = b === btn ? 'true' : 'false';
       });
-      syncCatChips();
       applyFilter();
     });
   });
@@ -2101,20 +2101,17 @@ document.addEventListener('DOMContentLoaded',()=>{
       document.querySelectorAll('[data-filter-group]').forEach(function (b) {
         b.dataset.active = b === btn ? 'true' : 'false';
       });
-      syncCatChips();
       applyFilter();
     });
   });
   catBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
       activeCat = btn.dataset.filterCat;
-      catBtns.forEach(function (b) {
-        b.dataset.active = b === btn ? 'true' : 'false';
-      });
       applyFilter();
     });
   });
   if (searchInput) searchInput.addEventListener('input', applyFilter);
+  applyFilter();
 
   // Download view sub-filter
   document.querySelectorAll('[data-dl-filter]').forEach(function (btn) {

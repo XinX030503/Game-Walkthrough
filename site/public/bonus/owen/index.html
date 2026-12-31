@@ -1694,6 +1694,8 @@
     font-weight: 600;
     cursor: pointer;
   }
+  #bw-more-cats { border-style: dashed; background: transparent; }
+  #bw-more-cats[hidden] { display: none; }
   .bw-chip[data-active="true"] {
     background: #dfb468;
     color: #0b0d14;
@@ -2556,14 +2558,14 @@
         <div class="bw-filter-row">
           <span class="bw-filter-label">商品种类</span>
           <div class="bw-chips" id="bw-cat-chips">
-            <button type="button" class="bw-chip" data-filter-cat="all" data-active="true">全品类</button><button type="button" class="bw-chip" data-filter-cat="徽章／文件夹／照片卡" data-cat-groups="free" data-cat-plats="Switch">徽章／文件夹／照片卡</button><button type="button" class="bw-chip" data-filter-cat="2L 判相卡" data-cat-groups="free" data-cat-plats="Switch">2L 判相卡</button><button type="button" class="bw-chip" data-filter-cat="圆形徽章" data-cat-groups="free" data-cat-plats="Switch">圆形徽章</button><button type="button" class="bw-chip" data-filter-cat="透明明信片" data-cat-groups="free" data-cat-plats="Switch">透明明信片</button><button type="button" class="bw-chip" data-filter-cat="数字壁纸（下载码）" data-cat-groups="free" data-cat-plats="Switch">数字壁纸（下载码）</button><button type="button" class="bw-chip" data-filter-cat="A4 插画卡" data-cat-groups="free" data-cat-plats="Switch">A4 插画卡</button><button type="button" class="bw-chip" data-filter-cat="明信片" data-cat-groups="free,official" data-cat-plats="Switch">明信片</button><button type="button" class="bw-chip" data-filter-cat="A5 镜面亚克力画框／立牌／折扇" data-cat-groups="paid" data-cat-plats="Switch">A5 镜面亚克力画框／立牌／折扇</button><button type="button" class="bw-chip" data-filter-cat="B3 布海报／立牌／相卡等" data-cat-groups="paid" data-cat-plats="Switch">B3 布海报／立牌／相卡等</button><button type="button" class="bw-chip" data-filter-cat="亚克力画板／徽章／亚克力卡" data-cat-groups="paid" data-cat-plats="Switch">亚克力画板／徽章／亚克力卡</button><button type="button" class="bw-chip" data-filter-cat="迷你相卡" data-cat-groups="official" data-cat-plats="Switch">迷你相卡</button>
+            <button type="button" class="bw-chip" data-filter-cat="all" data-active="true">全品类</button><button type="button" class="bw-chip" data-filter-cat="吧唧">吧唧</button><button type="button" class="bw-chip" data-filter-cat="亚克力立牌">亚克力立牌</button><button type="button" class="bw-chip" data-filter-cat="明信片">明信片</button><button type="button" class="bw-chip" data-filter-cat="亚克力板">亚克力板</button><button type="button" class="bw-chip" data-filter-cat="文件夹">文件夹</button><button type="button" class="bw-chip" data-filter-cat="相卡">相卡</button><button type="button" class="bw-chip" data-filter-cat="海报">海报</button><button type="button" class="bw-chip" data-filter-cat="亚克力卡">亚克力卡</button><button type="button" class="bw-chip" data-filter-cat="亚克力画框">亚克力画框</button><button type="button" class="bw-chip" data-filter-cat="折扇">折扇</button><button type="button" class="bw-chip" data-filter-cat="壁纸">壁纸</button><button type="button" class="bw-chip" id="bw-more-cats" aria-controls="bw-cat-chips" aria-expanded="false">更多品类</button>
           </div>
         </div>
       </div>
 
       <div class="bw-grid" id="bw-finder-grid">
 
-      <article class="bw-fcard" data-group="free" data-cat="徽章／文件夹／照片卡" data-plats="Switch" data-q="徽章／文件夹／照片卡 animate アニメイト 新绘和纸圆形徽章（56mm，有明）＋新绘和纸 a4 透明文件夹（有明）＋迷你照片卡 10 枚套装 普通版与限定套装均附带。 switch">
+      <article class="bw-fcard" data-group="free" data-cat="吧唧 文件夹 相卡" data-plats="Switch" data-q="徽章／文件夹／照片卡 animate アニメイト 新绘和纸圆形徽章（56mm，有明）＋新绘和纸 a4 透明文件夹（有明）＋迷你照片卡 10 枚套装 普通版与限定套装均附带。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">徽章／文件夹／照片卡</span>
 
@@ -2580,7 +2582,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="2L 判相卡" data-plats="Switch" data-q="2l 判相卡 stella worth ステラワース 新绘 2l 判相卡（新桥） 附特典普通版与 stella worth 套装均附带。 switch">
+      <article class="bw-fcard" data-group="free" data-cat="相卡" data-plats="Switch" data-q="2l 判相卡 stella worth ステラワース 新绘 2l 判相卡（新桥） 附特典普通版与 stella worth 套装均附带。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">2L 判相卡</span>
 
@@ -2598,7 +2600,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch" data-q="圆形徽章 amiami あみあみ 圆形徽章 4 款套装（直径 57mm，主视觉） switch">
+      <article class="bw-fcard" data-group="free" data-cat="吧唧" data-plats="Switch" data-q="圆形徽章 amiami あみあみ 圆形徽章 4 款套装（直径 57mm，主视觉） switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">圆形徽章</span>
 
@@ -2616,7 +2618,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="圆形徽章" data-plats="Switch" data-q="圆形徽章 お宝創庫 お宝創庫オンラインストア 圆形徽章（直径 57mm，竹芝） 网店专卖，日本国内运费 550 日元起。 switch">
+      <article class="bw-fcard" data-group="free" data-cat="吧唧" data-plats="Switch" data-q="圆形徽章 お宝創庫 お宝創庫オンラインストア 圆形徽章（直径 57mm，竹芝） 网店专卖，日本国内运费 550 日元起。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">圆形徽章</span>
 
@@ -2634,7 +2636,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="透明明信片" data-plats="Switch" data-q="透明明信片 よろずやショップびっく宝島 よろずやショップびっく宝島 透明明信片 2 枚套装（汐留・丰洲） switch">
+      <article class="bw-fcard" data-group="free" data-cat="明信片" data-plats="Switch" data-q="透明明信片 よろずやショップびっく宝島 よろずやショップびっく宝島 透明明信片 2 枚套装（汐留・丰洲） switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">透明明信片</span>
 
@@ -2651,7 +2653,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="数字壁纸（下载码）" data-plats="Switch" data-q="数字壁纸（下载码） 日亚 amazon.co.jp 数字壁纸（手机・pc 用，主视觉） 须选日亚自营销售并发货的【amazon.co.jp限定】版，提前登记邮箱。 switch">
+      <article class="bw-fcard" data-group="free" data-cat="壁纸" data-plats="Switch" data-q="数字壁纸（下载码） 日亚 amazon.co.jp 数字壁纸（手机・pc 用，主视觉） 须选日亚自营销售并发货的【amazon.co.jp限定】版，提前登记邮箱。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">数字壁纸（下载码）</span>
 
@@ -2668,7 +2670,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="free" data-cat="A4 插画卡" data-plats="Switch" data-q="a4 插画卡 neowing neowing a4 插画卡（大崎） switch">
+      <article class="bw-fcard" data-group="free" data-cat="相卡" data-plats="Switch" data-q="a4 插画卡 neowing neowing a4 插画卡（大崎） switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A4 插画卡</span>
 
@@ -2704,7 +2706,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="A5 镜面亚克力画框／立牌／折扇" data-plats="Switch" data-q="a5 镜面亚克力画框／立牌／折扇 +16,280 日元 animate アニメイト animate 限定套装（アニメイト限定セット）：含税 24,860 日元 新绘 a5 镜面亚克力画框（有明）；亚克力拍照立牌 11 个（立牌／手持棒两用，全员立绘）；折扇（大崎＆台场静马）；叠加附赠 animate 通常特典全 3 项（有明新绘和纸徽章 56mm＋和纸 a4 文件夹＋迷你照片卡 10 枚） 含游戏本体及 3 项通常特典。 switch">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 亚克力立牌 文件夹 相卡 亚克力画框 折扇" data-plats="Switch" data-q="a5 镜面亚克力画框／立牌／折扇 +16,280 日元 animate アニメイト animate 限定套装（アニメイト限定セット）：含税 24,860 日元 新绘 a5 镜面亚克力画框（有明）；亚克力拍照立牌 11 个（立牌／手持棒两用，全员立绘）；折扇（大崎＆台场静马）；叠加附赠 animate 通常特典全 3 项（有明新绘和纸徽章 56mm＋和纸 a4 文件夹＋迷你照片卡 10 枚） 含游戏本体及 3 项通常特典。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">A5 镜面亚克力画框／立牌／折扇</span>
           <span class="bw-fcard-tag">+16,280 日元</span>
@@ -2721,7 +2723,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="B3 布海报／立牌／相卡等" data-plats="Switch" data-q="b3 布海报／立牌／相卡等 +2,530 日元 stella worth ステラワース stella worth 套装（ステラセット）：含税 11,110 日元 l 判相卡 12 枚套装（全员角色）；新绘 b3 布海报（新桥）；新绘亚克力立牌（新桥）＋新绘 57mm 圆形徽章（新桥）；新绘 a4 透明文件夹（新桥）；叠加附赠无偿特典「新绘 2l 判相卡（新桥）」 含通常特典。 switch">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 亚克力立牌 文件夹 相卡 海报" data-plats="Switch" data-q="b3 布海报／立牌／相卡等 +2,530 日元 stella worth ステラワース stella worth 套装（ステラセット）：含税 11,110 日元 l 判相卡 12 枚套装（全员角色）；新绘 b3 布海报（新桥）；新绘亚克力立牌（新桥）＋新绘 57mm 圆形徽章（新桥）；新绘 a4 透明文件夹（新桥）；叠加附赠无偿特典「新绘 2l 判相卡（新桥）」 含通常特典。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">B3 布海报／立牌／相卡等</span>
           <span class="bw-fcard-tag">+2,530 日元</span>
@@ -2739,7 +2741,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="paid" data-cat="亚克力画板／徽章／亚克力卡" data-plats="Switch" data-q="亚克力画板／徽章／亚克力卡 +4,950 日元 ebten エビテン[ebten]（カドスト） ebten dx pack（ebten dxパック）：含税 13,530 日元 新绘亚克力画板（青海，约 170×120mm）；新绘圆形徽章（青海，直径 57mm）；亚克力卡 4 款套装（switch 版及 pc 版主视觉）；明信片（约 100×148mm，主视觉） 仅 dx pack 附带。 switch">
+      <article class="bw-fcard" data-group="paid" data-cat="吧唧 明信片 亚克力板 亚克力卡" data-plats="Switch" data-q="亚克力画板／徽章／亚克力卡 +4,950 日元 ebten エビテン[ebten]（カドスト） ebten dx pack（ebten dxパック）：含税 13,530 日元 新绘亚克力画板（青海，约 170×120mm）；新绘圆形徽章（青海，直径 57mm）；亚克力卡 4 款套装（switch 版及 pc 版主视觉）；明信片（约 100×148mm，主视觉） 仅 dx pack 附带。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">亚克力画板／徽章／亚克力卡</span>
           <span class="bw-fcard-tag">+4,950 日元</span>
@@ -2756,7 +2758,7 @@
         </div>
       </article>
 
-      <article class="bw-fcard" data-group="official" data-cat="迷你相卡" data-plats="Switch" data-q="迷你相卡 stella worth ステラワース 早期预约特典：新绘迷你相卡（86×54mm，新桥） 早期预约限定。 switch">
+      <article class="bw-fcard" data-group="official" data-cat="相卡" data-plats="Switch" data-q="迷你相卡 stella worth ステラワース 早期预约特典：新绘迷你相卡（86×54mm，新桥） 早期预约限定。 switch">
         <div class="bw-fcard-media">
           <span class="bw-fcard-cat">迷你相卡</span>
 
@@ -2933,57 +2935,60 @@
   var cards = Array.from(document.querySelectorAll('.bw-fcard'));
   var catBtns = Array.from(document.querySelectorAll('[data-filter-cat]'));
 
-  function syncCatChips() {
-    var activeStillVisible = activeCat === 'all';
-    catBtns.forEach(function (btn) {
-      var val = btn.dataset.filterCat;
-      if (val === 'all') { btn.style.display = ''; return; }
-      var groups = (btn.dataset.catGroups || '').split(',').filter(Boolean);
-      var plats = (btn.dataset.catPlats || '').split(',').filter(Boolean);
-      var okG = activeGroup === 'all' || groups.indexOf(activeGroup) !== -1;
-      var okP = activePlat === 'all' || plats.indexOf(activePlat) !== -1;
-      var vis = okG && okP;
-      btn.style.display = vis ? '' : 'none';
-      if (vis && val === activeCat) activeStillVisible = true;
-    });
-    if (!activeStillVisible) {
-      activeCat = 'all';
-      catBtns.forEach(function (b) { b.dataset.active = b.dataset.filterCat === 'all' ? 'true' : 'false'; });
-    }
-  }
+  var moreCats = document.getElementById('bw-more-cats');
+  var expanded = false;
+  if (moreCats) moreCats.addEventListener('click', function () {
+    expanded = !expanded;
+    applyFilter();
+  });
 
   function applyFilter() {
     var q = (searchInput && searchInput.value || '').trim().toLowerCase();
-    var shown = 0;
-    cards.forEach(function (c) {
-      var plats = (c.dataset.plats || '').split(',').filter(Boolean);
+    var onlyPending = pendingFilter && pendingFilter.checked;
+    var available = new Set();
+    var eligible = cards.filter(function (c) {
+      var plats = (c.dataset.plats || '').split(',');
       var okP = activePlat === 'all' || plats.indexOf(activePlat) !== -1;
       var okG = activeGroup === 'all' || c.dataset.group === activeGroup;
-      var okC = activeCat === 'all' || c.dataset.cat === activeCat;
-      var okQ = !q || (c.dataset.q || '').indexOf(q) !== -1;
-      var onlyPending = pendingFilter && pendingFilter.checked;
       var matching = false;
       c.querySelectorAll('.bw-plat-pill').forEach(function (pill) {
         var platformMatches = activePlat === 'all' || pill.dataset.plat === activePlat;
         pill.hidden = onlyPending && (!platformMatches || pill.dataset.stock !== 'pending');
         if (!pill.hidden && platformMatches) matching = true;
+        pill.classList.toggle('is-focused', activePlat !== 'all' && platformMatches);
+        pill.classList.toggle('is-dimmed', !platformMatches);
       });
-      var vis = okP && okG && okC && okQ && (!onlyPending || matching);
-      c.style.display = vis ? '' : 'none';
-      if (vis) {
-        shown++;
-        c.querySelectorAll('.bw-plat-pill').forEach(function (pill) {
-          if (activePlat === 'all') {
-            pill.classList.remove('is-dimmed', 'is-focused');
-          } else {
-            var match = pill.dataset.plat === activePlat;
-            pill.classList.toggle('is-focused', match);
-            pill.classList.toggle('is-dimmed', !match);
-          }
-        });
-      }
+      var ok = okP && okG && (!onlyPending || matching);
+      if (ok) c.dataset.cat.split(' ').forEach(function (id) { available.add(id); });
+      return ok;
     });
-    if (countEl) countEl.textContent = '显示 ' + shown + ' / ' + cards.length + ' 张卡';
+
+    // Only offer categories present in this exact platform/group/stock selection.
+    if (!available.has(activeCat)) activeCat = 'all';
+    var limit = 8;
+    var collapsible = moreCats && available.size > limit + 2;
+    var rank = 0;
+    var hiddenCount = 0;
+    catBtns.forEach(function (btn) {
+      var id = btn.dataset.filterCat;
+      var present = available.has(id);
+      if (present) rank++;
+      var overflow = collapsible && !expanded && rank > limit && id !== activeCat;
+      if (present && overflow) hiddenCount++;
+      btn.style.display = id === 'all' || (present && !overflow) ? '' : 'none';
+      btn.dataset.active = id === activeCat ? 'true' : 'false';
+    });
+    if (moreCats) {
+      moreCats.hidden = !collapsible;
+      moreCats.setAttribute('aria-expanded', String(expanded));
+      moreCats.textContent = expanded ? '收起品类' : '更多品类 +' + hiddenCount;
+    }
+    var visible = new Set(eligible.filter(function (c) {
+      var okC = activeCat === 'all' || c.dataset.cat.split(' ').includes(activeCat);
+      return okC && (!q || c.dataset.cat.toLowerCase().includes(q) || (c.dataset.q || '').indexOf(q) !== -1);
+    }));
+    cards.forEach(function (c) { c.style.display = visible.has(c) ? '' : 'none'; });
+    if (countEl) countEl.textContent = '显示 ' + visible.size + ' / ' + cards.length + ' 张卡';
   }
 
   document.querySelectorAll('[data-filter-plat]').forEach(function (btn) {
@@ -2992,7 +2997,6 @@
       document.querySelectorAll('[data-filter-plat]').forEach(function (b) {
         b.dataset.active = b === btn ? 'true' : 'false';
       });
-      syncCatChips();
       applyFilter();
     });
   });
@@ -3002,20 +3006,17 @@
       document.querySelectorAll('[data-filter-group]').forEach(function (b) {
         b.dataset.active = b === btn ? 'true' : 'false';
       });
-      syncCatChips();
       applyFilter();
     });
   });
   catBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
       activeCat = btn.dataset.filterCat;
-      catBtns.forEach(function (b) {
-        b.dataset.active = b === btn ? 'true' : 'false';
-      });
       applyFilter();
     });
   });
   if (searchInput) searchInput.addEventListener('input', applyFilter);
+  applyFilter();
 
   // Download view sub-filter
   document.querySelectorAll('[data-dl-filter]').forEach(function (btn) {
