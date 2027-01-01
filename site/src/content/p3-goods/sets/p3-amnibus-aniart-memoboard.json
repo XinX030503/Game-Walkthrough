@@ -1,0 +1,50 @@
+{
+	"name": "ペルソナ３ Ani-Art キャラメモボード",
+	"nameZh": "P3 Ani-Art 显示器备忘板（AMNIBUS）",
+	"work": "p3",
+	"type": "stationery-desk",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 880,
+	"source": "https://amnibus.com/products/detail/12728",
+	"images": ["/p3-goods/sets/p3-amnibus-aniart-memoboard/hero.webp"],
+	"note": "AMNIBUS 按角色分售的显示器备忘板（共 10 种含望月绫时，此处收录主角团 9 人；首图为结城理款）。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

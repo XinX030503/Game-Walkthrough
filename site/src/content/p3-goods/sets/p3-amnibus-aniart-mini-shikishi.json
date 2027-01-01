@@ -1,0 +1,52 @@
+{
+	"name": "ペルソナ３ トレーディング Ani-Art ミニ色紙",
+	"nameZh": "P3 Ani-Art 盲盒迷你色纸（AMNIBUS）",
+	"work": "p3",
+	"type": "card-sticker",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 550,
+	"priceNote": "単品550円（税込）／BOX 5,500円（税込）",
+	"source": "https://amnibus.com/products/detail/11677",
+	"images": ["/p3-goods/sets/p3-amnibus-aniart-mini-shikishi/lineup.webp"],
+	"spec": "全10種／ブラインド販売",
+	"note": "原套系共 10 种（含望月绫时），本图鉴仅收录主角团 9 名成员。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

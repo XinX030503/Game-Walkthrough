@@ -1,0 +1,52 @@
+{
+	"name": "ペルソナ３ トレーディング Ani-Art 缶バッジ",
+	"nameZh": "P3 Ani-Art 盲盒吧唧（AMNIBUS）",
+	"work": "p3",
+	"type": "badge",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"priceNote": "単品440円（税込）／BOX 4,400円（税込）",
+	"source": "https://amnibus.com/products/detail/6251",
+	"images": ["/p3-goods/sets/p3-amnibus-aniart-can-badge/lineup.webp"],
+	"spec": "全10種／ブラインド販売",
+	"note": "原套系共 10 种（含望月绫时），本图鉴仅收录主角团 9 名成员（不含虎狼丸）。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"name": "ペルソナ３ アイギス 1/8スケールフィギュア",
+	"nameZh": "P3 埃癸斯 1/8 比例手办（Alter）",
+	"work": "p3",
+	"type": "figure-scale",
+	"maker": "アルター",
+	"priceNote": "5,800円（税抜）",
+	"release": "2007-10",
+	"source": "https://alter-web.jp/products/325/",
+	"images": ["/p3-goods/sets/p3-alter-aigis-scale/product.webp"],
+	"spec": "1/8スケール PVC製塗装済完成品／全高：約250mm（台座含む）／原型：齊藤 史樹",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}
