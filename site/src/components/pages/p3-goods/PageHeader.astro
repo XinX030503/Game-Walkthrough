@@ -1,0 +1,37 @@
+---
+import { Icon } from "astro-icon/components";
+
+interface Props {
+	title: string;
+	description?: string;
+	count: number;
+	/** 计数单位，例如「个款式」 */
+	unit: string;
+	icon?: string;
+}
+
+const {
+	title,
+	description,
+	count,
+	unit,
+	icon = "material-symbols:interests",
+} = Astro.props;
+---
+
+<header class="card-base page-header">
+	<div class="page-heading">
+		<div class="page-icon" aria-hidden="true">
+			<Icon name={icon} />
+		</div>
+		<div>
+			<h2>{title}</h2>
+			{description && <p>{description}</p>}
+		</div>
+	</div>
+	<div class="page-count" aria-label={unit}>
+		<Icon name={icon} />
+		<strong>{count}</strong>
+		<span>{unit}</span>
+	</div>
+</header>

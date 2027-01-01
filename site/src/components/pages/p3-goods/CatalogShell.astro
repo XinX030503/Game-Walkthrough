@@ -1,0 +1,14 @@
+---
+import I18nKey from "@/i18n/i18nKey";
+import { i18n } from "@/i18n/translation";
+import "@/styles/pages/p3-goods.css";
+---
+
+<p3-catalog class="page-shell">
+	<slot />
+	<p role="alert" class="p3-storage-error card-base" hidden>{i18n(I18nKey.p3GoodsStorageError)}</p>
+</p3-catalog>
+
+<script>
+	import "./catalog";
+</script>

@@ -280,6 +280,9 @@ export default defineConfig({
 				if (pathname === "/sponsor/" && !siteConfig.pages.sponsor) {
 					return false;
 				}
+				if (pathname.startsWith("/p3-goods/") && !siteConfig.pages.p3Goods) {
+					return false;
+				}
 				return true;
 			},
 		}),

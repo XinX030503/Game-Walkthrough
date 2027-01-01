@@ -38,6 +38,11 @@ const pages = resolvePageToggles({
 
 	// 打赏页面开关
 	sponsor: false,
+
+	// ── 图鉴 (Catalog) ──────────────────────────────────
+
+	// P3 谷子图鉴页面开关（数据还在录入时保持关闭；本地预览可用环境变量 PUBLIC_PAGES_P3GOODS=true 临时打开）
+	p3Goods: false,
 });
 
 export const siteConfig: SiteConfig = {

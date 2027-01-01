@@ -1,0 +1,425 @@
+/* P3 谷子图鉴（/p3-goods/）：卡片、筛选条、套系信息表 */
+
+/* 筛选隐藏：卡片自带 display:flex，需要盖过去 */
+.p3-card[hidden],
+.p3-empty[hidden] {
+	display: none !important;
+}
+
+/* 筛选无结果时的空态 */
+.p3-empty {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+/* 固定比例的图片区，避免懒加载时跳动 */
+.p3-card-media {
+	aspect-ratio: 1 / 1;
+}
+
+/* 用的是套系合影而不是单品图 */
+.p3-card-flag {
+	position: absolute;
+	right: 0.5rem;
+	bottom: 0.5rem;
+	padding: 0.1rem 0.5rem;
+	border-radius: 9999px;
+	font-size: 0.6875rem;
+	line-height: 1.5;
+	font-weight: 600;
+	color: rgb(255 255 255 / 95%);
+	background: rgb(0 0 0 / 55%);
+	backdrop-filter: blur(6px);
+}
+
+/* 角色小标签 */
+.p3-chip {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.1rem 0.6rem;
+	border-radius: 9999px;
+	font-size: 0.75rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: var(--btn-content);
+	background: color-mix(in srgb, var(--btn-content) 8%, transparent);
+	border: 1px solid color-mix(in srgb, var(--btn-content) 12%, transparent);
+	transition:
+		color 0.2s,
+		background-color 0.2s,
+		border-color 0.2s;
+}
+
+.p3-chip:hover {
+	color: var(--primary);
+	background: color-mix(in srgb, var(--primary) 12%, transparent);
+	border-color: color-mix(in srgb, var(--primary) 30%, transparent);
+}
+
+/* 套系页里被 #锚点 指到的款式 */
+.p3-card-anchor {
+	scroll-margin-top: 5rem;
+	transition: outline-color 0.3s;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.p3-card-anchor.is-target {
+	outline-color: var(--primary);
+}
+
+/* 维度标签组 */
+.p3-facet-title {
+	margin: 0 0 0.5rem;
+	font-size: 0.875rem;
+	font-weight: 600;
+	color: var(--content-meta);
+}
+
+/* 维度入口卡片 */
+.p3-facet-card {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	padding: 1rem 1.25rem;
+	transition:
+		transform 0.2s,
+		opacity 0.2s;
+}
+
+.p3-facet-card:hover {
+	transform: translateY(-2px);
+}
+
+.p3-facet-avatar {
+	display: grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	flex: 0 0 2.75rem;
+	border-radius: 9999px;
+	font-size: 1.125rem;
+	font-weight: 700;
+	color: white;
+	background: var(--primary);
+}
+
+.p3-facet-avatar[data-kind="works"] {
+	font-size: 0.75rem;
+	line-height: 1.1;
+	text-align: center;
+}
+
+/* 套系信息表 */
+.p3-info {
+	display: grid;
+	grid-template-columns: max-content minmax(0, 1fr);
+	gap: 0.5rem 1.25rem;
+	margin: 0;
+}
+
+.p3-info dt {
+	font-size: 0.875rem;
+	font-weight: 500;
+	color: var(--content-meta);
+}
+
+.p3-info dd {
+	margin: 0;
+	font-size: 0.875rem;
+	overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+	.p3-info {
+		grid-template-columns: 1fr;
+		gap: 0.1rem;
+	}
+
+	.p3-info dd {
+		margin-bottom: 0.6rem;
+	}
+}
+
+/* 套系图片（点击用灯箱看大图） */
+.p3-gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	gap: 1rem;
+}
+
+.p3-gallery a {
+	display: block;
+	border-radius: 0.75rem;
+	overflow: hidden;
+	background: #fff;
+	cursor: zoom-in;
+}
+
+.p3-gallery img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+/* 只让图鉴占满主题内容栏。Swup 切走时 :has 不再匹配，侧栏随即恢复。 */
+#main-grid:has(p3-catalog) {
+	grid-template-columns: minmax(0, 1fr);
+	--content-ratio-md: 1;
+	--content-ratio-xl: 1;
+	--left-display-md: none;
+	--left-display-xl: none;
+	--right-display-md: none;
+	--right-display-xl: none;
+}
+
+#main-grid:has(p3-catalog) :is(#category-bar-wrapper, #mobile-bottom-sidebar) {
+	display: none;
+}
+
+p3-catalog {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+p3-catalog .page-header {
+	margin-bottom: 0;
+}
+
+.p3-overview,
+.p3-filters {
+	padding: 1.25rem 1.5rem;
+}
+
+.p3-overview,
+.p3-progress,
+.p3-toolbar,
+.p3-overview nav {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.p3-overview {
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+
+.p3-overview nav {
+	flex-shrink: 0;
+	gap: 0;
+}
+
+.p3-overview nav a {
+	display: grid;
+	text-align: center;
+	color: var(--content-meta);
+	padding: 0.15rem 1.25rem;
+	font-size: 0.8rem;
+	border-radius: 0.75rem;
+}
+
+.p3-overview nav strong {
+	color: var(--primary);
+	font-size: 1.25rem;
+	line-height: 1.3;
+}
+
+.p3-overview nav a:hover {
+	background: var(--btn-plain-bg-hover);
+}
+
+.p3-filters {
+	display: grid;
+	gap: 0.875rem;
+}
+
+.p3-toolbar select {
+	width: 35%;
+	min-width: 0;
+	background: var(--card-bg);
+	color: var(--btn-content);
+	border-radius: 0.75rem;
+	padding: 0.5rem 0.75rem;
+	border: 1px solid var(--line-divider);
+	text-overflow: ellipsis;
+	font-size: 0.875rem;
+}
+
+.p3-filter-row {
+	display: grid;
+	grid-template-columns: 3.5rem 1fr;
+	align-items: baseline;
+}
+
+.p3-filters .category-pill {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.125rem;
+	white-space: nowrap;
+}
+
+.p3-filters .pill-count {
+	opacity: 0.82;
+	font-variant-numeric: tabular-nums;
+}
+
+.p3-progress {
+	border-top: 1px solid var(--line-divider);
+	padding-top: 0.875rem;
+	flex-wrap: wrap;
+}
+
+.p3-collect {
+	order: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.35rem;
+	padding: 0.625rem;
+	font-size: 0.875rem;
+	color: var(--btn-content);
+	background: color-mix(in srgb, var(--btn-content) 6%, transparent);
+	border-top: 1px solid var(--line-divider);
+}
+
+.p3-collect[aria-pressed="false"] :is(svg, span:last-child),
+.p3-collect[aria-pressed="true"] span:first-of-type {
+	display: none;
+}
+
+.p3-collect[data-active],
+.p3-collect:hover {
+	background: color-mix(in srgb, var(--primary) 18%, transparent);
+	font-weight: 600;
+}
+
+p3-catalog button {
+	cursor: pointer;
+}
+
+p3-catalog :is(button, a, select):focus-visible {
+	outline: 2px solid var(--primary);
+	outline-offset: -2px;
+}
+
+.p3-storage-error:not([hidden]) {
+	position: sticky;
+	bottom: 1rem;
+	order: -1;
+	top: 5rem;
+	z-index: 2;
+	padding: 1rem;
+	color: var(--btn-content);
+}
+
+.p3-empty {
+	gap: 0.75rem;
+}
+
+p3-catalog .card-grid:has(> [hidden]):not(:has(> :not([hidden]))) {
+	display: none;
+}
+
+@media (max-width: 640px) {
+	.p3-overview,
+	.p3-filters {
+		padding: 1rem;
+	}
+
+	.p3-overview nav {
+		width: 100%;
+		justify-content: space-around;
+	}
+
+	.p3-overview nav a {
+		padding-inline: 0.5rem;
+	}
+
+	.p3-toolbar {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+	}
+
+	.p3-toolbar > div {
+		grid-column: 1 / -1;
+	}
+
+	.p3-toolbar select {
+		width: 100%;
+	}
+
+	.p3-filter-row {
+		grid-template-columns: 2.75rem 1fr;
+	}
+
+	.p3-filters .category-pill {
+		padding-inline: 0.65rem;
+		min-height: 2.35rem;
+	}
+
+	.p3-progress {
+		gap: 0.5rem;
+	}
+
+	.p3-progress > span {
+		order: 1;
+		width: 100%;
+	}
+
+	p3-catalog .card-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.75rem;
+	}
+
+	.p3-card-body {
+		padding: 0.875rem;
+	}
+}
+
+.p3-groups {
+	display: grid;
+	gap: 0.875rem;
+}
+
+.p3-expand {
+	display: none;
+}
+
+@media (min-width: 1024px) {
+	html[data-wallpaper-mode="banner"] body:has(p3-catalog) :is(#wallpaper-wrapper, #content-panel) {
+		--banner-height-non-home: clamp(17rem, 30vh, 23rem);
+	}
+}
+
+@media (max-width: 640px) {
+	.p3-expand {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		min-height: 2.5rem;
+		color: var(--btn-content);
+		font-size: 0.95rem;
+		text-align: left;
+	}
+
+	.p3-expand svg {
+		flex-shrink: 0;
+		font-size: 1.3rem;
+	}
+
+	.p3-expand svg:last-child {
+		margin-left: auto;
+	}
+
+	.p3-expand[aria-expanded="true"] svg:last-child {
+		transform: rotate(180deg);
+	}
+
+	.p3-expand[aria-expanded="false"] + .p3-groups {
+		display: none;
+	}
+}

@@ -1,0 +1,67 @@
+---
+import { Icon } from "astro-icon/components";
+import {
+	getFacetUrl,
+	type P3Set,
+	type P3Type,
+	type P3Work,
+} from "@/utils/p3-goods-utils";
+import { url } from "@/utils/url-utils";
+
+interface Props {
+	set: P3Set;
+	work?: P3Work;
+	type?: P3Type;
+	/** 款式计数单位，例如「个款式」 */
+	unit: string;
+}
+
+const { set, work, type, unit } = Astro.props;
+const href = getFacetUrl("sets", set.id);
+const title = set.data.nameZh ?? set.data.name;
+const cover = set.data.images[0];
+---
+
+<article class="p3-card card-base flex flex-col overflow-hidden">
+	<a href={href} aria-label={title} class="p3-card-media group relative block bg-white">
+		{cover ? (
+			<img
+				src={url(cover)}
+				alt={title}
+				loading="lazy"
+				decoding="async"
+				class="w-full h-full object-contain p-3 transition-transform duration-300 group-hover:scale-105"
+			/>
+		) : (
+			<div class="w-full h-full grid place-items-center text-neutral-400 dark:text-neutral-500">
+				<Icon name="material-symbols:image-not-supported-outline" class="text-5xl" />
+			</div>
+		)}
+	</a>
+
+	<div class="flex flex-1 flex-col gap-2 p-4">
+		<a
+			href={href}
+			class="font-bold text-black/90 dark:text-white/90 line-clamp-2 leading-snug hover:text-(--primary) transition-colors"
+		>
+			{title}
+		</a>
+		{set.data.nameZh && (
+			<p class="text-xs text-(--content-meta) line-clamp-1">{set.data.name}</p>
+		)}
+		<div class="text-sm text-(--content-meta) flex flex-wrap items-center gap-x-2 gap-y-1">
+			{type && <span>{type.data.name}</span>}
+			{type && work && <span aria-hidden="true">·</span>}
+			{work && <span>{work.data.short}</span>}
+			{set.data.release && (
+				<>
+					<span aria-hidden="true">·</span>
+					<time>{set.data.release}</time>
+				</>
+			)}
+		</div>
+		<span class="mt-auto text-sm text-(--primary) font-semibold">
+			{set.data.variants.length} {unit}
+		</span>
+	</div>
+</article>

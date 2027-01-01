@@ -30,6 +30,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 
 			// 标签
 			LinkPresets.Tags,
+			LinkPresets.P3Goods,
 		],
 	});
 
@@ -176,6 +177,12 @@ export const LinkPresets: Record<string, NavBarLink> = {
 		url: "/sponsor/",
 		icon: "material-symbols:favorite",
 		pageKey: "sponsor",
+	},
+	P3Goods: {
+		name: "谷子图鉴",
+		url: "/p3-goods/",
+		icon: "material-symbols:interests",
+		pageKey: "p3Goods",
 	},
 	About: {
 		name: "关于我",

@@ -39,3 +39,4 @@ pnpm dev
 | 关于页 | `site/src/content/spec/about.md` |
 | 标题、主题、壁纸和评论配置 | `site/src/config/` |
 | 静态图片 | `site/public/assets/` |
+| P3 谷子图鉴的数据 | `site/src/content/p3-goods/`，字段和录入方法见其中的 `README.md` |

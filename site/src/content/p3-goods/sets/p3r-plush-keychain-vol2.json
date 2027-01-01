@@ -1,0 +1,68 @@
+{
+  "name": "P3R ぬいぐるみキーホルダー 第2弾",
+  "nameZh": "P3R 毛绒挂件 第 2 弹",
+  "work": "p3r",
+  "type": "plush-keychain",
+  "maker": "ATLUS",
+  "seller": "アトラスDショップ",
+  "price": 1760,
+  "release": "2024-06-21",
+  "releaseNote": "2024年6月21日(月)17:00より販売開始／2024年10月中旬頃のお届けを予定",
+  "announced": "2024-06-21",
+  "source": "https://p-ch.jp/news/14553/",
+  "images": [
+    "/p3-goods/sets/p3r-plush-keychain-vol2/lineup.webp"
+  ],
+  "spec": "本体サイズ：約110mm（頭～足先まで約11cm）／素材：ポリエステル（本体）、ナイロン（頭のひも）、鉄（ボールチェーン）／原産国：中国",
+  "note": "官方文章只给了 8 款合影，单品图待补。",
+  "variants": [
+    {
+      "id": "yukari-takeba",
+      "characters": [
+        "yukari-takeba"
+      ]
+    },
+    {
+      "id": "junpei-iori",
+      "characters": [
+        "junpei-iori"
+      ]
+    },
+    {
+      "id": "akihiko-sanada",
+      "characters": [
+        "akihiko-sanada"
+      ]
+    },
+    {
+      "id": "mitsuru-kirijo",
+      "characters": [
+        "mitsuru-kirijo"
+      ]
+    },
+    {
+      "id": "fuuka-yamagishi",
+      "characters": [
+        "fuuka-yamagishi"
+      ]
+    },
+    {
+      "id": "koromaru",
+      "characters": [
+        "koromaru"
+      ]
+    },
+    {
+      "id": "ken-amada",
+      "characters": [
+        "ken-amada"
+      ]
+    },
+    {
+      "id": "shinjiro-aragaki",
+      "characters": [
+        "shinjiro-aragaki"
+      ]
+    }
+  ]
+}

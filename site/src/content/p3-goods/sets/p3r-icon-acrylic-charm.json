@@ -1,0 +1,81 @@
+{
+  "name": "P3R アイコン アクリルチャーム（単品／BOX）",
+  "nameZh": "P3R 头像图标亚克力小挂件（随机）",
+  "work": "p3r",
+  "type": "acrylic-charm",
+  "maker": "ATLUS",
+  "seller": "アトラスDショップ",
+  "jan": "4984995907314",
+  "price": 660,
+  "priceNote": "単品 660円（税込）／BOX 6,600円（税込）",
+  "release": "2024-02-02",
+  "announced": "2024-02-02",
+  "source": "https://p-ch.jp/news/13279/",
+  "images": [
+    "/p3-goods/sets/p3r-icon-acrylic-charm/lineup.webp"
+  ],
+  "spec": "50mm角以内／厚み3mm／素材：PMMA／原産国：中国",
+  "note": "全 10 种（1BOX 10 包）。JAN 为单品的，BOX 的 JAN 是 4984995907321。官方文章只给了合影，单品图待补。",
+  "variants": [
+    {
+      "id": "makoto-yuki",
+      "characters": [
+        "makoto-yuki"
+      ]
+    },
+    {
+      "id": "yukari-takeba",
+      "characters": [
+        "yukari-takeba"
+      ]
+    },
+    {
+      "id": "junpei-iori",
+      "characters": [
+        "junpei-iori"
+      ]
+    },
+    {
+      "id": "akihiko-sanada",
+      "characters": [
+        "akihiko-sanada"
+      ]
+    },
+    {
+      "id": "mitsuru-kirijo",
+      "characters": [
+        "mitsuru-kirijo"
+      ]
+    },
+    {
+      "id": "fuuka-yamagishi",
+      "characters": [
+        "fuuka-yamagishi"
+      ]
+    },
+    {
+      "id": "aigis",
+      "characters": [
+        "aigis"
+      ]
+    },
+    {
+      "id": "koromaru",
+      "characters": [
+        "koromaru"
+      ]
+    },
+    {
+      "id": "ken-amada",
+      "characters": [
+        "ken-amada"
+      ]
+    },
+    {
+      "id": "shinjiro-aragaki",
+      "characters": [
+        "shinjiro-aragaki"
+      ]
+    }
+  ]
+}

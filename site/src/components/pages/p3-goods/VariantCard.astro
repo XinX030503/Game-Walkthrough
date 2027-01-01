@@ -1,0 +1,130 @@
+---
+import { Icon } from "astro-icon/components";
+import I18nKey from "@/i18n/i18nKey";
+import { i18n } from "@/i18n/translation";
+import {
+	formatYen,
+	getFacetUrl,
+	getVariantUrl,
+	type P3VariantItem,
+	variantSearchText,
+	variantTitle,
+} from "@/utils/p3-goods-utils";
+import { url } from "@/utils/url-utils";
+
+interface Props {
+	/** 是否作为前端筛选的目标：输出 data-* 属性供 <p3-catalog> 读取 */
+	filterable?: boolean;
+	item: P3VariantItem;
+	/** 设置页内锚点 id（套系详情页用）；此时卡片不再链接到自己 */
+	anchorId?: string;
+}
+
+const { item, filterable = false, anchorId } = Astro.props;
+const { characters, work, type } = item;
+
+const title = variantTitle(item);
+// 有锚点的卡片本身就在目标位置，不再自我链接
+const href = anchorId ? undefined : getVariantUrl(item);
+const characterHref =
+	anchorId && !item.variant.name && characters.length === 1
+		? getFacetUrl("characters", characters[0].id)
+		: undefined;
+
+const filterAttrs = filterable
+	? {
+			"data-p3-card": "",
+			"data-characters": characters.map((c) => c.id).join(" "),
+			"data-work": item.workIds.join(" "),
+			"data-set-id": item.setId,
+			"data-type": type.id,
+			"data-search": variantSearchText(item),
+		}
+	: {};
+---
+
+<article
+	id={anchorId}
+	data-key={item.key}
+	class:list={["p3-card card-base flex flex-col overflow-hidden", anchorId && "p3-card-anchor"]}
+	{...filterAttrs}
+>
+	<a
+		href={href}
+		aria-label={title}
+		class="p3-card-media group relative block bg-white"
+	>
+		{item.image ? (
+			<img
+				src={url(item.image)}
+				alt={title}
+				loading="lazy"
+				decoding="async"
+				class="w-full h-full object-contain p-3 transition-transform duration-300 group-hover:scale-105"
+			/>
+		) : (
+			<div class="w-full h-full grid place-items-center text-neutral-400 dark:text-neutral-500">
+				<Icon name="material-symbols:image-not-supported-outline" class="text-5xl" />
+			</div>
+		)}
+		{/* 用的是套系合影而不是单品图时标出来，避免误读 */}
+		{item.usesSetImage && <span class="p3-card-flag">{i18n(I18nKey.p3GoodsSetImage)}</span>}
+	</a>
+
+	<button
+		type="button"
+		class="p3-collect"
+		data-collect
+		aria-pressed="false"
+		aria-label={`${i18n(I18nKey.p3GoodsCollect)} · ${title} · ${item.set.data.nameZh ?? item.set.data.name}`}
+		title={i18n(I18nKey.p3GoodsLocal)}
+	>
+		<Icon name="material-symbols:check-rounded" />
+		<span>{i18n(I18nKey.p3GoodsCollect)}</span>
+		<span>{i18n(I18nKey.p3GoodsOwned)}</span>
+	</button>
+	<div class="flex flex-1 flex-col gap-2 p-4 p3-card-body">
+		{href || characterHref ? (
+			<a
+				href={href ?? characterHref}
+				class="font-bold text-black/90 dark:text-white/90 line-clamp-2 leading-snug hover:text-(--primary) transition-colors"
+			>
+				{title}
+			</a>
+		) : (
+			<h3 class="font-bold text-black/90 dark:text-white/90 leading-snug">{title}</h3>
+		)}
+
+		{(item.variant.name || characters.length > 1) && <div class="flex flex-wrap gap-1.5">
+			{characters.map((c) => (
+				<a href={getFacetUrl("characters", c.id)} class="p3-chip">
+					{c.data.name}
+				</a>
+			))}
+		</div>}
+
+		<div class="text-sm text-(--content-meta) flex flex-wrap items-center gap-x-2 gap-y-1">
+			<a href={getFacetUrl("types", type.id)} class="hover:text-(--primary) transition-colors">
+				{type.data.name}
+			</a>
+			<span aria-hidden="true">·</span>
+			<a href={getFacetUrl("works", work.id)} class="hover:text-(--primary) transition-colors">
+				{work.data.short}
+			</a>
+			{item.price != null && (
+				<>
+					<span aria-hidden="true">·</span>
+					<span>{formatYen(item.price)}</span>
+				</>
+			)}
+		</div>
+
+		{!anchorId && <a
+			href={getFacetUrl("sets", item.setId)}
+			class="mt-auto text-sm text-(--content-meta) hover:text-(--primary) transition-colors line-clamp-1"
+			title={item.set.data.name}
+		>
+			{item.set.data.nameZh ?? item.set.data.name}
+		</a>}
+	</div>
+</article>

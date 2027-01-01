@@ -1,0 +1,77 @@
+{
+  "name": "アクリルキーホルダー P3R 全10種",
+  "nameZh": "亚克力钥匙扣 P3R 全 10 种（百元店）",
+  "work": "p3r",
+  "type": "acrylic-keychain",
+  "seller": "全国の100円ショップ（盲盒销售）",
+  "releaseNote": "2024-08-07 官方文章发布时已在售（好評発売中），实际开售日期未公布",
+  "announced": "2024-08-07",
+  "source": "https://p-ch.jp/news/15087/",
+  "images": [
+    "/p3-goods/sets/p3r-hyaku-acrylic-keychain/lineup.webp"
+  ],
+  "spec": "サイズ：約51mm×61mm以内（不含球链）／盲盒销售",
+  "note": "官方文章没有公布厂商和价格。使用游戏内状态画面的 S.E.E.S. 成员插画。官方文章只给了合影，单品图待补。",
+  "variants": [
+    {
+      "id": "makoto-yuki",
+      "characters": [
+        "makoto-yuki"
+      ]
+    },
+    {
+      "id": "yukari-takeba",
+      "characters": [
+        "yukari-takeba"
+      ]
+    },
+    {
+      "id": "junpei-iori",
+      "characters": [
+        "junpei-iori"
+      ]
+    },
+    {
+      "id": "akihiko-sanada",
+      "characters": [
+        "akihiko-sanada"
+      ]
+    },
+    {
+      "id": "mitsuru-kirijo",
+      "characters": [
+        "mitsuru-kirijo"
+      ]
+    },
+    {
+      "id": "fuuka-yamagishi",
+      "characters": [
+        "fuuka-yamagishi"
+      ]
+    },
+    {
+      "id": "aigis",
+      "characters": [
+        "aigis"
+      ]
+    },
+    {
+      "id": "koromaru",
+      "characters": [
+        "koromaru"
+      ]
+    },
+    {
+      "id": "ken-amada",
+      "characters": [
+        "ken-amada"
+      ]
+    },
+    {
+      "id": "shinjiro-aragaki",
+      "characters": [
+        "shinjiro-aragaki"
+      ]
+    }
+  ]
+}

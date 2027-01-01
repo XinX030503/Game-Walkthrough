@@ -1,0 +1,118 @@
+[
+  {
+    "id": "makoto-yuki",
+    "name": "结城理",
+    "nameJa": "結城理",
+    "nameEn": "Makoto Yuki",
+    "aliases": [
+      "主人公",
+      "主角",
+      "Hero"
+    ],
+    "group": "sees",
+    "order": 1,
+    "bangumi": 546
+  },
+  {
+    "id": "yukari-takeba",
+    "name": "岳羽由加莉",
+    "nameJa": "岳羽ゆかり",
+    "nameEn": "Yukari Takeba",
+    "aliases": [],
+    "group": "sees",
+    "order": 2,
+    "bangumi": 547
+  },
+  {
+    "id": "junpei-iori",
+    "name": "伊织顺平",
+    "nameJa": "伊織順平",
+    "nameEn": "Junpei Iori",
+    "aliases": [],
+    "group": "sees",
+    "order": 3,
+    "bangumi": 548
+  },
+  {
+    "id": "akihiko-sanada",
+    "name": "真田明彦",
+    "nameJa": "真田明彦",
+    "nameEn": "Akihiko Sanada",
+    "aliases": [],
+    "group": "sees",
+    "order": 4,
+    "bangumi": 549
+  },
+  {
+    "id": "mitsuru-kirijo",
+    "name": "桐条美鹤",
+    "nameJa": "桐条美鶴",
+    "nameEn": "Mitsuru Kirijo",
+    "aliases": [],
+    "group": "sees",
+    "order": 5,
+    "bangumi": 551
+  },
+  {
+    "id": "fuuka-yamagishi",
+    "name": "山岸风花",
+    "nameJa": "山岸風花",
+    "nameEn": "Fuuka Yamagishi",
+    "aliases": [],
+    "group": "sees",
+    "order": 6,
+    "bangumi": 550
+  },
+  {
+    "id": "aigis",
+    "name": "埃癸斯",
+    "nameJa": "アイギス",
+    "nameEn": "Aigis",
+    "aliases": [
+      "Aegis"
+    ],
+    "group": "sees",
+    "order": 7,
+    "bangumi": 553
+  },
+  {
+    "id": "koromaru",
+    "name": "虎狼丸",
+    "nameJa": "コロマル",
+    "nameEn": "Koromaru",
+    "aliases": [],
+    "group": "sees",
+    "order": 8,
+    "bangumi": 555
+  },
+  {
+    "id": "ken-amada",
+    "name": "天田乾",
+    "nameJa": "天田乾",
+    "nameEn": "Ken Amada",
+    "aliases": [],
+    "group": "sees",
+    "order": 9,
+    "bangumi": 554
+  },
+  {
+    "id": "shinjiro-aragaki",
+    "name": "荒垣真次郎",
+    "nameJa": "荒垣真次郎",
+    "nameEn": "Shinjiro Aragaki",
+    "aliases": [],
+    "group": "sees",
+    "order": 10,
+    "bangumi": 11886
+  },
+  {
+    "id": "metis",
+    "name": "梅蒂斯",
+    "nameJa": "メティス",
+    "nameEn": "Metis",
+    "aliases": [],
+    "group": "sees",
+    "order": 11,
+    "bangumi": 164312
+  }
+]

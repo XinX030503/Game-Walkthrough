@@ -20,11 +20,11 @@ function parseBooleanEnv(raw: unknown): boolean | undefined {
 // 构建脚本（scripts/*.ts 用 tsx 在 Node 里跑）没有 import.meta.env，回退读 process.env
 function readPageEnv(key: string): unknown {
 	const envKey = `PUBLIC_PAGES_${key.toUpperCase()}`;
-	try {
-		return (import.meta.env as Record<string, unknown>)[envKey];
-	} catch {
-		return typeof process === "undefined" ? undefined : process.env[envKey];
-	}
+	// 加载 astro.config 时 import.meta.env 可能是空对象，读取缺失的键不会抛错。
+	return (
+		(import.meta.env as Record<string, unknown> | undefined)?.[envKey] ??
+		(typeof process === "undefined" ? undefined : process.env[envKey])
+	);
 }
 
 // 应用页面开关的环境变量覆盖：PUBLIC_PAGES_<KEY> 优先于 siteConfig.pages.<KEY>

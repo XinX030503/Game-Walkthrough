@@ -1,0 +1,34 @@
+{
+  "name": "P3R アクリックスタンド(アイギス・メティス)",
+  "nameZh": "P3R 亚克力立牌（埃癸斯·梅蒂斯）",
+  "work": "p3r-ea",
+  "type": "acrylic-stand",
+  "maker": "ATLUS",
+  "price": 4400,
+  "priceNote": "価格：4,400円（税込）",
+  "release": "2024-09-26",
+  "releaseNote": "TGS2024 会场（2024-09-26 至 09-29）先行贩卖，之后计划通贩",
+  "announced": "2024-09-19",
+  "source": "https://p-ch.jp/news/15631/",
+  "images": [
+    "/p3-goods/sets/p3r-episode-aigis-acrylic-stand/product.webp",
+    "/p3-goods/sets/p3r-episode-aigis-acrylic-stand/package.webp"
+  ],
+  "spec": "W200×H205mm／厚み：3mm／素材：本体 PMMA／原産国：中国",
+  "note": "官方文章没有写明 4,400 円是单个还是一对的价格。两款只有合影，单品图待补。",
+  "variants": [
+    {
+      "id": "aigis",
+      "characters": [
+        "aigis"
+      ],
+      "name": "アイギス（重装備ver.）"
+    },
+    {
+      "id": "metis",
+      "characters": [
+        "metis"
+      ]
+    }
+  ]
+}

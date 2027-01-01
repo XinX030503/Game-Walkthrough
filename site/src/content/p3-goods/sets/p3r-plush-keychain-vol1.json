@@ -1,0 +1,32 @@
+{
+  "name": "P3R ぬいぐるみキーホルダー 第1弾",
+  "nameZh": "P3R 毛绒挂件 第 1 弹",
+  "work": "p3r",
+  "type": "plush-keychain",
+  "maker": "ATLUS",
+  "seller": "アトラスDショップ",
+  "price": 1760,
+  "release": "2023-12-13",
+  "releaseNote": "2023年12月13日(水)18:00より販売開始／2024年2月下旬頃のお届けを予定",
+  "announced": "2023-12-13",
+  "source": "https://p-ch.jp/news/12761/",
+  "images": [
+    "/p3-goods/sets/p3r-plush-keychain-vol1/lineup.webp"
+  ],
+  "spec": "本体サイズ：約110mm（頭～足先まで約11cm）／素材：ポリエステル（本体）、ナイロン（頭のひも）、鉄（ボールチェーン）／原産国：中国",
+  "note": "全 10 种里 P3R 的是主人公、アイギス、望月綾時 3 种，本图鉴只收前两种。2024-06-21 起和第 2 弹一起再贩。",
+  "variants": [
+    {
+      "id": "makoto-yuki",
+      "characters": [
+        "makoto-yuki"
+      ]
+    },
+    {
+      "id": "aigis",
+      "characters": [
+        "aigis"
+      ]
+    }
+  ]
+}

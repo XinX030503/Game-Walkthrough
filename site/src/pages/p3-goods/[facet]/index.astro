@@ -1,0 +1,148 @@
+---
+import CatalogShell from "@/components/pages/p3-goods/CatalogShell.astro";
+import PageHeader from "@/components/pages/p3-goods/PageHeader.astro";
+import SetCard from "@/components/pages/p3-goods/SetCard.astro";
+import { siteConfig } from "@/config";
+import I18nKey from "@/i18n/i18nKey";
+import { i18n } from "@/i18n/translation";
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+import "@/styles/pages/card-grid.css";
+import "@/styles/pages/common.css";
+import {
+	getCatalog,
+	getFacetUrl,
+	type P3Facet,
+	variantsForCharacter,
+	variantsForType,
+	variantsForWork,
+} from "@/utils/p3-goods-utils";
+import { url } from "@/utils/url-utils";
+
+// 检查页面是否启用
+if (!siteConfig.pages.p3Goods) {
+	return Astro.redirect("/404/");
+}
+
+type IndexFacet = P3Facet | "sets";
+
+// getStaticPaths 是被单独抽出来执行的，看不到下面的 const，所以数组直接写在函数里
+export function getStaticPaths() {
+	return [
+		{ params: { facet: "characters" } },
+		{ params: { facet: "works" } },
+		{ params: { facet: "sets" } },
+		{ params: { facet: "types" } },
+	];
+}
+
+const facet = Astro.params.facet as IndexFacet;
+const catalog = await getCatalog();
+const { sets } = catalog;
+
+const variantUnit = i18n(I18nKey.p3GoodsVariants);
+
+const headings: Record<IndexFacet, { title: string; icon: string }> = {
+	characters: {
+		title: i18n(I18nKey.p3GoodsCharacter),
+		icon: "material-symbols:person",
+	},
+	works: {
+		title: i18n(I18nKey.p3GoodsWork),
+		icon: "material-symbols:sports-esports",
+	},
+	sets: { title: i18n(I18nKey.p3GoodsSet), icon: "material-symbols:layers" },
+	types: {
+		title: i18n(I18nKey.p3GoodsType),
+		icon: "material-symbols:category",
+	},
+};
+const heading = headings[facet];
+
+const pill =
+	"category-pill inline-flex items-center px-3 py-1.5 text-sm font-medium transition-colors duration-200";
+
+// 角色 / 作品 / 类型用入口卡片列出；套系用带图的卡片
+const entryLists: Record<
+	P3Facet,
+	{ id: string; label: string; sub: string; count: number }[]
+> = {
+	characters: catalog.characters.map((c) => ({
+		id: c.id,
+		label: c.data.name,
+		sub: [c.data.nameJa, c.data.nameEn].filter(Boolean).join(" · "),
+		count: variantsForCharacter(catalog, c.id).length,
+	})),
+	works: catalog.works.map((w) => ({
+		id: w.id,
+		label: w.data.name,
+		sub: [w.data.short, w.data.nameJa, w.data.date].filter(Boolean).join(" · "),
+		count: variantsForWork(catalog, w.id).length,
+	})),
+	types: catalog.types.map((t) => ({
+		id: t.id,
+		label: t.data.name,
+		sub: [t.data.group, t.data.nameJa].filter(Boolean).join(" · "),
+		count: variantsForType(catalog, t.id).length,
+	})),
+};
+const entries: { id: string; label: string; sub: string; count: number }[] =
+	facet === "sets" ? [] : entryLists[facet];
+
+const count = facet === "sets" ? sets.length : entries.length;
+
+// 顶部在几个维度之间切换
+const indexFacets: IndexFacet[] = ["characters", "works", "sets", "types"];
+const detailFacet = facet as P3Facet;
+---
+
+<MainGridLayout title={heading.title} description={heading.title}>
+	<CatalogShell>
+		<PageHeader
+			title={heading.title}
+			count={count}
+			unit={facet === "sets" ? i18n(I18nKey.p3GoodsSets) : heading.title}
+			icon={heading.icon}
+		/>
+
+		<nav class="flex flex-wrap gap-2" aria-label={i18n(I18nKey.p3GoodsBrowseBy)}>
+			<a href={url("/p3-goods/")} class={pill}>
+				{i18n(I18nKey.p3GoodsBack)}
+			</a>
+			{indexFacets.filter((name) => name !== facet).map((name) => (
+				<a href={getFacetUrl(name)} class={pill}>
+					{headings[name].title}
+				</a>
+			))}
+		</nav>
+
+		{facet === "sets" ? (
+			<div class="card-grid" style="--card-grid-min-width: 240px">
+				{sets.map((set) => (
+					<SetCard
+						set={set}
+						work={catalog.workById.get(set.data.work)}
+						type={catalog.typeById.get(set.data.type)}
+						unit={variantUnit}
+					/>
+				))}
+			</div>
+		) : (
+			<div class="grid gap-3 sm:grid-cols-2">
+				{entries.map((entry) => (
+					<a href={getFacetUrl(detailFacet, entry.id)} class="p3-facet-card card-base">
+						<span class="p3-facet-avatar" aria-hidden="true" data-kind={facet}>
+							{facet === "works" ? catalog.workById.get(entry.id)?.data.short : entry.label.charAt(0)}
+						</span>
+						<span class="flex-1 min-w-0">
+							<span class="block font-bold text-black/90 dark:text-white/90">{entry.label}</span>
+							<span class="block text-xs text-(--content-meta) line-clamp-1">{entry.sub}</span>
+						</span>
+						<span class="text-sm font-semibold text-(--primary) tabular-nums whitespace-nowrap">
+							{entry.count} {variantUnit}
+						</span>
+					</a>
+				))}
+			</div>
+		)}
+	</CatalogShell>
+</MainGridLayout>

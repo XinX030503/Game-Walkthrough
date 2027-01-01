@@ -1,0 +1,28 @@
+{
+  "name": "P3R アクリックスタンド（KV）",
+  "nameZh": "P3R 亚克力立牌（KV）Switch 2 版发售纪念",
+  "work": "p3r",
+  "type": "acrylic-stand",
+  "maker": "ATLUS",
+  "seller": "アトラスDショップ",
+  "jan": "4984995908830",
+  "price": 2420,
+  "release": "2026-01",
+  "releaseNote": "2025-10-23 开始预约，2026年1月中旬ごろお届けを予定",
+  "announced": "2025-10-23",
+  "source": "https://p-ch.jp/news/20898/",
+  "images": [
+    "/p3-goods/sets/p3r-switch2-acrylic-stand-kv/product.webp"
+  ],
+  "spec": "本体：約W140×H124mm／台座：約W140×H50mm／台紙：W210×H180mm／素材：PMMA／原産国：中国",
+  "note": "Nintendo Switch 2 版发售纪念官方周边。台座为镜面加工。",
+  "variants": [
+    {
+      "id": "main",
+      "characters": [
+        "makoto-yuki"
+      ],
+      "name": "主人公"
+    }
+  ]
+}

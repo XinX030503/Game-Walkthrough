@@ -1,0 +1,51 @@
+[
+  {
+    "id": "badge",
+    "name": "吧唧",
+    "nameJa": "缶バッジ",
+    "group": "徽章",
+    "order": 1
+  },
+  {
+    "id": "acrylic-stand",
+    "name": "亚克力立牌",
+    "nameJa": "アクリルスタンド",
+    "group": "亚克力",
+    "order": 2
+  },
+  {
+    "id": "acrylic-keychain",
+    "name": "亚克力钥匙扣",
+    "nameJa": "アクリルキーホルダー",
+    "group": "亚克力",
+    "order": 3
+  },
+  {
+    "id": "acrylic-charm",
+    "name": "亚克力小挂件",
+    "nameJa": "アクリルチャーム",
+    "group": "亚克力",
+    "order": 4
+  },
+  {
+    "id": "acrylic-plate",
+    "name": "亚克力板",
+    "nameJa": "アクリルプレート",
+    "group": "亚克力",
+    "order": 5
+  },
+  {
+    "id": "plush-keychain",
+    "name": "毛绒挂件",
+    "nameJa": "ぬいぐるみキーホルダー",
+    "group": "毛绒",
+    "order": 6
+  },
+  {
+    "id": "figure-gacha",
+    "name": "扭蛋手办",
+    "nameJa": "カプセルトイ・フィギュア",
+    "group": "手办·模型",
+    "order": 7
+  }
+]

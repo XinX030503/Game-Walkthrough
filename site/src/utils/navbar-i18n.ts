@@ -30,6 +30,7 @@ const NAVBAR_DEFAULT_NAMES: Record<string, I18nKey> = {
 	哔哩哔哩: I18nKey.bilibili,
 	番组计划: I18nKey.bangumi,
 	打赏: I18nKey.sponsor,
+	谷子图鉴: I18nKey.p3GoodsTitle,
 	关于我: I18nKey.about,
 };
 

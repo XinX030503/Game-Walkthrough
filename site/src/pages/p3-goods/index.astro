@@ -1,0 +1,173 @@
+---
+import { Icon } from "astro-icon/components";
+import CatalogShell from "@/components/pages/p3-goods/CatalogShell.astro";
+import VariantCard from "@/components/pages/p3-goods/VariantCard.astro";
+import { siteConfig } from "@/config";
+import I18nKey from "@/i18n/i18nKey";
+import { i18n } from "@/i18n/translation";
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+import "@/styles/pages/card-grid.css";
+import "@/styles/pages/common.css";
+import {
+	getCatalog,
+	getFacetUrl,
+	variantsForCharacter,
+	variantsForType,
+	variantsForWork,
+} from "@/utils/p3-goods-utils";
+
+// 检查页面是否启用
+if (!siteConfig.pages.p3Goods) {
+	return Astro.redirect("/404/");
+}
+
+const catalog = await getCatalog();
+const { characters, works, types, sets, variants } = catalog;
+
+const unit = i18n(I18nKey.p3GoodsVariants);
+
+// 筛选条只显示已收录款式的选项，索引页列出完整词表
+const filterGroups = [
+	{
+		key: "character",
+		label: i18n(I18nKey.p3GoodsCharacter),
+		chips: characters
+			.map((c) => ({
+				id: c.id,
+				label: c.data.name,
+				count: variantsForCharacter(catalog, c.id).length,
+			}))
+			.filter((chip) => chip.count > 0),
+	},
+	{
+		key: "work",
+		label: i18n(I18nKey.p3GoodsWork),
+		chips: works
+			.map((w) => ({
+				id: w.id,
+				label: w.data.short,
+				count: variantsForWork(catalog, w.id).length,
+			}))
+			.filter((chip) => chip.count > 0),
+	},
+	{
+		key: "type",
+		label: i18n(I18nKey.p3GoodsType),
+		chips: types
+			.map((t) => ({
+				id: t.id,
+				label: t.data.name,
+				count: variantsForType(catalog, t.id).length,
+			}))
+			.filter((chip) => chip.count > 0),
+	},
+];
+
+const sections = [
+	{
+		key: "characters",
+		label: I18nKey.p3GoodsCharacter,
+		count: characters.length,
+	},
+	{ key: "works", label: I18nKey.p3GoodsWork, count: works.length },
+	{ key: "sets", label: I18nKey.p3GoodsSet, count: sets.length },
+	{ key: "types", label: I18nKey.p3GoodsType, count: types.length },
+] as const;
+
+const pill =
+	"category-pill px-3 py-1.5 text-sm font-medium transition-colors duration-200";
+---
+
+<MainGridLayout title={i18n(I18nKey.p3GoodsTitle)} description={i18n(I18nKey.p3GoodsDescription)}>
+	<CatalogShell>
+		<header class="card-base p3-overview">
+			<div>
+				<h2 class="text-xl font-bold text-black/90 dark:text-white/90">{i18n(I18nKey.p3GoodsTitle)}</h2>
+				<p class="text-sm text-(--content-meta)">{i18n(I18nKey.p3GoodsDescription)}</p>
+			</div>
+			<nav aria-label={i18n(I18nKey.p3GoodsBrowseBy)}>
+				{sections.map(({ key, label, count }) => (
+					<a href={getFacetUrl(key)}>
+						<strong>{count}</strong>{i18n(label)}
+					</a>
+				))}
+			</nav>
+		</header>
+
+		<section class="card-base p3-filters" data-filters data-unit={unit}>
+			<div class="p3-toolbar">
+				<div class="relative flex-1 min-w-48">
+					<Icon
+						name="material-symbols:search"
+						class="absolute left-3 top-1/2 -translate-y-1/2 text-neutral-400 dark:text-neutral-500 text-lg pointer-events-none"
+					/>
+					<input
+						type="search"
+						data-search
+						placeholder={i18n(I18nKey.p3GoodsSearch)}
+						aria-label={i18n(I18nKey.p3GoodsSearch)}
+						class="w-full pl-10 pr-4 py-2 rounded-xl border border-(--line-divider) bg-transparent text-neutral-900 dark:text-neutral-100 placeholder-neutral-400 dark:placeholder-neutral-500 focus:border-(--primary) focus:ring-1 focus:ring-(--primary) outline-none transition-all duration-200 text-sm"
+					/>
+				</div>
+				<select data-set aria-label={i18n(I18nKey.p3GoodsSet)}>
+					<option value="">{i18n(I18nKey.p3GoodsSet)} · {i18n(I18nKey.p3GoodsAll)}</option>
+					{sets.map((set) => <option value={set.id}>{set.data.nameZh ?? set.data.name}</option>)}
+				</select>
+				<button type="button" data-reset class={pill}>{i18n(I18nKey.p3GoodsReset)}</button>
+			</div>
+
+			<button type="button" class="p3-expand" data-expand aria-expanded="false" aria-controls="p3-groups">
+				<Icon name="material-symbols:filter-list" />
+				<span data-selection>{filterGroups.map((group) => group.label).join(" / ")}</span>
+				<Icon name="material-symbols:expand-more" />
+			</button>
+			<div class="p3-groups" id="p3-groups">
+				{filterGroups.map((group) => (
+					<div class="p3-filter-row" role="group" aria-label={group.label}>
+						<span class="text-sm font-semibold text-black/70 dark:text-white/70">{group.label}</span>
+						<div class="flex flex-wrap gap-2">
+							<button type="button" class={pill} data-facet={group.key} data-value="" data-active aria-pressed="true">
+								{i18n(I18nKey.p3GoodsAll)}
+							</button>
+							{group.chips.map((chip) => (
+								<button
+									type="button"
+									class={pill}
+									data-facet={group.key}
+									data-value={chip.id}
+									data-label={chip.label}
+									aria-pressed="false"
+								>
+									{chip.label}
+									<span class="pill-count">{chip.count}</span>
+								</button>
+							))}
+						</div>
+					</div>
+				))}
+			</div>
+			<div class="p3-progress">
+				<button type="button" class={pill} data-status="owned" aria-pressed="false">
+					{i18n(I18nKey.p3GoodsOwned)} <span data-owned-count class="pill-count">0</span>
+				</button>
+				<button type="button" class={pill} data-status="missing" aria-pressed="false">
+					{i18n(I18nKey.p3GoodsMissing)} <span data-missing-count class="pill-count">{variants.length}</span>
+				</button>
+				<span class="text-xs text-(--content-meta)">{i18n(I18nKey.p3GoodsLocal)}</span>
+				<output data-count aria-live="polite" class="text-sm ml-auto tabular-nums">{variants.length} {unit}</output>
+			</div>
+		</section>
+
+		<div class="card-grid" style="--card-grid-min-width: 200px">
+			{variants.map((item) => <VariantCard item={item} filterable />)}
+		</div>
+
+		<div class="p3-empty card-base py-12 text-neutral-400 dark:text-neutral-500" hidden>
+			<Icon name="material-symbols:search-off-rounded" class="text-4xl mb-3" />
+			<div class="text-sm">{i18n(I18nKey.p3GoodsEmpty)}</div>
+			<button type="button" class={pill} data-reset>{i18n(I18nKey.p3GoodsReset)}</button>
+		</div>
+
+		<p class="text-xs text-neutral-500 dark:text-neutral-400 px-2">{i18n(I18nKey.p3GoodsImageNote)}</p>
+	</CatalogShell>
+</MainGridLayout>

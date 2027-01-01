@@ -1,0 +1,177 @@
+---
+import { Icon } from "astro-icon/components";
+import CatalogShell from "@/components/pages/p3-goods/CatalogShell.astro";
+import VariantCard from "@/components/pages/p3-goods/VariantCard.astro";
+import { siteConfig } from "@/config";
+import I18nKey from "@/i18n/i18nKey";
+import { i18n } from "@/i18n/translation";
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+import "@/styles/pages/card-grid.css";
+import "@/styles/pages/common.css";
+import { formatYen, getCatalog, getFacetUrl } from "@/utils/p3-goods-utils";
+import { url } from "@/utils/url-utils";
+
+// 检查页面是否启用
+if (!siteConfig.pages.p3Goods) {
+	return Astro.redirect("/404/");
+}
+
+export async function getStaticPaths() {
+	const catalog = await getCatalog();
+	return catalog.sets.map((set) => ({
+		params: { id: set.id },
+		props: { set },
+	}));
+}
+
+// Astro.props 没法从 getStaticPaths 推断类型，这里按 getCatalog 的结果声明
+const set = Astro.props.set as Awaited<
+	ReturnType<typeof getCatalog>
+>["sets"][number];
+const catalog = await getCatalog();
+
+const d = set.data;
+const work = catalog.workById.get(d.work);
+const type = catalog.typeById.get(d.type);
+const title = d.nameZh ?? d.name;
+const items = catalog.variants.filter((item) => item.setId === set.id);
+
+const unknown = i18n(I18nKey.p3GoodsUnknownPrice);
+const pill =
+	"category-pill inline-flex items-center px-3 py-1.5 text-sm font-medium transition-colors duration-200";
+---
+
+<MainGridLayout title={title} description={d.name} setOGTypeArticle={true}>
+	<CatalogShell>
+		<nav class="flex flex-wrap gap-2" aria-label={i18n(I18nKey.p3GoodsBrowseBy)}>
+			<a href={url("/p3-goods/")} class={pill}>
+				<Icon name="material-symbols:arrow-back" class="text-base mr-1" />
+				{i18n(I18nKey.p3GoodsBack)}
+			</a>
+			<a href={getFacetUrl("sets")} class={pill}>
+				{i18n(I18nKey.p3GoodsSet)}
+			</a>
+			{work && <a href={getFacetUrl("works", work.id)} class={pill}>{work.data.name}</a>}
+			{type && <a href={getFacetUrl("types", type.id)} class={pill}>{type.data.name}</a>}
+		</nav>
+
+		<header class="card-base p-6">
+			<h2 class="text-2xl md:text-3xl font-bold leading-tight text-neutral-900 dark:text-neutral-100">{title}</h2>
+			{d.nameZh && <p class="mt-1 text-neutral-600 dark:text-neutral-400">{d.name}</p>}
+
+			<dl class="p3-info mt-5">
+				{d.maker && (
+					<>
+						<dt>{i18n(I18nKey.p3GoodsMaker)}</dt>
+						<dd>{d.maker}</dd>
+					</>
+				)}
+				{d.seller && (
+					<>
+						<dt>{i18n(I18nKey.p3GoodsSeller)}</dt>
+						<dd>{d.seller}</dd>
+					</>
+				)}
+				<dt>{i18n(I18nKey.p3GoodsPrice)}</dt>
+				<dd>
+					{d.price != null ? formatYen(d.price) : unknown}
+					{d.priceNote && <span class="block text-(--content-meta)">{d.priceNote}</span>}
+				</dd>
+				<dt>{i18n(I18nKey.p3GoodsRelease)}</dt>
+				<dd>
+					{d.release ?? unknown}
+					{d.releaseNote && <span class="block text-(--content-meta)">{d.releaseNote}</span>}
+				</dd>
+				{d.announced && (
+					<>
+						<dt>{i18n(I18nKey.p3GoodsAnnounced)}</dt>
+						<dd><time datetime={d.announced}>{d.announced}</time></dd>
+					</>
+				)}
+				{d.jan && (
+					<>
+						<dt>JAN</dt>
+						<dd>{d.jan}</dd>
+					</>
+				)}
+				{d.spec && (
+					<>
+						<dt>{i18n(I18nKey.p3GoodsSpec)}</dt>
+						<dd>{d.spec}</dd>
+					</>
+				)}
+				<dt>{i18n(I18nKey.p3GoodsSource)}</dt>
+				<dd>
+					<a href={d.source} target="_blank" rel="noopener noreferrer" class="text-(--primary) hover:underline break-all">
+						{d.source}
+					</a>
+				</dd>
+				{d.note && (
+					<>
+						<dt>{i18n(I18nKey.p3GoodsNote)}</dt>
+						<dd>{d.note}</dd>
+					</>
+				)}
+			</dl>
+		</header>
+
+		{d.images.length > 0 && (
+			<div class="card-base p-6">
+				<div class="p3-gallery">
+					{d.images.map((src) => (
+						<a href={url(src)} data-fancybox={`p3-set-${set.id}`} data-src={url(src)} data-type="image">
+							<img src={url(src)} alt={title} loading="lazy" decoding="async" />
+						</a>
+					))}
+				</div>
+			</div>
+		)}
+
+		<h3 class="text-lg font-bold text-black/90 dark:text-white/90 px-2">
+			{items.length} {i18n(I18nKey.p3GoodsVariants)}
+		</h3>
+
+		<div class="card-grid" style="--card-grid-min-width: 200px">
+			{items.map((item) => (
+				<VariantCard item={item} anchorId={item.variant.id} />
+			))}
+		</div>
+
+		<p class="text-xs text-neutral-500 dark:text-neutral-400 px-2">{i18n(I18nKey.p3GoodsImageNote)}</p>
+	</CatalogShell>
+
+	{/* 从图鉴卡片点进来时带着 #款式id：高亮并滚到对应的款式（swup 切页不会自动滚到锚点） */}
+	<script is:inline slot="head">
+		(() => {
+			const highlight = () => {
+				const shell = document.querySelector(".page-shell");
+				if (!shell) return;
+				let id = "";
+				try {
+					id = decodeURIComponent(location.hash.slice(1));
+				} catch (_error) {
+					return;
+				}
+				let target = null;
+				for (const el of shell.querySelectorAll(".p3-card-anchor")) {
+					const hit = el.id === id;
+					el.classList.toggle("is-target", hit);
+					if (hit) target = el;
+				}
+				if (target) target.scrollIntoView({ block: "center" });
+			};
+			// 这段在 <head> 里执行，整页直接打开时 body 还没解析完，要等 DOMContentLoaded
+			if (document.readyState === "loading") {
+				document.addEventListener("DOMContentLoaded", highlight, { once: true });
+			} else {
+				highlight();
+			}
+			if (!window.__p3GoodsAnchorInit) {
+				window.__p3GoodsAnchorInit = true;
+				// swup 切页后主题会派发 astro:page-load
+				document.addEventListener("astro:page-load", highlight);
+				window.addEventListener("hashchange", highlight);
+			}
+		})();
+	</script>
+</MainGridLayout>

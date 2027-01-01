@@ -1,0 +1,175 @@
+---
+import CatalogShell from "@/components/pages/p3-goods/CatalogShell.astro";
+import PageHeader from "@/components/pages/p3-goods/PageHeader.astro";
+import VariantCard from "@/components/pages/p3-goods/VariantCard.astro";
+import { siteConfig } from "@/config";
+import I18nKey from "@/i18n/i18nKey";
+import { i18n } from "@/i18n/translation";
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+import "@/styles/pages/card-grid.css";
+import "@/styles/pages/common.css";
+import {
+	getCatalog,
+	getFacetUrl,
+	P3_FACETS,
+	type P3Character,
+	type P3Facet,
+	type P3Type,
+	type P3VariantItem,
+	type P3Work,
+	variantsForCharacter,
+	variantsForType,
+	variantsForWork,
+} from "@/utils/p3-goods-utils";
+import { url } from "@/utils/url-utils";
+
+// 检查页面是否启用
+if (!siteConfig.pages.p3Goods) {
+	return Astro.redirect("/404/");
+}
+
+export async function getStaticPaths() {
+	const catalog = await getCatalog();
+	return P3_FACETS.flatMap((facet) =>
+		catalog[facet].map((entry) => ({
+			params: { facet, id: entry.id },
+			props: { entry },
+		})),
+	);
+}
+
+// 路由参数在 Astro.params 里；条目数据通过 getStaticPaths 的 props 传入
+const facet = Astro.params.facet as P3Facet;
+const entry = Astro.props.entry as P3Character | P3Work | P3Type;
+const catalog = await getCatalog();
+
+const unit = i18n(I18nKey.p3GoodsVariants);
+
+// 对应的索引页标题
+const facetIndexTitles: Record<P3Facet, string> = {
+	characters: i18n(I18nKey.p3GoodsCharacter),
+	works: i18n(I18nKey.p3GoodsWork),
+	types: i18n(I18nKey.p3GoodsType),
+};
+
+// 三个维度各自的页头信息和外部链接
+const facetInfo: Record<
+	P3Facet,
+	{
+		icon: string;
+		title: string;
+		sub: string;
+		links: { label: string; href: string }[];
+	}
+> = {
+	characters: {
+		icon: "material-symbols:person",
+		title: (entry as P3Character).data.name,
+		sub: [
+			(entry as P3Character).data.nameJa,
+			(entry as P3Character).data.nameEn,
+		]
+			.filter(Boolean)
+			.join(" · "),
+		links: (entry as P3Character).data.bangumi
+			? [
+					{
+						label: "Bangumi",
+						href: `https://bgm.tv/character/${(entry as P3Character).data.bangumi}`,
+					},
+				]
+			: [],
+	},
+	works: {
+		icon: "material-symbols:sports-esports",
+		title: (entry as P3Work).data.name,
+		sub: [
+			(entry as P3Work).data.short,
+			(entry as P3Work).data.nameJa,
+			(entry as P3Work).data.date,
+		]
+			.filter(Boolean)
+			.join(" · "),
+		links: (entry as P3Work).data.bangumi
+			? [
+					{
+						label: "Bangumi",
+						href: `https://bgm.tv/subject/${(entry as P3Work).data.bangumi}`,
+					},
+				]
+			: [],
+	},
+	types: {
+		icon: "material-symbols:category",
+		title: (entry as P3Type).data.name,
+		sub: [(entry as P3Type).data.group, (entry as P3Type).data.nameJa]
+			.filter(Boolean)
+			.join(" · "),
+		links: [],
+	},
+};
+
+const variants: Record<P3Facet, P3VariantItem[]> = {
+	characters: variantsForCharacter(catalog, entry.id),
+	// 父作品包含子作品（Reload 包含 Episode Aigis）
+	works: variantsForWork(catalog, entry.id),
+	types: variantsForType(catalog, entry.id),
+};
+
+const info = facetInfo[facet as P3Facet];
+const items = variants[facet as P3Facet];
+
+const childWorks =
+	facet === "works"
+		? catalog.works.filter((w) => w.data.parent === entry.id)
+		: [];
+
+const pill =
+	"category-pill inline-flex items-center px-3 py-1.5 text-sm font-medium transition-colors duration-200";
+---
+
+<MainGridLayout title={info.title} description={info.sub || info.title}>
+	<CatalogShell>
+		<PageHeader title={info.title} description={info.sub} count={items.length} unit={unit} icon={info.icon} />
+
+		<nav class="flex flex-wrap gap-2" aria-label={i18n(I18nKey.p3GoodsBrowseBy)}>
+			<a href={url("/p3-goods/")} class={pill}>
+				{i18n(I18nKey.p3GoodsBack)}
+			</a>
+			<a href={getFacetUrl(facet as P3Facet)} class={pill}>
+				{facetIndexTitles[facet as P3Facet]}
+			</a>
+			{info.links.map((link) => (
+				<a href={link.href} target="_blank" rel="noopener noreferrer" class={pill}>
+					{link.label}
+				</a>
+			))}
+		</nav>
+
+		{childWorks.length > 0 && (
+			<p class="text-sm text-(--content-meta) px-2">
+				{i18n(I18nKey.p3GoodsWork)}：
+				{childWorks.map((w, index) => (
+					<>
+						{index > 0 && "、"}
+						<a href={getFacetUrl("works", w.id)} class="text-(--primary) hover:underline">
+							{w.data.short}
+						</a>
+					</>
+				))}
+			</p>
+		)}
+
+		{items.length > 0 ? (
+			<div class="card-grid" style="--card-grid-min-width: 200px">
+				{items.map((item) => (
+					<VariantCard item={item} />
+				))}
+			</div>
+		) : (
+			<div class="card-base py-12 text-center text-sm text-neutral-400 dark:text-neutral-500">
+				{i18n(I18nKey.p3GoodsNoVariants)}
+			</div>
+		)}
+	</CatalogShell>
+</MainGridLayout>

@@ -1,6 +1,6 @@
 import { defineCollection } from "astro:content";
 import type { CollectionConfig } from "astro/content/config";
-import { glob } from "astro/loaders";
+import { file, glob } from "astro/loaders";
 import { type ZodType, z } from "astro/zod";
 
 type PostData = {
@@ -130,14 +130,106 @@ const projectsCollection: ContentCollection<ProjectData> = defineCollection({
 	}),
 });
 
+// ── P3 谷子图鉴（/p3-goods/）────────────────────────────────────────────
+// 三个词表各是一个 JSON 数组（file 加载器把数组元素变成条目，id 取元素自身的 id 字段）；
+// 套系一个文件一个 JSON，文件名即套系 id，款式（variants）内嵌在套系里。
+// 字段说明见 src/content/p3-goods/README.md
+const P3_GOODS_ROOT = "./src/content/p3-goods";
+
+const p3Id = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const p3CharactersCollection = defineCollection({
+	loader: file(`${P3_GOODS_ROOT}/characters.json`),
+	schema: z.object({
+		id: p3Id,
+		name: z.string(),
+		nameJa: z.string(),
+		nameEn: z.string().optional(),
+		aliases: z.array(z.string()).default([]),
+		group: z.enum(["sees", "other"]).default("sees"),
+		order: z.number().default(0),
+		bangumi: z.number().optional(),
+	}),
+});
+
+const p3WorksCollection = defineCollection({
+	loader: file(`${P3_GOODS_ROOT}/works.json`),
+	schema: z.object({
+		id: p3Id,
+		name: z.string(),
+		nameJa: z.string(),
+		short: z.string(),
+		kind: z.enum(["game", "anime", "event", "anniversary"]),
+		date: z.string().optional(),
+		parent: z.string().optional(),
+		bangumi: z.number().optional(),
+		order: z.number().default(0),
+	}),
+});
+
+const p3TypesCollection = defineCollection({
+	loader: file(`${P3_GOODS_ROOT}/types.json`),
+	schema: z.object({
+		id: p3Id,
+		name: z.string(),
+		nameJa: z.string(),
+		group: z.string(),
+		order: z.number().default(0),
+	}),
+});
+
+const p3SetsCollection = defineCollection({
+	loader: glob({ pattern: "*.json", base: `${P3_GOODS_ROOT}/sets` }),
+	schema: z.object({
+		name: z.string(),
+		nameZh: z.string().optional(),
+		work: z.string(),
+		type: z.string(),
+		maker: z.string().optional(),
+		seller: z.string().optional(),
+		jan: z
+			.string()
+			.regex(/^\d{13}$/)
+			.optional(),
+		price: z.number().nonnegative().optional(),
+		priceNote: z.string().optional(),
+		release: z.string().optional(),
+		releaseNote: z.string().optional(),
+		announced: z.string().optional(),
+		source: z.url(),
+		images: z.array(z.string()).default([]),
+		spec: z.string().optional(),
+		note: z.string().optional(),
+		variants: z
+			.array(
+				z.object({
+					id: p3Id,
+					characters: z.array(z.string()).min(1),
+					name: z.string().optional(),
+					price: z.number().nonnegative().optional(),
+					image: z.string().optional(),
+					note: z.string().optional(),
+				}),
+			)
+			.min(1),
+	}),
+});
+
 export const collections: {
 	dynamic: typeof dynamicCollection;
 	posts: typeof postsCollection;
 	spec: typeof specCollection;
 	projects: typeof projectsCollection;
+	"p3-characters": typeof p3CharactersCollection;
+	"p3-works": typeof p3WorksCollection;
+	"p3-types": typeof p3TypesCollection;
+	"p3-sets": typeof p3SetsCollection;
 } = {
 	dynamic: dynamicCollection,
 	posts: postsCollection,
 	spec: specCollection,
 	projects: projectsCollection,
+	"p3-characters": p3CharactersCollection,
+	"p3-works": p3WorksCollection,
+	"p3-types": p3TypesCollection,
+	"p3-sets": p3SetsCollection,
 };

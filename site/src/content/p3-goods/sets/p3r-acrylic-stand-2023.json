@@ -1,0 +1,83 @@
+{
+  "name": "P3R アクリルスタンド(10種)",
+  "nameZh": "P3R 亚克力立牌（10 种）",
+  "work": "p3r",
+  "type": "acrylic-stand",
+  "maker": "ATLUS",
+  "seller": "アトラスDショップ",
+  "jan": "4984995906829",
+  "price": 1980,
+  "priceNote": "各1,980円（税込）／コロマルのみ1,650円（税込）",
+  "release": "2023-11",
+  "releaseNote": "2023年11月中旬頃のお届けを予定",
+  "announced": "2023-09-20",
+  "source": "https://p-ch.jp/news/11575/",
+  "images": [
+    "/p3-goods/sets/p3r-acrylic-stand-2023/lineup.webp"
+  ],
+  "spec": "本体：W40×H152mm（主人公）／台座：50mmφ／厚み：3mm／素材：PMMA／原産国：中国",
+  "note": "P3R 首批官方周边。官方文章只给了全 10 种的合影，单品图待补。",
+  "variants": [
+    {
+      "id": "makoto-yuki",
+      "characters": [
+        "makoto-yuki"
+      ]
+    },
+    {
+      "id": "yukari-takeba",
+      "characters": [
+        "yukari-takeba"
+      ]
+    },
+    {
+      "id": "junpei-iori",
+      "characters": [
+        "junpei-iori"
+      ]
+    },
+    {
+      "id": "akihiko-sanada",
+      "characters": [
+        "akihiko-sanada"
+      ]
+    },
+    {
+      "id": "mitsuru-kirijo",
+      "characters": [
+        "mitsuru-kirijo"
+      ]
+    },
+    {
+      "id": "fuuka-yamagishi",
+      "characters": [
+        "fuuka-yamagishi"
+      ]
+    },
+    {
+      "id": "aigis",
+      "characters": [
+        "aigis"
+      ]
+    },
+    {
+      "id": "koromaru",
+      "characters": [
+        "koromaru"
+      ],
+      "price": 1650
+    },
+    {
+      "id": "ken-amada",
+      "characters": [
+        "ken-amada"
+      ]
+    },
+    {
+      "id": "shinjiro-aragaki",
+      "characters": [
+        "shinjiro-aragaki"
+      ]
+    }
+  ]
+}

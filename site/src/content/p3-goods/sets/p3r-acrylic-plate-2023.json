@@ -1,0 +1,28 @@
+{
+  "name": "P3R アクリルプレート",
+  "nameZh": "P3R 亚克力板",
+  "work": "p3r",
+  "type": "acrylic-plate",
+  "maker": "ATLUS",
+  "seller": "アトラスDショップ",
+  "jan": "4984995906799",
+  "price": 6600,
+  "release": "2023-11",
+  "releaseNote": "2023年11月中旬頃のお届けを予定",
+  "announced": "2023-09-20",
+  "source": "https://p-ch.jp/news/11575/",
+  "images": [
+    "/p3-goods/sets/p3r-acrylic-plate-2023/product.webp",
+    "/p3-goods/sets/p3r-acrylic-plate-2023/layers.webp"
+  ],
+  "spec": "A5サイズ（148mm×210mm）／アクリル3枚仕様／素材：本体 PMMA、脚 鉄／原産国：中国",
+  "variants": [
+    {
+      "id": "main",
+      "characters": [
+        "makoto-yuki"
+      ],
+      "name": "主人公イラスト"
+    }
+  ]
+}
