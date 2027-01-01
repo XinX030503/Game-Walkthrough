@@ -1,6 +1,6 @@
 # P3 谷子图鉴数据
 
-页面在 `/p3-goods/`，由 `siteConfig.pages.p3Goods` 控制。默认关闭：合并后线上不显示，本地预览时加环境变量 `PUBLIC_PAGES_P3GOODS=true`。
+页面在 `/p3-goods/`，由 `siteConfig.pages.p3Goods` 控制。默认开启。如需临时关闭，可在构建时设置环境变量 `PUBLIC_PAGES_P3GOODS=false`。
 
 ## 结构
 

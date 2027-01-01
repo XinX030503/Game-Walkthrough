@@ -41,8 +41,8 @@ const pages = resolvePageToggles({
 
 	// ── 图鉴 (Catalog) ──────────────────────────────────
 
-	// P3 谷子图鉴页面开关（数据还在录入时保持关闭；本地预览可用环境变量 PUBLIC_PAGES_P3GOODS=true 临时打开）
-	p3Goods: false,
+	// P3 谷子图鉴页面开关（可用环境变量 PUBLIC_PAGES_P3GOODS=false 临时关闭）
+	p3Goods: true,
 });
 
 export const siteConfig: SiteConfig = {
