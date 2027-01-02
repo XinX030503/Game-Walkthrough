@@ -1,0 +1,32 @@
+{
+	"name": "A4クリアファイル",
+	"nameZh": "PQ 予約特典 A4 文件夹（ふたば図書）",
+	"work": "pq",
+	"type": "clear-file",
+	"seller": "ふたば図書",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "A4クリアファイル（黒の市松＋紫）。NOT FOR SALE ©ATLUS ©SEGA ふたば図書 futababooks.com",
+	"release": "2014-06-05",
+	"note": "图案角色：岳羽由加莉、真田明彦、天田乾。另有 P4 的クマ。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-futaba-clear-file/shop20.webp",
+		"/p3-goods/sets/pq-futaba-clear-file/logo20.webp",
+		"/p3-goods/sets/pq-futaba-clear-file/thumb20.webp"
+	],
+	"variants": [
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		}
+	]
+}

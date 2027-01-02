@@ -1,0 +1,54 @@
+{
+	"name": "祝卒業まんじゅう",
+	"nameZh": "Finale Event 物贩「祝毕业」红白馒头（附 Q 版剧照）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"maker": "ムービック",
+	"seller": "PERSONA3 THE MOVIE Finale Event 会場物販（クラブeX）",
+	"price": 900,
+	"priceNote": "■価格：900円＋税",
+	"releaseNote": "PERSONA3 THE MOVIE Finale Event 開催日 2016年3月5日（土）（品川ステラボール／物販・展示はクラブeX）",
+	"spec": "12個入／月光館学園の校章の焼印／ちびキャラのブロマイド付",
+	"release": "2016-03-05",
+	"note": "ちびキャラブロマイド：風花・順平・天田・アイギス・理・美鶴・綾時・コロマル・ゆかり・真田。食品。",
+	"source": "https://www.p3m.jp/special/event.html",
+	"images": ["/p3-goods/sets/p3m-finale-manju/goods07.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

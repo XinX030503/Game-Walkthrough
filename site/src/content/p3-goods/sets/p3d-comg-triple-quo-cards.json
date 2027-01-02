@@ -1,0 +1,28 @@
+{
+	"name": "クオカード2種",
+	"nameZh": "P3D&P5D 同捆限定版特典 QUO 卡 2 种（ＣＯＭＧ！通販部）",
+	"work": "p3d",
+	"type": "card-sticker",
+	"seller": "ＣＯＭＧ！通販部",
+	"priceNote": "「P3D」と「P5D」が一緒になった限定版（トリプルパック／ツインプラス）ご購入者向け。memo：「※P3D通常版とP5D通常版オリジナル特典が両方付きます。」※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "クオカード2種（P3D 版＋P5D 版，各 300 日元额度）",
+	"release": "2018-05-24",
+	"note": "P3D 卡与通常版特典同一设计（主人公＋周围角色）；P5D 卡为 Joker（非 P3）。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": ["/p3-goods/sets/p3d-comg-triple-quo-cards/comg-limited.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "左（P3D 卡）",
+			"image": "/p3-goods/sets/p3d-comg-triple-quo-cards/comg-limited.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "左卡左下（金发耳机蓝夹克）",
+			"image": "/p3-goods/sets/p3d-comg-triple-quo-cards/comg-limited.webp"
+		}
+	]
+}

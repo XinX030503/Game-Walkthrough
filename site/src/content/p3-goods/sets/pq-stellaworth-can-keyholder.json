@@ -1,0 +1,30 @@
+{
+	"name": "缶キーホルダーセット",
+	"nameZh": "PQ 予約特典 缶キーホルダー 4 枚セット（ステラ・ワース）",
+	"work": "pq",
+	"type": "badge",
+	"seller": "ステラ・ワース",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "缶キーホルダーセット（画像に4種：P4主人公／P3主人公／花村陽介／テオドア）。サイズ等の記載なし。©ATLUS ©SEGA",
+	"release": "2014-06-05",
+	"note": "P3 側は P3 主人公とテオドア。ほかは P4 主人公、P4 の花村陽介（オレンジ髪・PERSONA と書かれたオレンジ色のヘッドホン・公式画像と同じポーズ）。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-stellaworth-can-keyholder/shop14.webp",
+		"/p3-goods/sets/pq-stellaworth-can-keyholder/shop14-badge2-p3hero.webp",
+		"/p3-goods/sets/pq-stellaworth-can-keyholder/shop14-badge4-theodore.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/pq-stellaworth-can-keyholder/shop14-badge2-p3hero.webp"
+		},
+		{
+			"id": "theodore",
+			"characters": ["theodore"],
+			"image": "/p3-goods/sets/pq-stellaworth-can-keyholder/shop14-badge4-theodore.webp"
+		}
+	]
+}

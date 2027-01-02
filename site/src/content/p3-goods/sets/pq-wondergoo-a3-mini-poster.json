@@ -1,0 +1,36 @@
+{
+	"name": "「ペルソナQ」アニメスタッフ描き下ろしA3ミニポスター",
+	"nameZh": "PQ 予約特典 A3 迷你海报（WonderGOO）",
+	"work": "pq",
+	"type": "poster-tapestry",
+	"seller": "WonderGOO",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "A3ミニポスター。※こちらのイラストを使用したA3ミニポスターになります。",
+	"release": "2014-06-05",
+	"note": "图案角色：结城理、埃癸斯、真田明彦、虎狼丸。PQ 动画 staff 描き下ろし的 A3 迷你海报。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-wondergoo-a3-mini-poster/shop03.webp",
+		"/p3-goods/sets/pq-wondergoo-a3-mini-poster/logo03.webp",
+		"/p3-goods/sets/pq-wondergoo-a3-mini-poster/thumb03.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

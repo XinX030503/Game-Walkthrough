@@ -1,0 +1,42 @@
+{
+	"name": "アクリルバッジ",
+	"nameZh": "P3D 购入特典 亚克力吧唧 4 种随机 1（フタバ図書）",
+	"work": "p3d",
+	"type": "acrylic-badge",
+	"seller": "フタバ図書",
+	"priceNote": "店舗オリジナル特典（『P3D』通常版ご購入者向け、先着）。※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "アクリルバッジ 4 种随机 1（方形圆角；页面未写尺寸）。memo：「※主人公・アイギス・伊織 順平・岳羽 ゆかりのアクリルバッジのうちどれか1つがランダムで付きます。」",
+	"release": "2018-05-24",
+	"note": "四款阵容由 memo 原文写明：主人公、アイギス、伊織順平、岳羽ゆかり，随机发放 1 个。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-futabasha-acrylic-badge-random/futababooks-p3d.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "左上（深蓝发遮右眼、耳机挂颈、黑夹克红「3」）",
+			"image": "/p3-goods/sets/p3d-futabasha-acrylic-badge-random/futababooks-p3d.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "右上（金发耳机蓝夹克）",
+			"image": "/p3-goods/sets/p3d-futabasha-acrylic-badge-random/futababooks-p3d.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "左下（反戴棒球帽、绿色耳机）",
+			"image": "/p3-goods/sets/p3d-futabasha-acrylic-badge-random/futababooks-p3d.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "右下（橙棕发、粉色上衣、蓝色腕带）",
+			"image": "/p3-goods/sets/p3d-futabasha-acrylic-badge-random/futababooks-p3d.webp"
+		}
+	]
+}

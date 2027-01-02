@@ -1,0 +1,45 @@
+{
+	"name": "B2タペストリー（キャラ：千枝、雪子、クマ、りせ、直斗、ゆかり、真田、アイギス、コロマル、ラビリス、エリザベス）",
+	"nameZh": "P4U2 先着购买特典 B2挂画 11 人（ゲーマーズ）",
+	"work": "p4u2",
+	"type": "poster-tapestry",
+	"seller": "ゲーマーズ",
+	"priceNote": "先着購入特典",
+	"releaseNote": "PS3版『ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド』の発売日（公式インフォメーションページ「発売日 ：2014年8月28日」）。各店舗特典は先着購入特典。",
+	"spec": "B2タペストリー。公式記載のキャラクターは11人。",
+	"release": "2014-08-28",
+	"note": "購入ガイド店舗番号 09。P3 側は岳羽ゆかり・真田明彦・アイギス・コロマル・エリザベス、P4 側は里中千枝・天城雪子・クマ・久慈川りせ・白钟直斗、P4U の ラビリス。特典大図 img_click_l09.jpg は未収録で、サムネイル（左上の千枝らしき人物のみ）しか残っていないため各キャラの描き込みは確認できていない。",
+	"source": "https://web.archive.org/web/20150110id_/http://p-atlus.jp/p4u2/shopguide/",
+	"images": [
+		"/p3-goods/sets/p4u2-gamers-b2-tapestry/text09.webp",
+		"/p3-goods/sets/p4u2-gamers-b2-tapestry/logo09.webp",
+		"/p3-goods/sets/p4u2-gamers-b2-tapestry/thumb09.webp"
+	],
+	"variants": [
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p4u2-gamers-b2-tapestry/thumb09.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p4u2-gamers-b2-tapestry/thumb09.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p4u2-gamers-b2-tapestry/thumb09.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p4u2-gamers-b2-tapestry/thumb09.webp"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"image": "/p3-goods/sets/p4u2-gamers-b2-tapestry/thumb09.webp"
+		}
+	]
+}

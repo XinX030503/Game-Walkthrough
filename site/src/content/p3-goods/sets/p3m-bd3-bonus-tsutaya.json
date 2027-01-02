@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： 描き下ろしアニメ・イラスト クリアファイル",
+	"nameZh": "剧场版 #3 Falling Down BD/DVD 购入特典 文件夹（TSUTAYA）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"maker": "アニプレックス（発売元）",
+	"seller": "TSUTAYA （一部の店舗では実施しておりません）",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#3 Falling Down Blu-ray&DVD 発売日 2016年1月20日（水）",
+	"release": "2016-01-20",
+	"note": "#3 Falling Down の店舗別購入特典。背中合わせの理とアイギス（暖色）。",
+	"source": "https://www.p3m.jp/pkg/pkg03.html",
+	"images": ["/p3-goods/sets/p3m-bd3-bonus-tsutaya/tokuten-tsutaya0301.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

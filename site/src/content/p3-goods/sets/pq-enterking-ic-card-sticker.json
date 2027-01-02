@@ -1,0 +1,24 @@
+{
+	"name": "ICカードステッカー",
+	"nameZh": "PQ 予約特典 IC 卡贴（enterking online）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "enterking online",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "ICカードステッカー。©ATLUS ©SEGA enterking original NOT FOR SALE",
+	"release": "2014-06-05",
+	"note": "コロマル（走る姿・S.E. バンド）、レイ（スプーン持ち）、ゼン（黒髪・尖った襟・マント）。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-enterking-ic-card-sticker/shop26.webp",
+		"/p3-goods/sets/pq-enterking-ic-card-sticker/logo26.webp",
+		"/p3-goods/sets/pq-enterking-ic-card-sticker/thumb26.webp"
+	],
+	"variants": [
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

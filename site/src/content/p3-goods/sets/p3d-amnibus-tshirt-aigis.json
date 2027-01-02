@@ -1,0 +1,24 @@
+{
+	"name": "Tシャツ（アイギス）/メンズ",
+	"nameZh": "AMNIBUS P3D T 恤 艾吉斯（男款；另有 /レンズ 3534 同价）",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"seller": "AMNIBUS",
+	"price": 4180,
+	"priceNote": "単品：¥ 4,180（税込）（列表页）",
+	"releaseNote": "商品页未写发售日（已售罄页面无日期栏）；图片文件名含上传时间戳不作事实依据",
+	"spec": "素材：綿100％ Tシャツボディ：5.0オンス ※ デザイン部分はボディのサイズにかかわらず一定となっております",
+	"note": "AMNIBUS 2018 年 P3D 通贩系列（商品页抬头「PERSONA3 DANCING MOON NIGHT」）。 商品说明：「アイギスのイラストをモノクロに仕上げ、作品をイメージしたブルーをアクセントにデザインしました。」图为白色 T 恤、蓝色圆环内黑白アイギス（金发、耳机、领结、手臂）。女款为同设计（商品 3534）。",
+	"source": "https://amnibus.com/products/detail/3533",
+	"images": [
+		"/p3-goods/sets/p3d-amnibus-tshirt-aigis/3533-1.webp",
+		"/p3-goods/sets/p3d-amnibus-tshirt-aigis/3533-0.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3d-amnibus-tshirt-aigis/3533-1.webp"
+		}
+	]
+}

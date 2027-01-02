@@ -1,0 +1,25 @@
+{
+	"name": "クリアファイルセット",
+	"nameZh": "剧场版 #4 清文件夹套装 A/B/C（第1–4章主视觉）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"seller": "劇場物販",
+	"price": 700,
+	"priceNote": "価格： 各700円＋税",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "PP、A4サイズ用／種類： A：第1章・第2章のキービジュアル、B:第3章・第4章のキービジュアル、C:第4章のティザービジュアル・キービジュアル",
+	"release": "2016-01-23",
+	"note": "A：第1章KV（理＋オルフェウス）＋第2章KV（アイギス）。B：第3章KV（集合）＋第4章KV（青いシルエット集合）。C：第4章ティザー（理）＋第4章KV。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-clearfile-set/goods-movie0406.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

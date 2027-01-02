@@ -1,0 +1,26 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： 描き下ろしアニメ・イラスト B2クリアポスター",
+	"nameZh": "剧场版 #4 Winter of Rebirth BD/DVD 购入特典 海报·挂画（虎之穴）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "アニプレックス（発売元）",
+	"seller": "とらのあな (秋葉原A・C除く)",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#4 Winter of Rebirth Blu-ray&DVD 発売日 2016年8月3日（水）",
+	"release": "2016-08-03",
+	"note": "#4 Winter of Rebirth の店舗別購入特典。桜の下の理とアイギス（青い制服、食べ物を持つアイギス）。",
+	"source": "https://www.p3m.jp/pkg/",
+	"images": [
+		"/p3-goods/sets/p3m-bd4-bonus-toranoana/tokuten-toranoana0401.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

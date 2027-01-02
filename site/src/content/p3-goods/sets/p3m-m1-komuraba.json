@@ -1,0 +1,49 @@
+{
+	"name": "ラバーストラップコレクション「コミュらば」",
+	"nameZh": "剧场版 #1 橡胶挂件「コミュらば」随机（全 8 种）",
+	"work": "p3-movie",
+	"type": "rubber-strap",
+	"seller": "劇場物販（劇場再販売）",
+	"price": 500,
+	"priceNote": "価格： 各500円＋税",
+	"releaseNote": "第1章公開時の劇場物販（のち劇場再販売）",
+	"spec": "ちびキャラの下には接続用のリングが！ マスコット：約4×6cm程度 ATBC-PVC製 全8種ブラインド仕様",
+	"release": "2013-11-23",
+	"note": "全8種（画像順）：結城理・桐条美鶴・アイギス（白髪・ヘッドバンド・赤い耳部品）・真田明彦／岳羽ゆかり・伊織順平・山岸風花・天田乾。別パーツの召喚器と接続可能。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m1-komuraba/goods-movie0103.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		}
+	]
+}

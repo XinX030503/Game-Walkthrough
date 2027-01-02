@@ -1,0 +1,53 @@
+{
+	"name": "マスキングテープセット B",
+	"nameZh": "剧场版 #3 和纸胶带套装 B（Q 版集合＋伊丽莎白 motif）",
+	"work": "p3-movie",
+	"type": "stationery-desk",
+	"seller": "劇場物販",
+	"price": 800,
+	"priceNote": "価格： 800円＋税",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "紙製、幅約2cm、1本約10ｍ巻き／2個セット",
+	"release": "2015-04-04",
+	"note": "ちびキャラ集合（夏服版コミュらばと同デザイン：理・アイギス・ゆかり・順平・風花・美鶴・真田・天田・コロマル）&エリザベスモチーフデザイン。エリザベス本人の姿はなく目玉模様のみ。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-mtaping-b/goods-movie0305.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

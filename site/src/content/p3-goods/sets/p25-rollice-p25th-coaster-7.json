@@ -1,0 +1,28 @@
+{
+	"name": "コラボ限定オリジナルコースター",
+	"nameZh": "ROLL ICE CREAM FACTORY × Persona 25th 点单赠品 杯垫 全7种随机",
+	"work": "p25",
+	"type": "card-sticker",
+	"seller": "ROLL ICE CREAM FACTORY 全8店舗（原宿表参道店・道頓堀店・神戸マルイ・PARCO静岡・イオンモル徳島・ハウステンボス・アミュプラザ宮崎・アミュプラザ鹿児島）",
+	"priceNote": "コラボ限定のロールアイスまたはドリンク1品のご注文でオリジナルコースターをランダムでプレゼント（ノベルティ）",
+	"releaseNote": "開催期間 2021年10月22日（金）～11月21日（日）",
+	"announced": "2021-10-08",
+	"spec": "全7種／ランダム／※画像はイメージです",
+	"release": "2021-10-22",
+	"note": "歴代主人公7人（等身、白い T シャツ）と「P25th」ロゴのコースター。ペルソナ3 は紺髪の主人公。会場限定の配布。；另有：汐见琴音。",
+	"source": "https://p-ch.jp/news/6689/",
+	"images": [
+		"/p3-goods/sets/p25-rollice-p25th-coaster-7/rollice-coaster.webp",
+		"/p3-goods/sets/p25-rollice-p25th-coaster-7/persona25th-ice-05.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"name": "アニプレックス作品のトレーディング缶バッジ",
+	"nameZh": "AnimeJapan 2015 Aniplex 展台 トレーディング缶バッジ（多作品混合，已确认含结城理）",
+	"work": "p3-movie",
+	"type": "badge",
+	"maker": "アニプレックス",
+	"seller": "AnimeJapan 2015 アニプレックスブース（会場限定）",
+	"price": 300,
+	"priceNote": "1回 300円 (税込)／お1人様10点まで購入可",
+	"releaseNote": "会場販売：AnimeJapan 2015（2015年3月21日(土)～22日(日)）。同ページの会場先行販売の案内に「＜2015年3月21日(土)～22日(日)＞アニプレックスブースにて」とある",
+	"announced": "2015-03-13",
+	"release": "2015-03-21",
+	"note": "Aniplex 公式の AnimeJapan 2015 特設ページの会場限定商品。複数作品のトレーディング缶バッジで、「当たり缶バッジ」が出ると等身大ウェルカムPOPと缶バッジのプレゼントがある。公式の SAMPLE 画像（17個）で P3 と確認できるのは「PERSONA3 THE MOVIE」の環状文字が入った結城理の1個だけで、アイギスは確認できない（ラインナップ全体は非公開）。",
+	"source": "https://www.aniplex.co.jp/aj2015/goods/",
+	"images": [
+		"/p3-goods/sets/p3m-aniplex-aj2015-trading-can-badge/aniplex-aj2015-badges.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3m-aniplex-aj2015-trading-can-badge/aniplex-aj2015-badges.webp"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "湯のみ",
+	"nameZh": "剧场版 #3 茶碗（艾吉斯名言集）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 1000,
+	"priceNote": "価格： 1,000円＋税",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "磁器製、口径約6.6cm、高さ約9.3cm",
+	"release": "2015-04-04",
+	"note": "图案角色：结城理。汤吞、杯垫和手拭子上都是主人公的线稿。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-yunomi/goods-movie0307.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "マスキングテープセット A",
+	"nameZh": "剧场版 #3 和纸胶带套装 A（Q 版艾吉斯「原来如此～」＋ S.E.E.S.）",
+	"work": "p3-movie",
+	"type": "stationery-desk",
+	"seller": "劇場物販",
+	"price": 800,
+	"priceNote": "価格： 800円＋税",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "紙製、幅約2cm、1本約10ｍ巻き／2個セット",
+	"release": "2015-04-04",
+	"note": "アイギスのちびキャラ（「なるほどな～」）& S.E.E.S. デザイン。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-mtaping-a/goods-movie0304.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

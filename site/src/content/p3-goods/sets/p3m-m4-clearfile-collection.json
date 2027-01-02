@@ -1,0 +1,57 @@
+{
+	"name": "クリアファイルコレクション",
+	"nameZh": "剧场版 #4 杂志风清文件夹 随机（全 9 种，筐体专用）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"seller": "劇場物販（専用筐体）",
+	"price": 278,
+	"priceNote": "価格： 278円＋税",
+	"releaseNote": "第4章公開時の劇場物販（一部劇場の専用筐体にて販売）",
+	"spec": "PP、A4サイズ用／描き下ろしイラストを書籍風にデザインしたA4サイズ用のクリアファイル。（一面は共通柄）全9種ランダム／※筐体専用販売。お取り扱いのない劇場もございます",
+	"release": "2016-01-23",
+	"note": "9種は雑誌表紙風：結城理「電影」／岳羽ゆかり「STRONG-WILLED」／伊織順平「SUKInaHITO」／桐条美鶴「父と私の回想」／真田明彦「守るべきもの」／山岸風花「友達」／天田乾「僕にてきること」（コロマル付き）／アイギス「わたしの一大事」／望月綾時「絆」。裏面は共通柄（ちびキャラ集合）。アイギス柄は表紙に AEGIS 名記載・ヘッドデバイスと銃の描き下ろし。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-clearfile-collection/goods-movie0407.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

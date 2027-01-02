@@ -1,0 +1,25 @@
+{
+	"name": "L版 オリジナル・ブロマイド",
+	"nameZh": "PQ 原声 CD 购入特典 L 版照片（アニメイト）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "アニメイト",
+	"priceNote": "「ペルソナＱ シャドウ オブ ザ ラビリンス オリジナル・サウンドトラック」を各店で先着購入した方への限定先着購入オリジナル特典（※各特典は数に限りがあります）",
+	"releaseNote": "オリジナル・サウンドトラック（2枚組／2,900円税別／Mastard Records）の発売日",
+	"announced": "2014-06-17",
+	"spec": "L版 オリジナル・ブロマイド。※デザインイメージです。",
+	"release": "2014-07-16",
+	"note": "サントラのジャケット絵柄（P3 主人公／P4 主人公）に PERSONA Q ロゴと市松の帯。；另有：埃癸斯。",
+	"source": "https://p-ch.jp/news/429/",
+	"images": ["/p3-goods/sets/pq-ost-animate-bromide/n429-4.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

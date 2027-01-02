@@ -1,0 +1,33 @@
+{
+	"name": "劇場版 ペルソナ3 マルチストラップ",
+	"nameZh": "剧场版 P3 多用挂绳（slaps，全 6 种）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"maker": "slaps",
+	"price": 1000,
+	"priceNote": "マイルストン「小売価格 1,000円（税抜）」；官方图上写「販売価格：1080円（税込み）」",
+	"releaseNote": "発売日 2014年7月19日（入荷予定日 2014年7月17日）；予約締切日 2014年6月8日",
+	"spec": "全6種／サイズ：幅約15mm、長さ約400mm／印刷：フルカラー印刷(両面)／付属：2重リング、レバーナスカン、ストラップパーツ／素材：ポリエステル…（官方图顶部被裁，只读得出 ポリエステル、オフホワイト、銀メッキ 几个字样）",
+	"release": "2014-07-19",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。图案角色：埃癸斯、天田乾、虎狼丸。剧场版的织带挂绳（Slaps），共 3 种：アイギス／天田 乾／コロマル，可挂手机、数码相机、游戏机等。",
+	"source": "https://b2b.mile-stone.jp/ja/products/groups/17415",
+	"images": [
+		"/p3-goods/sets/p3m-slaps-multi-strap/g17416-01.webp",
+		"/p3-goods/sets/p3m-slaps-multi-strap/g17415-01.webp",
+		"/p3-goods/sets/p3m-slaps-multi-strap/000102642-01.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

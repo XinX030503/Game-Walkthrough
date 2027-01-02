@@ -1,0 +1,45 @@
+{
+	"name": "スペシャルデザインハードコースター（劇場版「ペルソナ3」第4章 × パセラリゾーツ コラボ）",
+	"nameZh": "剧场版 P3 第 4 章 × Pasela 联动 特别设计硬质杯垫（全 14 种集章赠，4 选 1）",
+	"work": "persona-cafe",
+	"type": "card-sticker",
+	"seller": "パセラリゾーツ新宿靖国通り店B1 Gamran Ball ガムランボール",
+	"priceNote": "当店P3カフェメニューを全14品制覇して スペシャルデザインハードコースターをGET（応募者全員もれなくプレゼント、全4種からお選びいただけます）",
+	"releaseNote": "応募期間 2016年1月23日(sat)―2月29日(Mon)",
+	"spec": "スペシャルデザインハードコースター（全14品制覇で入手、全4種から選択／サイズ未記載）",
+	"note": "不是吧唧，是杯垫。来源是パセラボ公式站点 campaign 页的存档（快照 2016-01-26），商品图是同一站点 p3m-4 目录下的官方图。官方图只展示 4 款样品：#1 蓝发遮右眼的少年（結城理）＋碎玻璃裂纹；#2 战斗群像（金发白橙色服装的少女、银灰短发少年、蓝发少年）；#3 蓝发少年的背影剪影里嵌着一群人；#4 海边站立的蓝发少年（結城理）。全14种的其余 10 种未公开。2014-06 起同一联动在パセラリゾーツ銀座店也办过（见 pasela-p3m-collab-badge）。；另有：荒垣真次郎。",
+	"source": "https://web.archive.org/web/20160126153536id_/http://www.paselabo.tv/event/persona_cafe/campaign/index.html",
+	"images": [
+		"/p3-goods/sets/cafe-pasela-p3m-ch4-coaster-campaign/pasela-p3m4-campaign.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "#1",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-ch4-coaster-campaign/winter-coaster1.webp"
+		},
+		{
+			"id": "aigis-akihiko-sanada-makoto-yuki",
+			"characters": ["aigis", "akihiko-sanada", "makoto-yuki"],
+			"name": "#2",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-ch4-coaster-campaign/winter-coaster2.webp"
+		},
+		{
+			"id": "makoto-yuki-2",
+			"characters": ["makoto-yuki"],
+			"name": "#3",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-ch4-coaster-campaign/winter-coaster3.webp"
+		},
+		{
+			"id": "makoto-yuki-3",
+			"characters": ["makoto-yuki"],
+			"name": "#4",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-ch4-coaster-campaign/winter-coaster4.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

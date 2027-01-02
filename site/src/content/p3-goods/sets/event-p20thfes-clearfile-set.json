@@ -1,0 +1,41 @@
+{
+	"name": "ペルソナ20thフェス クリアファイル（6種セット）",
+	"nameZh": "Persona 20th FES 文件夹 6张套装（P3 主人公蓝色款）",
+	"work": "persona-event",
+	"type": "clear-file",
+	"seller": "ペルソナ20thフェス（アーツ千代田3331）物販／PSB2017 通販でも販売",
+	"price": 1500,
+	"priceNote": "価格：1,500円（20thフェス会場）／¥1,500（税込）（PSB2017 通販）",
+	"releaseNote": "ペルソナ20thフェス 2016年12月8日(木)～12月18日(日) の物販",
+	"announced": "2017-08-04",
+	"spec": "メインビジュアルのキャラクター6人を、それぞれ1枚ずつにプリントした、クリアファイル6種のセット",
+	"release": "2016-12-08",
+	"note": "图案角色：望月绫时、结城理、桐条美鹤。6 种一套；另两种是 P4 的鳴上悠和 P5 的 Joker。",
+	"source": "https://p-ch.jp/news/844/",
+	"images": [
+		"/p3-goods/sets/event-p20thfes-clearfile-set/p20thfes-clearfile.webp",
+		"/p3-goods/sets/event-p20thfes-clearfile-set/nuigurumi.webp"
+	],
+	"variants": [
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"name": "赤"
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "水色"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "赤（第 2 款）"
+		},
+		{
+			"id": "ryoji-mochizuki-2",
+			"characters": ["ryoji-mochizuki"],
+			"name": "ピンク"
+		}
+	]
+}

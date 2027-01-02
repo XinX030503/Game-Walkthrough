@@ -1,0 +1,25 @@
+{
+	"name": "デカキーホルダー（約10cm×10cm）",
+	"nameZh": "PERSONA MUSIC BOX 2014 大号挂件（钥匙圈）键视觉 Q版",
+	"work": "persona-event",
+	"type": "acrylic-keychain",
+	"seller": "PERSONA MUSIC BOX 2014 会場物販（品川ステラボール）／Loppi・HMV でも一部販売",
+	"price": 1000,
+	"priceNote": "￥1,000（税込）",
+	"releaseNote": "PERSONA MUSIC BOX 2014 開催日 2014年10月19日（日）",
+	"announced": "2014-11-07",
+	"spec": "約10cm×10cm／アクリル製（画像から判断、材質の明記なし）",
+	"release": "2014-10-19",
+	"note": "ピンク地に白線で描かれたキービジュアル（川村ゆみ・Lotus Juice・平田志穂子の3人＋『ペルソナ３』のアイギス＋『ペルソナ４』のクマ）のデカキーホルダー。アイギスは上部で両手を広げたロボットの Q版。",
+	"source": "https://p-ch.jp/news/538/",
+	"images": [
+		"/p3-goods/sets/event-pmb2014-deka-keyholder/pmb2014-deka-keyholder.webp",
+		"/p3-goods/sets/event-pmb2014-deka-keyholder/deka-keyholder.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

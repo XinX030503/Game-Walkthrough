@@ -1,0 +1,48 @@
+{
+	"name": "ペルソナQ シャドウ オブ ザ ラビリンス メタルストラップ Vol.2",
+	"nameZh": "PQ 金属挂件 Vol.2（随机）",
+	"work": "pq",
+	"type": "metal-charm",
+	"price": 500,
+	"priceNote": "小売価格 500円（税抜）／マイルストン是批发站，价格是建议零售价",
+	"releaseNote": "页面写「発売日 2014年6月内」",
+	"spec": "商品コード 000504819／JANコード 4571356504819／入数 120個（C/T = 12BOX × 10個）／販売単位 C/T または BOX／予約締切日 2014年4月22日；种数页面没写清（图片里有一枚「?」款）",
+	"release": "2014-06",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。图案角色：真田明彦、桐条美鹤、岳羽由加莉、结城理、天田乾、山岸风花、伊丽莎白。官方图里的 P3 角色有明彦、美鹤、由加莉、主人公、天田、风花、伊丽莎白；另有 P4 的クマ、マリー和 PQ 的レイ＆ゼン。",
+	"source": "https://b2b.mile-stone.jp/ja/products/000504819",
+	"images": [
+		"/p3-goods/sets/pq-metal-strap-vol2/000504819-01.webp",
+		"/p3-goods/sets/pq-metal-strap-vol2/000504819-02.webp",
+		"/p3-goods/sets/pq-metal-strap-vol2/000504819-06.webp"
+	],
+	"variants": [
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
+		}
+	]
+}

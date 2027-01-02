@@ -1,0 +1,53 @@
+{
+	"name": "描き下ろしB2ポスター（2種）",
+	"nameZh": "Finale Event 物贩 绘制 B2 海报（A：全员集合／B：结城理）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "ムービック",
+	"seller": "PERSONA3 THE MOVIE Finale Event 会場物販（クラブeX）",
+	"price": 600,
+	"priceNote": "■価格：各600円＋税",
+	"releaseNote": "PERSONA3 THE MOVIE Finale Event 開催日 2016年3月5日（土）（品川ステラボール／物販・展示はクラブeX）",
+	"spec": "B2サイズ。筒入り",
+	"release": "2016-03-05",
+	"note": "A：Finale Event 描き下ろし全員集合（青いシルエット調：理・アイギス・真田・美鶴・風花・天田・ゆかり・順平・コロマル・綾時）、B：結城理。",
+	"source": "https://www.p3m.jp/special/event.html",
+	"images": [
+		"/p3-goods/sets/p3m-finale-poster/goods06.webp",
+		"/p3-goods/sets/p3m-finale-poster/event-key.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

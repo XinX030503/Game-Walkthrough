@@ -1,0 +1,20 @@
+{
+	"name": "ポップコーンコンボセット",
+	"nameZh": "剧场版 #4 爆米花套餐（特典剧照卡 2 张セット，全 3 种随机）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"seller": "劇場物販（劇場により価格・取扱い異なる）",
+	"priceNote": "価格： 劇場によって異なります",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "特典ブロマイド2枚セット付、紙製、ブロマイド：約8.9×12.7cm／ポップコーンとドリンクのコンボセット。特典ブロマイド3枚セットは全3種、どれが出るかはお楽しみ！ ドリンクカップは各劇場のものとなります",
+	"release": "2016-01-23",
+	"note": "画像のブロマイドは第4章の場面カット（綾時／理／海辺のシーン）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-popcorn-combo/goods-movie0415.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

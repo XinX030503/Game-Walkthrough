@@ -1,0 +1,32 @@
+{
+	"name": "缶バッジ 8種(P3D)",
+	"nameZh": "P3D 购入特典 吧唧 8 种（あみあみ）",
+	"work": "p3d",
+	"type": "badge",
+	"seller": "あみあみ",
+	"priceNote": "店舗オリジナル特典（『P3D』通常版ご購入者向け、先着）。※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "缶バッジ 8種（页面未写尺寸／随机与否；图为 8 款全员展示，外圈黑环、蓝底白点）",
+	"release": "2018-05-24",
+	"note": "8 款均为 P3D 角色，官方图以黑白二色＋蓝底绘制（人物为负片风）。；另有：岳羽由加莉。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": ["/p3-goods/sets/p3d-amiami-can-badge-8/amiami-p3d.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "上段中：浅色（金发）蓬松短发、头戴耳机、白色脸、深色机身",
+			"image": "/p3-goods/sets/p3d-amiami-can-badge-8/amiami-p3d.webp"
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "中段中：深色头发遮住单眼、耳机挂在颈边",
+			"image": "/p3-goods/sets/p3d-amiami-can-badge-8/amiami-p3d.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

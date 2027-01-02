@@ -1,0 +1,76 @@
+{
+	"name": "ファミ通DXパック/ファミ通DXパック 3Dクリスタルセット",
+	"nameZh": "P3D 购入特典 Famitsu DX 包（3D 水晶套装，ebten 店铺限定版）",
+	"work": "p3d",
+	"type": "acrylic-plate",
+	"seller": "ebten",
+	"priceNote": "店舗オリジナル限定版（店舗専売 SKU）に同梱。※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "图像内容：主视觉插画（主人公＋P3D 角色群）／3Dクリスタル（蓝色、主人公全身、黑色底座）／月牙形アクリルキーホルダー（アイギス）／方形卡片 12 张（4×3）。页面未写各件尺寸材质。",
+	"release": "2018-05-24",
+	"note": "ebten 店铺オリジナル限定版「ファミ通DXパック」同捆的特典套装（特典名栏以「/」分隔：ファミ通DXパック／3Dクリスタルセット）。12 张方形卡片中 11 张为 P3D 角色（含 S.E.E.S. 装备的アイギス、礼服的エリザベス），1 张为 P5D 主人公（Joker，非 P3，不记入 variants）。卡片内容物名称页面未写。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": ["/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "主视觉中央／3Dクリスタル／卡片第 1 张（蓝底）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "月牙形アクリルキーホルダー／卡片第 2 行左（蓝夹克）／卡片第 4 行中（橙底「PERSONA3 DANCING FEAT. …」白色 S.E.E.S. 装备）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "卡片第 1 行中（绿底、反戴帽、外套黄绿内衬）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "卡片第 1 行右（粉底、橙棕发、粉色上衣）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"name": "卡片第 2 行中（红色连帽衫、深色短发）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "卡片第 2 行右（红底、红色长卷发）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"name": "卡片第 3 行左（橙底绿圆、橙色帽衫短裤、背后有翼）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"name": "卡片第 3 行中（青绿发、「PLAY」连帽衫）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"name": "卡片第 3 行右（蓝底、浅金发、蓝色礼服）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "卡片第 4 行左（蓝底、银灰短发、深色大衣）",
+			"image": "/p3-goods/sets/p3d-ebten-famitsu-dx-pack/ebten-p3d.webp"
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"name": "八ッ橋～天田くんへのお土産～",
+	"nameZh": "剧场版 #3 八桥点心「给天田的土产」（附修学旅行纪念照风贴纸）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 800,
+	"priceNote": "価格： 800円＋税",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "箱：段ボール、紙製／おまけシール：紙製、八ッ橋：約100ｇ、おまけシール：約9×10cm、箱：約14.5×14×3cm",
+	"release": "2015-04-04",
+	"note": "箱にちび天田乾・ちび結城理。修学旅行での記念写真風デザインのおまけシール1枚入り（理・綾時・天田）。食品。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-yatsuhashi/goods-movie0308.webp"],
+	"variants": [
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

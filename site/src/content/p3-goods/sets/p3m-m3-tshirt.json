@@ -1,0 +1,25 @@
+{
+	"name": "Tシャツ",
+	"nameZh": "剧场版 #3 T恤（结城理召唤图）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 3000,
+	"priceNote": "価格： 各3,000円＋税（S/M/L）",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "綿100% [S]着丈：約65cm、身幅：約47.5cm、袖丈：18.5cm [M]着丈：約68cm、身幅：約50cm、袖丈：19.5cm [L]着丈／約71cm、身幅／約52.5cm、袖丈／20.5cm",
+	"release": "2015-04-04",
+	"note": "图案角色：结城理、埃癸斯。T 恤上是艾吉斯与主人公两个人的线稿。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-tshirt/goods-movie0310.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

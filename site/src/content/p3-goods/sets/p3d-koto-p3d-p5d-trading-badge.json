@@ -1,0 +1,73 @@
+{
+	"name": "トレーディングバッジコレクション 『ペルソナ３ ダンシング・ムーンナイト』＆『ペルソナ５ ダンシング・スターナイト』",
+	"nameZh": "P3D ＆ P5D トレーディングバッジコレクション（全 20 种盲盒，寿屋）",
+	"work": "p3d",
+	"type": "badge",
+	"maker": "コトブキヤ",
+	"price": 330,
+	"priceNote": "330 円（税込）／300 円（税抜）（1個あたり）。あみあみの 20 個入り1BOX は参考価格 6,600円(税込)／販売価格 5,500円(税込)",
+	"releaseNote": "発売月 2018年9月（あみあみ：１８年０９月）",
+	"spec": "製品サイズ：直径約57mm／製品仕様：バッジ/クリップ／素材：金属／品番 GY737／ブラインドボックス仕様。1パック1個入り、全20種。1BOX 20個入り。",
+	"release": "2018-09",
+	"note": "『ペルソナ ダンシング』シリーズのパッケージイラストを使用した缶バッジ。P3 側9種＝主人公(結城 理)、岳羽ゆかり、伊織順平、アイギス、桐条美鶴、真田明彦、山岸風花、天田 乾、エリザベス／P5 側9種＝主人公(雨宮 蓮)、坂本竜司、高巻 杏、モルガナ、喜多川祐介、新島 真、佐倉双葉、奥村 春、ジュスティーヌ＆カロリーヌ（公式ページの封入キャラ表記。合計18名で、残り2種の表記はなし）。コトブキヤ公式サイトの現行ページは Cloudflare のアクセス制限（403）で読めず、画像の存档も 404 のため、商品画像はあみあみ存档ページ経由で取得した同商品（JAN 4934054006083）の製品画像。",
+	"source": "https://web.archive.org/web/20240117201905/https://www.kotobukiya.co.jp/product/detail/p4934054006083/",
+	"images": [
+		"/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "主人公(結城 理)",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "岳羽ゆかり",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "伊織順平",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条美鶴",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "真田明彦",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"name": "山岸風花",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"name": "天田 乾",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"name": "エリザベス",
+			"image": "/p3-goods/sets/p3d-koto-p3d-p5d-trading-badge/amiami-225011.webp"
+		}
+	]
+}

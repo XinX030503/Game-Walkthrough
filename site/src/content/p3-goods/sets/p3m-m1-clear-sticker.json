@@ -1,0 +1,37 @@
+{
+	"name": "クリアシール",
+	"nameZh": "剧场版 #1 透明贴纸（Q 版角色＋ S.E.E.S. 标志）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"seller": "劇場物販（劇場再販売）",
+	"price": 400,
+	"priceNote": "価格： 400円＋税",
+	"releaseNote": "第1章公開時の劇場物販（のち劇場再販売）",
+	"spec": "約6.5×13cm オフセット4C PET製",
+	"release": "2013-11-23",
+	"note": "ちびキャラの顔アイコン＋S.E.E.S. ロゴ。画像が 100×250px と小さいため判定は緩い。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m1-clear-sticker/goods-movie0102.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"name": "アクリルキーホルダー「ペルソナ3 ポータブル」01/グラフアート 夏祭りVer. 9個入りBOX",
+	"nameZh": "A3 GraffArt「P3P」Q 版亚克力钥匙扣 夏祭 Ver. 01 盒装 9 个（全 9 种随机）",
+	"work": "p3p",
+	"type": "acrylic-keychain",
+	"maker": "A3(エースリー)",
+	"seller": "あみあみ 楽天市場店",
+	"price": 6440,
+	"priceNote": "页面正文写《在庫切れ》、不显示价格；价格取自页面结构化数据 <meta itemprop=\"price\">（priceCurrency JPY、availability OutOfStock），是否含税页面未注明",
+	"releaseNote": "あみあみ楽天市場店の発売日表記「１９年０８月下旬」",
+	"spec": "【1BOX】9個入り 【サイズ】65×65mm 【素材】アクリル、金属 ／ 全9種よりメーカー規定の比率に従い封入（ランダム）／ JANコード 4589838158658 ／ 登録コード … ACK-P3P-01-6 ／ 裏は無地の白となります",
+	"release": "2019-08",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。图片不是零售店页面上的（该页图片已 404），而是 MFC 条目「Persona 3 Portable GraffArt Acrylic Keychain Summer Festival Ver. Vol. 1 (A3)」存档页的大图（web.archive.org/web/20221110032054id_/https://myfigurecollection.net/item/869612，图：static.myfigurecollection.net/upload/items/big/869612.jpg，122x159）。MFC 存档页写：Company A3 As Manufacturer／Releases 08/2019 As Standard ¥780 (USD) • 4589838158658／Materials Acrylic, Metal／Dimensions W=65 mm L=65 mm。JAN 与あみあみ楽天市場店页面一致。钥匙扣上アイギス的浴衣与同系列吧唧不同（吧唧是蓝底白花浴衣 + 粉腰带）。",
+	"source": "https://item.rakuten.co.jp/amiami/goods-00318029/",
+	"images": [
+		"/p3-goods/sets/p3p-graffart-summer-acrylic-keychain/big-869612.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-acrylic-keychain/big-869612.webp"
+		}
+	]
+}

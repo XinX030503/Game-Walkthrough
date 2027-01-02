@@ -1,0 +1,21 @@
+{
+	"name": "アクリルキーホルダー(P3D)",
+	"nameZh": "P3D 购入特典 亚克力钥匙扣（ファミリーマート・サークルK・サンクス）",
+	"work": "p3d",
+	"type": "acrylic-keychain",
+	"seller": "ファミリーマート・サークルK・サンクス",
+	"priceNote": "店舗オリジナル特典（『P3D』通常版ご購入者向け、先着）。※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "アクリルキーホルダー（珠链式；页面未写尺寸）",
+	"release": "2018-05-24",
+	"note": "图为主人公单人（深蓝发遮右眼、耳机挂颈、黑夹克红「3」T 恤、彩色球鞋、后仰姿势）。memo：「各店店頭レジにて予約受付中」。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": ["/p3-goods/sets/p3d-familymart-acrylic-keychain/family-p3d.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3d-familymart-acrylic-keychain/family-p3d.webp"
+		}
+	]
+}

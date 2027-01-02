@@ -1,0 +1,37 @@
+{
+	"name": "店舗別特典 楽天ブックス (特典付きカートのみ対象）： アクリルキーホルダー4種 全ジャケットコンプリートセット",
+	"nameZh": "2023 BD-BOX 购入特典 亚克力钥匙扣 4 种套装（乐天 Books）",
+	"work": "p3-movie",
+	"type": "acrylic-keychain",
+	"maker": "アニプレックス",
+	"seller": "楽天ブックス (特典付きカートのみ対象）",
+	"priceNote": "店舗別特典（Blu-ray Disc BOX ￥29,000+税 品番：ANZX-16561～8 ご購入）",
+	"releaseNote": "ペルソナ３ Blu-ray Disc BOX 発売日 2023年2月22日（※2006–2022 の範囲外だが p3-movie の BD 店舗特典のため参考収録）",
+	"spec": "アクリルキーホルダー4種 全ジャケットコンプリートセット",
+	"release": "2023-02-22",
+	"note": "图案角色：结城理、埃癸斯、望月绫时、伊丽莎白。四种图案依次是 #1〜#4 的封面绘（望月绾时、伊丽莎白也在其中）。",
+	"source": "https://www.p3m.jp/box/",
+	"images": ["/p3-goods/sets/p3m-box2023-rakuten-keychain/img-rakuten.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "#1"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "#2"
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"name": "#3"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"name": "#4"
+		}
+	]
+}

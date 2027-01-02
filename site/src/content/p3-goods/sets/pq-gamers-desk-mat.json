@@ -1,0 +1,64 @@
+{
+	"name": "ペルソナQキャラクターオリジナルデスクマット（プレミアムラバータイプ）",
+	"nameZh": "PQ 予約特典 桌垫（ゲーマーズ）",
+	"work": "pq",
+	"type": "stationery-desk",
+	"seller": "ゲーマーズ",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "プレミアムラバータイプのデスクマット。全キャラクター集合イラスト。©ATLUS ©SEGA",
+	"release": "2014-06-05",
+	"note": "P3 側：主人公、岳羽ゆかり、伊織順平、桐条美鶴、真田明彦、荒垣真次郎、山岸風花、天田乾、コロマル、アイギス、テオドア。P4 側：主人公、花村陽介、里中千枝、天城雪子、巽完二、久慈川りせ、白鐘直斗、クマ、マーガレット、マリー。PQ オリジナル：善（ゼン）・怜（レイ）。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-gamers-desk-mat/shop07.webp",
+		"/p3-goods/sets/pq-gamers-desk-mat/logo07.webp",
+		"/p3-goods/sets/pq-gamers-desk-mat/thumb07.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "theodore",
+			"characters": ["theodore"]
+		}
+	]
+}

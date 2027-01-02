@@ -1,0 +1,25 @@
+{
+	"name": "公式パンフレット",
+	"nameZh": "剧场版 #4 公式场刊（初回特典：望月绫时 笑脸 Ver. 贴纸）",
+	"work": "p3-movie",
+	"type": "book-pamphlet",
+	"seller": "劇場物販",
+	"price": 1000,
+	"priceNote": "価格： 1,000円＋税",
+	"releaseNote": "第4章公開時の劇場物販（公開日 2016-01-23）",
+	"spec": "A4サイズ、38ページ、オールカラー(OPP袋入り)／【初回生産限定特典】スーパーP3シール「望月綾時 笑顔Ver.」（ホログラム仕様）1枚同梱",
+	"release": "2016-01-23",
+	"note": "表紙・中面に「理＆アイギス」描き下ろしイラスト、第4章キービジュアル等。インタビュー：田中理恵／能登麻美子／沢城みゆきほか。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-pamphlet/goods-movie0417.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

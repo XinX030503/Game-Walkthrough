@@ -1,0 +1,25 @@
+{
+	"name": "エンブレム型アクリルキーホルダー（全８種）",
+	"nameZh": "ナンジャタウン × Persona 25th 校徽型亚克力挂件 全8种（P3 款）",
+	"work": "p25",
+	"type": "acrylic-keychain",
+	"seller": "東京・池袋 ナンジャタウン（ラリーゲーム「モルガナを探し出せ！」景品）",
+	"priceNote": "ラリーゲーム「モルガナを探し出せ！」【料金】800円/1回【景品】エンブレム型アクリルキーホルダー（全8種）※ランダム配布",
+	"releaseNote": "P-ch 2021.12.24 記事時点で開催中（記事本文：ただいま2021年1月30日（日）までの期間限定で…開催中です！／年は原文ママ）",
+	"announced": "2021-12-24",
+	"spec": "全8種／エンブレム型／※ランダム配布",
+	"release": "2021-12",
+	"note": "各作品の校章エンブレム型のアクリルキーホルダー。公式画像に P3（青い円に Q版主人公）と P5 の2種が写っている。残り6種は他作品のエンブレム（画像外）。",
+	"source": "https://p-ch.jp/news/7123/",
+	"images": [
+		"/p3-goods/sets/p25-nanjatown-p25th-emblem-keyholder-8/nanjya-emblem.webp",
+		"/p3-goods/sets/p25-nanjatown-p25th-emblem-keyholder-8/nanjya-05.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "P3"
+		}
+	]
+}

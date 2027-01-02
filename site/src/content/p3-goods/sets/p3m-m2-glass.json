@@ -1,0 +1,21 @@
+{
+	"name": "グラス",
+	"nameZh": "剧场版 #2 玻璃杯（艾吉斯 磨砂风印刷）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 1000,
+	"priceNote": "価格： 1,000円＋税",
+	"releaseNote": "第2章公開時の劇場物販",
+	"spec": "直径約7.2cm、高さ約13.5cm／ガラス製／サンドブラスト風の印刷",
+	"release": "2014-06-07",
+	"note": "アイギスの白線画（第2章夏服ドレス）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m2-glass/goods-movie0207.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

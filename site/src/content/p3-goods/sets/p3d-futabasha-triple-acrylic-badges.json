@@ -1,0 +1,42 @@
+{
+	"name": "アクリルバッジ2個",
+	"nameZh": "P3D&P5D 同捆限定版特典 亚克力吧唧 2 个（各随机 1，フタバ図書）",
+	"work": "p3d",
+	"type": "acrylic-badge",
+	"seller": "フタバ図書",
+	"priceNote": "「P3D」と「P5D」が一緒になった限定版（トリプルパック／ツインプラス）ご購入者向け。memo：「※P3D通常版とP5D通常版オリジナル特典が両方付きます。」※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "アクリルバッジ2個。图注：「※P3Dのアクリルバッジからランダムで1つ、P5Dのアクリルバッジからランダムで1つが付きます。」",
+	"release": "2018-05-24",
+	"note": "左侧标「P3D」4 款与通常版特典同一设计（主人公・アイギス・順平・ゆかり，随机 1）；右侧标「P5D」4 款（非 P3，随机 1）。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-futabasha-triple-acrylic-badges/futababooks-limited.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "P3D 组左上",
+			"image": "/p3-goods/sets/p3d-futabasha-triple-acrylic-badges/futababooks-limited.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "P3D 组右上",
+			"image": "/p3-goods/sets/p3d-futabasha-triple-acrylic-badges/futababooks-limited.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "P3D 组左下",
+			"image": "/p3-goods/sets/p3d-futabasha-triple-acrylic-badges/futababooks-limited.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "P3D 组右下",
+			"image": "/p3-goods/sets/p3d-futabasha-triple-acrylic-badges/futababooks-limited.webp"
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	"name": "缶バッジセット（キャラ：主人公、陽介、真田、天田）",
+	"nameZh": "P4U2 先着购买特典 吧唧套装 4 款（ステラワース）",
+	"work": "p4u2",
+	"type": "badge",
+	"seller": "ステラワース",
+	"priceNote": "先着購入特典",
+	"releaseNote": "PS3版『ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド』の発売日（公式インフォメーションページ「発売日 ：2014年8月28日」）。各店舗特典は先着購入特典。",
+	"spec": "缶バッジセット 4種（主人公・陽介・真田・天田）。サイズ・単品かセットかの詳細は未収録。",
+	"release": "2014-08-28",
+	"note": "購入ガイド店舗番号 27。特典大図 img_click_l27.jpg は未収録、サムネイルには黄緑色の背景の主人公（鳰原／鳴上悠）しか写っていない。ステラワースの商品ページも Wayback に無い。",
+	"source": "https://web.archive.org/web/20150110id_/http://p-atlus.jp/p4u2/shopguide/",
+	"images": [
+		"/p3-goods/sets/p4u2-stellaworth-can-badge-set/text27.webp",
+		"/p3-goods/sets/p4u2-stellaworth-can-badge-set/logo27.webp",
+		"/p3-goods/sets/p4u2-stellaworth-can-badge-set/thumb27.webp"
+	],
+	"variants": [
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p4u2-stellaworth-can-badge-set/thumb27.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p4u2-stellaworth-can-badge-set/thumb27.webp"
+		}
+	]
+}

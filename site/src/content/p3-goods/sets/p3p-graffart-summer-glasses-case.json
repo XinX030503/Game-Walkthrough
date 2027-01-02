@@ -1,0 +1,58 @@
+{
+	"name": "キャラグラスケース「ペルソナ3 ポータブル」01/花火背景 夏祭りVer.(グラフアート)",
+	"nameZh": "A3 GraffArt「P3P」眼镜盒 夏祭 Ver. 01（烟花背景）",
+	"work": "p3p",
+	"type": "apparel-daily",
+	"maker": "A3(エースリー)",
+	"seller": "あみあみ 楽天市場店",
+	"price": 1260,
+	"priceNote": "页面正文写《在庫切れ》、不显示价格；价格取自页面结构化数据 <meta itemprop=\"price\">（priceCurrency JPY、availability OutOfStock），是否含税页面未注明",
+	"releaseNote": "あみあみ楽天市場店の発売日表記「１９年０８月未定」（8 月内、日未定）",
+	"spec": "【サイズ】H170×W80×D3mm 【素材】PUレザー ／ JANコード 4589838158672 ／ 登録コード … GLC-P3P-01",
+	"release": "2019-08",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。全体角色图案（夏祭り Ver.）。商品图已下线；阵容按 MyFigureCollection 存档条目的角色表（特別課外活動部 10 人，无女性主人公）。官方图未留存，暂无图片。",
+	"source": "https://item.rakuten.co.jp/amiami/goods-00318030/",
+	"images": [],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		}
+	]
+}

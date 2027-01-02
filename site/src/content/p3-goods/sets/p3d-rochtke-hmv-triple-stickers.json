@@ -1,0 +1,24 @@
+{
+	"name": "ホログラム円形ステッカー2種",
+	"nameZh": "P3D&P5D 同捆限定版特典 圆形全息贴纸 2 种（ローチケHMV）",
+	"work": "p3d",
+	"type": "card-sticker",
+	"seller": "ローチケHMV",
+	"priceNote": "「P3D」と「P5D」が一緒になった限定版（トリプルパック／ツインプラス）ご購入者向け。memo：「※P3D通常版とP5D通常版オリジナル特典が両方付きます。」※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "ホログラム円形ステッカー2種＝P3D 1＋P5D 1。「※現物はホログラム加工が掛かります。」",
+	"release": "2018-05-24",
+	"note": "P3D 张与通常版特典同一设计（主人公蓝底）；P5D 张为 Joker 红底（非 P3）。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-rochtke-hmv-triple-stickers/lawson-hmv-limited.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "左（蓝底）",
+			"image": "/p3-goods/sets/p3d-rochtke-hmv-triple-stickers/lawson-hmv-limited.webp"
+		}
+	]
+}

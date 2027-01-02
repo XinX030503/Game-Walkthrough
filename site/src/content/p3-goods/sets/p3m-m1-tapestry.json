@@ -1,0 +1,25 @@
+{
+	"name": "B3タペストリー",
+	"nameZh": "剧场版 #1 B3 挂画（全 3 种，Animate 再贩）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"seller": "劇場物販／全国アニメイト（再販売）",
+	"price": 1500,
+	"priceNote": "価格： 各1,500円＋税／◆全国アニメイトにて再販売決定",
+	"releaseNote": "第1章公開時の劇場物販（のちアニメイトで店頭再販売）",
+	"spec": "全3種 約36×51cm フルカラー印刷 ポリエステル100%",
+	"release": "2013-11-23",
+	"note": "A：第1章キービジュアル（理・アイギス・S.E.E.S.）、B：理とオルフェウス、C：理（青）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m1-tapestry/goods-movie0110.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

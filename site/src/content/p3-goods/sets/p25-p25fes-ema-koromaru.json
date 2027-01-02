@@ -1,0 +1,22 @@
+{
+	"name": "P25th FES 大展覧会 心願成就絵馬",
+	"nameZh": "Persona 25th FES 展览 心愿成就绘马（虎狼丸）",
+	"work": "p25",
+	"type": "other-goods",
+	"seller": "P25th FES 大展覧会（会場物販）",
+	"price": 1100,
+	"priceNote": "1,100円(税込)",
+	"releaseNote": "ペルソナ25thフェス（2022年5月28日(土)～）物販",
+	"announced": "2022-05-27",
+	"spec": "木製の絵馬／赤い紐",
+	"release": "2022-05-28",
+	"note": "白い犬（コロマル、赤いマフラー）が描かれた絵馬。神社コラボ（長鳴神社）グッズの一つ。",
+	"source": "https://p-ch.jp/news/7624/",
+	"images": ["/p3-goods/sets/p25-p25fes-ema-koromaru/006.webp"],
+	"variants": [
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

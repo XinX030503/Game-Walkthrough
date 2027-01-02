@@ -1,0 +1,24 @@
+{
+	"name": "モバイルバッテリー(P3D)",
+	"nameZh": "WonderGOO限定版同捆 移动电源（アイギス双面图案）",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"seller": "WonderGOO",
+	"priceNote": "店舗オリジナル限定版（店舗専売 SKU）に同梱。※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "モバイルバッテリー（方形、带充电线；页面未写容量尺寸）。图注：「モバイルバッテリー オモテ／ウラ」「©ATLUS ©SEGA All rights reserved. WonderGOO NOT FOR SALE MADE IN JAPAN」",
+	"release": "2018-05-24",
+	"note": "WonderGOO 店铺限定版「PS4/PS Vita ペルソナ3 ダンシング・ムーンナイト【オリ特】モバイルバッテリー付き」（https://www.wonder.co.jp/benefit/game/detail/?id=16503）同捆。正面＝アイギス（金发耳机、手臂前伸）＋「PERSONA3 DANCING MOON NIGHT」logo＋星芒；背面＝アイギ斯斜向大图。该限定版同时附带店铺特典ラバーコードクリップ(P3D)。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-wondergoo-limited-mobile-battery/wondergoo-p3d-gentei.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "オモテ（正面）／ウラ（背面）",
+			"image": "/p3-goods/sets/p3d-wondergoo-limited-mobile-battery/wondergoo-p3d-gentei.webp"
+		}
+	]
+}

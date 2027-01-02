@@ -1,0 +1,29 @@
+{
+	"name": "モバイルバッテリー(P3D)＋B2タペストリー(P5D)＋クリアボトル(P5D) ／ ラバーコードクリップ(P3D)・ネックストラップ(P5D)",
+	"nameZh": "P3D&P5D 同捆 WonderGOO 限定版同捆套装（移动电源＋线夹 等，WonderGOO）",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"seller": "WonderGOO",
+	"priceNote": "「P3D」と「P5D」が一緒になった限定版（トリプルパック／ツインプラス）ご購入者向け。memo：「※P3D通常版とP5D通常版オリジナル特典が両方付きます。」※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "限定版（トリプルパック）の WonderGOO 限定版：モバイルバッテリー(P3D)＋B2タペストリー(P5D)＋クリアボトル(P5D)；另有店铺特典ラバーコードクリップ(P3D)・ネックストラップ(P5D)",
+	"release": "2018-05-24",
+	"note": "memo：「※WonderGOO限定版にもWonderGOOオリジナル特典(ラバーコードクリップ・ネックストラップ)が付属します。」。P3D 侧：移动电源＝アイギス双面（同 wondergoo-limited-mobile-battery）；线夹＝浅蓝橡胶アイギス头像。P5D 侧：B2 挂画（Joker 等）、透明瓶（黑底白点 P5 角色图案）、颈挂绳（红黑白 P5 角色图案）均非 P3。；另有：岳羽由加莉。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-wondergoo-triple-set/wondergoo-gentei.webp",
+		"/p3-goods/sets/p3d-wondergoo-triple-set/wondergoo-limited.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "モバイルバッテリー オモテ／ウラ；ラバーコードクリップ右端头像",
+			"image": "/p3-goods/sets/p3d-wondergoo-triple-set/wondergoo-gentei.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

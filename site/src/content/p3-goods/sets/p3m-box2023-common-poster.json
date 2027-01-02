@@ -1,0 +1,21 @@
+{
+	"name": "店舗共通特典： Ａ3クリアポスター",
+	"nameZh": "2023 BD-BOX 店铺共通特典 A3 透明海报（结城理）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "アニプレックス",
+	"seller": "ANIPLEX+、アニメイト、Amazon(【Amazon.co.jp限定】商品のみ対象)、ゲーマーズ、TSUTAYAオンライン、とらのあな、WonderGOO/新星堂、楽天ブックス(特典付きカートのみ対象）、ソフマップ・アニメガ、あみあみオンラインショップ、Joshinディスクピア(Joshin webショップ 含む)、HMV、セブンネットショッピング",
+	"priceNote": "店舗共通特典（先着）",
+	"releaseNote": "ペルソナ３ Blu-ray Disc BOX 発売日 2023年2月22日（※2006–2022 の範囲外だが p3-movie の BD 店舗特典のため参考収録）",
+	"spec": "Ａ3クリアポスター",
+	"release": "2023-02-22",
+	"note": "結城理（第1章ジャケット絵）。",
+	"source": "https://www.p3m.jp/box/",
+	"images": ["/p3-goods/sets/p3m-box2023-common-poster/img-common.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

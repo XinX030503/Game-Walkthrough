@@ -1,0 +1,46 @@
+{
+	"name": "セガコラボカフェ P25th ビッグアクリルスタンド",
+	"nameZh": "SEGA 联动咖啡 Persona 25th（前期）大号亚克力立牌 全7种（历代主人公）",
+	"work": "p25",
+	"type": "acrylic-stand",
+	"seller": "セガコラボカフェ秋葉原 4号館・セガコラボカフェなんば千日前",
+	"price": 1540,
+	"priceNote": "1,540円(税込) ※好きなキャラクターがお選びいただけます。※一回のお会計でおひとり様各１点まで。",
+	"releaseNote": "2022年2月12日(土)発売（前期 第1弾）",
+	"announced": "2022-02-08",
+	"spec": "全7種／[サイズ]最大約150mm（キャラクターによりサイズが異なります）",
+	"release": "2022-02-12",
+	"note": "图案角色：结城理、岳羽由加莉、汐见琴音、真田明彦。全 7 种里另两种是 P5 的新岛真和 Joker。",
+	"source": "https://web.archive.org/web/20220126033220id_/https://tempo.gendasega.jp/p25th-cafe2022/akihabara.html",
+	"images": [
+		"/p3-goods/sets/p25-sega-p25th-big-acrylic-stand-7/p25sega1-bigstand-7.webp",
+		"/p3-goods/sets/p25-sega-p25th-big-acrylic-stand-7/persona-main-item-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "結城理（白衬衫）"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "岳羽ゆかり"
+		},
+		{
+			"id": "makoto-yuki-2",
+			"characters": ["makoto-yuki"],
+			"name": "結城理（侍应装）"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"name": "女性主人公"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "真田明彦"
+		}
+	]
+}

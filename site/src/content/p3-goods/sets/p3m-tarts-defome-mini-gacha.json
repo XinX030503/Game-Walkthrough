@@ -1,0 +1,46 @@
+{
+	"name": "でふぉめmini 『ペルソナ3』劇場版",
+	"nameZh": "でふぉめmini 剧场版 P3 Q 版扭蛋挂件（全 5 种）",
+	"work": "p3-movie",
+	"type": "figure-gacha",
+	"maker": "タカラトミーアーツ",
+	"price": 200,
+	"priceNote": "官方图上标注「全5種」「¥200」",
+	"releaseNote": "发售日未读到（官方商品页有 15 歳年龄确认页，未点击通过）",
+	"spec": "全5種（官方图标注；尺寸等未读到）",
+	"note": "不是吧唧，是带珠链的 Q 版扭蛋挂件（ガチャ），2016 年前后的剧场版商品；因为线索里 MFC 条目「ペルソナ3 でふぉめmini トレーディング缶バッジ」（JAN 4904790819407，タカラトミーアーツ）用的是同一个 でふぉめmini 品牌，一并列出。来源是タカラトミーアーツ官网的站内检索页（能读到标题、说明开头和官方制品图），商品页 item.html?n=Y819148 会跳到 15 歳以上年龄确认页，按规则没有点通过，所以价格、発売時期、JAN 没读到。扭蛋批发零售站あミューズ的页面写「(50個入り) 7,700円(税込)／税抜価格 7,000円、販売終了」。5 款按官方图名牌：真田明彦、桐条美鶴、結城理、アイギス、荒垣真次郎。按 JAN 推出的吧唧商品代码 Y819407 在现行站内检索不到（跳回商品信息首页）。",
+	"source": "https://search.takaratomy-arts.co.jp/search?query=%E3%83%9A%E3%83%AB%E3%82%BD%E3%83%8A&site=HLQCWXGN&charset=UTF-8&group=arts&design=arts01&sort=date",
+	"images": ["/p3-goods/sets/p3m-tarts-defome-mini-gacha/y819148-b.webp"],
+	"variants": [
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "真田明彦",
+			"image": "/p3-goods/sets/p3m-tarts-defome-mini-gacha/tarts-defome1.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条美鶴",
+			"image": "/p3-goods/sets/p3m-tarts-defome-mini-gacha/tarts-defome2.webp"
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "結城理",
+			"image": "/p3-goods/sets/p3m-tarts-defome-mini-gacha/tarts-defome3.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス",
+			"image": "/p3-goods/sets/p3m-tarts-defome-mini-gacha/tarts-defome4.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"name": "荒垣真次郎",
+			"image": "/p3-goods/sets/p3m-tarts-defome-mini-gacha/tarts-defome5.webp"
+		}
+	]
+}

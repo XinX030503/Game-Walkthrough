@@ -1,0 +1,31 @@
+{
+	"name": "缶バッジ 全6種",
+	"nameZh": "Village Vanguard × Persona 25th 吧唧 全6种（P3P 主人公 2 款）",
+	"work": "p25",
+	"type": "badge",
+	"seller": "ヴィレッジヴァンガード（公式通販サイト／一部店舗の受注販売）",
+	"price": 550,
+	"priceNote": "各¥550（税込）※ブラインド販売／受注期間 2022年11月28日（月）～12月18日（日）",
+	"releaseNote": "受注販売開始日（お届け予定 2023年2月上旬～2月中旬）",
+	"announced": "2022-11-28",
+	"spec": "全6種／トレーディング／各作品2種（P3P・P4G・P5R の主人公）",
+	"release": "2022-11-28",
+	"note": "青い P3P 地に主人公（上段：白シャツ＋エプロン、下段：青いエプロンを着た別カット）。P4G（黄）・P5R（赤）も各2種。",
+	"source": "https://p-ch.jp/news/9160/",
+	"images": [
+		"/p3-goods/sets/p25-vv-p25th-canbadge-6/vv-can-badge.webp",
+		"/p3-goods/sets/p25-vv-p25th-canbadge-6/20221122-img02.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "上段（白シャツ）"
+		},
+		{
+			"id": "makoto-yuki-2",
+			"characters": ["makoto-yuki"],
+			"name": "下段（青エプロン）"
+		}
+	]
+}

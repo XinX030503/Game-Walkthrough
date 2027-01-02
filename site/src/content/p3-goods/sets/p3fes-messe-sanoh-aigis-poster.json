@@ -1,0 +1,21 @@
+{
+	"name": "メッセサンオー 店舗特典 ポスター（画像のみ・名称はページに記載なし）",
+	"nameZh": "P3 FES 店铺特典 艾吉斯海报（メッセサンオー）",
+	"work": "p3-fes",
+	"type": "poster-tapestry",
+	"seller": "メッセサンオー",
+	"priceNote": "※詳細は、各店舗さんへお問い合わせ下さい。",
+	"releaseNote": "官网 shopinfo/info.html 存档日期 = P3 FES 发售日；图上带 P3 FES 标志与 SAMPLE 水印",
+	"announced": "2007-04-19",
+	"release": "2007-04-19",
+	"note": "竖版海报样图：蓝色服装的艾吉斯（金发、耳机、红领结），左上 P3 FES 标志，SAMPLE 水印，副岛签名。尺寸、材质页面未写。",
+	"source": "https://web.archive.org/web/20070419152025/http://p3.atlus.co.jp/shopinfo/info.html",
+	"images": ["/p3-goods/sets/p3fes-messe-sanoh-aigis-poster/messe-sanoh.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3fes-messe-sanoh-aigis-poster/messe-sanoh.webp"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"name": "QUOカード",
+	"nameZh": "PQ 予約特典 QUO 卡 300（COMG!）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "COMG!",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "QUOカード 300。NOT FOR SALE。©ATLUS ©SEGA",
+	"release": "2014-06-05",
+	"note": "图案角色：结城理、岳羽由加莉、真田明彦。第四人是 P4 的久慈川りせ。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-comg-quo-card/shop17.webp",
+		"/p3-goods/sets/pq-comg-quo-card/logo17.webp",
+		"/p3-goods/sets/pq-comg-quo-card/thumb17.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		}
+	]
+}

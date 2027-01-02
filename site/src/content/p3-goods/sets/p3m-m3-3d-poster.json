@@ -1,0 +1,21 @@
+{
+	"name": "3Dポスター",
+	"nameZh": "剧场版 #3 3D 海报（第3章主视觉）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"seller": "劇場物販",
+	"price": 1204,
+	"priceNote": "価格： 1,204円＋税",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "PET、B4サイズ（約257×364cm）※原文ママ／第3章キービジュアルを使用した、立体的に見える特殊印刷ポスター",
+	"release": "2015-04-04",
+	"note": "第3章キービジュアル（結城理とS.E.E.S.、緑の月）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-3d-poster/goods-movie0313.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

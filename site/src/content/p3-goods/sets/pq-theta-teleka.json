@@ -1,0 +1,37 @@
+{
+	"name": "テレカ",
+	"nameZh": "PQ 予約特典 テレカ（テレビゲーム専門店シータ）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "テレビゲーム専門店シータ",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"announced": "2014-05-23",
+	"spec": "テレカ（黄・白の水玉柄、右上に切り欠き）。©ATLUS ©SEGA NOT FOR SALE",
+	"release": "2014-06-05",
+	"note": "P3 主人公、岳羽ゆかり（S.E.E.S. 腕章）、桐条美鶴（レイピア・S.E.E.S. 腕章）、アイギス。4人とも P3。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-theta-teleka/shop33.webp",
+		"/p3-goods/sets/pq-theta-teleka/logo33.webp",
+		"/p3-goods/sets/pq-theta-teleka/thumb33.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

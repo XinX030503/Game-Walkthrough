@@ -1,0 +1,32 @@
+{
+	"name": "「ペルソナQ」アニメスタッフ描き下ろし図書カード",
+	"nameZh": "PQ 予約特典 図書カード 500（いまじんWEBショップ）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "いまじんWEBショップ（※1）",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "図書カード 500（iMAGINEはくよう 図書カード 500／NOT FOR SALE）。モノクロ調のイラスト。",
+	"release": "2014-06-05",
+	"note": "P3 主人公（S.E.E.S. 腕章）、コロマル（白い犬・赤い目・S.E. バンド）、P4 主人公。※1）販売方法 ：マジカルパック販売分／販売方法はお取り扱い店舗までご確認ください。；另有：天田乾。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-imagine-book-card/shop05.webp",
+		"/p3-goods/sets/pq-imagine-book-card/logo05.webp",
+		"/p3-goods/sets/pq-imagine-book-card/thumb05.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		}
+	]
+}

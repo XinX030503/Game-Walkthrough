@@ -1,0 +1,21 @@
+{
+	"name": "ブロマイドコレクション",
+	"nameZh": "剧场版 #4 剧照卡 随机（全 15 种）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"seller": "劇場物販",
+	"price": 300,
+	"priceNote": "価格： 各300円＋税",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "紙、ブロマイド：約8.9×12.7cm、台紙展開時：約44cm／第1章～第4章の場面カットを使用したブロマイド2枚セット。全15種ランダム",
+	"release": "2016-01-23",
+	"note": "画像に写る3種はいずれも結城理の場面カット（桜・橋・緑の月の背姿）。全15種の内訳は非公開。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-bromide-collection/goods-movie0405.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

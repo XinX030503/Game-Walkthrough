@@ -1,0 +1,24 @@
+{
+	"name": "ゲオオリジナル特典 「ペルソナQ」アニメスタッフ描き下ろしクリアファイル",
+	"nameZh": "PQ 予約特典 文件夹（GEO）",
+	"work": "pq",
+	"type": "clear-file",
+	"seller": "ゲオ",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "クリアファイル 1枚。メディアランド特典と同一画像（アーカイブのファイルサイズも同一）。",
+	"release": "2014-06-05",
+	"note": "マリー（P4G）・マーガレット（P4）・テオドア（P3）。ゲオグループ共通の特典で、メディアランド版と同じ。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-geo-clear-file/shop04.webp",
+		"/p3-goods/sets/pq-geo-clear-file/logo04.webp",
+		"/p3-goods/sets/pq-geo-clear-file/thumb04.webp"
+	],
+	"variants": [
+		{
+			"id": "theodore",
+			"characters": ["theodore"]
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"name": "セガコラボカフェ P25th 缶バッジ",
+	"nameZh": "SEGA 联动咖啡 Persona 25th（前期）吧唧 全7种随机（历代主人公）",
+	"work": "p25",
+	"type": "badge",
+	"seller": "セガコラボカフェ秋葉原 4号館・セガコラボカフェなんば千日前",
+	"price": 440,
+	"priceNote": "440円(税込) ※1回のお会計で、おひとり様につき10点までご購入いただけます。※絵柄はお選びいただけません。",
+	"releaseNote": "2022年2月12日(土)発売（前期 2/12～3/27）",
+	"announced": "2022-02-08",
+	"spec": "全7種ランダム／[サイズ]直径約56mm",
+	"release": "2022-02-12",
+	"note": "25周年記念コラボカフェ前期の物販。歴代主人公7人がウェイター服で描かれた缶バッジ。公式画像に写っている4種はペルソナ3 の主人公（青）・ペルソナ3 ポータブル の女性主人公・ペルソナ4・ペルソナ5 の主人公。残り3種は画像に写っていない（他作品の主人公）。",
+	"source": "https://web.archive.org/web/20220126033220id_/https://tempo.gendasega.jp/p25th-cafe2022/akihabara.html",
+	"images": [
+		"/p3-goods/sets/p25-sega-p25th-canbadge-7/p25sega1-badge-7.webp",
+		"/p3-goods/sets/p25-sega-p25th-canbadge-7/persona-main-item-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

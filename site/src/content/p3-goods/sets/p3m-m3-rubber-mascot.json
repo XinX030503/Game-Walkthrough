@@ -1,0 +1,53 @@
+{
+	"name": "ラバーマスコットコレクション",
+	"nameZh": "剧场版 #3 橡胶挂件 秋冬私服版 随机（全 9 种）",
+	"work": "p3-movie",
+	"type": "rubber-strap",
+	"seller": "劇場物販",
+	"price": 500,
+	"priceNote": "価格： 各500円＋税／1パックにつきいずれか1点",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "ATBC-PVC製、キャラクター部分約4.5×7×0.5cm／各第1章、第2章の人気商品が秋冬私服バージョンになって登場します。全9種展開です。1パックにつきいずれか1点入っています",
+	"release": "2015-04-04",
+	"note": "全9種（画像順）：結城理・岳羽ゆかり・伊織順平・桐条美鶴・真田明彦／山岸風花・アイギス（紺コート）・天田乾・望月綾時（マフラー）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-rubber-mascot/goods-movie0303.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

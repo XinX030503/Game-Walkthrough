@@ -1,0 +1,28 @@
+{
+	"name": "マグカップ",
+	"nameZh": "剧场版 #4 马克杯（结城理 金属印刷）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 1000,
+	"priceNote": "価格： 1,000円＋税",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "陶器、口径：約7.5×9cm／メタリックな特殊印刷",
+	"release": "2016-01-23",
+	"note": "图案角色：望月绫时、结城理。两只马克杯都是系黄围巾的望月绾时（Memento Mori）；随附挂画上主人公只以剪影出现。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-mug/goods-movie0409.webp"],
+	"variants": [
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"name": "マグカップ2種（望月綾時）"
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "挂画上的剪影",
+			"note": "只以剪影出现"
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"name": "公式パンフレット",
+	"nameZh": "剧场版 #3 公式场刊（初回特典：艾吉斯 夏日连衣裙 Ver. 贴纸）",
+	"work": "p3-movie",
+	"type": "book-pamphlet",
+	"seller": "劇場物販",
+	"price": 1000,
+	"priceNote": "価格： 1,000円＋税",
+	"releaseNote": "第3章公開時の劇場物販（公開日 2015-04-04）",
+	"spec": "A4サイズ、38ページ、オールカラー(OPP袋入り)／【初回生産限定特典】 スーパーP3シール「アイギス サマードレスVer.」（ホログラム仕様）1枚同梱",
+	"release": "2015-04-04",
+	"note": "表紙は第3章キービジュアル（理とS.E.E.S.）。；另有：望月绫时。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-pamphlet/goods-movie0317.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

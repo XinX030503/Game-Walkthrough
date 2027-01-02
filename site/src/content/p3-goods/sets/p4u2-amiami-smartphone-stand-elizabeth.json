@@ -1,0 +1,25 @@
+{
+	"name": "スマホスタンド（キャラ：エリザベス）",
+	"nameZh": "P4U2 先着购买特典 手机支架 伊丽莎白（あみあみ）",
+	"work": "p4u2",
+	"type": "stationery-desk",
+	"seller": "あみあみ",
+	"priceNote": "先着購入特典",
+	"releaseNote": "PS3版『ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド』の発売日（公式インフォメーションページ「発売日 ：2014年8月28日」）。各店舗特典は先着購入特典。",
+	"spec": "スマホスタンド（素材・サイズの記載なし）",
+	"release": "2014-08-28",
+	"note": "購入ガイド店舗番号 08。特典大図 img_click_l08.jpg は Internet Archive に未収録のため、同ページのサムネイル img_click08.png（82x59、エリザベスの横顔）のみ残る。素材（アクリル等）は未確認。",
+	"source": "https://web.archive.org/web/20150110id_/http://p-atlus.jp/p4u2/shopguide/",
+	"images": [
+		"/p3-goods/sets/p4u2-amiami-smartphone-stand-elizabeth/text08.webp",
+		"/p3-goods/sets/p4u2-amiami-smartphone-stand-elizabeth/logo08.webp",
+		"/p3-goods/sets/p4u2-amiami-smartphone-stand-elizabeth/thumb08.webp"
+	],
+	"variants": [
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"image": "/p3-goods/sets/p4u2-amiami-smartphone-stand-elizabeth/thumb08.webp"
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： アニメ・イラスト 複製色紙",
+	"nameZh": "剧场版 #3 Falling Down BD/DVD 购入特典 色纸（HMV）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"maker": "アニプレックス（発売元）",
+	"seller": "HMV",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#3 Falling Down Blu-ray&DVD 発売日 2016年1月20日（水）",
+	"release": "2016-01-20",
+	"note": "#3 Falling Down の店舗別購入特典。理のクローズアップ。",
+	"source": "https://www.p3m.jp/pkg/pkg03.html",
+	"images": ["/p3-goods/sets/p3m-bd3-bonus-hmv/tokuten-hmv0301.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"name": "ペルソナ20thフェス アクリルキーホルダー",
+	"nameZh": "Persona 20th FES 亚克力挂件 全6种盲袋（P3 主人公在列）",
+	"work": "persona-event",
+	"type": "acrylic-keychain",
+	"seller": "ペルソナ20thフェス（アーツ千代田3331）物販／PSB2017 通販でも販売",
+	"price": 800,
+	"priceNote": "価格：800円（20thフェス会場）／ランダム 各¥800（税込）（PSB2017 通販）",
+	"releaseNote": "ペルソナ20thフェス 2016年12月8日(木)～12月18日(日) の物販",
+	"announced": "2017-08-04",
+	"spec": "全6種のブラインド",
+	"release": "2016-12-08",
+	"note": "20thメインビジュアルのキャラクター6人をデフォルメにしたアクリルキーホルダー。下段左がペルソナ3 の主人公（紺髪・右目が隠れている・腕章）。他は P1／P2 の主人公2人／P4 主人公／P5 主人公。；另有：真田明彦。",
+	"source": "https://p-ch.jp/news/844/",
+	"images": [
+		"/p3-goods/sets/event-p20thfes-acrylic-keyholder/p20thfes-keyholder.webp",
+		"/p3-goods/sets/event-p20thfes-acrylic-keyholder/20thfes-keyholder.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		}
+	]
+}

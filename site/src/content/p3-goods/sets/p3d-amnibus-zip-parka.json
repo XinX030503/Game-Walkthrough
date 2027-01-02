@@ -1,0 +1,26 @@
+{
+	"name": "ジップパーカー/メンズ",
+	"nameZh": "AMNIBUS P3D 拉链卫衣 艾吉斯霓虹背印（男款；另有 /レンズ 4527 同价）",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"seller": "AMNIBUS",
+	"price": 6578,
+	"priceNote": "単品：¥ 6,578（税込）（列表页）",
+	"releaseNote": "商品页未写发售日（已售罄页面无日期栏）；图片文件名含上传时间戳不作事实依据",
+	"spec": "素材：綿100%",
+	"note": "AMNIBUS 2018 年 P3D 通贩系列（商品页抬头「PERSONA3 DANCING MOON NIGHT」）。 商品说明：「アイギスやリストバンド、月、ヘッドホンなどのモチーフを組み合わせ、ネオン風に仕上げてバックプリントを施しました。」图为黑色拉链卫衣，背后霓虹线条アイギス轮廓＋「Persona3 Dancing MoonNight」。女款为同设计（商品 4527）。",
+	"source": "https://amnibus.com/products/detail/4526",
+	"images": [
+		"/p3-goods/sets/p3d-amnibus-zip-parka/4526-2.webp",
+		"/p3-goods/sets/p3d-amnibus-zip-parka/4526-0.webp",
+		"/p3-goods/sets/p3d-amnibus-zip-parka/4526-1.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "背部印花（霓虹线条轮廓）",
+			"image": "/p3-goods/sets/p3d-amnibus-zip-parka/4526-2.webp"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "ポップコーンコンボセット",
+	"nameZh": "剧场版 #2 爆米花套餐（特典金属挂件 随机 全 5 种）",
+	"work": "p3-movie",
+	"type": "metal-charm",
+	"seller": "劇場物販（劇場によって価格・取扱い異なる）",
+	"priceNote": "価格： 各劇場ごと",
+	"releaseNote": "第2章公開時の劇場物販",
+	"spec": "[コンボセット本体（セット時）]約：26.5cm × 24cm ×12cm／紙製 [特典チャーム]全5種、本体約：3.5×4cm以内／金属製（ステンレス、鉄、真鍮製）／複数個をつなげられる仕様",
+	"release": "2014-06-07",
+	"note": "特典チャーム全5種（菱形・名前記載）：MAKOTO YUKI／SHINJIRO ARAGAKI／KEN AMADA／KOROMARU／AEGIS。ワイルダックバーガーをイメージ。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m2-popcorn-combo/goods-movie0212.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

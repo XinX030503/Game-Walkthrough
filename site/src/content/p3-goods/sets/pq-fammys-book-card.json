@@ -1,0 +1,40 @@
+{
+	"name": "図書カード",
+	"nameZh": "PQ 予約特典 図書カード 500（fammys.com）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "fammys.com",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "図書カード 500円（Famys ロゴ入り／NOT FOR SALE）。Illustration：PQ animation staff。",
+	"release": "2014-06-05",
+	"note": "图案角色：埃癸斯、真田明彦、天田乾、虎狼丸、结城理。図書カード（NOT FOR SALE）。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-fammys-book-card/shop15.webp",
+		"/p3-goods/sets/pq-fammys-book-card/logo15.webp",
+		"/p3-goods/sets/pq-fammys-book-card/thumb15.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

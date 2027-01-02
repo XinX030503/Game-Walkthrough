@@ -1,0 +1,64 @@
+{
+	"name": "缶バッジ「ペルソナ3 ポータブル」01/グラフアート 夏祭りVer. 9個入りBOX",
+	"nameZh": "A3 GraffArt「P3P」Q 版吧唧 夏祭 Ver. 01 盒装 9 个（全 9 种随机）",
+	"work": "p3p",
+	"type": "badge",
+	"maker": "A3(エースリー)",
+	"seller": "あみあみ 楽天市場店",
+	"price": 4030,
+	"priceNote": "页面正文写《在庫切れ》、不显示价格；价格取自页面结构化数据 <meta itemprop=\"price\">（priceCurrency JPY、availability OutOfStock），是否含税页面未注明",
+	"releaseNote": "あみあみ楽天市場店の発売日表記「１９年０８月未定」（8 月内、日未定）",
+	"spec": "【1BOX】9個入り 【サイズ】65mm 【素材】金属、紙/フィルム ／ 全9種よりメーカー規定の比率に従い封入（ランダム）／ JANコード 4589838158641 ／ 登録コード … BAT-P3P-01",
+	"release": "2019-08",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。GraffArt 是 A3 的原创涂鸦风系列（页面原文：GraffArtとは、A3オリジナルシリーズのらくがき風デザイン）。画风是 2006 年副岛 Q 版画，商品是 2019 年的『ペルソナ3 ポータブル』周边。【early 三枚 uncertain 的复核】用本条夏祭商品图和 Photo Chara 吧唧图（角色名印在吧唧上）对照 25 周年 GrafArt 盲盒吧唧图（work/early/cache/img/eeo/media-202202-2-9-37.jpg）：① 第 1 行第 2 枚 = 女性主人公：亮橙色短发、侧面扎起的小发尾、黑外套，与夏祭粉浴衣少女同一发型；岳羽ゆかり在第 1 行第 3 枚（橙棕发、粉上衣白领口），两人不重复——认同 early 的判断（红色发夹在该分辨率下看不清，属推定）；② 第 1 行第 4 枚 = 伊織順平：戴棒球帽、张嘴大笑、深色外套，P3 戴帽角色的 Q 版只有他，发色偏灰紫是副岛 Q 版画法——认同 early 的判断；③ 第 2 行第 3 枚 = 山岸風花：青蓝色短发 + 深色发箍、青色领口，与 Photo Chara 吧唧「FUKA YAMAGISHI」同款发型——认同 early 的判断。；另有：岳羽由加莉。",
+	"source": "https://item.rakuten.co.jp/amiami/goods-00318036/",
+	"images": [
+		"/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+		},
+		{
+			"id": "ken-amada-koromaru",
+			"characters": ["ken-amada", "koromaru"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p3p-graffart-summer-can-badge/rakuten-amiami-00318036.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

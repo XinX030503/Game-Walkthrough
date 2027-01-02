@@ -1,0 +1,27 @@
+{
+	"name": "缶バッチガチャ",
+	"nameZh": "PERSONA SUPER LIVE 2015 会场 缶バッジ扭蛋（10 种 + 隐藏 2 种，P3×P4）",
+	"work": "persona-event",
+	"type": "badge",
+	"seller": "PERSONA SUPER LIVE 2015 ～in 日本武道館 -NIGHT OF THE PHANTOM- 物販（会場：日本武道館）",
+	"price": 200,
+	"priceNote": "￥200（税込）",
+	"releaseNote": "会場物販（記事 2015.03.02 公開）。記事に販売日は書かれていない（グッズの販売開始時間：14時～）",
+	"announced": "2015-03-02",
+	"spec": "10種類+シークレット2種",
+	"note": "图案角色：桐条美鹤、虎狼丸。公开图里的 10 种中 P3 角色只有桐条美鹤和虎狼丸，其余 8 种是 P4 侧（鳴上悠、久慈川りせ、足立透、天城雪子、堂島遼太郎、白鐘直斗、マーガレット、マリー），另有 2 种秘密款未公布。",
+	"source": "https://p-ch.jp/news/555/",
+	"images": ["/p3-goods/sets/event-psl2015-badge-gacha/psl2015-gacha.webp"],
+	"variants": [
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条美鶴"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"name": "コロマル"
+		}
+	]
+}

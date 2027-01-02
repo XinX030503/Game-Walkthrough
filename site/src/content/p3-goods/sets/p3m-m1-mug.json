@@ -1,0 +1,21 @@
+{
+	"name": "マグカップ",
+	"nameZh": "剧场版 #1 马克杯（结城理 金属印刷）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販（劇場再販売）",
+	"price": 1000,
+	"priceNote": "価格： 1,000円＋税",
+	"releaseNote": "第1章公開時の劇場物販（のち劇場再販売）",
+	"spec": "描き下ろしの結城理をメタリックに印刷！ 口径：約7.5cm 高さ：約9cm ラスター転写 陶器製",
+	"release": "2013-11-23",
+	"note": "結城理の線画（メタリック）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m1-mug/goods-movie0106.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

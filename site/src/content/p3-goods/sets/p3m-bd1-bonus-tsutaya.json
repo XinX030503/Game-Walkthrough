@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： 描き下ろしアニメ・イラスト A4サイズ・クリアファイル",
+	"nameZh": "剧场版 #1 Spring of Birth BD/DVD 购入特典 文件夹（TSUTAYA）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"maker": "アニプレックス（発売元）",
+	"seller": "TSUTAYA （一部の店舗では実施しておりません）",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#1 Spring of Birth Blu-ray&DVD 発売日 2014年5月14日（水）",
+	"release": "2014-05-14",
+	"note": "#1 Spring of Birth の店舗別購入特典。",
+	"source": "https://www.p3m.jp/pkg/pkg01.html",
+	"images": ["/p3-goods/sets/p3m-bd1-bonus-tsutaya/tokuten-tsutaya0101.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

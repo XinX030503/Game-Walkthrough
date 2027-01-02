@@ -1,0 +1,24 @@
+{
+	"name": "全巻購入特典：副島成記 描き下ろし絵柄 全巻収納BOX",
+	"nameZh": "剧场版 BD/DVD 全卷购买特典 副岛成记绘制 收纳 BOX",
+	"work": "p3-movie",
+	"type": "other-goods",
+	"maker": "アニプレックス（発売元）",
+	"seller": "時価ネットたなか 、アニメイト、ゲーマーズ、とらのあな(秋葉原A・C除く)、ソフマップ（BD/DVD取扱い店、及びドットコム）、HMV、ワンダーグー＆新星堂、エビテン（ebten）、SonyMusicShop",
+	"priceNote": "『PERSONA3 THE MOVIE』Blu-ray&DVD（完全生産限定版） を全巻ご購入の方にプレゼント（同一の店舗にてお買い求め下さい）",
+	"releaseNote": "第4章 Blu-ray&DVD 発売日（全巻購入特典の受け取り時期は店铺に確認）",
+	"release": "2016-08-03",
+	"note": "副島成記描き下ろし：跪く結城理（中央）と、右の金髪のアイギス、左の白い機械の体（アイギスのボディ）。",
+	"source": "https://www.p3m.jp/pkg/",
+	"images": ["/p3-goods/sets/p3m-bd-all-box/tokuten-box.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	"name": "パイルケット(B2サイズ)",
+	"nameZh": "P3D&P5D 同捆限定版特典 B2 摇粒绒毯（あみあみ）",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"seller": "あみあみ",
+	"priceNote": "「P3D」と「P5D」が一緒になった限定版（トリプルパック／ツインプラス）ご購入者向け。memo：「※P3D通常版とP5D通常版オリジナル特典が両方付きます。」※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "パイルケット（B2サイズ）",
+	"release": "2018-05-24",
+	"note": "双面／双拼图：左半 P3D 面＝主人公大图＋周围 P3D 角色（蓝调）；右半 P5D 面＝Joker＋P5 角色（红调，非 P3）。；另有：埃癸斯、伊织顺平、岳羽由加莉、桐条美鹤。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-amiami-triple-pile-blanket/amiami-limited.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "左半（P3D 面）",
+			"image": "/p3-goods/sets/p3d-amiami-triple-pile-blanket/amiami-limited.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	"name": "缶バッジ6個セット",
+	"nameZh": "P3D&P5D 同捆限定版特典 圆角方形吧唧 6 个组（ゲームショップ宝島）",
+	"work": "p3d",
+	"type": "badge",
+	"seller": "ゲームショップ宝島",
+	"priceNote": "「P3D」と「P5D」が一緒になった限定版（トリプルパック／ツインプラス）ご購入者向け。memo：「※P3D通常版とP5D通常版オリジナル特典が両方付きます。」※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "缶バッジ6個セット＝P3D 3 个＋P5D 3 个（圆角方形）",
+	"release": "2018-05-24",
+	"note": "图案角色：结城理、埃癸斯、荒垣真次郎。上排 P3D 3 款与通常版特典同一设计；下排 P5D 3 款是 Joker 等（非 P3）。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-takarajima-triple-can-badge-6/takarajima-limited.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

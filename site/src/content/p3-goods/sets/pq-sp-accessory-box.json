@@ -1,0 +1,66 @@
+{
+	"name": "ペルソナQ シャドウ オブ ザ ラビリンス アクセサリーボックス",
+	"nameZh": "PQ 收纳盒（CHARACTER P3／CHARACTER P4 两款，サーファーズパラダイス）",
+	"work": "pq",
+	"type": "stationery-desk",
+	"maker": "サーファーズパラダイス",
+	"price": 600,
+	"priceNote": "各600円［税抜］（ファミ通）；マイルストン写「小売価格 2,400円（税抜）」＝1セット=2種×各2個ずつ(計4個)",
+	"releaseNote": "マイルストン「【発売予定日】2014年11月」；ファミ通掲載時也是「2014年10月～11月予定」",
+	"announced": "2014-09-19",
+	"spec": "全2種（CHARACTER P3／CHARACTER P4）／サイズ：組み立て時約201×110×76mm、フルカラー印刷、上面蓋、本体素材：紙＋段ボール合紙（ファミ通）／予約締切日 2014年10月5日",
+	"release": "2014-11",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。和 SP 缶バッジ、携帯ストラップ同一批的 PQ 纸制收纳盒（放小物、卡片、配件用）。CHARACTER P3（商品コード 000717474／JAN 4560447717474）盒盖正面是蓝色水玉底，画满 PQ 版 Q 版 P3 角色，右侧黄色水玉；侧面是紫色菱格＋蜘蛛网，画レイ和ゼン。CHARACTER P4（000717482／4560447717481）是 P4 角色。variants 按「合影里每个认得出的 P3 角色各一款」记，全部指向同一张 CHARACTER P3 的图。",
+	"source": "https://b2b.mile-stone.jp/ja/products/groups/18539",
+	"images": [
+		"/p3-goods/sets/pq-sp-accessory-box/g18539-01.webp",
+		"/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/pq-sp-accessory-box/000717474-01.webp"
+		}
+	]
+}

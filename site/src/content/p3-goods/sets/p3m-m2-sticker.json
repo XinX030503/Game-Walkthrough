@@ -1,0 +1,23 @@
+{
+	"name": "シール",
+	"nameZh": "剧场版 #2 贴纸（角色随身物・人格面具 motif）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"seller": "劇場物販",
+	"price": 400,
+	"priceNote": "価格： 400円＋税",
+	"releaseNote": "第2章公開時の劇場物販",
+	"spec": "12.8×18.2cm 紙製",
+	"release": "2014-06-07",
+	"note": "ヘッダーにちび結城理（とオルフェウス）。シール本体はキャラクターの持ち物（召喚器・帽子・剣・グローブ・ヘッドホン・リボン等）やペルソナのアイコン、S.E.E.S. ロゴで、人物は描かれていない。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m2-sticker/goods-movie0202.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "ヘッダーイラスト（ちび結城理）",
+			"image": "/p3-goods/sets/p3m-m2-sticker/goods-movie0202.webp"
+		}
+	]
+}

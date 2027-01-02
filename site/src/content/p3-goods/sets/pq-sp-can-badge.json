@@ -1,0 +1,40 @@
+{
+	"name": "『ペルソナQ シャドウ オブ ザ ラビリンス』 缶バッジ アイギス[サーファーズパラダイス]",
+	"nameZh": "PQ 缶バッジ（全 10 种，各角色单独售，Surfers' Paradise）",
+	"work": "pq",
+	"type": "badge",
+	"maker": "サーファーズパラダイス",
+	"seller": "あみあみ",
+	"price": 340,
+	"priceNote": "あみあみ：参考価格 378円(税込)／販売価格 10%OFF 340円(税込)（アイギス単品）。カドストの10種セットは 3,850 円",
+	"releaseNote": "あみあみの商品ページは「１４年１１月未定」、マイルストンの卸売ページは「【発売予定日】2014年11月」、カドストは「2014年10月～11月発売予定」",
+	"spec": "【サイズ】直径約57mm（あみあみ製品仕様）",
+	"release": "2014-11",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。全10種（マイルストン卸売ページのセット内容）：P3側＝P3主人公、桐条美鶴、アイギス／PQオリジナル＝玲&善（1種）／P4側＝P4主人公、花村陽介、里中千枝、クマ、久慈川りせ、堂島菜々子。PQ版のデフォルメイラストで、黄紫色の水玉＋青い歯車の背景。メーカー公式ページは未着手（現行 cospa.com のブランド一覧にサーファーズパラダイスはなく、タイトル検索も「見つかりませんでした」）。あみあみの現行ページは 403 のため存档を使用。Yahoo 検索のスニペットによれば同ページ（GOODS-00005338）に「JANコード: 4560447717528」の記載がある（ページ自体は読めていない）。MFC には同じメーカーの別の商品（アイギス、荒垣真次郎、伊織順平、桐条美鶴、コロマル、真田明彦、主人公、山岸風花＋P4、ゼン、レイ）があるらしいが未確認。",
+	"source": "https://web.archive.org/web/20151020025546/http://www.amiami.jp/top/detail/detail?gcode=GOODS-00005338",
+	"images": [
+		"/p3-goods/sets/pq-sp-can-badge/amiami-aigis.webp",
+		"/p3-goods/sets/pq-sp-can-badge/ms-g18540.webp",
+		"/p3-goods/sets/pq-sp-can-badge/ms-p3hero.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "P3主人公",
+			"image": "/p3-goods/sets/pq-sp-can-badge/ms-p3hero.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条美鶴",
+			"image": "/p3-goods/sets/pq-sp-can-badge/ms-mitsuru.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス",
+			"image": "/p3-goods/sets/pq-sp-can-badge/ms-aigis.webp"
+		}
+	]
+}

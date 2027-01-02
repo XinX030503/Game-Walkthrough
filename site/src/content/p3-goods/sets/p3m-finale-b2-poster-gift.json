@@ -1,0 +1,28 @@
+{
+	"name": "B2告知ポスター（非売品）",
+	"nameZh": "Finale Event 会场 音像商品购买特典 B2 告知海报（非卖品，3 种）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"seller": "PERSONA3 THE MOVIE Finale Event 会場物販（クラブeX）",
+	"priceNote": "関連のオーディオ・ビジュアル商品を御買い上げ3,000円ごとにプレゼント（なくなり次第終了）",
+	"releaseNote": "PERSONA3 THE MOVIE Finale Event 開催日 2016年3月5日（土）（品川ステラボール／物販・展示はクラブeX）",
+	"spec": "B2告知ポスター（非売品）：#1／#2／#3 の劇場告知ポスター",
+	"release": "2016-03-05",
+	"note": "#1（理）／#2（アイギスの赤い肖像と理たち）／#3（理と綾時）の告知ポスター。",
+	"source": "https://www.p3m.jp/special/event.html",
+	"images": ["/p3-goods/sets/p3m-finale-b2-poster-gift/tokuten-poster.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

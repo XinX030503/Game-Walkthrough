@@ -1,0 +1,25 @@
+{
+	"name": "セガコラボカフェ P25th ホログラム缶バッジ",
+	"nameZh": "SEGA 联动咖啡 Persona 25th（后期）限定 镭射吧唧 全7种（娃娃机景品）",
+	"work": "p25",
+	"type": "badge",
+	"seller": "GiGO 秋葉原4号館・GiGO 秋葉原5号館・GiGO 難波アビオン（クレーンゲーム）",
+	"priceNote": "2022年5月28日(土)より、一部店舗にクレーンゲーム用景品として登場（※クレーンゲーム限定景品）",
+	"releaseNote": "2022年5月28日(土)～ クレーンゲーム景品",
+	"announced": "2022-05-24",
+	"spec": "全7種／SIZE：丸型直径76mm／ホログラム",
+	"release": "2022-05-28",
+	"note": "歴代主人公7人（等身、ウェイター服）のホログラム缶バッジ。A～G の7種で、ペルソナ3 の主人公は D。他6種は P1・P2・P4・P5 の主人公。",
+	"source": "https://web.archive.org/web/20220626172905id_/https://tempo.gendagigo.jp/p25th02-cafe2022/akihabara.html",
+	"images": [
+		"/p3-goods/sets/p25-sega-p25th-holo-canbadge-prize/p25sega2-holo-badge-prize.webp",
+		"/p3-goods/sets/p25-sega-p25th-holo-canbadge-prize/persona02-prize-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "D（ペルソナ3）"
+		}
+	]
+}

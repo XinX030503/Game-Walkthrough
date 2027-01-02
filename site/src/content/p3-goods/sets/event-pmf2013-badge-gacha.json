@@ -1,0 +1,25 @@
+{
+	"name": "ペルソナ 缶バッジガチャ（直径3cm 全14類）",
+	"nameZh": "PERSONA MUSIC FES 2013 场贩 吧唧扭蛋（直径 3cm 全 14 种）",
+	"work": "persona-event",
+	"type": "badge",
+	"seller": "PERSONA MUSIC FES 2013 ～in 日本武道館 物販",
+	"price": 200,
+	"priceNote": "物贩清单「○ペルソナ 缶バッジガチャ（直径3cm 全14類） ￥200」（是否含税页面没写）；「※コミックマーケット84アトラスブースにて販売予定の商品と同様のものです」",
+	"releaseNote": "PERSONA MUSIC FES 2013 ～in 日本武道館 的会場物販；页面这一段没写活动日期，所以留空（告知文 2013-08-09）",
+	"announced": "2013-08-09",
+	"spec": "直径3cm 全14類／ガチャ／公式图是 300×198 的缩略图（原图 404），只展示了 5 种",
+	"note": "アトラス官方広報ブログ的「PERSONA MUSIC FES 2013 ～in日本武道館」物贩清单里「★ペルソナ新商品」的一项，同款也预定在コミックマーケット84 アトラスブース卖。官方图展示的 5 种：P4主人公（灰发眼镜）、クマ、白鐘直斗（棕发马尾眼镜）、P3主人公（結城理）、アイギス。全 14 种的清单页面没写。",
+	"source": "https://p-atlus.jp/kouhou/2013/08/09/pmf_1.html",
+	"images": ["/p3-goods/sets/event-pmf2013-badge-gacha/gacha-thumb.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

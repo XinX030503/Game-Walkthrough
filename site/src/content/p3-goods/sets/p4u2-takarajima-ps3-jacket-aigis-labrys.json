@@ -1,0 +1,25 @@
+{
+	"name": "PS3パッケージ着せ替えジャケット（キャラ：アイギス、ラビリス）",
+	"nameZh": "P4U2 先着购买特典 PS3 替换封套 艾吉斯＆拉碧斯（クレスト宝島）",
+	"work": "p4u2",
+	"type": "other-goods",
+	"seller": "クレスト宝島（ゲームショップ宝島）",
+	"priceNote": "宝島限定特典（先着）",
+	"releaseNote": "PS3版『ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド』の発売日（公式インフォメーションページ「発売日 ：2014年8月28日」）。各店舗特典は先着購入特典。",
+	"spec": "PS3パッケージ着せ替えジャケット。商品ページの画像は未収録のため詳細（スリーブか替えジャケットか等）は未確認。",
+	"release": "2014-08-28",
+	"note": "購入ガイド店舗番号 17。公式特典大図 img_click_l17.jpg は未収録、サムネイルには上段にアイギス（金髪・ヘッドバンド）、中段にラビリス（赤毛）とされる横帯デザインの一部が写る。宝島の商品ページ（Wayback 2014-06-25）のタイトルは「宝島限定特典「オリジナル着せ替えジャケット」」。",
+	"source": "https://web.archive.org/web/20150110id_/http://p-atlus.jp/p4u2/shopguide/",
+	"images": [
+		"/p3-goods/sets/p4u2-takarajima-ps3-jacket-aigis-labrys/text17.webp",
+		"/p3-goods/sets/p4u2-takarajima-ps3-jacket-aigis-labrys/logo17.webp",
+		"/p3-goods/sets/p4u2-takarajima-ps3-jacket-aigis-labrys/thumb17.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p4u2-takarajima-ps3-jacket-aigis-labrys/thumb17.webp"
+		}
+	]
+}

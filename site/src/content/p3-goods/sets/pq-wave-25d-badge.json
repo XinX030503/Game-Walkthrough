@@ -1,0 +1,33 @@
+{
+	"name": "2.5次元バッジ ペルソナQ ペルソナ3主人公＆アイギス",
+	"nameZh": "PQ 2.5次元バッジ 主人公＆艾吉斯（WAVE，带 PVC 立体人形的徽章）",
+	"work": "pq",
+	"type": "badge",
+	"maker": "株式会社ウェーブ",
+	"price": 1936,
+	"priceNote": "●価格：￥1,936（税込）",
+	"releaseNote": "●2016年1月発売",
+	"spec": "■サイズ バッジ全高：65ｍｍ（フィギュア部分含まず）／■原型製作：カズヨシ（ペルソナ3主人公）、なつき（アイギス）",
+	"release": "2016-01",
+	"note": "「フィギュア＋バッジ＝2.5次元バッジ!」という PVC 製フィギュア付きのバッジ。PQ 版デフォルメの主人公（黄底に赤い水玉）とアイギス（青底に赤・白・青の水玉、コロマルを抱いている）の2種1セット。MFC はメーカーを「Nami Nami」、分類を「2.5 Jigen Badge Series」と表記（item #357596：Releases 01/2016、Materials ABS / Metal / PVC、W=65mm、主人公 side は item #357594）。同時期の「2.5次元バッジ ペルソナQ ペルソナ4主人公＆里中千枝」には P3 キャラクターがいない。",
+	"source": "https://www.hobby-wave.com/products/df011/",
+	"images": [
+		"/p3-goods/sets/pq-wave-25d-badge/df011-main.webp",
+		"/p3-goods/sets/pq-wave-25d-badge/df011-01.webp",
+		"/p3-goods/sets/pq-wave-25d-badge/df011-02.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "ペルソナ3主人公",
+			"image": "/p3-goods/sets/pq-wave-25d-badge/df011-01.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス",
+			"image": "/p3-goods/sets/pq-wave-25d-badge/df011-01.webp"
+		}
+	]
+}

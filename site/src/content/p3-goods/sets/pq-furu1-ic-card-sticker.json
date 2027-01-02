@@ -1,0 +1,25 @@
+{
+	"name": "ICカードステッカー",
+	"nameZh": "PQ 予約特典 IC 卡贴 3 种（フルイチオンライン）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "フルイチオンライン（furu1online）",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "IC-CARD STICKER。画像に青（P3主人公）・赤（クマ）・黄（P4主人公）の3デザイン。セットかランダムかはページに明記なし。",
+	"release": "2014-06-05",
+	"note": "青＝P3 主人公、赤＝クマ（P4）、黄＝P4 主人公。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-furu1-ic-card-sticker/shop12.webp",
+		"/p3-goods/sets/pq-furu1-ic-card-sticker/shop12-sticker1-p3hero.webp",
+		"/p3-goods/sets/pq-furu1-ic-card-sticker/shop12-sticker2-teddie.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/pq-furu1-ic-card-sticker/shop12-sticker1-p3hero.webp"
+		}
+	]
+}

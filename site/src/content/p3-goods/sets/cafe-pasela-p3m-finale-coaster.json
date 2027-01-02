@@ -1,0 +1,43 @@
+{
+	"name": "オリジナルデザインハードコースター（『劇場版「ペルソナ3」』完結記念コラボレーション）",
+	"nameZh": "剧场版 P3 完结纪念联动 Pasela 原创硬质杯垫（全 4 种）",
+	"work": "persona-cafe",
+	"type": "card-sticker",
+	"seller": "パセラリゾーツ池袋西口店（運営：株式会社ニュートン）",
+	"priceNote": "全11品を制覇して配布される「キャンペーンカード」にスタンプ11個をすべて集めると、もれなくプレゼント（デザインは全4種から選べる）",
+	"releaseNote": "联动期间 2016-04-29（金祝）～05-29（日）",
+	"announced": "2016-04-23",
+	"spec": "オリジナルデザインハードコースター 全4種類",
+	"note": "来源：媒体发布的官方新闻稿（配图是官方宣传图）。官方图展示 4 款：#1 蓝发遮右眼的少年（結城理）持枪蹲姿；#2 P3 红色主视觉＋左侧一行人；#3 桥上举枪、围巾飞扬的少年（結城理）；#4 蓝色群像剪影、中央举手者（結城理）。#2、#4 里的群像太小，除結城理外认不出，不写进 variants。",
+	"source": "https://www.value-press.com/pressrelease/161306",
+	"images": [
+		"/p3-goods/sets/cafe-pasela-p3m-finale-coaster/pr3.webp",
+		"/p3-goods/sets/cafe-pasela-p3m-finale-coaster/pr2.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "#1",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-finale-coaster/finale-coaster1.webp"
+		},
+		{
+			"id": "makoto-yuki-2",
+			"characters": ["makoto-yuki"],
+			"name": "#2",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-finale-coaster/finale-coaster2.webp"
+		},
+		{
+			"id": "makoto-yuki-3",
+			"characters": ["makoto-yuki"],
+			"name": "#3",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-finale-coaster/finale-coaster3.webp"
+		},
+		{
+			"id": "makoto-yuki-4",
+			"characters": ["makoto-yuki"],
+			"name": "#4",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-finale-coaster/finale-coaster4.webp"
+		}
+	]
+}

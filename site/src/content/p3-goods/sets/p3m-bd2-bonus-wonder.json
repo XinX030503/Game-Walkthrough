@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： アニメ・イラスト BIG缶バッジ",
+	"nameZh": "剧场版 #2 Midsummer Knight's Dream BD/DVD 购入特典 吧唧（WonderGOO·新星堂）",
+	"work": "p3-movie",
+	"type": "badge",
+	"maker": "アニプレックス（発売元）",
+	"seller": "ワンダーグー＆新星堂",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#2 Midsummer Knight's Dream Blu-ray&DVD 発売日 2015年3月11日（水）",
+	"release": "2015-03-11",
+	"note": "#2 Midsummer Knight's Dream の店舗別購入特典。真田明彦（赤ベスト）と理（召喚器）。",
+	"source": "https://www.p3m.jp/pkg/pkg02.html",
+	"images": ["/p3-goods/sets/p3m-bd2-bonus-wonder/tokuten-wonder0201.webp"],
+	"variants": [
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"name": "でかトートバッグ",
+	"nameZh": "剧场版 #4 大号托特包（理的制服 motif）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 2400,
+	"priceNote": "価格： 2,400円＋税",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "ファスナー：POM、本体：綿100％、約34×50cm、マチ約12cm、取っ手：約3×55cm／ファスナーと本体内側にミニポケット付",
+	"release": "2016-01-23",
+	"note": "表面は結城理の制服をモチーフにしたデザイン（顔なし）、裏面はキャラクターのシルエット。公式文案で「結城理の制服」と明記されているが人物画像はない。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-deka-tote/goods-movie0408.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "表面：結城理の制服モチーフ",
+			"image": "/p3-goods/sets/p3m-m4-deka-tote/goods-movie0408.webp"
+		}
+	]
+}

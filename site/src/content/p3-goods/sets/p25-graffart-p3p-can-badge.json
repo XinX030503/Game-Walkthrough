@@ -1,0 +1,76 @@
+{
+	"name": "缶バッジ（ブラインド） PERSONA 25th ANNIVERSARY GrafArt『ペルソナ3 ポータブル』",
+	"nameZh": "Persona 25 周年 GrafArt「P3P」Q 版吧唧 盲盒全 11 种",
+	"work": "p25",
+	"type": "badge",
+	"maker": "株式会社A3（GrafArt. Produced by A3）",
+	"seller": "eeo Store（イーオストア）／全国のアニメショップ",
+	"price": 528,
+	"priceNote": "缶バッジ（ブラインド）単品：528円（税込） コンプリートBOX：5,808円（税込）",
+	"releaseNote": "eeo Media 2022-02-22 文章「【ペルソナシリーズ】の新商品が通販にて絶賛販売中！」掲載時点已在售（页面未写具体发售日）",
+	"announced": "2022-02-22",
+	"spec": "缶バッジ（ブラインド）全11種（画像 4+4+3）；每枚印有 PERSONA 25th ANNIVERSARY 标志与 ©ATLUS ©SEGA；※画像はイメージです。実際の商品とは異なる場合がございます。",
+	"release": "2022-02",
+	"note": "画风是 2006 年副岛 Q 版，但商品是 25 周年（2021–2022）GrafArt 系列，角色阵容来自 P3P。同一张图里还有「アクリルスタンド（スタンド）全12種（ブラインド）単品 880 円／コンプリートBOX 9,680 円」，阵容与吧唧基本相同（立牌的 shorts 短裤制服更易辨认）。11 枚：主人公、女性主人公、岳羽ゆかり、伊織順平、桐条美鶴、真田明彦、山岸風花、アイギス、コロマル、天田乾、荒垣真次郎。",
+	"source": "https://eeo.today/media/2022/02/22/32427/",
+	"images": [
+		"/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-can-badge/media-202202-2-9-37.webp"
+		}
+	]
+}

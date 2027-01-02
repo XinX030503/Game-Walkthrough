@@ -1,0 +1,30 @@
+{
+	"name": "キャラスタンド 全3種",
+	"nameZh": "Village Vanguard × Persona 25th 角色立牌 全3种（P3P 主人公）",
+	"work": "p25",
+	"type": "acrylic-stand",
+	"seller": "ヴィレッジヴァンガード（公式通販サイト／一部店舗の受注販売）",
+	"price": 1760,
+	"priceNote": "各¥1,760（税込）",
+	"releaseNote": "受注販売開始日（お届け予定 2023年2月上旬～2月中旬）",
+	"announced": "2022-11-28",
+	"spec": "全3種（P3P／P4G／P5R の主人公）",
+	"release": "2022-11-28",
+	"note": "ヴィレヴァン店員姿（青いエプロン）の主人公3人。P3P 版は召喚器を持つ主人公。；另有：真田明彦。",
+	"source": "https://p-ch.jp/news/9160/",
+	"images": [
+		"/p3-goods/sets/p25-vv-p25th-chara-stand-3/vv-charastand.webp",
+		"/p3-goods/sets/p25-vv-p25th-chara-stand-3/20221122-img02.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "ペルソナ3 ポータブル"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		}
+	]
+}

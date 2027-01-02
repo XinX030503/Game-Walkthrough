@@ -1,0 +1,28 @@
+{
+	"name": "ポストカード",
+	"nameZh": "PQ 予約特典 明信片（セブンネットショッピング）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "セブンネットショッピング",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "ポストカード（紫の市松＋クモの巣）。©ATLUS ©SEGA",
+	"release": "2014-06-05",
+	"note": "P3 主人公、アイギス、クマ、P4 主人公。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-7net-postcard/shop25.webp",
+		"/p3-goods/sets/pq-7net-postcard/logo25.webp",
+		"/p3-goods/sets/pq-7net-postcard/thumb25.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

@@ -1,0 +1,41 @@
+{
+	"name": "缶バッジ 全14種ランダム",
+	"nameZh": "極楽湯・RAKU SPA × Persona 25th 吧唧 全14种随机（P3 主人公 2 款）",
+	"work": "p25",
+	"type": "badge",
+	"seller": "極楽湯・RAKU SPA 各店舗（8/26～ 極楽湯公式オンラインショップでも販売）",
+	"price": 440,
+	"priceNote": "400円(税込440円)",
+	"releaseNote": "コラボ期間中の店舗販売（2022年8月26日(金)18時～ 極楽湯公式オンラインショップでも販売）",
+	"announced": "2022-09-07",
+	"spec": "全14種ランダム／サイズ: 56Φmm",
+	"release": "2022-08-26",
+	"note": "上段7種は水彩タッチの等身、下段7種は Q版で、各作品の主人公7人。ペルソナ3 は主人公（青）と P3P 女性主人公（橙）。他は P1・P2（2人）・P4・P5 の主人公。",
+	"source": "https://rakuspa.com/p25th/",
+	"images": [
+		"/p3-goods/sets/p25-gokurakuyu-p25th-canbadge-14/gokurakuyu-badge.webp",
+		"/p3-goods/sets/p25-gokurakuyu-p25th-canbadge-14/sale-sub3.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "等身"
+		},
+		{
+			"id": "makoto-yuki-2",
+			"characters": ["makoto-yuki"],
+			"name": "Q版"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"name": "Q版"
+		},
+		{
+			"id": "p3p-heroine-2",
+			"characters": ["p3p-heroine"],
+			"name": "等身"
+		}
+	]
+}

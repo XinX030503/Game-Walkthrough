@@ -1,0 +1,53 @@
+{
+	"name": "クリアファイルコレクション",
+	"nameZh": "剧场版 #3 杂志风清文件夹 随机（全 9 种，筐体专用）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"seller": "劇場物販（専用筐体）",
+	"price": 278,
+	"priceNote": "価格： 278円＋税",
+	"releaseNote": "第3章公開時の劇場物販（一部劇場の専用筐体にて販売）",
+	"spec": "PP製、A4サイズ用（約22×31cm）／描き下ろしイラストを使用したA4サイズ用のクリアファイルです。 全9種で、どれが出るかはお楽しみ！（筐体専用販売）",
+	"release": "2015-04-04",
+	"note": "9種（各柄に名前記載）：RYOJI MOCHIZUKI（灰チェック）／KEN AMADA（橙）／AEGIS（黄チェック、紺コートのアイギス）／FUUKA YAMAGISHI（緑）／AKIHIKO SANADA（赤）／MITSURU KIRIJO（紫）／伊織順平（紫紺）／岳羽ゆかり（桃）／MAKOTO YUKI（青チェック）。裏面は全キャラの格子柄。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-clearfile-collection/goods-movie0316.webp"],
+	"variants": [
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"name": "約束の桜マグカップ",
+	"nameZh": "Finale Event 物贩「约定之樱」感温马克杯（理与艾吉斯）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"maker": "アトラス",
+	"seller": "PERSONA3 THE MOVIE Finale Event 会場物販（クラブeX）",
+	"price": 2000,
+	"priceNote": "■価格：2,000円＋税",
+	"releaseNote": "PERSONA3 THE MOVIE Finale Event 開催日 2016年3月5日（土）（品川ステラボール／物販・展示はクラブeX）",
+	"spec": "高さ：9×径：8cm／感温インク",
+	"release": "2016-03-05",
+	"note": "お湯を注ぐと「約束の桜」が浮かび上がる。ちび理とちびアイギス。",
+	"source": "https://www.p3m.jp/special/event.html",
+	"images": ["/p3-goods/sets/p3m-finale-mug/goods03.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

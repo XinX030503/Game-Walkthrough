@@ -1,0 +1,78 @@
+{
+	"name": "フィルム風しおりコレクション",
+	"nameZh": "Finale Event 物贩 胶片风书签 随机（全 12 种）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"maker": "ムービック",
+	"seller": "PERSONA3 THE MOVIE Finale Event 会場物販（クラブeX）",
+	"price": 300,
+	"priceNote": "■価格：1パック300円+税",
+	"releaseNote": "PERSONA3 THE MOVIE Finale Event 開催日 2016年3月5日（土）（品川ステラボール／物販・展示はクラブeX）",
+	"spec": "硬質PET製のフィルム風しおり。約4×9㎝／全12種より、どちらか1種",
+	"release": "2016-03-05",
+	"note": "图案角色：结城理、岳羽由加莉、伊织顺平、桐条美鹤、真田明彦、山岸风花、埃癸斯、天田乾、虎狼丸、荒垣真次郎、法洛斯、望月绫时、榊贵隆也、白户阵、吉野千鸟。每张书签印着角色名和 5 格胶片，全 12 种随机 1 种。",
+	"source": "https://www.p3m.jp/special/event.html",
+	"images": ["/p3-goods/sets/p3m-finale-film-bookmark/goods08.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "結城 理"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "岳羽 ゆかり"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "伊織 順平"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条 美鶴"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "真田 明彦"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"name": "山岸 風花"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス"
+		},
+		{
+			"id": "ken-amada-koromaru",
+			"characters": ["ken-amada", "koromaru"],
+			"name": "天田 乾 ＆ コロマル"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"name": "荒垣 真次郎"
+		},
+		{
+			"id": "pharos-ryoji-mochizuki",
+			"characters": ["pharos", "ryoji-mochizuki"],
+			"name": "ファルロス ＆ 望月 綾時"
+		},
+		{
+			"id": "takaya-sakaki-jin-shirato-chidori-yoshino",
+			"characters": ["takaya-sakaki", "jin-shirato", "chidori-yoshino"],
+			"name": "ストレルガ（Strega）"
+		},
+		{
+			"id": "mitsuru-kirijo-2",
+			"characters": ["mitsuru-kirijo"],
+			"name": "美鶴（第 2 款）"
+		}
+	]
+}

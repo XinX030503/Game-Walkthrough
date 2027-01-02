@@ -1,0 +1,34 @@
+{
+	"name": "レザーフセンブック「ペルソナ3 ポータブル」01/風花＆アイギス＆美鶴＆ゆかり 夏祭りVer.(グラフアート)",
+	"nameZh": "A3 GraffArt「P3P」皮质便利贴本 夏祭 Ver. 01（風花＆アイギス＆美鶴＆ゆかり）",
+	"work": "p3p",
+	"type": "stationery-desk",
+	"maker": "A3(エースリー)",
+	"seller": "あみあみ 楽天市場店",
+	"price": 450,
+	"priceNote": "页面正文写《在庫切れ》、不显示价格；价格取自页面结构化数据 <meta itemprop=\"price\">（priceCurrency JPY、availability OutOfStock），是否含税页面未注明",
+	"releaseNote": "あみあみ楽天市場店の発売日表記「１９年０８月未定」（8 月内、日未定）",
+	"spec": "【サイズ】57×11×77mm 【素材】PUレザー、紙 ／ JANコード 4589838158665 ／ 登録コード … LHBW-P3P-01",
+	"release": "2019-08",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。品名里写明了四位角色：風花＆アイギス＆美鶴＆ゆかり（夏祭り Ver.）。商品图已下线。官方图未留存，暂无图片。",
+	"source": "https://item.rakuten.co.jp/amiami/goods-00318035/",
+	"images": [],
+	"variants": [
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

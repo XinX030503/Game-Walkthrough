@@ -1,0 +1,69 @@
+{
+	"name": "セガコラボカフェ P25th デフォルメ缶バッジ(P3)",
+	"nameZh": "SEGA 联动咖啡 Persona 25th（后期）Q版吧唧（P3）全12种随机",
+	"work": "p25",
+	"type": "badge",
+	"seller": "セガコラボカフェ（GiGO 秋葉原4号館 5F／セガコラボカフェなんば千日前）",
+	"price": 440,
+	"priceNote": "440円(税込) ※1回のお会計で、おひとり様につき10点までご購入いただけます。※絵柄はお選びいただけません。",
+	"releaseNote": "2022年6月11日(土)発売（後期 5/28～7/10 の第2弾 P3期間の物販）",
+	"announced": "2022-05-24",
+	"spec": "全12種ランダム／[サイズ]直径約57mm",
+	"release": "2022-06-11",
+	"note": "25周年記念コラボカフェ後期（2022年5月28日(土)～7月10日(日)）の限定物販。水色の星模様に各キャラがカフェのウェイター服（白シャツ・黒ベスト・赤リボン）で描かれたQ版。全12種＝主人公／女性主人公／岳羽ゆかり／伊織順平／真田明彦／桐条美鶴／山岸風花／アイギス／コロマル／天田乾／荒垣真次郎／望月綾時（黄色いマフラーと「PERSONA」カード）。アイギスはコロマルを抱いている。",
+	"source": "https://web.archive.org/web/20220626172905id_/https://tempo.gendagigo.jp/p25th02-cafe2022/akihabara.html",
+	"images": [
+		"/p3-goods/sets/p25-sega-p25th-deforume-canbadge-p3/p25sega2-badge-p3.webp",
+		"/p3-goods/sets/p25-sega-p25th-deforume-canbadge-p3/persona02-main-item-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"name": "タペストリー",
+	"nameZh": "剧场版 #4 B3 挂画（A：#3 预告视觉图／B–D：#4 主视觉 4 种）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"seller": "劇場物販",
+	"price": 1500,
+	"priceNote": "価格： 各1,500円＋税",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "PVC、ポリエステル100％、レーヨン、B3サイズ（約36×51cm）／種類：A：3章ティザービジュアル、B:4章キービジュアル1、C:4章キービジュアル2、D:4章キービジュアル3",
+	"release": "2016-01-23",
+	"note": "B・C は第4章キービジュアル（S.E.E.S. 集合）、D は青いシルエット調の第4章キービジュアル（中央に理、右にアイギス）。A は第3章ティザービジュアル（理＋黄のマフラー）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-tapestry/goods-movie0403.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

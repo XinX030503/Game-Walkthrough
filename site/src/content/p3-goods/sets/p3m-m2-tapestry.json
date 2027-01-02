@@ -1,0 +1,25 @@
+{
+	"name": "B3タペストリー",
+	"nameZh": "剧场版 #2 B3 挂画（全 3 种）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"seller": "劇場物販",
+	"price": 1500,
+	"priceNote": "価格： 各1,500円＋税",
+	"releaseNote": "第2章公開時の劇場物販",
+	"spec": "全3種／約51.5×36.4cm／布製／キービジュアルを使用したデザインです",
+	"release": "2014-06-07",
+	"note": "A：結城理とオルフェウス（緑）、B：第2章キービジュアル（理・アイギス・S.E.E.S.＋赤いアイギス肖像）、C：海辺のアイギス（小さめ）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m2-tapestry/goods-movie0206.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"name": "メガネケース（クリーナークロス付き）",
+	"nameZh": "PQ 予約特典 眼镜盒（附清洁布）（あみあみ）",
+	"work": "pq",
+	"type": "apparel-daily",
+	"seller": "あみあみ",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "眼鏡ケース上／眼鏡ケース下／クリーナークロス の3点構成。ケース上面はPERSONA Qロゴと白いシルエット、下面は紫の単色ライン画。",
+	"release": "2014-06-05",
+	"note": "クリーナークロスに マーガレット（P4・白髪・黄眼・金ボタン青コート・本）、テオドア（P3・白髪・青帽・黄眼・黒ズボン・本）、もう一人の青帽のベルベット側住人（白髪・黄眼・本、マーガレットかマリー）、マリー（青帽・黒髪・あめ玉・青いバッグ）。ケースのライン画は単色で角色不明。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-amiami-glasses-case/shop06.webp",
+		"/p3-goods/sets/pq-amiami-glasses-case/shop06-cloth.webp",
+		"/p3-goods/sets/pq-amiami-glasses-case/shop06-case-top.webp"
+	],
+	"variants": [
+		{
+			"id": "theodore",
+			"characters": ["theodore"]
+		}
+	]
+}

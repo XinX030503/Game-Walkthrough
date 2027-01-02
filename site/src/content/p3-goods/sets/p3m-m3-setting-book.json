@@ -1,0 +1,25 @@
+{
+	"name": "設定資料集（#1＆#2）",
+	"nameZh": "剧场版 设定资料集（#1＆#2）",
+	"work": "p3-movie",
+	"type": "book-pamphlet",
+	"seller": "劇場物販",
+	"price": 1800,
+	"priceNote": "価格： 1,800円＋税",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "紙製、A4約29.7×21×1cm／大ボリューム105ページ（本文1色印刷）",
+	"release": "2015-04-04",
+	"note": "表紙は結城理の線画。第1章、第2章のキャラクター、ペルソナ、満月シャドウやプロップなどの設定。；另有：埃癸斯。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-setting-book/goods-movie0312.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

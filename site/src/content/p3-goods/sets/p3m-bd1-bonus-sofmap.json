@@ -1,0 +1,28 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： 描き下ろしアニメ・イラスト A4バインダー",
+	"nameZh": "剧场版 #1 Spring of Birth BD/DVD 购入特典 文件夹（Sofmap）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"maker": "アニプレックス（発売元）",
+	"seller": "ソフマップ （BD/DVD取り扱い店、及びドットコム）",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#1 Spring of Birth Blu-ray&DVD 発売日 2014年5月14日（水）",
+	"release": "2014-05-14",
+	"note": "#1 Spring of Birth の店舗別購入特典。理・美鶴・風花（寮のロビー）。",
+	"source": "https://www.p3m.jp/pkg/pkg01.html",
+	"images": ["/p3-goods/sets/p3m-bd1-bonus-sofmap/tokuten-sofmap0101.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		}
+	]
+}

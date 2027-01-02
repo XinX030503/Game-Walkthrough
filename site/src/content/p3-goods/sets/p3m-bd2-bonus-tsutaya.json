@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： 描き下ろしアニメ・イラスト クリアファイル",
+	"nameZh": "剧场版 #2 Midsummer Knight's Dream BD/DVD 购入特典 文件夹（TSUTAYA）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"maker": "アニプレックス（発売元）",
+	"seller": "TSUTAYA （一部の店舗では実施しておりません）",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#2 Midsummer Knight's Dream Blu-ray&DVD 発売日 2015年3月11日（水）",
+	"release": "2015-03-11",
+	"note": "#2 Midsummer Knight's Dream の店舗別購入特典。",
+	"source": "https://www.p3m.jp/pkg/pkg02.html",
+	"images": ["/p3-goods/sets/p3m-bd2-bonus-tsutaya/tokuten-tsutaya0201.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "アイギス「なるほどな～。」ぬいぐるみ",
+	"nameZh": "剧场版 艾吉斯「原来如此～」发声玩偶",
+	"work": "p3-movie",
+	"type": "plush",
+	"seller": "劇場物販",
+	"price": 1800,
+	"priceNote": "価格： 1,800円＋税",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "ポリエステル、PPなど、約19×11×8cm／おなかを押すと「なるほどな～」と言う",
+	"release": "2016-01-23",
+	"note": "劇場版デザインのアイギス（ヘッドデバイス・赤いリボン）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-aigis-plush/goods-movie0411.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

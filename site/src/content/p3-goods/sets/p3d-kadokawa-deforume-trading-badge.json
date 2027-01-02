@@ -1,0 +1,62 @@
+{
+	"name": "ペルソナ3 ダンシング・ムーンナイト デフォルメトレーディング缶バッジ(全9種)",
+	"nameZh": "P3D Q版 トレーディング缶バッジ（全 9 种随机，卡多店通贩）",
+	"work": "p3d",
+	"type": "badge",
+	"seller": "カドスト（KADOKAWA公式オンラインショップ）",
+	"price": 550,
+	"priceNote": "550 円（カドスト。ページは「在庫なし」）",
+	"releaseNote": "発売日 2018年9月上旬",
+	"spec": "サイズ；57mm／素材：アルミ、紙、フィルム／ブラインド形式（キャラクターは選べない）",
+	"release": "2018-09",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。「イベント「マルイ・パレス」で販売されていた最新グッズが登場！！描き下ろしデフォルメキャラクターを使用したトレーディング缶バッジです。ロゴデザインはホログラム仕様」。公式画像では濃紺地に赤・青・黄の渦巻き状の光沢の9個（キャラクター8＋PERSONA DANCING のロゴ1）。メーカー名はページに記載なし。；另有：天田乾、荒垣真次郎。",
+	"source": "https://store.kadokawa.co.jp/shop/g/g4580025442277/",
+	"images": [
+		"/p3-goods/sets/p3d-kadokawa-deforume-trading-badge/p3d-deforume.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3d-kadokawa-deforume-trading-badge/p3d-deforume.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3d-kadokawa-deforume-trading-badge/p3d-deforume.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3d-kadokawa-deforume-trading-badge/p3d-deforume.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3d-kadokawa-deforume-trading-badge/p3d-deforume.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3d-kadokawa-deforume-trading-badge/p3d-deforume.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3d-kadokawa-deforume-trading-badge/p3d-deforume.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3d-kadokawa-deforume-trading-badge/p3d-deforume.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

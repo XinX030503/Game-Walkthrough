@@ -1,0 +1,74 @@
+{
+	"name": "キャラフレームカード「ペルソナ3 ポータブル」01/ 9個入りBOX",
+	"nameZh": "A3「P3P」角色相框卡 01 盒装（全 9 种随机）",
+	"work": "p3p",
+	"type": "acrylic-plate",
+	"maker": "A3(エースリー)",
+	"seller": "あみあみ 楽天市場店",
+	"price": 4130,
+	"priceNote": "页面正文写《在庫切れ》、不显示价格；价格取自页面结构化数据 <meta itemprop=\"price\">（priceCurrency JPY、availability OutOfStock），是否含税页面未注明",
+	"releaseNote": "あみあみ楽天市場店の発売日表記「１９年０８月未定」（8 月内、日未定）",
+	"spec": "【1BOX】5個入り（商品名写 9個入りBOX、製品仕様写 5個入り，照原文） 【サイズ】W70×H90mm 【素材】アクリル、ゴム ／ 全9種よりメーカー規定の比率に従い封入（ランダム）／ JANコード 4589838158825 ／ 登録コード … CFC-P3P-01",
+	"release": "2019-08",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。MFC 索引里有「Persona 3 Portable - Aegis - Chara Frame Card - Persona 3 Portable Chara Frame Card Vol. 01 (A3)」（条目 869632，条目页无存档）。读图依据：每张卡片上印有罗马字角色名（HERO、YUKARI TAKEBA、JUNPEI IORI、MITSURU、AKIHIKO SANADA、FUUKA YAMAGISHI、AIGIS、KEN AMADA & KOROMARU、SHINJIRO），画面是『ペルソナ3 ポータブル』的 3D 模型立绘 + 蓝色背景。卡片数在页面上前后不一致（品名 9 個入り／仕様 5 個入り），请以厂商信息复核。",
+	"source": "https://item.rakuten.co.jp/amiami/goods-00318031/",
+	"images": [
+		"/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "HERO",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "YUKARI TAKEBA",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "JUNPEI IORI",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "MITSURU",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "AKIHIKO SANADA",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"name": "FUUKA YAMAGISHI",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "AIGIS",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		},
+		{
+			"id": "ken-amada-koromaru",
+			"characters": ["ken-amada", "koromaru"],
+			"name": "KEN AMADA & KOROMARU",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"name": "SHINJIRO",
+			"image": "/p3-goods/sets/p3p-chara-frame-card-vol01/rakuten-amiami-00318031.webp"
+		}
+	]
+}

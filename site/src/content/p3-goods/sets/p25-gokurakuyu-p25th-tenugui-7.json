@@ -1,0 +1,25 @@
+{
+	"name": "コラボ限定の手ぬぐい（ペルソナプラスセット）",
+	"nameZh": "極楽湯・RAKU SPA × Persona 25th 联动手拭巾 全7种随机（ペルソナプラスセット）",
+	"work": "p25",
+	"type": "apparel-daily",
+	"seller": "極楽湯・RAKU SPA（入館受付）",
+	"price": 770,
+	"priceNote": "入館料金＋ペルソナプラスセット料金700円（税込770円）でゲット（※ランダム配布／絵柄は選べません／1回の入館に対しておひとり様1枚まで）",
+	"releaseNote": "コラボ期間中（ページに開催期間の明記なし）",
+	"announced": "2022-09-07",
+	"spec": "サイズ：W350×H900mm 素材：岡生地 綿100%／全7種ランダム",
+	"release": "2022-08-26",
+	"note": "歴代主人公7人の浴衣姿の描き下ろし手ぬぐい。ペルソナ3 の主人公（紺の浴衣）を含む。会場写真に P3 主人公の手ぬぐいが並ぶ。",
+	"source": "https://rakuspa.com/p25th/",
+	"images": [
+		"/p3-goods/sets/p25-gokurakuyu-p25th-tenugui-7/gokurakuyu-tenugui.webp",
+		"/p3-goods/sets/p25-gokurakuyu-p25th-tenugui-7/8654.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

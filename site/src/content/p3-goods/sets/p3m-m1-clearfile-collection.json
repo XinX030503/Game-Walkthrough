@@ -1,0 +1,37 @@
+{
+	"name": "クリアファイルコレクション",
+	"nameZh": "剧场版 #1 杂志风清文件夹 随机（全 5 种，筐体专用）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"seller": "劇場物販（専用筐体）",
+	"price": 278,
+	"priceNote": "価格： 1回278円＋税",
+	"releaseNote": "第1章公開時の劇場物販（一部劇場の専用筐体にて販売）",
+	"spec": "全5種 一部劇場の専用筐体にて販売 A4サイズ用クリアファイル。描き下ろしイラストを雑誌風にデザイン！ 種類はお選びいただけません",
+	"release": "2013-11-23",
+	"note": "5種（雑誌表紙風）：結城理（「ヤングチャンピオン」系）／真田明彦（「ボクシング皇帝」）／伊織順平（「PERSONA NICKLE」帽子）／岳羽ゆかり（「iQ」桃カードガン）／桐条美鶴（「THE EMPEROR & EMPRESS」）。裏面は共通柄。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m1-clearfile-collection/goods-movie0111.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		}
+	]
+}

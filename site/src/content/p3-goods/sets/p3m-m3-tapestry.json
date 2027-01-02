@@ -1,0 +1,25 @@
+{
+	"name": "B3タペストリー",
+	"nameZh": "剧场版 #3 B3 挂画（全 3 种）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"seller": "劇場物販",
+	"price": 1500,
+	"priceNote": "価格： 各1,500円＋税",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "ポリエステル、PVC、レーヨン製、B3サイズ（約36×51cm）／キービジュアルを使用したデザインです",
+	"release": "2015-04-04",
+	"note": "A：アイギス＋結城理（青）、B：タルタロス（人物なし）、C：第3章キービジュアル（理とS.E.E.S.）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-tapestry/goods-movie0306.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,71 @@
+{
+	"name": "P25th FES アルカナおみくじ",
+	"nameZh": "Persona 25th FES 展览 塔罗牌签（P3阿尔卡那）全11种随机",
+	"work": "p25",
+	"type": "card-sticker",
+	"seller": "P25th FES 大展覧会（EJアニメホテル 1F 展覧会会場／ダ・ヴィンチストア）",
+	"price": 440,
+	"priceNote": "440円(税込)",
+	"releaseNote": "ペルソナ25thフェス（2022年5月28日(土)～5月29日(日)、東京・所沢 サクラタウン）物販",
+	"announced": "2022-05-27",
+	"spec": "公式画像に10枚のカードが確認できる／「愚者 FOOL」の台紙セット",
+	"release": "2022-05-28",
+	"note": "ペルソナ3 の S.E.E.S. メンバーとそのアルカナを配したおみくじカード。公式画像で確認できる絵柄：FOOL（主人公＋女性主人公）／LOVERS（岳羽ゆかり）／MAGICIAN（伊織順平）／PRIESTESS（山岸風花）／EMPRESS（桐条美鶴）／EMPEROR（真田明彦）／CHARIOT（アイギス）／STRENGTH（コロマル）／HIEROPHANT（荒垣真次郎）／JUSTICE（天田乾）。カードは P25th 描き下ろしの等身イラスト＋タロット絵。",
+	"source": "https://p-ch.jp/news/7624/",
+	"images": [
+		"/p3-goods/sets/p25-p25fes-arcana-omikuji/p25fes-omikuji.webp",
+		"/p3-goods/sets/p25-p25fes-arcana-omikuji/image-011.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki-p3p-heroine",
+			"characters": ["makoto-yuki", "p3p-heroine"],
+			"name": "FOOL"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "LOVERS"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "MAGICIAN"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"name": "PRIESTESS"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "EMPRESS"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "EMPEROR"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "CHARIOT"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"name": "STRENGTH"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"name": "HIEROPHANT"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"name": "JUSTICE"
+		}
+	]
+}

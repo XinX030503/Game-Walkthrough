@@ -1,0 +1,38 @@
+{
+	"name": "ペルソナ3 ダンシング・ムーンナイト/ペルソナ4 ダンシング・オールナイト/ペルソナ5 ダンシング・スターナイト トレーディング缶バッジ",
+	"nameZh": "P3D ／ P4D ／ P5D トレーディング缶バッジ（耳机图案，全 12 种盲盒，Canaria）",
+	"work": "p3d",
+	"type": "badge",
+	"maker": "カナリア",
+	"price": 300,
+	"priceNote": "小売価格 300円（税抜）（1パックあたり。卸売サイトの表記）",
+	"releaseNote": "発売日 2018年6月内／予約締切日 2018年4月30日（卸売サイトの表記）",
+	"spec": "入数 12パック（BOX = 12パック）／JANコード 4562480299993【BOX-JAN】／【PACK-JAN】4562480-299986",
+	"release": "2018-06",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。ヘッドホン型の図形に各キャラクターのモチーフ（色・模様・エンブレム）を合わせたデザインの全12種。P3D 側3種＝P3D 主人公(結城 理)＝白地に MUSIC の楕円と水色の線、虹色の帯／桐条 美鶴＝赤い水玉／アイギス＝白地に青いリボン、下部に水色と金の線。P4D 側5種＝P4D 主人公(鳴上 悠)、花村 陽介、天城 雪子、クマ、久慈川 りせ／P5D 側4種＝P5D 主人公(雨宮 蓮)、高巻 杏、モルガナ、佐倉 双葉。出典は取次会社マイルストンの卸売サイト（メーカー名・JAN・発売日・公式製品画像を掲載）。メーカー（カナリア）公式ページと小売ページは読めなかった：カドストの単品页 g4562480299986 は排队页（503）、あみあみ GOODS-00223125（12個入りBOX）は 403・存档 404。MFC の「Persona 3: Dancing Moon Night - Aegis - Badge (Canaria)」（item 963747）は商品页无存档。",
+	"source": "https://b2b.mile-stone.jp/ja/products/000299993",
+	"images": [
+		"/p3-goods/sets/p3d-canaria-p3d-p4d-p5d-trading-badge/299993-02.webp",
+		"/p3-goods/sets/p3d-canaria-p3d-p4d-p5d-trading-badge/299993-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "P3D 主人公(結城 理)",
+			"image": "/p3-goods/sets/p3d-canaria-p3d-p4d-p5d-trading-badge/299993-02.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条 美鶴",
+			"image": "/p3-goods/sets/p3d-canaria-p3d-p4d-p5d-trading-badge/299993-02.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス",
+			"image": "/p3-goods/sets/p3d-canaria-p3d-p4d-p5d-trading-badge/299993-02.webp"
+		}
+	]
+}

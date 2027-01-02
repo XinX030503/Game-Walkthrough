@@ -1,0 +1,40 @@
+{
+	"name": "クッションクリーナーストラップ",
+	"nameZh": "PQ 予約特典 抱枕清洁布挂件（ファミマート／famima.com）",
+	"work": "pq",
+	"type": "apparel-daily",
+	"seller": "ファミマート／famima.com",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "クッションクリーナーストラップ W:90mm×H:90mm、ボールチェーン付き。表は桃太郎王国特典と同じ集合イラスト、裏は PERSONA Q ロゴ。Illustration：PQ animation staff",
+	"release": "2014-06-05",
+	"note": "图案角色：埃癸斯、真田明彦、天田乾、结城理、岳羽由加莉。与「ももたろう」的特製ブロマイド同一构图，另有 PQ 的ゼン和 P4 的花村阳介。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-famima-cushion-strap/shop22.webp",
+		"/p3-goods/sets/pq-famima-cushion-strap/logo22.webp",
+		"/p3-goods/sets/pq-famima-cushion-strap/thumb22.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

@@ -1,0 +1,117 @@
+{
+	"name": "「復刻編」限定デザイン缶バッジ（劇場版アニメ「ペルソナ3」第4章 × パセラリゾーツ コラボ／カラオケ限定配布）",
+	"nameZh": "剧场版 P3 × Pasela 第 4 章联动「復刻編」限定吧唧（全 16 种，卡拉OK Pasela 限定发放）",
+	"work": "persona-cafe",
+	"type": "badge",
+	"seller": "カラオケパセラ（秋葉原昭和通り館、新宿歌舞伎町店、池袋西口店、上野御徒町店、横浜関内店、大阪店）",
+	"priceNote": "カラオケ限定配布（復刻編：12/15（火）〜1/20(水)）。每份菜单发几个、是否随机，页面没写",
+	"releaseNote": "配布開始日（復刻編 12/15（火）〜1/20(水)）；非卖品",
+	"announced": "2015-12-04",
+	"spec": "「復刻編」限定デザイン缶バッジ 全16種（尺寸未写）",
+	"release": "2015-12-15",
+	"note": "来源：媒体发布的官方新闻稿（配图是官方宣传图）。图案角色：结城理、埃癸斯、伊织顺平、岳羽由加莉、真田明彦、桐条美鹤、天田乾、山岸风花、荒垣真次郎、几月修司、伊丽莎白、白户阵、榊贵隆也、吉野千鸟、望月绫时、法洛斯。全 16 种随机；每款都是蓝白市松底加弧形联名标（劇場版「ペルソナ3」第4章 × パセラリゾーツ コラボ記念），2015-12-15 起在联动店铺发放。",
+	"source": "https://www.4gamer.net/games/097/G009704/20151204056/",
+	"images": [
+		"/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss013.webp",
+		"/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss014.webp",
+		"/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss015.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "結城 理",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss013.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss014.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "伊織 順平",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss015.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "岳羽 ゆかり",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss016.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "真田 明彦",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss017.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条 美鶴",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss018.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"name": "天田 乾",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss019.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"name": "山岸 風花",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss020.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"name": "荒垣 真次郎",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss021.webp"
+		},
+		{
+			"id": "shuji-ikutsuki",
+			"characters": ["shuji-ikutsuki"],
+			"name": "幾月 修司",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss022.webp"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"name": "エリザベス",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss023.webp"
+		},
+		{
+			"id": "jin-shirato",
+			"characters": ["jin-shirato"],
+			"name": "ジン",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss024.webp"
+		},
+		{
+			"id": "takaya-sakaki",
+			"characters": ["takaya-sakaki"],
+			"name": "タカヤ",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss025.webp"
+		},
+		{
+			"id": "chidori-yoshino",
+			"characters": ["chidori-yoshino"],
+			"name": "チドリ",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss026.webp"
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"name": "望月 綾時",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss027.webp"
+		},
+		{
+			"id": "pharos",
+			"characters": ["pharos"],
+			"name": "ファルロス",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-can-badge-16/ss028.webp"
+		}
+	]
+}

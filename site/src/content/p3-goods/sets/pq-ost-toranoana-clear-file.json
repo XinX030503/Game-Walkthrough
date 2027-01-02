@@ -1,0 +1,28 @@
+{
+	"name": "A4サイズ オリジナル・クリアファイル",
+	"nameZh": "PQ 原声 CD 购入特典 A4 文件夹（とらのあな）",
+	"work": "pq",
+	"type": "clear-file",
+	"seller": "とらのあな",
+	"priceNote": "「ペルソナＱ シャドウ オブ ザ ラビリンス オリジナル・サウンドトラック」を各店で先着購入した方への限定先着購入オリジナル特典（※各特典は数に限りがあります）",
+	"releaseNote": "オリジナル・サウンドトラック（2枚組／2,900円税別／Mastard Records）の発売日",
+	"announced": "2014-06-17",
+	"spec": "A4サイズ オリジナル・クリアファイル（表／裏）。※デザインイメージです。",
+	"release": "2014-07-16",
+	"note": "サントラのジャケット絵柄（青い P3 主人公／黄色い P4 主人公）のクリアファイル。；另有：埃癸斯。",
+	"source": "https://p-ch.jp/news/429/",
+	"images": [
+		"/p3-goods/sets/pq-ost-toranoana-clear-file/n429-3.webp",
+		"/p3-goods/sets/pq-ost-toranoana-clear-file/n429-1.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

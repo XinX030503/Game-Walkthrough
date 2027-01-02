@@ -1,0 +1,45 @@
+{
+	"name": "店舗先着購入特典： 『PERSONA3 THE MOVIE #4 Winter of Rebirth』劇場告知B2ポスター",
+	"nameZh": "剧场版 #4 Winter of Rebirth BD 先着购买特典 剧场告知 B2 海报",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "アニプレックス（発売元）",
+	"seller": "時価ネットたなか 、アニメイト、ゲーマーズ、とらのあな(秋葉原A・C除く)、HMV、ソフマップ(BD/DVD取り扱い店及びドットコム)、TSUTAYA(一部店舗除く)、WonderGOO、新星堂、amazon、エビテン(ebten)、Sony Music Shop",
+	"priceNote": "Blu-ray&DVDの完全生産限定版 をご購入の方に先着でプレゼント",
+	"releaseNote": "#4 Winter of Rebirth Blu-ray&DVD 発売日 2016年8月3日（水）",
+	"spec": "B2ポスター（第一弾／第二弾キービジュアル使用）",
+	"release": "2016-08-03",
+	"note": "第4章告知ポスター（2016.01.23 in Theaters）：第4章キービジュアル。",
+	"source": "https://www.p3m.jp/pkg/",
+	"images": ["/p3-goods/sets/p3m-bd4-first-poster/tokuten-poster04.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		}
+	]
+}

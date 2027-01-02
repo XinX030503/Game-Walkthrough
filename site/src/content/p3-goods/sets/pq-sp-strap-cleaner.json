@@ -1,0 +1,46 @@
+{
+	"name": "『ペルソナQ シャドウ オブ ザ ラビリンス』携帯ストラップ＆クリーナー（全8種）",
+	"nameZh": "PQ 携帯ストラップ＆クリーナー（全 8 种，サーファーズパラダイス）",
+	"work": "pq",
+	"type": "apparel-daily",
+	"maker": "サーファーズパラダイス",
+	"price": 800,
+	"priceNote": "各800円［税抜］／全8种，每个角色固定款式（不是随机）",
+	"releaseNote": "マイルストン写「発売日 2015年1月内」「入荷予定日 2015年1月28日」；ファミ通掲載時（2014-09-19）是「2014年11月～12月予定」，后来延期",
+	"announced": "2014-09-19",
+	"spec": "全8種／ストラップ・サイズ長さ約100mm×15mm（折り返し）、クリーナー・サイズ約35×35mm、台紙付き／ストラップにはイヤホンジャックピンが付属（ファミ通）／予約締切日 2014年10月5日",
+	"release": "2015-01",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。サーファーズパラダイス（SP）2014年秋的 PQ 周边，和已收录的 SP 缶バッジ（10 种）、下面的アクセサリーボックス是同一批（ファミ通 2014-09-19 同时报道）。紫色菱格底＋蜘蛛网＋齿轮图案，正面是 PQ 版角色立绘＋Q 版小人和 PERSONA Q LOGO，背面（图片右侧的「裏面」）是蜘蛛网图案。全 8 种：玲&善／P3主人公／桐条美鶴／アイギス／エリザベス／P4主人公／花村陽介／里中千枝。商品コード／JAN：玲&善 000717399・4560447717399，P3主人公 000717405・4560447717405，桐条美鶴 000717412・4560447717412，アイギス 000717429・4560447717429，エリザベス 000717436・4560447717436，P4主人公 000717444・4560447717443，花村陽介 000717451・4560447717450，里中千枝 000717468・4560447717467。类型归到「服饰・包袋・日用」（手机链），现有类型里没有单独的挂绳类。",
+	"source": "https://b2b.mile-stone.jp/ja/products/groups/18538",
+	"images": [
+		"/p3-goods/sets/pq-sp-strap-cleaner/g18538-01.webp",
+		"/p3-goods/sets/pq-sp-strap-cleaner/000717429-01.webp",
+		"/p3-goods/sets/pq-sp-strap-cleaner/000717412-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "P3主人公",
+			"image": "/p3-goods/sets/pq-sp-strap-cleaner/000717405-01.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条美鶴",
+			"image": "/p3-goods/sets/pq-sp-strap-cleaner/000717412-01.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス",
+			"image": "/p3-goods/sets/pq-sp-strap-cleaner/000717429-01.webp"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"name": "エリザベス",
+			"image": "/p3-goods/sets/pq-sp-strap-cleaner/000717436-01.webp"
+		}
+	]
+}

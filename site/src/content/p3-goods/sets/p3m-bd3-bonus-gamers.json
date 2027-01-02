@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： アニメ・イラスト マイクロファイバータオル",
+	"nameZh": "剧场版 #3 Falling Down BD/DVD 购入特典 毛巾（GAMERS）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"maker": "アニプレックス（発売元）",
+	"seller": "ゲーマーズ",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#3 Falling Down Blu-ray&DVD 発売日 2016年1月20日（水）",
+	"release": "2016-01-20",
+	"note": "#3 Falling Down の店舗別購入特典。順平と千鳥（アニメイト特典と同イラスト）。",
+	"source": "https://www.p3m.jp/pkg/pkg03.html",
+	"images": ["/p3-goods/sets/p3m-bd3-bonus-gamers/tokuten-gamers0301.webp"],
+	"variants": [
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "chidori-yoshino",
+			"characters": ["chidori-yoshino"]
+		}
+	]
+}

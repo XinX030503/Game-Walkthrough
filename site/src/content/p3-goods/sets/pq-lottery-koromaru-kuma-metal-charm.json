@@ -1,0 +1,24 @@
+{
+	"name": "コロマル＆クマ メタルチャーム",
+	"nameZh": "PQ 发售纪念抽选会 B賞 コロマル＆クマ 金属挂件",
+	"work": "pq",
+	"type": "metal-charm",
+	"seller": "クラブセガ秋葉原 新館（ペルソナＱ 発売記念抽選会）",
+	"priceNote": "発売日 2014年6月5日（木）にクラブセガ秋葉原 新館で開催の「ペルソナＱ 発売記念抽選会」の景品（購入1本につき1回抽選／非売品）。同じ「コロマル＆クマ メタルチャーム」はキャラ傘プレゼントキャンペーン（https://p-ch.jp/news/438/）の賞品B（30名様）でも配布。",
+	"releaseNote": "抽選会の開催日 2014年6月5日（木）10：00～21：00",
+	"announced": "2014-05-27",
+	"spec": "メタルチャーム（ギア型の台の上にクマ、その上にコロマルが乗る）。スナップフック付き。",
+	"release": "2014-06-05",
+	"note": "コロマル（白い犬・赤い目・赤いスカーフ・ハーネス）とクマ（P4）。",
+	"source": "https://p-ch.jp/news/439/",
+	"images": [
+		"/p3-goods/sets/pq-lottery-koromaru-kuma-metal-charm/n439-2.webp",
+		"/p3-goods/sets/pq-lottery-koromaru-kuma-metal-charm/n438-3.webp"
+	],
+	"variants": [
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

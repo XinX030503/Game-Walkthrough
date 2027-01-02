@@ -1,0 +1,33 @@
+{
+	"name": "ポストカード３枚セット",
+	"nameZh": "PQ 发售記念抽選会 参加賞 明信片 3 枚セット",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "クラブセガ秋葉原 新館（ペルソナＱ 発売記念抽選会）",
+	"priceNote": "発売日 2014年6月5日（木）にクラブセガ秋葉原 新館で開催の「ペルソナＱ 発売記念抽選会」の景品（購入1本につき1回抽選／非売品）。同じ「コロマル＆クマ メタルチャーム」はキャラ傘プレゼントキャンペーン（https://p-ch.jp/news/438/）の賞品B（30名様）でも配布。",
+	"releaseNote": "抽選会の開催日 2014年6月5日（木）",
+	"announced": "2014-05-27",
+	"spec": "ポストカード3枚セット（食卓シーン／パッケージビジュアル／部室シーン）。",
+	"release": "2014-06-05",
+	"note": "画像が 300x184 と小さい。P3 主人公（3枚とも）、コロマル（1枚目右側の白い犬）、美鶴（3枚目・赤髪白ブラウス）、天田（3枚目下部・緑ジャケット）が読み取れる。",
+	"source": "https://p-ch.jp/news/439/",
+	"images": ["/p3-goods/sets/pq-lottery-postcards/n439-5.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		}
+	]
+}

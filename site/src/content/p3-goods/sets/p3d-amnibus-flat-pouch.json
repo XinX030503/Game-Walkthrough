@@ -1,0 +1,31 @@
+{
+	"name": "フラットポーチ（ペルソナ3 ダンシング・ムーンナイト）",
+	"nameZh": "AMNIBUS P3D 扁平收纳包（主人公＋艾吉斯剪影）",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"seller": "AMNIBUS",
+	"price": 2178,
+	"priceNote": "単品：¥ 2,178（税込）（列表页）",
+	"releaseNote": "商品页未写发售日（已售罄页面无日期栏）；图片文件名含上传时间戳不作事实依据",
+	"spec": "素材：合成皮革 サイズ：（約）横20cm×縦14.5cm",
+	"note": "AMNIBUS 2018 年 P3D 通贩系列（商品页抬头「PERSONA3 DANCING MOON NIGHT」）。 商品说明：「主人公とアイギスのシルエットを、作品をイメージしたモチーフと組み合わせてデザインしました。」图为彩色几何拼贴底＋蓝色、黄色两个舞者剪影＋「IT'S PARTY TIME」；背面纯蓝。剪影无面部，仅按说明文字判定角色。",
+	"source": "https://amnibus.com/products/detail/3587",
+	"images": [
+		"/p3-goods/sets/p3d-amnibus-flat-pouch/3587-0.webp",
+		"/p3-goods/sets/p3d-amnibus-flat-pouch/3587-2.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "蓝色剪影（商品说明写明）",
+			"image": "/p3-goods/sets/p3d-amnibus-flat-pouch/3587-0.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "黄色剪影（商品说明写明）",
+			"image": "/p3-goods/sets/p3d-amnibus-flat-pouch/3587-0.webp"
+		}
+	]
+}

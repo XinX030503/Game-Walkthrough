@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： 描き下ろしアニメ・イラスト A3クリアポスター2種SET",
+	"nameZh": "剧场版 #1 Spring of Birth BD/DVD 购入特典 海报·挂画（ebten）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "アニプレックス（発売元）",
+	"seller": "エビテン（ebten）",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典（※本特典はBlu-ray・DVD【完全生産限定版】、Blu-ray・DVD【通常版】全て対象となります）",
+	"releaseNote": "#1 Spring of Birth Blu-ray&DVD 発売日 2014年5月14日（水）",
+	"release": "2014-05-14",
+	"note": "#1 Spring of Birth の店舗別購入特典。理と風花（中庭）。",
+	"source": "https://www.p3m.jp/pkg/pkg01.html",
+	"images": ["/p3-goods/sets/p3m-bd1-bonus-ebten/tokuten-ebiten0101.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		}
+	]
+}

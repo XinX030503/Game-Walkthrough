@@ -1,0 +1,56 @@
+{
+	"name": "QUOカード（パッケージイラスト）",
+	"nameZh": "P4U2 先着购买特典 QUO 卡 包插画（COMG!）",
+	"work": "p4u2",
+	"type": "card-sticker",
+	"seller": "COMG!（コムゲー）",
+	"priceNote": "先着購入特典",
+	"releaseNote": "PS3版『ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド』の発売日（公式インフォメーションページ「発売日 ：2014年8月28日」）。各店舗特典は先着購入特典。",
+	"spec": "QUOカード（金額の記載なし）。P4U2 のパッケージイラストを使用。",
+	"release": "2014-08-28",
+	"note": "图案角色：桐条美鹤、天田乾、真田明彦、伊织顺平、埃癸斯、山岸风花、虎狼丸、伊丽莎白、岳羽由加莉。图案按「パッケージイラスト」理解；实物卡片未留存图像。",
+	"source": "https://web.archive.org/web/20150110id_/http://p-atlus.jp/p4u2/shopguide/",
+	"images": [
+		"/p3-goods/sets/p4u2-comgnet-quo-card-package-art/pkg-vsl-large.webp",
+		"/p3-goods/sets/p4u2-comgnet-quo-card-package-art/text15.webp",
+		"/p3-goods/sets/p4u2-comgnet-quo-card-package-art/logo15.webp"
+	],
+	"variants": [
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

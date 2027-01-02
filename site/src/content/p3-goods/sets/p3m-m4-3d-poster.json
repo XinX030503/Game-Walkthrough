@@ -1,0 +1,45 @@
+{
+	"name": "3Dポスター",
+	"nameZh": "剧场版 #4 3D 海报（第4章主视觉）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"seller": "劇場物販",
+	"price": 1204,
+	"priceNote": "価格： 1,204円＋税",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "PET、B4サイズ（約257×364cm）※原文ママ／キービジュアルを使用した、立体的に見える特殊印刷ポスター",
+	"release": "2016-01-23",
+	"note": "第4章キービジュアル：結城理（中央）・コロマル・アイギス・桐条美鶴・岳羽ゆかり・真田明彦・山岸風花・伊織順平・天田乾・望月綾時（背中）の集合。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-3d-poster/goods-movie0416.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		}
+	]
+}

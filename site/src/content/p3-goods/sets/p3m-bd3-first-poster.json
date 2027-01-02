@@ -1,0 +1,25 @@
+{
+	"name": "店舗先着購入特典： 『PERSONA3 THE MOVIE #3 Falling Down』劇場告知B2ポスター",
+	"nameZh": "剧场版 #3 Falling Down BD 先着购买特典 剧场告知 B2 海报",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "アニプレックス（発売元）",
+	"seller": "時価ネットたなか 、アニメイト、ゲーマーズ、とらのあな(秋葉原A・C除く)、HMV、ソフマップ(BD/DVD取り扱い店及びドットコム)、TSUTAYA(一部店舗除く)、WonderGOO、新星堂、amazon、エビテン(ebten)、Sony Music Shop",
+	"priceNote": "Blu-ray&DVDの完全生産限定版 をご購入の方に先着でプレゼント",
+	"releaseNote": "#3 Falling Down Blu-ray&DVD 発売日 2016年1月20日（水）",
+	"spec": "B2ポスター（第一弾／第二弾キービジュアル使用）",
+	"release": "2016-01-20",
+	"note": "第3章告知ポスター（2015.04.04 in Theaters）：上部に理（黄マフラー）、下部に綾時。",
+	"source": "https://www.p3m.jp/pkg/pkg03.html",
+	"images": ["/p3-goods/sets/p3m-bd3-first-poster/tokuten-poster03.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

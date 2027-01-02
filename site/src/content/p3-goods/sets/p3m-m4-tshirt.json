@@ -1,0 +1,21 @@
+{
+	"name": "Tシャツ",
+	"nameZh": "剧场版 #4 T恤（结城理与樱花）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 3000,
+	"priceNote": "価格： 各3,000円＋税（S/M/L）",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "綿100% [S]着丈：約65cm、身幅：約47.5cm、肩幅：約43cm、袖丈：18.5cm [M]着丈：約68cm、身幅：約50cm、肩幅：約45.5cm、袖丈：19.5cm [L]着丈：約71cm、身幅：約52.5cm、肩幅：約48cm、袖丈：20.5cm",
+	"release": "2016-01-23",
+	"note": "結城理と桜モチーフの爽やかなデザイン。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-tshirt/goods-movie0412.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

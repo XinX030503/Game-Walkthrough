@@ -1,0 +1,26 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： 描き下ろしアニメ・イラスト B2クリアポスター",
+	"nameZh": "剧场版 #2 Midsummer Knight's Dream BD/DVD 购入特典 海报·挂画（虎之穴）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "アニプレックス（発売元）",
+	"seller": "とらのあな (秋葉原A・C除く)",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#2 Midsummer Knight's Dream Blu-ray&DVD 発売日 2015年3月11日（水）",
+	"release": "2015-03-11",
+	"note": "图案角色：荒垣真次郎、天田乾。",
+	"source": "https://www.p3m.jp/pkg/pkg02.html",
+	"images": [
+		"/p3-goods/sets/p3m-bd2-bonus-toranoana/tokuten-toranoana0201.webp"
+	],
+	"variants": [
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		}
+	]
+}

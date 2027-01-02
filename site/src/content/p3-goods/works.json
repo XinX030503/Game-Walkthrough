@@ -39,6 +39,24 @@
 		"order": 4
 	},
 	{
+		"id": "pq",
+		"name": "女神异闻录Q 迷宫暗影",
+		"nameJa": "ペルソナQ シャドウ オブ ザ ラビリンス",
+		"short": "PQ",
+		"kind": "game",
+		"date": "2014-06-05",
+		"order": 5
+	},
+	{
+		"id": "p4u2",
+		"name": "女神异闻录4 午夜竞技场 ULTIMAX（P3 角色参战）",
+		"nameJa": "ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド",
+		"short": "P4U2",
+		"kind": "game",
+		"date": "2014-08-28",
+		"order": 6
+	},
+	{
 		"id": "p3d",
 		"name": "女神异闻录3 月夜热舞",
 		"nameJa": "ペルソナ3 ダンシング・ムーンナイト",
@@ -46,7 +64,7 @@
 		"kind": "game",
 		"date": "2018-05-24",
 		"bangumi": 221306,
-		"order": 5
+		"order": 7
 	},
 	{
 		"id": "p3r",
@@ -56,7 +74,7 @@
 		"kind": "game",
 		"date": "2024-02-02",
 		"bangumi": 440141,
-		"order": 6
+		"order": 8
 	},
 	{
 		"id": "p3r-ea",
@@ -67,7 +85,7 @@
 		"date": "2024-09-10",
 		"parent": "p3r",
 		"bangumi": 484720,
-		"order": 7
+		"order": 9
 	},
 	{
 		"id": "p25",
@@ -76,7 +94,7 @@
 		"short": "P25th",
 		"kind": "anniversary",
 		"date": "2021-09",
-		"order": 8
+		"order": 10
 	},
 	{
 		"id": "p30",
@@ -85,7 +103,7 @@
 		"short": "P30th",
 		"kind": "anniversary",
 		"date": "2026-09",
-		"order": 9
+		"order": 11
 	},
 	{
 		"id": "p5x",
@@ -94,6 +112,22 @@
 		"short": "P5X 联动",
 		"kind": "event",
 		"date": "2026-07",
-		"order": 10
+		"order": 12
+	},
+	{
+		"id": "persona-cafe",
+		"name": "Persona 系列联动咖啡",
+		"nameJa": "ペルソナ コラボカフェ",
+		"short": "联动咖啡",
+		"kind": "event",
+		"order": 13
+	},
+	{
+		"id": "persona-event",
+		"name": "Persona 系列活动",
+		"nameJa": "ペルソナ シリーズ イベント",
+		"short": "系列活动",
+		"kind": "event",
+		"order": 14
 	}
 ]

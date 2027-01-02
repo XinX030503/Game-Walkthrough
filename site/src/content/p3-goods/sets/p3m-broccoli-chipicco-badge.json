@@ -1,0 +1,48 @@
+{
+	"name": "台紙付き缶バッジ",
+	"nameZh": "剧场版 P3 chipicco（ちぴっこ）第 3 弹 带衬纸吧唧（全 5 种，Broccoli）",
+	"work": "p3-movie",
+	"type": "badge",
+	"maker": "株式会社ブロッコリー",
+	"price": 660,
+	"priceNote": "各660円（税込）",
+	"releaseNote": "ページに発売日の記載なし",
+	"spec": "商品サイズ：直径75×厚さ4mm　素材：ブリキ、PVC／全5種｢結城 理｣｢真田 明彦｣｢天田 乾｣｢コロマル｣｢望月 綾時｣",
+	"note": "Broccoli のデフォルメシリーズ「chipicco(ちぴっこ)」第3弾 劇場版｢ペルソナ3｣。アイギスは含まれていない（P3 キャラクター5種のみ）。同ページにはマイクロファイバーミニタオル（各550円）、アクリルキーホルダー（各990円）、フルカラーマグカップ（1,650円）などがある。",
+	"source": "https://www.broccoli.co.jp/chipicco/03/",
+	"images": [
+		"/p3-goods/sets/p3m-broccoli-chipicco-badge/chipicco03-badge.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "結城 理",
+			"image": "/p3-goods/sets/p3m-broccoli-chipicco-badge/chipicco03-badge.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "真田 明彦",
+			"image": "/p3-goods/sets/p3m-broccoli-chipicco-badge/chipicco03-badge.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"name": "天田 乾",
+			"image": "/p3-goods/sets/p3m-broccoli-chipicco-badge/chipicco03-badge.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"name": "コロマル",
+			"image": "/p3-goods/sets/p3m-broccoli-chipicco-badge/chipicco03-badge.webp"
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"name": "望月 綾時",
+			"image": "/p3-goods/sets/p3m-broccoli-chipicco-badge/chipicco03-badge.webp"
+		}
+	]
+}

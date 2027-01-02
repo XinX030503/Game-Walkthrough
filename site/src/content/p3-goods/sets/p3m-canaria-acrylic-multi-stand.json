@@ -1,0 +1,39 @@
+{
+	"name": "劇場版 ペルソナ3 アクリルマルチスタンド",
+	"nameZh": "剧场版 P3 亚克力多用立牌（カナリア，3 款）",
+	"work": "p3-movie",
+	"type": "acrylic-stand",
+	"maker": "カナリア",
+	"price": 1500,
+	"priceNote": "小売価格 1,500円（税抜）／全3种，每款固定角色＋固定 Persona",
+	"releaseNote": "マイルストン「発売日 2016年1月内」；予約締切日 2015年12月27日",
+	"spec": "全3種（01 結城理/オルフェウス／02 アイギス/パラディオン／03 エリザベス/アルカナのカード）；官方图注明「画像はあくまでイメージです。」；尺寸页面没写",
+	"release": "2016-01",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。在マイルストン批发站顺带找到的剧场版 P3 商品（本来不在本轮范围）。每款是一块带底座的亚克力：左边是 Persona 的彩色插画（结城理＝オルフェウス，アイギス＝パラディオン，エリザベス＝アルカナのカード），右边是角色的白色剪影并印着角色／Persona 名，底座是 P3 logo。角色是谁来自商品名，不是看图认的（剪影本身看不出五官）。商品コード／JAN：000269163・4562480269163，000269170・4562480269170，000269187・4562480269187。版权标注是 (c)ATLUS / SEGA／劇場版 ペルソナ3 製作委員会。",
+	"source": "https://b2b.mile-stone.jp/ja/products/groups/24915",
+	"images": [
+		"/p3-goods/sets/p3m-canaria-acrylic-multi-stand/g24915-01.webp",
+		"/p3-goods/sets/p3m-canaria-acrylic-multi-stand/000269170-01.webp",
+		"/p3-goods/sets/p3m-canaria-acrylic-multi-stand/000269163-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "01 結城理/オルフェウス",
+			"image": "/p3-goods/sets/p3m-canaria-acrylic-multi-stand/000269163-01.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "02 アイギス/パラディオン",
+			"image": "/p3-goods/sets/p3m-canaria-acrylic-multi-stand/000269170-01.webp"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"name": "03 エリザベス/アルカナのカード",
+			"image": "/p3-goods/sets/p3m-canaria-acrylic-multi-stand/000269187-01.webp"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"name": "ペルソナＱ シャドウ オブ ザ ラビリンス オリジナル・サウンドトラック Amazon限定布ポスター付き",
+	"nameZh": "PQ 原声 CD Amazon 限定 布ポスター付きパッケージ",
+	"work": "pq",
+	"type": "poster-tapestry",
+	"seller": "Amazon",
+	"price": 3800,
+	"priceNote": "Amazon 限定特別パッケージ価格（税別）",
+	"releaseNote": "オリジナル・サウンドトラック（2枚組／2,900円税別／Mastard Records）の発売日",
+	"announced": "2014-06-17",
+	"spec": "＜布ポスター仕様＞デザイン：ジャケット絵柄／サイズ：38cm×38cm／素材：スウェード生地／価格：￥3.800（税別）※デザインイメージです。",
+	"release": "2014-07-16",
+	"note": "ジャケット絵柄（P3 主人公／P4 主人公）のスウェード布ポスターが付いた Amazon 限定パッケージ。；另有：埃癸斯。",
+	"source": "https://p-ch.jp/news/429/",
+	"images": ["/p3-goods/sets/pq-ost-amazon-cloth-poster/n429-5.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

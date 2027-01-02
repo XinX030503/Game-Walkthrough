@@ -1,0 +1,25 @@
+{
+	"name": "早期予約キャンペーン特典： 『PERSONA3 THE MOVIE #1 Spring of Birth』劇場告知B2ポスター",
+	"nameZh": "剧场版 #1 BD 早期预约活动特典 剧场告知 B2 海报",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "アニプレックス（発売元）",
+	"seller": "アニメイト、ゲーマーズ、とらのあな(秋葉原A・C除く)、HMV(一部店舗)、時価ネットたなか、アニメイト通販、ゲーマーズ通販、とらのあな通販、ソフマップ、TSUTAYA ONLINE、ワンダーグー＆新星堂、HMVONLINE、エビテン（ebten）、Sony Music Shop",
+	"priceNote": "2014年2月14日（金）から早期予約キャンペーン。限定版をご予約の方にプレゼント（数量限定）",
+	"releaseNote": "Blu-ray&DVD 発売日（予約は 2014-02-14 から）",
+	"spec": "B2ポスター（第一弾キービジュアル使用）",
+	"release": "2014-05-14",
+	"note": "#1 の告知ポスター（2013.11.23 in Theaters の記載）：月光館学園前に並ぶ理・アイギス・S.E.E.S.。",
+	"source": "https://www.p3m.jp/pkg/pkg01.html",
+	"images": ["/p3-goods/sets/p3m-bd1-campaign-poster/tokuten-poster01.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

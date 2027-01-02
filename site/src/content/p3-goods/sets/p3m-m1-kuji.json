@@ -1,0 +1,41 @@
+{
+	"name": "劇場くじ(A～E賞+ラスト賞)",
+	"nameZh": "剧场版 #1 剧场抽奖（A～E 赏＋Last 赏；D 赏为 Q 版吧唧 大小 2 个セット 全 4 种）",
+	"work": "p3-movie",
+	"type": "badge",
+	"seller": "アニメイト「推しなモノ」コーナー設置店（店頭再販売）",
+	"price": 463,
+	"priceNote": "価格： 1回463円＋税",
+	"releaseNote": "第1章公開時の販売（のち劇場再販売）",
+	"spec": "A賞：描き下ろしビッグタオル（全1種）約120×60㎝／B賞：「S.E.E.S.」マグカップ、「はがくれ」湯飲み／C賞：リストバンド（全5種）／D賞：缶バッジ（大小2個セット）（全4種）／E賞：チケットホルダー（全6種）約13×22㎝ PP製／ラスト賞：ビッグタオル（A賞とのデザイン違い）",
+	"release": "2013-11-23",
+	"note": "くじ本体のエントリ。variants は D 賞缶バッジ（青地・ちびキャラ）の画像から判定。E 賞チケットホルダーは 美鶴／ゆかり／理／綾時？／チェック柄／P3 ロゴ。A 賞ビッグタオルは第1章キービジュアル。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m1-kuji/goods-movie0112.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

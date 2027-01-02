@@ -1,0 +1,25 @@
+{
+	"name": "公式パンフレット",
+	"nameZh": "剧场版 #1 公式场刊（初回特典：结城理 召唤器 Ver. 贴纸）",
+	"work": "p3-movie",
+	"type": "book-pamphlet",
+	"seller": "劇場物販",
+	"price": 952,
+	"priceNote": "価格： 952円＋税",
+	"releaseNote": "第1章公開時の劇場物販（公開日 2013-11-23）",
+	"spec": "A4サイズ、36ページ、オールカラー(OPP袋入り)／【初回生産限定特典】スーパーP3シール「結城 理 召喚器Ver.」（ホログラム仕様）1枚同梱",
+	"release": "2013-11-23",
+	"note": "表紙は第1章キービジュアル（月光館学園前に並ぶ理・アイギス・S.E.E.S.）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m1-pamphlet/goods-movie0101.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

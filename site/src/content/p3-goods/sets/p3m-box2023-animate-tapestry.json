@@ -1,0 +1,28 @@
+{
+	"name": "店舗別特典 アニメイト： B2タペストリー＆56mm缶バッジ",
+	"nameZh": "2023 BD-BOX 购入特典 B2 挂画＆56mm 吧唧（Animate）",
+	"work": "p3-movie",
+	"type": "badge",
+	"maker": "アニプレックス",
+	"seller": "アニメイト",
+	"priceNote": "店舗別特典（Blu-ray Disc BOX ￥29,000+税 品番：ANZX-16561～8 ご購入）",
+	"releaseNote": "ペルソナ３ Blu-ray Disc BOX 発売日 2023年2月22日（※2006–2022 の範囲外だが p3-movie の BD 店舗特典のため参考収録）",
+	"spec": "B2タペストリー／56mm缶バッジ",
+	"release": "2023-02-22",
+	"note": "B2タペストリーは第4章アニメイト特典と同イラスト（淡い青のアイギスと理）。56mm缶バッジはアイギスと理のクローズアップ。",
+	"source": "https://www.p3m.jp/box/",
+	"images": [
+		"/p3-goods/sets/p3m-box2023-animate-tapestry/img-animate1.webp",
+		"/p3-goods/sets/p3m-box2023-animate-tapestry/img-animate2.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

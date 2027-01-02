@@ -1,0 +1,24 @@
+{
+	"name": "店舗別特典 ゲーマーズ： マイクロファイバータオル",
+	"nameZh": "2023 BD-BOX 购入特典 微纤维毛巾（GAMERS）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"maker": "アニプレックス",
+	"seller": "ゲーマーズ",
+	"priceNote": "店舗別特典（Blu-ray Disc BOX ￥29,000+税 品番：ANZX-16561～8 ご購入）",
+	"releaseNote": "ペルソナ３ Blu-ray Disc BOX 発売日 2023年2月22日（※2006–2022 の範囲外だが p3-movie の BD 店舗特典のため参考収録）",
+	"release": "2023-02-22",
+	"note": "第4章アニメイト特典と同イラスト（淡い青のアイギスと理）。",
+	"source": "https://www.p3m.jp/box/",
+	"images": ["/p3-goods/sets/p3m-box2023-gamers-towel/img-gamers.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

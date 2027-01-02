@@ -1,0 +1,77 @@
+{
+	"name": "セガコラボカフェ ペルソナ25th 後期 オリジナルコースター（第2弾 P3）",
+	"nameZh": "SEGA 联动咖啡 Persona 25th（后期）点单赠品 杯垫（P3 期）全14种随机",
+	"work": "p25",
+	"type": "card-sticker",
+	"seller": "セガコラボカフェ（GiGO 秋葉原4号館 5F／セガコラボカフェなんば千日前）",
+	"priceNote": "オリジナルドリンク・フード・デザートを1品ご注文につき、いずれかのオリジナルコースター1枚プレゼント！（ノベルティ・非売品）",
+	"releaseNote": "後期第2弾（P3）期間 2022年6月11日(土)～6月24日(金) に配布（P-ch 記事のスケジュールによる）",
+	"announced": "2022-05-24",
+	"spec": "第2弾（全14種）／絵柄はお選びいただけません",
+	"release": "2022-06-11",
+	"note": "公式画像に写っている14枚のうち12枚はデフォルメ缶バッジ(P3)と同じQ版（ウェイター服）、残り2枚は等身の P25th 描き下ろし主人公・女性主人公。コースターは第1弾（全13種）・第2弾（全14種）・第3弾（全13種）の3期。",
+	"source": "https://p-ch.jp/news/7575/",
+	"images": [
+		"/p3-goods/sets/p25-sega-p25th-order-coaster-p3/p25sega2-order-coaster-p3.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		},
+		{
+			"id": "makoto-yuki-2",
+			"characters": ["makoto-yuki"],
+			"name": "等身（ベスト姿）"
+		},
+		{
+			"id": "p3p-heroine-2",
+			"characters": ["p3p-heroine"],
+			"name": "等身（パフェ持ちらしい）"
+		}
+	]
+}

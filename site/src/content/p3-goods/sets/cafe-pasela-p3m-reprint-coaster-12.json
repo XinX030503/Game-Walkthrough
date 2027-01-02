@@ -1,0 +1,82 @@
+{
+	"name": "「復刻編」限定デザイン コースター（劇場版アニメ「ペルソナ3」第4章 × パセラリゾーツ コラボ／カフェ限定配布）",
+	"nameZh": "剧场版 P3 × Pasela 第 4 章联动「復刻編」限定杯垫（全 12 种，咖啡厅限定发放）",
+	"work": "persona-cafe",
+	"type": "card-sticker",
+	"seller": "ガムランボール新宿靖国通り店（パセラリゾーツ新宿靖国通り店B1F）",
+	"priceNote": "カフェ限定配布（復刻編：12/15（火）〜1/20(水)）",
+	"releaseNote": "配布開始日（復刻編 12/15（火）〜1/20(水)）；非卖品",
+	"announced": "2015-12-04",
+	"spec": "「復刻編」限定デザイン コースター 全12種（尺寸未写）",
+	"release": "2015-12-15",
+	"note": "来源：媒体发布的官方新闻稿（配图是官方宣传图）。图案角色：埃癸斯、天田乾、伊织顺平、山岸风花、虎狼丸、真田明彦、望月绫时、结城理、桐条美鹤、岳羽由加莉、白户阵。全 12 款随机，图案是剧场版动画截图；伊織順平有两款。",
+	"source": "https://www.4gamer.net/games/097/G009704/20151204056/",
+	"images": [
+		"/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss001.webp",
+		"/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss002.webp",
+		"/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss003.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss001.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss002.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss003.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss004.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss005.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss006.webp"
+		},
+		{
+			"id": "junpei-iori-2",
+			"characters": ["junpei-iori"],
+			"name": "第 2 款",
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss007.webp"
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss008.webp"
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss009.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss010.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss011.webp"
+		},
+		{
+			"id": "jin-shirato",
+			"characters": ["jin-shirato"],
+			"image": "/p3-goods/sets/cafe-pasela-p3m-reprint-coaster-12/ss012.webp"
+		}
+	]
+}

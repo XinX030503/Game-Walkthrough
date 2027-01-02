@@ -1,0 +1,25 @@
+{
+	"name": "ペルソナ25周年×TOWER RECORDS トレーディング缶バッジ",
+	"nameZh": "TOWER RECORDS × Persona 25th 集换吧唧 全5种（P3 主人公）",
+	"work": "p25",
+	"type": "badge",
+	"seller": "TOWER RECORDS ONLINE（予約受付）",
+	"price": 650,
+	"priceNote": "価格：650円(税込) ※全5種、コラボイラストを使用 ※ブラインド販売となります。",
+	"releaseNote": "2022年9月27日 予約受付開始（予約商品）",
+	"announced": "2022-09-27",
+	"spec": "全5種／サイズ：55×55×3ｍｍ／ブラインド",
+	"release": "2022-09-27",
+	"note": "歴代主人公5人（P1・P2・P3・P4・P5）をコラボイラスト（Q版・イヤホンとプレーヤー）で描いたトレーディング缶バッジ。ペルソナ3 は青い円に主人公。",
+	"source": "https://p-ch.jp/news/8770/",
+	"images": [
+		"/p3-goods/sets/p25-tower-p25th-trading-canbadge-5/tower-can-badge.webp",
+		"/p3-goods/sets/p25-tower-p25th-trading-canbadge-5/20220921-img2.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

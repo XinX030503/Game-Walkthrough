@@ -1,0 +1,27 @@
+{
+	"name": "クオカード(P3D)",
+	"nameZh": "P3D 购入特典 QUO 卡 300 日元（ＣＯＭＧ！通販部）",
+	"work": "p3d",
+	"type": "card-sticker",
+	"seller": "ＣＯＭＧ！通販部",
+	"priceNote": "店舗オリジナル特典（『P3D』通常版ご購入者向け、先着）。※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "クオカード 300（QUO カード 300 日元额度，卡面印「NOT FOR SALE」）",
+	"release": "2018-05-24",
+	"note": "卡面为主人公单人主视觉＋周围小型 P3D 角色。周围角色很小，仅列出可辨认者。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": ["/p3-goods/sets/p3d-comg-quo-card/comg-p3d.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3d-comg-quo-card/comg-p3d.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "卡片左下（金发、耳机、蓝夹克，斜向）",
+			"image": "/p3-goods/sets/p3d-comg-quo-card/comg-p3d.webp"
+		}
+	]
+}

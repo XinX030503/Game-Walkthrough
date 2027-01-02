@@ -1,0 +1,24 @@
+{
+	"name": "マグカップ（アイギス）",
+	"nameZh": "AMNIBUS P3D 马克杯 艾吉斯",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"seller": "AMNIBUS",
+	"price": 1650,
+	"priceNote": "単品：¥ 1,650（税込）（列表页）",
+	"releaseNote": "商品页未写发售日（已售罄页面无日期栏）；图片文件名含上传时间戳不作事实依据",
+	"spec": "素材：陶器 サイズ：（約）直径82mm×高さ95mm",
+	"note": "AMNIBUS 2018 年 P3D 通贩系列（商品页抬头「PERSONA3 DANCING MOON NIGHT」）。 正面黑白アイギス＋「PERSONA3 DANCING MOONNIGHT」，背面蓝色「P3D」三角标。",
+	"source": "https://amnibus.com/products/detail/3579",
+	"images": [
+		"/p3-goods/sets/p3d-amnibus-mug-aigis/3579-0.webp",
+		"/p3-goods/sets/p3d-amnibus-mug-aigis/3579-1.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3d-amnibus-mug-aigis/3579-0.webp"
+		}
+	]
+}

@@ -1,0 +1,53 @@
+{
+	"name": "『P4U2』パッケージイラスト A4クリアファイル（プレゼントキャンペーン D賞）",
+	"nameZh": "P4U2 发售纪念Present Campaign D赏 A4 文件夹（非卖品）",
+	"work": "p4u2",
+	"type": "clear-file",
+	"seller": "アトラス（『P4U2』プレゼントキャンペーン、パッケージ版購入者向け抽選）",
+	"priceNote": "非売品。応募期間 8/28(木)～9/28(日)23:59、D賞 100名。",
+	"releaseNote": "PS3版 P4U2 の発売日（2014年8月28日）。キャンペーンは購入者向け抽選。",
+	"announced": "2014-08-27",
+	"spec": "A4クリアファイル。表＝パッケージイラスト、裏＝そのシャドウver。",
+	"release": "2014-08-28",
+	"note": "图案角色：桐条美鹤、天田乾、真田明彦、伊织顺平、埃癸斯、山岸风花、虎狼丸、伊丽莎白、岳羽由加莉。Atlas 购买者 Campaign 的 D 赏（非卖品）；「パッケージイラスト」一侧按官方包装视觉整理，Shadow 一侧未确认。",
+	"source": "https://p-ch.jp/news/507/",
+	"images": ["/p3-goods/sets/p4u2-campaign-a4-clear-file/pkg-vsl-large.webp"],
+	"variants": [
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		}
+	]
+}

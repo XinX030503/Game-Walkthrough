@@ -1,0 +1,52 @@
+{
+	"name": "ポップコーンコンボセット",
+	"nameZh": "剧场版 #3 爆米花套餐（特典吧唧 随机 全 5 种）",
+	"work": "p3-movie",
+	"type": "badge",
+	"seller": "劇場物販（劇場によって価格・取扱い異なる）",
+	"priceNote": "価格： 劇場によって異なります",
+	"releaseNote": "第3章公開時の劇場物販（特典缶バッジ配布は第3章公開期間中）",
+	"spec": "コンボセット：紙製、特典缶バッジ：ブリキ製、缶バッジ：直径約5㎝／「S.E.E.S」デザインのポップコーンとドリンクのコンボセット。特典缶バッジは全5種、どれが出るかはお楽しみ！",
+	"release": "2015-04-04",
+	"note": "全5種（画像）：アイギス（金縁・青いモザイク柄・赤い S.E.E.S. 斜め帯）／望月綾時／結城理／岳羽ゆかり・伊織順平・山岸風花／真田明彦・桐条美鶴・天田乾。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-popcorn-combo/goods-movie0315.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： 描き下ろしアニメ・イラスト B2布ポスター",
+	"nameZh": "剧场版 #2 Midsummer Knight's Dream BD/DVD 购入特典 海报·挂画（Amazon）",
+	"work": "p3-movie",
+	"type": "poster-tapestry",
+	"maker": "アニプレックス（発売元）",
+	"seller": "Amazon",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#2 Midsummer Knight's Dream Blu-ray&DVD 発売日 2015年3月11日（水）",
+	"release": "2015-03-11",
+	"note": "#2 Midsummer Knight's Dream の店舗別購入特典。公式ページのファイル名は tokuten_amzon0201.jpg（綴りミス）。アイギスとコロマル（公園のベンチ）。画像ディレクトリには別に tokuten_amazon0201.jpg（理と綾時）も存在するが、ページ本文は amzon0201 を指す。",
+	"source": "https://www.p3m.jp/pkg/pkg02.html",
+	"images": ["/p3-goods/sets/p3m-bd2-bonus-amazon/tokuten-amzon0201.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

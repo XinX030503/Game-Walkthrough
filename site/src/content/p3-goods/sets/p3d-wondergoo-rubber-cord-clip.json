@@ -1,0 +1,23 @@
+{
+	"name": "ラバーコードクリップ(P3D)",
+	"nameZh": "P3D 购入特典 橡胶线夹（WonderGOO）",
+	"work": "p3d",
+	"type": "rubber-strap",
+	"seller": "WonderGOO",
+	"priceNote": "店舗オリジナル特典（『P3D』通常版ご購入者向け、先着）。※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "ラバーコードクリップ（橡胶绕线器；页面未写尺寸）",
+	"release": "2018-05-24",
+	"note": "浅蓝色橡胶线夹，右端为蓝色アイギス头像（金发、耳机），中间印「©ATLUS ©SEGA」。memo：「※WonderGOO限定版にもWonderGOOオリジナル特典(ラバーコードクリップ)が付属します。」——即通常版与店铺限定版都附带。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-wondergoo-rubber-cord-clip/wondergoo-p3d.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3d-wondergoo-rubber-cord-clip/wondergoo-p3d.webp"
+		}
+	]
+}

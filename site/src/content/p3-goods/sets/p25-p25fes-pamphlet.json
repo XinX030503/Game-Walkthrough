@@ -1,0 +1,21 @@
+{
+	"name": "P25th FES 大展覧会 パンフレット",
+	"nameZh": "Persona 25th FES 大展覧会 场刊",
+	"work": "p25",
+	"type": "book-pamphlet",
+	"seller": "P25th FES 大展覧会（会場物販）",
+	"price": 2200,
+	"priceNote": "2,200円(税込)",
+	"releaseNote": "ペルソナ25thフェス（2022年5月28日(土)～）物販",
+	"announced": "2022-05-27",
+	"release": "2022-05-28",
+	"note": "副島成記描き下ろしの P25th メインビジュアル（歴代主人公7人＋モルガナ）のパンフレット。P3 からは主人公が含まれる。",
+	"source": "https://p-ch.jp/news/7624/",
+	"images": ["/p3-goods/sets/p25-p25fes-pamphlet/008.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

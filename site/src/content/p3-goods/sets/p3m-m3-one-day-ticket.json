@@ -1,0 +1,21 @@
+{
+	"name": "第3章公開記念一日乗車券（ポートライナー・六甲ライナー・阪神電車コラボ商品）",
+	"nameZh": "剧场版 #3 公开纪念 一日乘车券（神户新交通・阪神电车联动）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"seller": "劇場物販（梅田ブルク7、TOHOシネマズなんば、シネ・リーブル神戸、T・ジョイ京都、109シネマズ名古屋のみ）",
+	"price": 1340,
+	"priceNote": "価格： 1,340円（税込）／3,000枚限定／※販売は終了",
+	"releaseNote": "第3章公開を記念して発売（商品页未写具体日期）",
+	"spec": "カードサイズ／区間：神戸新交通、ポートアイランド線全線、六甲アイランド線全線、阪神電車全線（神戸高速線を除く。）",
+	"release": "2015-04-04",
+	"note": "券面は第3章ティザービジュアル（結城理とタルタロス）。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-one-day-ticket/goods-movie0318.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

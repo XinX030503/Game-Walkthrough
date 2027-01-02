@@ -1,0 +1,21 @@
+{
+	"name": "設定資料集（#3＆#4）",
+	"nameZh": "剧场版 设定资料集（#3＆#4）",
+	"work": "p3-movie",
+	"type": "book-pamphlet",
+	"seller": "劇場物販",
+	"price": 1800,
+	"priceNote": "価格： 1,800円＋税",
+	"releaseNote": "第4章公開時の劇場物販",
+	"spec": "紙製、A4約29.7×21×1cm／大ボリュームの102ページ。表紙はメタリック仕様（本文1色片面印刷）",
+	"release": "2016-01-23",
+	"note": "表紙は結城理の線画。第3章・第4章のキャラクター、ペルソナ、シャドウ、プロップ、美術設定。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m4-setting-book/goods-movie0414.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

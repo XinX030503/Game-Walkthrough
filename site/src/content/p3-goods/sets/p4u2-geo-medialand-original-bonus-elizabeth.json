@@ -1,0 +1,25 @@
+{
+	"name": "ゲオオリジナル特典 描き下ろしイラストを使用したオリジナル特典（キャラ：エリザベス）",
+	"nameZh": "P4U2 先着购买特典 ゲオ／メディアランド 原创特典 伊丽莎白插画（品目未记载）",
+	"work": "p4u2",
+	"type": "other-goods",
+	"seller": "ゲオ（GEO）／メディアランド",
+	"priceNote": "先着購入特典（ゲオグループ共通）",
+	"releaseNote": "PS3版『ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド』の発売日（公式インフォメーションページ「発売日 ：2014年8月28日」）。各店舗特典は先着購入特典。",
+	"spec": "品目はページに明記されていない（縦長 501x742 の描き下ろしイラストのみ公開）",
+	"release": "2014-08-28",
+	"note": "購入ガイドでは店舗番号 02（GEO）と 03（メディアランド）が別枠で、同じ特典画像 img_click_l02.jpg と同じ説明文を使用しているため 1 条にまとめた。エリザベスは浅金のボブ、青いカチューシャ、黄色い瞳、ベルベットルームの青い制服、手元にカード。品目（タペストリーかポスターか等）は公式に記載がなく、type は null にした。",
+	"source": "https://web.archive.org/web/20150110id_/http://p-atlus.jp/p4u2/shopguide/",
+	"images": [
+		"/p3-goods/sets/p4u2-geo-medialand-original-bonus-elizabeth/shop02.webp",
+		"/p3-goods/sets/p4u2-geo-medialand-original-bonus-elizabeth/text02.webp",
+		"/p3-goods/sets/p4u2-geo-medialand-original-bonus-elizabeth/text03.webp"
+	],
+	"variants": [
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"image": "/p3-goods/sets/p4u2-geo-medialand-original-bonus-elizabeth/shop02.webp"
+		}
+	]
+}

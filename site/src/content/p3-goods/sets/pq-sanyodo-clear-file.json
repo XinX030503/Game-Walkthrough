@@ -1,0 +1,62 @@
+{
+	"name": "A4クリアファイル",
+	"nameZh": "PQ 予約特典 A4 文件夹 2 枚（三洋堂書店）",
+	"work": "pq",
+	"type": "clear-file",
+	"seller": "三洋堂書店",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "A4クリアファイル 2枚（青×黄の渦巻き柄と紫の市松柄）。NOT FOR SALE 三洋堂書店。",
+	"release": "2014-06-05",
+	"note": "图案角色：结城理、埃癸斯、天田乾、真田明彦。两张文件夹图案不同：青×黄旋涡底、紫色市松底（第二张里有 P4 主人公）。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-sanyodo-clear-file/shop19-file1.webp",
+		"/p3-goods/sets/pq-sanyodo-clear-file/shop19-file2.webp",
+		"/p3-goods/sets/pq-sanyodo-clear-file/shop19.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "青×黄 背景",
+			"image": "/p3-goods/sets/pq-sanyodo-clear-file/shop19-file1.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "青×黄 背景",
+			"image": "/p3-goods/sets/pq-sanyodo-clear-file/shop19-file1.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"name": "青×黄 背景",
+			"image": "/p3-goods/sets/pq-sanyodo-clear-file/shop19-file1.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "青×黄 背景",
+			"image": "/p3-goods/sets/pq-sanyodo-clear-file/shop19-file1.webp"
+		},
+		{
+			"id": "makoto-yuki-2",
+			"characters": ["makoto-yuki"],
+			"name": "紫 市松背景",
+			"image": "/p3-goods/sets/pq-sanyodo-clear-file/shop19-file2.webp"
+		},
+		{
+			"id": "aigis-2",
+			"characters": ["aigis"],
+			"name": "紫 市松背景",
+			"image": "/p3-goods/sets/pq-sanyodo-clear-file/shop19-file2.webp"
+		},
+		{
+			"id": "ken-amada-2",
+			"characters": ["ken-amada"],
+			"name": "紫 市松背景",
+			"image": "/p3-goods/sets/pq-sanyodo-clear-file/shop19-file2.webp"
+		}
+	]
+}

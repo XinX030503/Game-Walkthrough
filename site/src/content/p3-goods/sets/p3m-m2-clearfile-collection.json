@@ -1,0 +1,45 @@
+{
+	"name": "クリアファイルコレクション",
+	"nameZh": "剧场版 #2 杂志风清文件夹 随机（全 7 种，筐体专用）",
+	"work": "p3-movie",
+	"type": "clear-file",
+	"seller": "劇場物販（専用筐体）",
+	"price": 300,
+	"priceNote": "価格： 1回 300円",
+	"releaseNote": "第2章公開時の劇場物販（一部劇場の専用筐体にて販売）",
+	"spec": "全7種／一部劇場の専用筐体にて販売／描き下ろしイラストを使用。（表面は共通柄）専用筐体販売 1回につきいずれか1枚",
+	"release": "2014-06-07",
+	"note": "7種（名前記載）：MAKOTO YUKI／YUKARI TAKEBA／JUNPEI IORI／MITSURU KIRIJO／AKIHIKO SANADA／FUKA YAMAGISHI／AEGIS（水色の夏ワンピース）＋集合。表面は共通柄。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m2-clearfile-collection/goods-movie0211.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

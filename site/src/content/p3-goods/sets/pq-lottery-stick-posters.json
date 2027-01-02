@@ -1,0 +1,65 @@
+{
+	"name": "スティックポスター１２枚",
+	"nameZh": "PQ 发售記念抽選会 C賞 スティックポスター",
+	"work": "pq",
+	"type": "poster-tapestry",
+	"seller": "クラブセガ秋葉原 新館（ペルソナＱ 発売記念抽選会）",
+	"priceNote": "発売日 2014年6月5日（木）にクラブセガ秋葉原 新館で開催の「ペルソナＱ 発売記念抽選会」の景品（購入1本につき1回抽選／非売品）。同じ「コロマル＆クマ メタルチャーム」はキャラ傘プレゼントキャンペーン（https://p-ch.jp/news/438/）の賞品B（30名様）でも配布。",
+	"releaseNote": "抽選会の開催日 2014年6月5日（木）",
+	"announced": "2014-05-27",
+	"spec": "スティックポスター。各ポスターに PERSONA Q ロゴと「6/5 ON SALE」、キャラ名の英字表記。画像には上部12枚＋下部12枚の計24種が見えるが、景品は「１２枚」とのみ記載（12種ランダムか別途は不明）。",
+	"release": "2014-06-05",
+	"note": "P3 側は全12人（主人公・ゆかり・順平・美鶴・風花・アイギス・真田・荒垣・天田・コロマル・エリザベス・テオドア）が確認できる。ほか P4 側（主人公・陽介・千枝？・雪子・完二・りせ・直斗・クマ・マーガレット）、PQ の善・怜。",
+	"source": "https://p-ch.jp/news/439/",
+	"images": ["/p3-goods/sets/pq-lottery-stick-posters/n439-3.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
+		},
+		{
+			"id": "theodore",
+			"characters": ["theodore"]
+		}
+	]
+}

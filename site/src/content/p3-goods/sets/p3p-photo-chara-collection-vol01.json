@@ -1,0 +1,65 @@
+{
+	"name": "フォトきゃらコレクション「ペルソナ3 ポータブル」01/フォトきゃら 9個入りBOX",
+	"nameZh": "A3 Photo Chara Collection「P3P」Q 版亚克力小立牌 01 盒装 9 个（全 9 种随机）",
+	"work": "p3p",
+	"type": "acrylic-stand",
+	"maker": "A3(エースリー)",
+	"seller": "あみあみ 楽天市場店",
+	"price": 6882,
+	"priceNote": "页面正文写《在庫切れ》、不显示价格；价格取自页面结构化数据 <meta itemprop=\"price\">（priceCurrency JPY、availability OutOfStock），是否含税页面未注明",
+	"releaseNote": "あみあみ楽天市場店の発売日表記「１９年１２月中旬」",
+	"spec": "【1BOX】9個入り 【サイズ】約70×70mm 【素材】アクリル ／ 全9種よりメーカー規定の比率に従い封入（ランダム）／ JANコード 4589838174405 ／ 登録コード … FCC-P3P-01",
+	"release": "2019-12",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。MFC 索引里有「Persona 3 Portable - Aegis - Acrylic Stand - Persona 3 Portable Photo Chara Collection Vol. 01 - Photo Chara Collection (A3)」（条目 912204，条目页无存档）。读图依据：商品图无角色名，按外形判断——主人公（遮眼蓝黑发、黑外套、红色 × 记号）/ 岳羽ゆかり（橙棕发、粉色上衣）/ 伊織順平（藏青棒球帽、召唤器）/ 桐条美鶴（红色长发）/ 真田明彦（银灰发、红背心）/ 山岸風花（青绿短发 + 发箍）/ アイギス（金发、耳机、红蝴蝶结）/ 天田乾＆コロマル / 荒垣真次郎（黑帽、暗红大衣）；另有 1 个台座（「台座1×…」）。天田乾＆コロマル 是同一种款式（画在同一张商品图的一个零件上）。",
+	"source": "https://item.rakuten.co.jp/amiami/goods-00344515/",
+	"images": [
+		"/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		},
+		{
+			"id": "ken-amada-koromaru",
+			"characters": ["ken-amada", "koromaru"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p3p-photo-chara-collection-vol01/rakuten-amiami-00344515.webp"
+		}
+	]
+}

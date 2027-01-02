@@ -1,0 +1,31 @@
+{
+	"name": "Ｔシャツ＋着せ替えタンブラー",
+	"nameZh": "P3D&P5D 同捆 アニメイト限定版同梱 T 恤＋可换装随行杯（アニメイト）",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"seller": "アニメイト全店/アニメイトオンラインショップ",
+	"priceNote": "店舗オリジナル限定版（店舗専売 SKU）に同梱。※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "Ｔシャツ（黑底；正面蓝红双色舞者剪影，背面白色标题字）＋着せ替えタンブラー（可替换图案套，P3D／P5D 两种）。图注：「※タンブラーは1点のお渡しとなり画像はご使用イメージとなります。」",
+	"release": "2018-05-24",
+	"note": "这是「アニメイト限定版」（「ペルソナダンシング オールスター・トリプルパック」（PS4用『P3D』＋『P5D』＋DL専用『P4D』、希望小売価格 16,880円(税抜)）／PS Vita「ペルソナダンシング デラックス・ツインプラス」（15,780円(税抜)） 的店铺限定 SKU）同捆内容；同时附带店铺特典コットンバッグ(P3D)＋キャンバスフラットポーチ(P5D)（P3D 侧为徽章印花、无角色，见 skipped）。T 恤正面蓝色剪影＝アイギス（上方为 P3D 耳机徽标，长发、舞姿），红色剪影＝P5D 主人公；随行杯 P3D 图案为主人公两姿势，P5D 图案为 Joker 等（非 P3）。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": [
+		"/p3-goods/sets/p3d-animate-limited-tee-tumbler/animate-gentei.webp",
+		"/p3-goods/sets/p3d-animate-limited-tee-tumbler/animate-limited.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "着せ替えタンブラー P3D 图案（深蓝发遮右眼、耳机、黑夹克红「3」）",
+			"image": "/p3-goods/sets/p3d-animate-limited-tee-tumbler/animate-gentei.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "Ｔシャツ正面蓝色剪影（纯色剪影，按 P3D 耳机徽标＋发型／姿势判断）",
+			"image": "/p3-goods/sets/p3d-animate-limited-tee-tumbler/animate-gentei.webp"
+		}
+	]
+}

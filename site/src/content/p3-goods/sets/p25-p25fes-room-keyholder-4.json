@@ -1,0 +1,26 @@
+{
+	"name": "P25th FES ルームキーホルダー(全4種)",
+	"nameZh": "Persona 25th FES 展览 房间钥匙挂件 全4种（P3 款）",
+	"work": "p25",
+	"type": "acrylic-keychain",
+	"seller": "P25th FES 大展覧会（EJアニメホテル 1F 展覧会会場／ダ・ヴィンチストア）",
+	"price": 770,
+	"priceNote": "各770円(税込)",
+	"releaseNote": "ペルソナ25thフェス（2022年5月28日(土)～）物販",
+	"announced": "2022-05-27",
+	"spec": "全4種／ホテルのルームキー型",
+	"release": "2022-05-28",
+	"note": "4種は P1／P3／P4／（もう1種は画像外）。ペルソナ3 版は青い「PERSONA3」の帯に主人公と P3P 女性主人公（ウェイター風の上着）。",
+	"source": "https://p-ch.jp/news/7624/",
+	"images": [
+		"/p3-goods/sets/p25-p25fes-room-keyholder-4/p25fes-roomkey.webp",
+		"/p3-goods/sets/p25-p25fes-room-keyholder-4/image-009.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki-p3p-heroine",
+			"characters": ["makoto-yuki", "p3p-heroine"],
+			"name": "ペルソナ3"
+		}
+	]
+}

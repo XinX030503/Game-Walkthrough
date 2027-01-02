@@ -1,0 +1,41 @@
+{
+	"name": "フォーチュンバッジ ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド",
+	"nameZh": "P4U2 占卜吧唧（メガハウス Q版 16 种随机，附占卜卡）",
+	"work": "p4u2",
+	"type": "badge",
+	"maker": "株式会社メガハウス",
+	"price": 300,
+	"priceNote": "官网写「330円(税込)」；電撃ホビー掲載時は「300円（税抜）」。カンバッジ＋占いシート。ハッピーシートが入っていた人は応募で『オリジナルクリアファイル』がもらえる",
+	"releaseNote": "官网写「2015年1月下旬」",
+	"spec": "カンバッジ＋占いシート／直径：約5.5センチ（電撃ホビー）／全16種（特集ページ・LINEUP図）／1/16の確率でハッピーシート",
+	"release": "2015-01",
+	"note": "图案角色：埃癸斯、桐条美鹤、真田明彦、天田乾、虎狼丸。全 16 种，P4 侧和 P4U2 新角色占大半；P3 侧有アイギス、桐条美鶴、真田明彦（另在两款双人款里出现）、コロマル＆天田乾，还有一款双人款的另一人疑为伊織順平。",
+	"source": "https://www.megahobby.jp/products/item/1497/",
+	"images": [
+		"/p3-goods/sets/p4u2-fortune-badge/03.webp",
+		"/p3-goods/sets/p4u2-fortune-badge/01.webp",
+		"/p3-goods/sets/p4u2-fortune-badge/06.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

@@ -1,0 +1,73 @@
+{
+	"name": "『ペルソナ３』＆『ペルソナ４』GEO限定トレーディング缶バッジ",
+	"nameZh": "P3×P4 GEO 限定 交易吧唧（P3 10 种＋P4 8 种随机）",
+	"work": "p3",
+	"type": "badge",
+	"maker": "フロンティアワークス",
+	"seller": "全国ゲオ各店",
+	"price": 350,
+	"priceNote": "350円（税込）／ブラインド形式／※商品をお取り扱いしていない一部GEO店舗もございます",
+	"releaseNote": "発売日：2015年7月25日",
+	"announced": "2015-07-03",
+	"spec": "『ペルソナ３』10種類＋『ペルソナ４』8種類＝全18種／ブラインド（随机）／品番：FWZ-00880／使用イラストは副島成記によるドラマCDのジャケットイラスト",
+	"release": "2015-07-25",
+	"note": "来源：媒体发布的官方新闻稿（配图是官方宣传图）。吧唧上直接印着角色名：P3 侧 P3 HERO／YUKARI TAKEBA／JUNPEI IORI／AKIHIKO SANADA／MITSURU KIRIJO／FUUKA YAMAGISHI／AIGIS／KEN AMADA／KOROMARU／SHINJIRO ARAGAKI（10 种，特別課外活動部全员）；P4 侧 P4 HERO／YOSUKE HANAMURA／CHIE SATONAKA／YUKIKO AMAGI／KANJI TATSUMI／KUMA／RISE KUJIKAWA／NAOTO SHIROGANE（8 种）。work 记为 p3（P3 半边），另一半是 P4。画面是副岛成记画的角色半身像（吧唧上印着英文名），浅蓝底加红黄斜条。",
+	"source": "https://www.animatetimes.com/news/details.php?id=1435733569",
+	"images": [
+		"/p3-goods/sets/p3-geo-limited-trading-badge/geo-4.webp",
+		"/p3-goods/sets/p3-geo-limited-trading-badge/geo-1.webp",
+		"/p3-goods/sets/p3-geo-limited-trading-badge/geo-7.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "P3 HERO"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "YUKARI TAKEBA"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "JUNPEI IORI"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "AKIHIKO SANADA"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "MITSURU KIRIJO"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"name": "FUUKA YAMAGISHI"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "AIGIS"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"name": "KEN AMADA"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"name": "KOROMARU"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"name": "SHINJIRO ARAGAKI"
+		}
+	]
+}

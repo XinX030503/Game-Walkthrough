@@ -1,0 +1,69 @@
+{
+	"name": "セガコラボカフェ P25th スタンド付きデフォルメアクリルキーホルダー(P3)",
+	"nameZh": "SEGA 联动咖啡 Persona 25th（后期）带支架 Q版亚克力挂件（P3）全12种随机",
+	"work": "p25",
+	"type": "acrylic-keychain",
+	"seller": "セガコラボカフェ（GiGO 秋葉原4号館 5F／セガコラボカフェなんば千日前）",
+	"price": 770,
+	"priceNote": "770円(税込) ※1回のお会計で、おひとり様につき10点までご購入いただけます。※絵柄はお選びいただけません。",
+	"releaseNote": "2022年6月11日(土)発売（後期 第2弾）",
+	"announced": "2022-05-24",
+	"spec": "全12種ランダム／[サイズ]最大約H70mm（キャラクターによりサイズが異なります）",
+	"release": "2022-06-11",
+	"note": "上記デフォルメ缶バッジ(P3)と同じ12キャラ・同じウェイター服のQ版がアクリルキーホルダー（台座付き）になったもの。全12種＝主人公／女性主人公／岳羽ゆかり／伊織順平／真田明彦／桐条美鶴／山岸風花／アイギス／コロマル／天田乾／荒垣真次郎／望月綾時（黄色いマフラーと「PERSONA」カード）。",
+	"source": "https://web.archive.org/web/20220626172905id_/https://tempo.gendagigo.jp/p25th02-cafe2022/akihabara.html",
+	"images": [
+		"/p3-goods/sets/p25-sega-p25th-deforume-acrylic-keyholder-p3/p25sega2-acrylic-p3.webp",
+		"/p3-goods/sets/p25-sega-p25th-deforume-acrylic-keyholder-p3/persona02-main-item-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

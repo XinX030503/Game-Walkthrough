@@ -1,0 +1,38 @@
+{
+	"name": "セガコラボカフェ ペルソナQ2 スクエアホロ缶バッジC（全12種）",
+	"nameZh": "SEGA 联动咖啡 Persona Q2 方形镭射吧唧 C 全12种随机",
+	"work": "persona-cafe",
+	"type": "badge",
+	"seller": "セガコラボカフェ秋葉原 4号館 5F（アイテムショップ）",
+	"price": 500,
+	"priceNote": "500円（税込）※商品はランダムです。絵柄はお選びいただけません。※1回のお会計で、おひとり様につき12点までご購入いただけます。",
+	"releaseNote": "2018年11月3日（土・祝）発売（コラボカフェ期間 2018年10月24日(水)～12月17日(月)）",
+	"announced": "2018-10-24",
+	"spec": "【サイズ】H約52mm×W約52mm／ホロ（ホログラム）／全12種ランダム",
+	"release": "2018-11-03",
+	"note": "映画のフィルム枠風のデザインに PQ 版ちびキャラと英語名・作品名が入った方形缶バッジ。A・B・C の3セット（各12種）。C セットの P3 キャラ：P3 HERO／P3P HEROINE／JUNPEI／SANADA／FUKA。他は CHIE・KANJI（P4）、MORGANA・MAKOTO・AKECHI・JUSTINE&CAROLINE（P5）、DOE（PQ2 オリジナル）。",
+	"source": "https://web.archive.org/web/20181229000000id_/http://sega-collabocafe.com/pq2.html",
+	"images": ["/p3-goods/sets/cafe-pq2-square-holo-canbadge-c/item03.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		}
+	]
+}

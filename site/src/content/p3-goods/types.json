@@ -42,101 +42,129 @@
 		"order": 6
 	},
 	{
+		"id": "acrylic-badge",
+		"name": "亚克力徽章",
+		"nameJa": "アクリルバッジ",
+		"group": "亚克力",
+		"order": 7
+	},
+	{
 		"id": "plush-keychain",
 		"name": "毛绒挂件",
 		"nameJa": "ぬいぐるみキーホルダー",
 		"group": "毛绒",
-		"order": 7
+		"order": 8
 	},
 	{
 		"id": "plush",
 		"name": "毛绒玩偶",
 		"nameJa": "ぬいぐるみ",
 		"group": "毛绒",
-		"order": 8
+		"order": 9
 	},
 	{
 		"id": "figure-scale",
 		"name": "比例·完成品手办",
 		"nameJa": "スケール・完成品フィギュア",
 		"group": "手办·模型",
-		"order": 9
+		"order": 10
 	},
 	{
 		"id": "figure-action",
 		"name": "可动手办",
 		"nameJa": "figma・可動フィギュア",
 		"group": "手办·模型",
-		"order": 10
+		"order": 11
 	},
 	{
 		"id": "figure-nendoroid",
 		"name": "黏土人·人偶",
 		"nameJa": "ねんどろいど・どーる",
 		"group": "手办·模型",
-		"order": 11
+		"order": 12
 	},
 	{
 		"id": "figure-deformed",
 		"name": "Q版手办",
 		"nameJa": "デフォルメフィギュア",
 		"group": "手办·模型",
-		"order": 12
+		"order": 13
 	},
 	{
 		"id": "figure-gacha",
 		"name": "扭蛋·盲盒手办",
 		"nameJa": "カプセルトイ・フィギュア",
 		"group": "手办·模型",
-		"order": 13
+		"order": 14
 	},
 	{
 		"id": "poster-tapestry",
 		"name": "海报·挂画·装饰画",
 		"nameJa": "ポスター・タペストリー・額装画",
 		"group": "纸制品·画作",
-		"order": 14
+		"order": 15
 	},
 	{
 		"id": "clear-file",
 		"name": "文件夹·套装",
 		"nameJa": "クリアファイル・セット",
 		"group": "纸制品·画作",
-		"order": 15
+		"order": 16
 	},
 	{
 		"id": "card-sticker",
 		"name": "卡片·贴纸·杯垫",
 		"nameJa": "カード・ステッカー・コースター",
 		"group": "纸制品·画作",
-		"order": 16
+		"order": 17
+	},
+	{
+		"id": "book-pamphlet",
+		"name": "场刊·设定集",
+		"nameJa": "パンフレット・設定資料集",
+		"group": "纸制品·画作",
+		"order": 18
 	},
 	{
 		"id": "stationery-desk",
 		"name": "文具·桌垫",
 		"nameJa": "ステーショナリー・デスクマット",
 		"group": "文具·日用",
-		"order": 17
+		"order": 19
 	},
 	{
 		"id": "fragrance",
 		"name": "角色香氛",
 		"nameJa": "キャラクターフレグランス",
 		"group": "文具·日用",
-		"order": 18
+		"order": 20
 	},
 	{
 		"id": "apparel-daily",
 		"name": "服饰·包袋·日用",
 		"nameJa": "アパレル・バッグ・雑貨",
 		"group": "文具·日用",
-		"order": 19
+		"order": 21
 	},
 	{
 		"id": "rubber-strap",
 		"name": "橡胶挂件",
 		"nameJa": "ラバーストラップ・キーホルダー",
 		"group": "橡胶",
-		"order": 20
+		"order": 22
+	},
+	{
+		"id": "metal-charm",
+		"name": "金属挂件·金属牌",
+		"nameJa": "メタルチャーム・メタルプレート",
+		"group": "金属",
+		"order": 23
+	},
+	{
+		"id": "other-goods",
+		"name": "其它周边",
+		"nameJa": "その他グッズ",
+		"group": "其它",
+		"order": 24
 	}
 ]

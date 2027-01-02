@@ -1,0 +1,41 @@
+{
+	"name": "ペルソナ3 トレーディング缶バッジ タルタロス劇場ver.",
+	"nameZh": "P3 交易吧唧 塔尔塔罗斯剧场版（四格漫画《タルタロス劇場》题材）",
+	"work": "p3",
+	"type": "badge",
+	"maker": "KADOKAWA",
+	"seller": "Amazon.co.jp（出品者未在页面上显示）",
+	"releaseNote": "发售日未读到：Amazon 三个页面只写「Amazon.co.jp での取り扱い開始日 2020/3/1～3/2」；卡ドスト（g4942330075975，JAN 4942330075975）是排队页没读到，あみあみ（GOODS-00000687，税込2,640円）现行页403且无存档快照",
+	"spec": "サイズ：直径約3.2cm",
+	"note": "来源：正规零售店的商品页存档（官方页已下线）。来源是 Amazon.co.jp 上按角色拆卖的三个商品页（品牌栏 KADOKAWA）：B085C3W3GW 桐条美鶴 単品、B085C46QSM 岳羽ゆかり 単品、B085C3PC5X 伊織順平 単品，尺寸都是直径約3.2cm。商品说明只写『ペルソナ3』の主要キャラクター，没有列阵容；目前只确认这 3 款 + 艾吉斯款，其余未确认。厂商写 KADOKAWA 是照 Amazon 品牌栏抄的；卡ドスト页面 snippet（JAN 4942330075975）商品说明与 Amazon 相同。",
+	"source": "https://www.amazon.co.jp/dp/B085C3W3GW",
+	"images": [
+		"/p3-goods/sets/p3-kadokawa-tartarus-gekijo-badge/junpei-51a4j9imeol.webp",
+		"/p3-goods/sets/p3-kadokawa-tartarus-gekijo-badge/yukari-41pyw5nwsbl.webp",
+		"/p3-goods/sets/p3-kadokawa-tartarus-gekijo-badge/21lztdiud7l.webp"
+	],
+	"variants": [
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "桐条美鶴 単品",
+			"image": "/p3-goods/sets/p3-kadokawa-tartarus-gekijo-badge/21lztdiud7l.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "岳羽ゆかり 単品",
+			"image": "/p3-goods/sets/p3-kadokawa-tartarus-gekijo-badge/yukari-41pyw5nwsbl.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "伊織順平 単品",
+			"image": "/p3-goods/sets/p3-kadokawa-tartarus-gekijo-badge/junpei-51a4j9imeol.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

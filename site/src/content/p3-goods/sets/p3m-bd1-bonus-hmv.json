@@ -1,0 +1,20 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： アニメ・イラスト 複製色紙",
+	"nameZh": "剧场版 #1 Spring of Birth BD/DVD 购入特典 色纸（HMV）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"maker": "アニプレックス（発売元）",
+	"seller": "HMV",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#1 Spring of Birth Blu-ray&DVD 発売日 2014年5月14日（水）",
+	"release": "2014-05-14",
+	"note": "图案角色：埃癸斯。",
+	"source": "https://www.p3m.jp/pkg/pkg01.html",
+	"images": ["/p3-goods/sets/p3m-bd1-bonus-hmv/tokuten-hmv0101.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

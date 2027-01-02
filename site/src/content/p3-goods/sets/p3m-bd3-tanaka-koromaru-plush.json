@@ -1,0 +1,24 @@
+{
+	"name": "時価ネットたなか特別限定版 セット内容： コロマルぬいぐるみ",
+	"nameZh": "剧场版 #3 BD 時価ネットたなか特别限定版 同梱 虎狼丸玩偶",
+	"work": "p3-movie",
+	"type": "plush",
+	"maker": "アニプレックス（発売元）",
+	"seller": "時価ネットたなか",
+	"price": 10000,
+	"priceNote": "●Blu-ray【限定版】 価格 ￥10,000+税 ／ ●DVD【限定版】 価格 ￥9,000+税（セット内容の一部）",
+	"releaseNote": "#3 Falling Down Blu-ray&DVD 発売日 2016年1月20日（水）",
+	"spec": "※画像は制作中のものです。",
+	"release": "2016-01-20",
+	"note": "たなか特別限定版セット内容：スーパーP3シール1枚（たなか社長）／スーパーP3シール1枚（綾時”時価ネットたなか・オリジナルVer.”）／KEY ANIMATION SHEET／月光館学園 修学旅行のしおり／コロマルぬいぐるみ。画像ファイル名は tokuten_aniplex0301.jpg。",
+	"source": "https://www.p3m.jp/pkg/pkg03.html",
+	"images": [
+		"/p3-goods/sets/p3m-bd3-tanaka-koromaru-plush/tokuten-aniplex0301.webp"
+	],
+	"variants": [
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

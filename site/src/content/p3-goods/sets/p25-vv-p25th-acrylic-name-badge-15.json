@@ -1,0 +1,41 @@
+{
+	"name": "アクリルネームバッジ 全15種",
+	"nameZh": "Village Vanguard × Persona 25th 亚克力名牌徽章 全15种随机（P3P 款）",
+	"work": "p25",
+	"type": "pin-badge",
+	"seller": "ヴィレッジヴァンガード（公式通販サイト／一部店舗の受注販売）",
+	"price": 1100,
+	"priceNote": "各¥1,100（税込）※ブラインド販売／受注期間 2022年11月28日（月）16:00～12月18日（日）23：59",
+	"releaseNote": "受注販売開始日（お届け予定 2023年2月上旬～2月中旬）",
+	"announced": "2022-11-28",
+	"spec": "全15種／トレーディング／「あのPOP」デザインのネームバッジ",
+	"release": "2022-11-28",
+	"note": "『ペルソナ３ ポータブル』『ペルソナ４ ザ・ゴールデン』『ペルソナ５ ザ・ロイヤル』の主人公たちがヴィレヴァン店員姿（青いエプロン）になった新規描き下ろしグッズ。15種のうち P3P は4種：主人公・女性主人公・岳羽ゆかり・伊織順平。P4G・P5R は各主人公と一部パーティメンバー。",
+	"source": "https://p-ch.jp/news/9160/",
+	"images": [
+		"/p3-goods/sets/p25-vv-p25th-acrylic-name-badge-15/vv-name-badges-p3.webp",
+		"/p3-goods/sets/p25-vv-p25th-acrylic-name-badge-15/20221122-img02.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "P3P 主人公"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"name": "P3P 女性主人公"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "P3P 岳羽ゆかり"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "P3P 伊織順平"
+		}
+	]
+}

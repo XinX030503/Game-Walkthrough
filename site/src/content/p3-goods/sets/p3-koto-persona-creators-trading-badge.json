@@ -1,0 +1,31 @@
+{
+	"name": "トレーディングバッジコレクション 『ペルソナ』シリーズ クリエイターズver.",
+	"nameZh": "『ペルソナ』シリーズ トレーディングバッジコレクション クリエイターズver.（全 9 种盲盒，寿屋）",
+	"work": "p3",
+	"type": "badge",
+	"maker": "コトブキヤ",
+	"price": 330,
+	"priceNote": "330 円（税込）／300 円（税抜）",
+	"releaseNote": "発売月 2019年6月",
+	"spec": "製品サイズ：直径約57mm／製品仕様：バッジ/クリップ／素材：金属／品番 GY888／ブラインドボックス仕様",
+	"release": "2019-06",
+	"note": "es series×イラストレーターコラボ企画「クリエイターズシリーズ」第二弾（デフォルメはヒョーゴノスケ氏）。ラインナップ全9種＝主人公（ペルソナ３）、アイギス、タナトス、主人公（ペルソナ４）、花村陽介、イザナギ、主人公（ペルソナ５）、明智吾郎、アルセーヌ。作品をまたぐシリーズ商品のため work は p3（P3 側2種＋ペルソナ「タナトス」1種）。コトブキヤ公式サイトの現行ページは Cloudflare のアクセス制限（403）、画像の存档も取得できなかったため、商品画像はあみあみ存档ページ経由で取得した同商品（JAN 4934054009787、1BOX 9個入り 参考価格 2,970円）の製品画像。",
+	"source": "https://web.archive.org/web/20241015135630/https://www.kotobukiya.co.jp/product/detail/p4934054009787/",
+	"images": [
+		"/p3-goods/sets/p3-koto-persona-creators-trading-badge/amiami-283120.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "主人公（ペルソナ３）",
+			"image": "/p3-goods/sets/p3-koto-persona-creators-trading-badge/amiami-283120.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"name": "アイギス",
+			"image": "/p3-goods/sets/p3-koto-persona-creators-trading-badge/amiami-283120.webp"
+		}
+	]
+}

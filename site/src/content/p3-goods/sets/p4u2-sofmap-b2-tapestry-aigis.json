@@ -1,0 +1,25 @@
+{
+	"name": "描き下ろしB2タペストリー（キャラ：アイギス）",
+	"nameZh": "P4U2 先着购买特典 描き下ろしB2挂画 艾吉斯（ソフマップドットコム）",
+	"work": "p4u2",
+	"type": "poster-tapestry",
+	"seller": "ソフマップドットコム（Sofmap.com）",
+	"priceNote": "先着購入特典（通常版・限定版の予約・購入者向け、数に限りあり）",
+	"releaseNote": "PS3版『ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド』の発売日（公式インフォメーションページ「発売日 ：2014年8月28日」）。各店舗特典は先着購入特典。",
+	"spec": "B2タペストリー。公式画像キャプション「※こちらのイラストを使用したB2タペストリーになります。」",
+	"release": "2014-08-28",
+	"note": "購入ガイド店舗番号 01。アイギス単独の描き下ろしイラスト（青空を背景に赤いネクタイ、白と金の機械胴体、ヘッドバンド）。発売は2014年8月28日。",
+	"source": "https://web.archive.org/web/20150110id_/http://p-atlus.jp/p4u2/shopguide/",
+	"images": [
+		"/p3-goods/sets/p4u2-sofmap-b2-tapestry-aigis/shop01.webp",
+		"/p3-goods/sets/p4u2-sofmap-b2-tapestry-aigis/text01.webp",
+		"/p3-goods/sets/p4u2-sofmap-b2-tapestry-aigis/logo01.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p4u2-sofmap-b2-tapestry-aigis/shop01.webp"
+		}
+	]
+}

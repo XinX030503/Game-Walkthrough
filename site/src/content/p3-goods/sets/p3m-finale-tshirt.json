@@ -1,0 +1,22 @@
+{
+	"name": "Tシャツ",
+	"nameZh": "Finale Event 物贩 T恤（结城理与 Messiah・Thanatos・Orpheus）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"maker": "ムービック",
+	"seller": "PERSONA3 THE MOVIE Finale Event 会場物販（クラブeX）",
+	"price": 2500,
+	"priceNote": "■価格：2,500円＋税",
+	"releaseNote": "PERSONA3 THE MOVIE Finale Event 開催日 2016年3月5日（土）（品川ステラボール／物販・展示はクラブeX）",
+	"spec": "[S]約 65× 47.5×43×18.5cm [M]約 68×50×45.5×19.5cm [L]約 71×52.5×48×20.5cm",
+	"release": "2016-03-05",
+	"note": "黒地に MESSIAH／THANATOS／ORPHEUS の文字と、召喚器を構える理の白線画。",
+	"source": "https://www.p3m.jp/special/event.html",
+	"images": ["/p3-goods/sets/p3m-finale-tshirt/goods10.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

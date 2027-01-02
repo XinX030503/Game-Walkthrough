@@ -1,0 +1,33 @@
+{
+	"name": "スポーツタオル",
+	"nameZh": "剧场版 #2 运动毛巾（Q 版集合）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 2000,
+	"priceNote": "価格： 2,000円＋税",
+	"releaseNote": "第2章公開時の劇場物販",
+	"spec": "約34×84cm／綿100％",
+	"release": "2014-06-07",
+	"note": "青1色のちびキャラ柄（夏服版コミュらばと同デザイン10体前後）。白髪＋ヘッドバンドのアイギス、帽子の順平、理、犬（コロマル）を確認。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m2-sports-towel/goods-movie0210.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

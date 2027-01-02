@@ -1,0 +1,48 @@
+{
+	"name": "P25th焼き ノベルティコースター（第5弾 P3）",
+	"nameZh": "GiGO 的鲷鱼烧「P25th焼き」随单杯垫（P3 期）全14种随机",
+	"work": "p25",
+	"type": "card-sticker",
+	"seller": "GiGOのたい焼き秋葉原店",
+	"priceNote": "P25th焼きのご注文ごとにノベルティコースター1枚をランダムでプレゼント（非売品）",
+	"releaseNote": "販売期間 6月11日(土)～6月24日(金) の第5弾（P3）",
+	"announced": "2022-05-24",
+	"spec": "第5弾 全14種／ランダム／※たい焼きの種類はお選びいただけません",
+	"release": "2022-06-11",
+	"note": "たい焼き（プレミアムクリーム／あんこ／カスタード 各500円税込）1個についてくるコースター。等身の P25th 描き下ロシ（青い市松模様に PERSONA3 の文字）。画像で確認できる7種：主人公・女性主人公・岳羽ゆかり・アイギス・コロマル・天田乾・荒垣真次郎。残り7種は画像に写っていない。",
+	"source": "https://p-ch.jp/news/7575/",
+	"images": [
+		"/p3-goods/sets/p25-sega-p25th-taiyaki-coaster-p3/p25sega2-taiyaki-coaster-p3.webp",
+		"/p3-goods/sets/p25-sega-p25th-taiyaki-coaster-p3/main-02.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

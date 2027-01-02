@@ -1,0 +1,46 @@
+{
+	"name": "セガコラボカフェ P25th ミニ色紙",
+	"nameZh": "SEGA 联动咖啡 Persona 25th 迷你色纸 全7种随机（历代主人公）",
+	"work": "p25",
+	"type": "card-sticker",
+	"seller": "セガコラボカフェ（GiGO 秋葉原4号館 5F／セガコラボカフェなんば千日前）",
+	"price": 660,
+	"priceNote": "660円(税込) ※1回のお会計で、おひとり様につき10点までご購入いただけます。※絵柄はお選びいただけません。",
+	"releaseNote": "2022年5月28日(土)発売（後期）",
+	"announced": "2022-05-24",
+	"spec": "全7種ランダム／[サイズ]約W120mm×H135mm",
+	"release": "2022-05-28",
+	"note": "图案角色：结城理、岳羽由加莉、汐见琴音、真田明彦。全 7 种里另两种是 P5 的新岛真和 Joker。",
+	"source": "https://web.archive.org/web/20220626172905id_/https://tempo.gendagigo.jp/p25th02-cafe2022/akihabara.html",
+	"images": [
+		"/p3-goods/sets/p25-sega-p25th-mini-shikishi-7/p25sega2-shikishi-7.webp",
+		"/p3-goods/sets/p25-sega-p25th-mini-shikishi-7/persona02-main-item-01.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "結城理（白衬衫）"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "岳羽ゆかり"
+		},
+		{
+			"id": "makoto-yuki-2",
+			"characters": ["makoto-yuki"],
+			"name": "結城理（侍应装）"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"name": "女性主人公"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "真田明彦"
+		}
+	]
+}

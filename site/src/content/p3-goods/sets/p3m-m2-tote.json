@@ -1,0 +1,29 @@
+{
+	"name": "トートバッグ",
+	"nameZh": "剧场版 #2 托特包（浅蓝 Q 版 S.E.E.S.）",
+	"work": "p3-movie",
+	"type": "apparel-daily",
+	"seller": "劇場物販",
+	"price": 1000,
+	"priceNote": "価格： 1,000円＋税",
+	"releaseNote": "第2章公開時の劇場物販",
+	"spec": "約36×37×11cm、持ち手約2.5×47cm／綿製／ちびキャライラストを使用したデザイン",
+	"release": "2014-06-07",
+	"note": "青1色のちびキャラ柄。白髪＋ヘッドバンドのアイギス、帽子の順平、青髪の理、犬（コロマル）を確認。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m2-tote/goods-movie0208.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

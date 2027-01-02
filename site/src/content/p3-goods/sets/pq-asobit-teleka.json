@@ -1,0 +1,24 @@
+{
+	"name": "テレカ",
+	"nameZh": "PQ 予約特典 テレカ（アソビットシティ）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "アソビットシティ",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "テレカ（横長・紫の背景に同じ二人の薄いシルエット）。©ATLUS ©SEGA",
+	"release": "2014-06-05",
+	"note": "天田乾（P3）と天城雪子（P4）。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-asobit-teleka/shop24.webp",
+		"/p3-goods/sets/pq-asobit-teleka/logo24.webp",
+		"/p3-goods/sets/pq-asobit-teleka/thumb24.webp"
+	],
+	"variants": [
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		}
+	]
+}

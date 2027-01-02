@@ -1,0 +1,36 @@
+{
+	"name": "3DSLLテコレーションステッカー",
+	"nameZh": "PQ 予約特典 3DS LL 装饰贴纸（Neowing）",
+	"work": "pq",
+	"type": "card-sticker",
+	"seller": "Neowing",
+	"priceNote": "各店铺オリジナル予約特典（先着）；购买指南注明：各店舗ともに特典数量には限りがございます。無くなり次第終了／ご予約時に各店舗にて特典の有無を必ずご確認ください",
+	"releaseNote": "特典对应游戏『ペルソナQ シャドウ オブ ザ ラビリンス』的发售日（官网 information 页：◆発売日： 2014年6月5日発売）",
+	"spec": "3DS LL 本体に貼るテコレーションステッカー。※特典にニンテンドー3DSLL本体・専用ソフトは含まれておりません。※画像は貼り付け後のイメージです。実物とはデザインなど若干異なることがございます。",
+	"release": "2014-06-05",
+	"note": "图案角色：埃癸斯、桐条美鹤、天田乾、虎狼丸。贴在 3DS LL 主机上的贴纸，中间是 P4 的クマ。",
+	"source": "https://web.archive.org/web/20140729152542/http://p-atlus.jp/pq/shopguide/",
+	"images": [
+		"/p3-goods/sets/pq-neowing-3dsll-sticker/shop09.webp",
+		"/p3-goods/sets/pq-neowing-3dsll-sticker/logo09.webp",
+		"/p3-goods/sets/pq-neowing-3dsll-sticker/thumb09.webp"
+	],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "WonderGOO 店舗特典 マグカップ（画像のみ・名称はページに記載なし）",
+	"nameZh": "P3 FES 店铺特典 马克杯（WonderGOO）",
+	"work": "p3-fes",
+	"type": "apparel-daily",
+	"seller": "WonderGOO",
+	"priceNote": "※詳細は、各店舗さんへお問い合わせ下さい。",
+	"releaseNote": "官网 shopinfo/info.html 的存档日期 = P3 FES 发售日；商品图上带 P3 FES 标志；页面未写特典名称与发放条件",
+	"announced": "2007-04-19",
+	"release": "2007-04-19",
+	"note": "官方「店舗＆特典情報」页，WonderGOO 名下的特典图片：两只马克杯，一只印圆形 Q 版艾吉斯 + P3 标志，一只印穿校服的艾吉斯线稿。图片 EXIF 日期 2007-04-16。商品名、材质、发放条件页面都没写。",
+	"source": "https://web.archive.org/web/20070419152025/http://p3.atlus.co.jp/shopinfo/info.html",
+	"images": ["/p3-goods/sets/p3fes-wondergoo-mug/wondergoo.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3fes-wondergoo-mug/wondergoo.webp"
+		}
+	]
+}

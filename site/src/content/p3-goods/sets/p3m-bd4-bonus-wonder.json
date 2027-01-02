@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： アニメ・イラスト BIG缶バッジ",
+	"nameZh": "剧场版 #4 Winter of Rebirth BD/DVD 购入特典 吧唧（WonderGOO·新星堂）",
+	"work": "p3-movie",
+	"type": "badge",
+	"maker": "アニプレックス（発売元）",
+	"seller": "ワンダーグー＆新星堂",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#4 Winter of Rebirth Blu-ray&DVD 発売日 2016年8月3日（水）",
+	"release": "2016-08-03",
+	"note": "#4 Winter of Rebirth の店舗別購入特典。理（左）とアイギス（右）のツーショット、上部に P3 ロゴ、下部に PERSONA3 THE MOVIE #4 Winter of Rebirth の弧状文字。",
+	"source": "https://www.p3m.jp/pkg/",
+	"images": ["/p3-goods/sets/p3m-bd4-bonus-wonder/tokuten-wonder0401.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

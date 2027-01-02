@@ -1,0 +1,24 @@
+{
+	"name": "Blu-ray・DVD（限定版）購入特典： アニメ・イラスト 複製色紙",
+	"nameZh": "剧场版 #2 Midsummer Knight's Dream BD/DVD 购入特典 色纸（HMV）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"maker": "アニプレックス（発売元）",
+	"seller": "HMV",
+	"priceNote": "Blu-ray・DVD（限定版）購入特典",
+	"releaseNote": "#2 Midsummer Knight's Dream Blu-ray&DVD 発売日 2015年3月11日（水）",
+	"release": "2015-03-11",
+	"note": "#2 Midsummer Knight's Dream の店舗別購入特典。白ワンピのアイギスと座る理。",
+	"source": "https://www.p3m.jp/pkg/pkg02.html",
+	"images": ["/p3-goods/sets/p3m-bd2-bonus-hmv/tokuten-hmv0201.webp"],
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

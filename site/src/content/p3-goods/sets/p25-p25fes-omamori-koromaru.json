@@ -1,0 +1,22 @@
+{
+	"name": "P25th FES 大展覧会 長鳴神社お守り",
+	"nameZh": "Persona 25th FES 展览 长鸣神社护身符（虎狼丸）",
+	"work": "p25",
+	"type": "other-goods",
+	"seller": "P25th FES 大展覧会（会場物販）",
+	"price": 1100,
+	"priceNote": "1,100円(税込)",
+	"releaseNote": "ペルソナ25thフェス（2022年5月28日(土)～）物販",
+	"announced": "2022-05-27",
+	"spec": "お守り／水色の鈴・紐",
+	"release": "2022-05-28",
+	"note": "白い犬（コロマル、赤いマフラー）と「長鳴神社」の文字が入ったお守り。",
+	"source": "https://p-ch.jp/news/7624/",
+	"images": ["/p3-goods/sets/p25-p25fes-omamori-koromaru/006.webp"],
+	"variants": [
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

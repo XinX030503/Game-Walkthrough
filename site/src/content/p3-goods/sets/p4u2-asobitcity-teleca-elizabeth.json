@@ -1,0 +1,25 @@
+{
+	"name": "テレカ（キャラ：エリザベス）",
+	"nameZh": "P4U2 先着购买特典 电话卡 伊丽莎白（アソビットシティ）",
+	"work": "p4u2",
+	"type": "card-sticker",
+	"seller": "アソビットシティ",
+	"priceNote": "先着購入特典",
+	"releaseNote": "PS3版『ペルソナ4 ジ・アルティマックス ウルトラスープレックスホールド』の発売日（公式インフォメーションページ「発売日 ：2014年8月28日」）。各店舗特典は先着購入特典。",
+	"spec": "テレカ（テレホンカード）。額面・尺寸は記載なし。",
+	"release": "2014-08-28",
+	"note": "購入ガイド店舗番号 28。特典大図 img_click_l28.jpg は未収録。サムネイルは黄・赤の背景に青い制服のエリザベス。",
+	"source": "https://web.archive.org/web/20150110id_/http://p-atlus.jp/p4u2/shopguide/",
+	"images": [
+		"/p3-goods/sets/p4u2-asobitcity-teleca-elizabeth/text28.webp",
+		"/p3-goods/sets/p4u2-asobitcity-teleca-elizabeth/logo28.webp",
+		"/p3-goods/sets/p4u2-asobitcity-teleca-elizabeth/thumb28.webp"
+	],
+	"variants": [
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"image": "/p3-goods/sets/p4u2-asobitcity-teleca-elizabeth/thumb28.webp"
+		}
+	]
+}

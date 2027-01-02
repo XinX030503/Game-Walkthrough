@@ -1,0 +1,25 @@
+{
+	"name": "メタルポストカードコレクション",
+	"nameZh": "剧场版 金属明信片 随机（第1・2章 前卖券特典图・主视觉，共 19 款）",
+	"work": "p3-movie",
+	"type": "card-sticker",
+	"seller": "劇場物販",
+	"price": 1500,
+	"priceNote": "価格： 1,500円＋税",
+	"releaseNote": "第3章公開時の劇場物販",
+	"spec": "紙、PET、PP製、約10×14.8×0.8cm／第1章、第2章の前売券特典イラストやキービジュアル、合計：19柄",
+	"release": "2015-04-04",
+	"note": "画像には第1章KV（理＋オルフェウス）、第2章KV（赤いアイギスの肖像と理たち）、タルタロス等。19柄の内訳は非公開。",
+	"source": "https://www.p3m.jp/goods/",
+	"images": ["/p3-goods/sets/p3m-m3-metal-postcard/goods-movie0314.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

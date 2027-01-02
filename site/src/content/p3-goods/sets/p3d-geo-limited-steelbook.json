@@ -1,0 +1,22 @@
+{
+	"name": "スチールブック",
+	"nameZh": "P3D&P5D 同捆限定版 GEO 店铺特典 钢制书盒",
+	"work": "p3d",
+	"type": "other-goods",
+	"seller": "GEO",
+	"priceNote": "「P3D」と「P5D」が一緒になった限定版（トリプルパック／ツインプラス）ご購入者向け。memo：「※P3D通常版とP5D通常版オリジナル特典が両方付きます。」※各店舗ともに特典数量には限りがございます。無くなり次第終了ですので、お早めにご予約ください。／※特典内容・デザインは予告なく変更する場合がございます。",
+	"releaseNote": "特典随游戏『ペルソナ3 ダンシング・ムーンナイト』（PS4／PS Vita）发售日 2018-05-24 发放；页面写法「2018年5月24日(木)同時発売」（p-ch.jp/news/866/）",
+	"spec": "スチールブック（双碟钢制书盒，书脊「PERSONA DANCING／PERSONA5 DANCING STAR NIGHT／PERSONA3 DANCING MOON NIGHT」）",
+	"release": "2018-05-24",
+	"note": "GEO 的 P3D 通常版为「オリジナル特典無し」，特典只在限定版（「ペルソナダンシング オールスター・トリプルパック」（PS4用『P3D』＋『P5D』＋DL専用『P4D』、希望小売価格 16,880円(税抜)）／PS Vita「ペルソナダンシング デラックス・ツインプラス」（15,780円(税抜)））：memo「※ゲオオリジナル特典は限定版のみの特典となります。」。书盒封面＝P3D 面：主人公大图＋周围小型 P3D 角色；P5D 面：Joker＋P5 角色（非 P3）。",
+	"source": "https://web.archive.org/web/20181218/http://persona-dance.jp/shopguide?package=p3d",
+	"images": ["/p3-goods/sets/p3d-geo-limited-steelbook/geo-limited.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "P3D 面封面大图（深蓝发遮右眼、耳机、蓝夹克）",
+			"image": "/p3-goods/sets/p3d-geo-limited-steelbook/geo-limited.webp"
+		}
+	]
+}

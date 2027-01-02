@@ -1,0 +1,76 @@
+{
+	"name": "アクリルスタンド（スタンド）全12種（ブラインド） PERSONA 25th ANNIVERSARY GrafArt『ペルソナ3 ポータブル』",
+	"nameZh": "Persona 25 周年 GrafArt「P3P」Q 版亚克力立牌 盲盒全 12 种",
+	"work": "p25",
+	"type": "acrylic-stand",
+	"maker": "株式会社A3（GrafArt. Produced by A3）",
+	"seller": "eeo Store（イーオストア）／全国のアニメショップ",
+	"price": 880,
+	"priceNote": "アクリルスタンド（スタンド）単品：880円（税込） コンプリートBOX：9,680円（税込）",
+	"releaseNote": "eeo Media 2022-02-22 文章掲載時点已在售（页面未写具体发售日）",
+	"announced": "2022-02-22",
+	"spec": "アクリルスタンド（スタンド）全12種（ブラインド）；BOX 9,680 円 = 880×11，第 12 种应为隐藏款（图中用「-」表示）",
+	"release": "2022-02",
+	"note": "与 p25-grafart-p3p-can-badge 同一张商品图、同一阵容（立牌全身图：主人公黑外套+颈挂耳机；女性主人公黑外套+黑短裤；伊織順平戴帽；真田明彦橙色背心；アイギス金色头发+耳机+召唤器；コロマル白色小狗；天田乾；荒垣真次郎针织帽）。",
+	"source": "https://eeo.today/media/2022/02/22/32427/",
+	"images": [
+		"/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p25-graffart-p3p-acrylic-stand/media-202202-2-9-37.webp"
+		}
+	]
+}
