@@ -1,0 +1,75 @@
+---
+import { Icon } from "astro-icon/components";
+import { getCatalog, getFacetUrl } from "@/utils/p3-goods-utils";
+import { url } from "@/utils/url-utils";
+
+const catalog = await getCatalog();
+const totalSets = catalog.sets.length;
+const totalVariants = catalog.variants.length;
+const totalWorks = catalog.works.length;
+
+const quickLinks = [
+	{ label: "P3 原版", href: getFacetUrl("works", "p3") },
+	{ label: "P3 FES", href: getFacetUrl("works", "p3-fes") },
+	{ label: "P3P", href: getFacetUrl("works", "p3p") },
+	{ label: "P3R", href: getFacetUrl("works", "p3r") },
+	{ label: "梅蒂斯", href: getFacetUrl("characters", "metis") },
+];
+---
+
+<section
+	class="card-base rounded-(--radius-large) mb-4 p-5 md:p-6 onload-animation border border-(--primary)/25 bg-(--card-bg) relative overflow-hidden"
+	aria-label="P3 谷子图鉴专区置顶入口"
+>
+	<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+		<div class="space-y-2 min-w-0">
+			<div class="flex flex-wrap items-center gap-2">
+				<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-bold bg-(--primary)/15 text-(--primary)">
+					<Icon name="material-symbols:push-pin" class="text-sm" />
+					置顶专题 · 独立频道
+				</span>
+				{totalVariants > 0 && (
+					<span class="text-xs text-black/55 dark:text-white/55 font-medium">
+						已收录 {totalSets} 个套系 · {totalVariants} 个款式 · 覆盖 {totalWorks} 部作品
+					</span>
+				)}
+			</div>
+
+			<h2 class="text-xl md:text-2xl font-bold text-black/90 dark:text-white/95 leading-snug">
+				<a
+					href={url("/p3-goods/")}
+					class="hover:text-(--primary) transition-colors"
+				>
+					P3 谷子图鉴专区
+				</a>
+			</h2>
+
+			<p class="text-sm text-black/65 dark:text-white/65 leading-relaxed">
+				独立于博客游戏攻略专栏之外，专门收录《女神异闻录3》主角团（S.E.E.S.）与梅蒂斯的历代实体周边与手办：覆盖 P3 原版、P3 FES、P3P、P3 剧场版、P3D 与 P3R 全系列，支持按角色、作品、套系、类型多维筛选与本地收集进度记录。
+			</p>
+
+			<div class="flex flex-wrap items-center gap-2 pt-1">
+				<span class="text-xs font-semibold text-black/50 dark:text-white/50">快捷直达：</span>
+				{quickLinks.map((item) => (
+					<a
+						href={item.href}
+						class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-black/5 dark:bg-white/10 text-black/80 dark:text-white/85 hover:bg-(--primary)/15 hover:text-(--primary) transition-colors"
+					>
+						<span>{item.label}</span>
+					</a>
+				))}
+			</div>
+		</div>
+
+		<div class="flex md:flex-col items-stretch gap-2 shrink-0">
+			<a
+				href={url("/p3-goods/")}
+				class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm bg-(--primary) text-white hover:brightness-110 active:scale-95 transition-all whitespace-nowrap shadow-sm"
+			>
+				<Icon name="material-symbols:interests" class="text-base" />
+				<span>进入谷子图鉴</span>
+				<Icon name="material-symbols:arrow-forward-rounded" class="text-base opacity-90" />
+			</a>
+		</div>
+	</div>
+</section>

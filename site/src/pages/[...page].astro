@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from "astro";
 import Pagination from "@/components/common/Pagination.astro";
 import PinnedBonusBanner from "@/components/layout/PinnedBonusBanner.astro";
+import PinnedP3GoodsBanner from "@/components/layout/PinnedP3GoodsBanner.astro";
 import PostPage from "@/components/layout/PostPage.astro";
 import { siteConfig } from "@/config";
 import I18nKey from "@/i18n/i18nKey";
@@ -30,6 +31,7 @@ const heading =
 
 <MainGridLayout heading={heading}>
   {page.currentPage === 1 && <PinnedBonusBanner />}
+  {page.currentPage === 1 && siteConfig.pages.p3Goods && <PinnedP3GoodsBanner />}
   <PostPage page={page} />
   {
     page.total > page.size && (

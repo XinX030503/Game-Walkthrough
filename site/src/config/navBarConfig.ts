@@ -30,7 +30,6 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 
 			// 标签
 			LinkPresets.Tags,
-			LinkPresets.P3Goods,
 		],
 	});
 
@@ -62,6 +61,9 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		external: true,
 		icon: "material-symbols:shopping-bag",
 	});
+
+	// P3 谷子图鉴（独立专题频道，与店铺特典专栏同级）
+	links.push(LinkPresets.P3Goods);
 
 	// 关于
 	links.push(LinkPresets.About);
