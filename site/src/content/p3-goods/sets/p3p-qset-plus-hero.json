@@ -1,0 +1,23 @@
+{
+	"name": "Qset+ P3P主人公",
+	"nameZh": "Qset+ P3P 主人公 Q版场景手办",
+	"work": "p3p",
+	"type": "figure-deformed",
+	"maker": "グッドスマイルアーツ上海",
+	"seller": "グッドスマイルカンパニー",
+	"price": 2500,
+	"release": "2024-10",
+	"announced": "2024-04-26",
+	"source": "https://p-ch.jp/news/14379/",
+	"images": [
+		"/p3-goods/sets/p3p-qset-plus-hero/product.webp",
+		"/p3-goods/sets/p3p-qset-plus-hero/angle.webp"
+	],
+	"spec": "プラスチック製 塗装済みフィギュア・ノンスケール・専用台座付属／全高：約80mm／原型：mayoyo",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "ねんどろいど アイギス2.0",
+	"nameZh": "黏土人 埃癸斯 2.0（P3R）",
+	"work": "p3r",
+	"type": "figure-nendoroid",
+	"maker": "グッドスマイルカンパニー",
+	"price": 6800,
+	"release": "2026-05",
+	"announced": "2025-10-23",
+	"source": "https://p-ch.jp/news/21011/",
+	"images": ["/p3-goods/sets/p3r-nendoroid-aigis-2/product.webp"],
+	"spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属／全高：約100mm",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

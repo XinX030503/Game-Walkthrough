@@ -1,0 +1,52 @@
+{
+	"name": "ペルソナシリーズ ウエハース2 ～P3R＆P4G&P5R～",
+	"nameZh": "女神异闻录系列威化食玩卡 2（含 Episode Aigis 梅蒂斯卡）",
+	"work": "p3r",
+	"type": "card-sticker",
+	"maker": "株式会社バンダイ",
+	"jan": "4570117924026",
+	"price": 165,
+	"release": "2025-09-08",
+	"announced": "2025-09-08",
+	"source": "https://p-ch.jp/news/20080/",
+	"images": ["/p3-goods/sets/p3r-wafer-2/lineup.webp"],
+	"spec": "メタリックプラカード1枚（約83×56mm）＋ウエハース／全30種（P3R 10種）",
+	"note": "P3R 全 10 种含史特雷加、伊丽莎白及隐藏款，此处收录主角团与梅蒂斯相关 7 款。",
+	"variants": [
+		{
+			"id": "hero-aigis",
+			"characters": ["makoto-yuki", "aigis"],
+			"name": "结城理 × 埃癸斯"
+		},
+		{
+			"id": "yukari-junpei-fuuka",
+			"characters": ["yukari-takeba", "junpei-iori", "fuuka-yamagishi"],
+			"name": "由加莉 × 顺平 × 风花"
+		},
+		{
+			"id": "akihiko-mitsuru-shinjiro",
+			"characters": ["akihiko-sanada", "mitsuru-kirijo", "shinjiro-aragaki"],
+			"name": "真田 × 美鹤 × 荒垣"
+		},
+		{
+			"id": "ken-koromaru",
+			"characters": ["ken-amada", "koromaru"],
+			"name": "天田乾 × 虎狼丸"
+		},
+		{
+			"id": "ea-hero-aigis",
+			"characters": ["makoto-yuki", "aigis"],
+			"name": "视觉卡 · Episode Aigis（理 × 埃癸斯）"
+		},
+		{
+			"id": "ea-aigis-metis",
+			"characters": ["aigis", "metis"],
+			"name": "视觉卡 · Episode Aigis（埃癸斯 × 梅蒂斯）"
+		},
+		{
+			"id": "sp-hero",
+			"characters": ["makoto-yuki"],
+			"name": "SP 银箔卡 · 结城理"
+		}
+	]
+}

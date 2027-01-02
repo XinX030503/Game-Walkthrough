@@ -1,0 +1,19 @@
+{
+	"name": "フェリシモ×『P3R』ビッグシルエットTシャツ",
+	"nameZh": "Felissimo 联动 结城理宽松版 T 恤",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "株式会社フェリシモ",
+	"seller": "フェリシモWEB（予約受注生産）",
+	"price": 4400,
+	"announced": "2024-06-12",
+	"source": "https://p-ch.jp/news/14599/",
+	"images": ["/p3-goods/sets/p3r-felissimo-big-tshirt/product.webp"],
+	"spec": "綿100%／サイズ：S・M・L・LL",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

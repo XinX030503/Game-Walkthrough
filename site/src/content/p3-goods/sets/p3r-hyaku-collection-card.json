@@ -1,0 +1,56 @@
+{
+	"name": "コレクションカード P3R 全20種",
+	"nameZh": "P3R 收藏卡 全 20 种（百元店）",
+	"work": "p3r",
+	"type": "card-sticker",
+	"seller": "全国の100円ショップ（ダイソー・Seria・キャンドゥ）",
+	"price": 110,
+	"priceNote": "各110円（税込）",
+	"announced": "2024-08-07",
+	"source": "https://p-ch.jp/news/15087/",
+	"images": ["/p3-goods/sets/p3r-hyaku-collection-card/lineup.webp"],
+	"spec": "約63×89mm／全20種（主人公箔押し柄あり）／ブラインド販売",
+	"note": "全 20 种含 SEES 角色卡（战斗/状态栏）及腕章柄，此处按主角团 10 人建档。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

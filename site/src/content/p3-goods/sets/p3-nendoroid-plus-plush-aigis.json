@@ -1,0 +1,20 @@
+{
+	"name": "ねんどろいどぷらすぬいぐるみシリーズ18 ペルソナ3 アイギス",
+	"nameZh": "黏土人+ 毛绒系列18 P3 埃癸斯（Gift）",
+	"work": "p3",
+	"type": "plush",
+	"maker": "Gift",
+	"seller": "グッドスマイルカンパニー",
+	"price": 3850,
+	"priceNote": "3,850円（税込）",
+	"release": "2010-12",
+	"source": "https://www.goodsmile.info/ja/product/2976/",
+	"images": ["/p3-goods/sets/p3-nendoroid-plus-plush-aigis/product.webp"],
+	"spec": "ぬいぐるみ・ノンスケール・全高：約25cm（手足可動）",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

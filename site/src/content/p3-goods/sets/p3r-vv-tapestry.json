@@ -1,0 +1,32 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード タペストリー",
+	"nameZh": "VV 联动新绘 B2 挂画（SEES 全员）",
+	"work": "p3r",
+	"type": "poster-tapestry",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア・店頭",
+	"price": 5500,
+	"release": "2024-11",
+	"announced": "2024-09-13",
+	"source": "https://p-ch.jp/news/15583/",
+	"images": ["/p3-goods/sets/p3r-vv-tapestry/product.webp"],
+	"spec": "B2サイズ／ポリエステル他",
+	"variants": [
+		{
+			"id": "sees",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "SEES 全员集合"
+		}
+	]
+}

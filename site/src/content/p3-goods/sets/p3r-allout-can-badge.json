@@ -1,0 +1,54 @@
+{
+	"name": "P3R 総攻撃ラストカットイン 缶バッジ",
+	"nameZh": "P3R 总攻击终结特写方形吧唧（全 9 种）",
+	"work": "p3r",
+	"type": "badge",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995907291",
+	"price": 440,
+	"priceNote": "単品440円（税込）／BOX 3,960円（税込）",
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": ["/p3-goods/sets/p3r-allout-can-badge/lineup.webp"],
+	"spec": "W80×H53mm／紙・ブリキ・PET／全9種（1BOX 9パック入り）／日本製",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

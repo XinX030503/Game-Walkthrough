@@ -1,0 +1,24 @@
+{
+	"name": "ペルソナ３ アイギス 1/1スケール胸像フィギュア",
+	"nameZh": "P3 埃癸斯 1/1 等身胸像手办（F:NEX）",
+	"work": "p3",
+	"type": "figure-scale",
+	"maker": "フリュー株式会社",
+	"seller": "FURYU HOBBY MALL（完全受注生産）",
+	"price": 660000,
+	"priceNote": "660,000円（税込）",
+	"release": "2025-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13583/",
+	"images": [
+		"/p3-goods/sets/p3-fnex-aigis-bust/product.webp",
+		"/p3-goods/sets/p3-fnex-aigis-bust/detail.webp"
+	],
+	"spec": "1/1スケール塗装済み完成品／全高：約90cm／原型・彩色：ロイスエンタテインメント",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

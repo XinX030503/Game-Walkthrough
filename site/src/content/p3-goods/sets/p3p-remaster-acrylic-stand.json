@@ -1,0 +1,23 @@
+{
+	"name": "ペルソナ３/４/５ 発売記念ビジュアル アクリルスタンド",
+	"nameZh": "P3P/P4G/P5R 重制版发售纪念立牌",
+	"work": "p3p",
+	"type": "acrylic-stand",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995905907",
+	"price": 1760,
+	"release": "2023-04",
+	"announced": "2023-01-17",
+	"source": "https://p-ch.jp/news/9606/",
+	"images": ["/p3-goods/sets/p3p-remaster-acrylic-stand/product.webp"],
+	"spec": "サイズ：W110×H140mm",
+	"note": "三作重制纪念联动主视觉，绘有 P3P 主人公（结城理）与 P4G/P5R 主人公。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "三作主人公联动视觉"
+		}
+	]
+}

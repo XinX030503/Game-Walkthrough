@@ -1,72 +1,72 @@
 [
-  {
-    "id": "p3",
-    "name": "女神异闻录3",
-    "nameJa": "ペルソナ3",
-    "short": "P3",
-    "kind": "game",
-    "date": "2006-07-13",
-    "bangumi": 1534,
-    "order": 1
-  },
-  {
-    "id": "p3-fes",
-    "name": "女神异闻录3 FES",
-    "nameJa": "ペルソナ3 フェス",
-    "short": "P3FES",
-    "kind": "game",
-    "date": "2007-04-19",
-    "parent": "p3",
-    "order": 2
-  },
-  {
-    "id": "p3p",
-    "name": "女神异闻录3 携带版",
-    "nameJa": "ペルソナ3 ポータブル",
-    "short": "P3P",
-    "kind": "game",
-    "date": "2009-11-01",
-    "bangumi": 3230,
-    "order": 3
-  },
-  {
-    "id": "p3-movie",
-    "name": "女神异闻录3 剧场版",
-    "nameJa": "ペルソナ3 ザ・ムービー",
-    "short": "P3M",
-    "kind": "anime",
-    "date": "2013-11-23",
-    "order": 4
-  },
-  {
-    "id": "p3d",
-    "name": "女神异闻录3 月夜热舞",
-    "nameJa": "ペルソナ3 ダンシング・ムーンナイト",
-    "short": "P3D",
-    "kind": "game",
-    "date": "2018-05-24",
-    "bangumi": 221306,
-    "order": 5
-  },
-  {
-    "id": "p3r",
-    "name": "女神异闻录3 Reload",
-    "nameJa": "ペルソナ3 リロード",
-    "short": "P3R",
-    "kind": "game",
-    "date": "2024-02-02",
-    "bangumi": 440141,
-    "order": 6
-  },
-  {
-    "id": "p3r-ea",
-    "name": "女神异闻录3 Reload: Episode Aigis",
-    "nameJa": "ペルソナ3 リロード: Episode Aigis",
-    "short": "P3R EA",
-    "kind": "game",
-    "date": "2024-09-10",
-    "parent": "p3r",
-    "bangumi": 484720,
-    "order": 7
-  }
+	{
+		"id": "p3",
+		"name": "女神异闻录3",
+		"nameJa": "ペルソナ3",
+		"short": "P3",
+		"kind": "game",
+		"date": "2006-07-13",
+		"bangumi": 1534,
+		"order": 1
+	},
+	{
+		"id": "p3-fes",
+		"name": "女神异闻录3 FES",
+		"nameJa": "ペルソナ3 フェス",
+		"short": "P3FES",
+		"kind": "game",
+		"date": "2007-04-19",
+		"parent": "p3",
+		"order": 2
+	},
+	{
+		"id": "p3p",
+		"name": "女神异闻录3 携带版",
+		"nameJa": "ペルソナ3 ポータブル",
+		"short": "P3P",
+		"kind": "game",
+		"date": "2009-11-01",
+		"bangumi": 3230,
+		"order": 3
+	},
+	{
+		"id": "p3-movie",
+		"name": "女神异闻录3 剧场版",
+		"nameJa": "ペルソナ3 ザ・ムービー",
+		"short": "P3M",
+		"kind": "anime",
+		"date": "2013-11-23",
+		"order": 4
+	},
+	{
+		"id": "p3d",
+		"name": "女神异闻录3 月夜热舞",
+		"nameJa": "ペルソナ3 ダンシング・ムーンナイト",
+		"short": "P3D",
+		"kind": "game",
+		"date": "2018-05-24",
+		"bangumi": 221306,
+		"order": 5
+	},
+	{
+		"id": "p3r",
+		"name": "女神异闻录3 Reload",
+		"nameJa": "ペルソナ3 リロード",
+		"short": "P3R",
+		"kind": "game",
+		"date": "2024-02-02",
+		"bangumi": 440141,
+		"order": 6
+	},
+	{
+		"id": "p3r-ea",
+		"name": "女神异闻录3 Reload: Episode Aigis",
+		"nameJa": "ペルソナ3 リロード: Episode Aigis",
+		"short": "P3R EA",
+		"kind": "game",
+		"date": "2024-09-10",
+		"parent": "p3r",
+		"bangumi": 484720,
+		"order": 7
+	}
 ]

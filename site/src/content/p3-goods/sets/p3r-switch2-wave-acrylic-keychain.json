@@ -1,0 +1,21 @@
+{
+	"name": "P3R 波型アクリルキーホルダー",
+	"nameZh": "P3R 水波纹亚克力钥匙扣（Switch 2 纪念）",
+	"work": "p3r",
+	"type": "acrylic-keychain",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995908878",
+	"price": 1210,
+	"release": "2026-01",
+	"announced": "2025-10-23",
+	"source": "https://p-ch.jp/news/20898/",
+	"images": ["/p3-goods/sets/p3r-switch2-wave-acrylic-keychain/product.webp"],
+	"spec": "本体：約W70×H70mm／チャーム：約W21×H27mm／PMMA・亜鉛合金",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

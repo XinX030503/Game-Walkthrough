@@ -1,0 +1,52 @@
+{
+	"name": "ペルソナ３ トレーディング Ani-Art アクリルスタンド",
+	"nameZh": "P3 Ani-Art 盲盒亚克力立牌（AMNIBUS）",
+	"work": "p3",
+	"type": "acrylic-stand",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 880,
+	"priceNote": "単品880円（税込）／BOX 8,800円（税込）",
+	"source": "https://amnibus.com/products/detail/6261",
+	"images": ["/p3-goods/sets/p3-amnibus-aniart-acrylic-stand/lineup.webp"],
+	"spec": "全10種／ブラインド販売",
+	"note": "原套系共 10 种（含望月绫时），本图鉴仅收录主角团 9 名成员。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

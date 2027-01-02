@@ -1,0 +1,50 @@
+{
+	"name": "ペルソナ３ Ani-Art クリアファイル",
+	"nameZh": "P3 Ani-Art A4 文件夹（AMNIBUS）",
+	"work": "p3",
+	"type": "clear-file",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"source": "https://amnibus.com/products/detail/11678",
+	"images": ["/p3-goods/sets/p3-amnibus-aniart-clearfile/hero.webp"],
+	"note": "AMNIBUS 按角色分售的 Ani-Art 文件夹（共 10 种含望月绫时，此处收录主角团 9 人；首图为结城理款）。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

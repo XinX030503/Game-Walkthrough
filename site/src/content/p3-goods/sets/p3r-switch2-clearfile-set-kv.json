@@ -1,0 +1,21 @@
+{
+	"name": "P3R クリアファイル＆ポストカード＆缶バッジセット（KV）",
+	"nameZh": "P3R Switch 2 发售纪念文件夹＆明信片＆吧唧套装（KV）",
+	"work": "p3r",
+	"type": "clear-file",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995908854",
+	"price": 1210,
+	"release": "2026-01",
+	"announced": "2025-10-23",
+	"source": "https://p-ch.jp/news/20898/",
+	"images": ["/p3-goods/sets/p3r-switch2-clearfile-set-kv/product.webp"],
+	"spec": "クリアファイル：A4／缶バッジ：70×44mm／ポストカード：100×148mm／日本製",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ペルソナ3フェス メティス 1/7スケールフィギュア",
+	"nameZh": "P3 FES 梅蒂斯 1/7 比例手办（OrchidSeed）",
+	"work": "p3-fes",
+	"type": "figure-scale",
+	"maker": "オーキッドシード",
+	"priceNote": "6,476円（税抜）",
+	"source": "https://www.orchidseed.co.jp/contents/31methis/",
+	"images": ["/p3-goods/sets/p3fes-orchidseed-metis-scale/product.webp"],
+	"spec": "1/7スケール PVC製塗装済み完成品／全高：約22cm／原型製作：石長櫻子（植物少女園）",
+	"variants": [
+		{
+			"id": "metis",
+			"characters": ["metis"]
+		}
+	]
+}

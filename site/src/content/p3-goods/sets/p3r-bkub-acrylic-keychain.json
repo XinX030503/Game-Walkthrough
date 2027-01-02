@@ -1,0 +1,54 @@
+{
+	"name": "ペルソナ３ リロード 主人公×ぶくぶ おおきめアクリルキーホルダー",
+	"nameZh": "大川ぶくぶ联动 P3R 主人公大号亚克力钥匙扣（全 8 种）",
+	"work": "p3r",
+	"type": "acrylic-keychain",
+	"price": 880,
+	"release": "2025-03-21",
+	"announced": "2025-03-19",
+	"source": "https://p-ch.jp/news/18395/",
+	"images": ["/p3-goods/sets/p3r-bkub-acrylic-keychain/lineup.webp"],
+	"spec": "全8種",
+	"variants": [
+		{
+			"id": "hero",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（通常）"
+		},
+		{
+			"id": "music",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（音乐）"
+		},
+		{
+			"id": "courage-1",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（勇气 Lv.1）"
+		},
+		{
+			"id": "courage-6",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（勇气 Lv.6）"
+		},
+		{
+			"id": "academics-1",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（学力 Lv.1）"
+		},
+		{
+			"id": "academics-6",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（学力 Lv.6）"
+		},
+		{
+			"id": "charm-1",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（魅力 Lv.1）"
+		},
+		{
+			"id": "charm-6",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（魅力 Lv.6）"
+		}
+	]
+}

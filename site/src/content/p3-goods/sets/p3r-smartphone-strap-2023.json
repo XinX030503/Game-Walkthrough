@@ -1,0 +1,21 @@
+{
+	"name": "P3R スマートフォンストラップ",
+	"nameZh": "P3R 手机挂绳套装（结城理）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906805",
+	"price": 2200,
+	"release": "2023-11",
+	"announced": "2023-09-20",
+	"source": "https://p-ch.jp/news/11575/",
+	"images": ["/p3-goods/sets/p3r-smartphone-strap-2023/product.webp"],
+	"spec": "フォンタブ：約W53×H85mm／ストラップ2種付",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

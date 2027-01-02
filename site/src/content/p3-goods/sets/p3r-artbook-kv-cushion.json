@@ -1,0 +1,23 @@
+{
+	"name": "ペルソナ3 リロード クッション（KV）",
+	"nameZh": "P3R 设定画集封面 抱枕（结城理）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 3520,
+	"release": "2027-01",
+	"announced": "2026-09-25",
+	"source": "https://p-ch.jp/news/26197/",
+	"images": [
+		"/p3-goods/sets/p3r-artbook-kv-cushion/front.webp",
+		"/p3-goods/sets/p3r-artbook-kv-cushion/back.webp"
+	],
+	"spec": "約W450×H300mm／ポリエステル・綿",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

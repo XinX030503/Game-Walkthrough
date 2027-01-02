@@ -1,0 +1,19 @@
+{
+	"name": "ペルソナ3 リロード 主人公×ぶくぶ ぶくビ 主人公",
+	"nameZh": "大川ぶくぶ联动 bkuvi P3R 主人公软胶手办",
+	"work": "p3r",
+	"type": "figure-deformed",
+	"price": 4180,
+	"release": "2025-08",
+	"releaseNote": "2025年夏発売予定",
+	"announced": "2025-04-09",
+	"source": "https://p-ch.jp/news/18662/",
+	"images": ["/p3-goods/sets/p3r-bkub-bkuvi-figure/product.webp"],
+	"spec": "ソフビフィギュア",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

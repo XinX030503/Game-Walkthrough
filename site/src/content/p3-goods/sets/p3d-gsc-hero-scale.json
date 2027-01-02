@@ -1,0 +1,23 @@
+{
+	"name": "P3D主人公 1/7スケールフィギュア",
+	"nameZh": "P3D 主人公 1/7 比例手办（GSC上海）",
+	"work": "p3d",
+	"type": "figure-scale",
+	"maker": "グッドスマイルアーツ上海",
+	"seller": "グッドスマイルカンパニー",
+	"price": 18000,
+	"release": "2026-11",
+	"announced": "2025-10-07",
+	"source": "https://p-ch.jp/news/20601/",
+	"images": [
+		"/p3-goods/sets/p3d-gsc-hero-scale/product.webp",
+		"/p3-goods/sets/p3d-gsc-hero-scale/collab.webp"
+	],
+	"spec": "プラスチック製 塗装済み完成品・1/7スケール・専用台座付属／全高：約26cm／原型：Misaki",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

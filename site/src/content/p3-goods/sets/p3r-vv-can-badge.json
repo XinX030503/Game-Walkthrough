@@ -1,0 +1,60 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード 缶バッジ",
+	"nameZh": "VV 联动新绘 盲盒吧唧（全 20 种）",
+	"work": "p3r",
+	"type": "badge",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア・店頭",
+	"price": 550,
+	"priceNote": "単品550円（税込）／全種セット 11,000円（税込）",
+	"release": "2024-11",
+	"announced": "2024-09-13",
+	"source": "https://p-ch.jp/news/15583/",
+	"images": [
+		"/p3-goods/sets/p3r-vv-can-badge/normal.webp",
+		"/p3-goods/sets/p3r-vv-can-badge/logo.webp"
+	],
+	"spec": "直径57mm／スチール他／全20種（各キャラ通常・ロゴ入り各1種）／ブラインド販売",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

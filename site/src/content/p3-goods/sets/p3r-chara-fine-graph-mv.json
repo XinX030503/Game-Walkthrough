@@ -1,0 +1,33 @@
+{
+	"name": "P3R キャラファイングラフ（メインビジュアル）",
+	"nameZh": "P3R 额装复制原画（主视觉全员）",
+	"work": "p3r",
+	"type": "poster-tapestry",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995907260",
+	"price": 17600,
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": ["/p3-goods/sets/p3r-chara-fine-graph-mv/product.webp"],
+	"spec": "額外寸：約430×343mm／高品位美術印刷／日本製",
+	"variants": [
+		{
+			"id": "sees",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "主视觉（SEES 全员）"
+		}
+	]
+}

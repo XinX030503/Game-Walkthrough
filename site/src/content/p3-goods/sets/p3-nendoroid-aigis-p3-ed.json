@@ -1,0 +1,19 @@
+{
+	"name": "ねんどろいど アイギス P3・エディション",
+	"nameZh": "黏土人 埃癸斯 P3・Edition",
+	"work": "p3",
+	"type": "figure-nendoroid",
+	"maker": "グッドスマイルカンパニー",
+	"price": 4074,
+	"priceNote": "4,074円（税込）",
+	"release": "2014-04",
+	"source": "https://www.goodsmile.info/ja/product/4132/",
+	"images": ["/p3-goods/sets/p3-nendoroid-aigis-p3-ed/product.webp"],
+	"spec": "ABS&PVC塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm／原型：白鷺いさお",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

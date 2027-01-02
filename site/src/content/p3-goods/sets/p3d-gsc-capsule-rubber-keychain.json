@@ -1,0 +1,46 @@
+{
+	"name": "ペルソナ3 ダンシング・ムーンナイト ねんどろいどぷらす カプセルラバーキーチェーン",
+	"nameZh": "P3D 黏土人+ 扭蛋橡胶钥匙扣（结城理 全 6 种）",
+	"work": "p3d",
+	"type": "figure-gacha",
+	"maker": "グッドスマイルカンパニー",
+	"seller": "扭蛋（カプセルトイ）",
+	"price": 300,
+	"priceNote": "1回300円（税込）",
+	"release": "2020-01",
+	"source": "https://www.goodsmile.info/ja/product/9086/",
+	"images": ["/p3-goods/sets/p3d-gsc-capsule-rubber-keychain/lineup.webp"],
+	"spec": "素材：PVC・鉄／サイズ：約60mm／全6種",
+	"variants": [
+		{
+			"id": "stage",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（宴·舞台服装）"
+		},
+		{
+			"id": "sees",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（特别课外活动部）"
+		},
+		{
+			"id": "butler",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（执事服）"
+		},
+		{
+			"id": "maid",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（女仆装）"
+		},
+		{
+			"id": "velvet",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（群青色衣装）"
+		},
+		{
+			"id": "swimsuit",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（泳装）"
+		}
+	]
+}

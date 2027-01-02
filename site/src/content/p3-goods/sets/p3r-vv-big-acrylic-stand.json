@@ -1,0 +1,66 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード BIGキャラスタンド",
+	"nameZh": "VV 联动第 2 弹 BIG 大立牌（全 10 种）",
+	"work": "p3r",
+	"type": "acrylic-stand",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア",
+	"price": 6500,
+	"release": "2025-05",
+	"announced": "2025-03-07",
+	"source": "https://p-ch.jp/news/18227/",
+	"images": ["/p3-goods/sets/p3r-vv-big-acrylic-stand/makoto-yuki.webp"],
+	"spec": "本体：約最大30cm程度／アクリル／全10種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/makoto-yuki.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/yukari-takeba.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/junpei-iori.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/akihiko-sanada.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/mitsuru-kirijo.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/fuuka-yamagishi.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/koromaru.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/aigis.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/ken-amada.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p3r-vv-big-acrylic-stand/shinjiro-aragaki.webp"
+		}
+	]
+}

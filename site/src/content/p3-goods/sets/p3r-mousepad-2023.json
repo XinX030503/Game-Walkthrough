@@ -1,0 +1,21 @@
+{
+	"name": "P3R マウスパッド",
+	"nameZh": "P3R 鼠标垫（封面视觉）",
+	"work": "p3r",
+	"type": "stationery-desk",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906737",
+	"price": 1320,
+	"release": "2023-11",
+	"announced": "2023-09-20",
+	"source": "https://p-ch.jp/news/11575/",
+	"images": ["/p3-goods/sets/p3r-mousepad-2023/product.webp"],
+	"spec": "W200×H240mm／ポリエステル・合成ゴム",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

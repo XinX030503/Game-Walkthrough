@@ -1,0 +1,66 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード 名前キーホルダー",
+	"nameZh": "VV 联动第 2 弹 姓名亚克力钥匙扣（全 10 种）",
+	"work": "p3r",
+	"type": "acrylic-keychain",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア",
+	"price": 1600,
+	"release": "2025-05",
+	"announced": "2025-03-07",
+	"source": "https://p-ch.jp/news/18227/",
+	"images": ["/p3-goods/sets/p3r-vv-name-keychain/makoto-yuki.webp"],
+	"spec": "縦7cm前後／アクリル・金属／全10種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/makoto-yuki.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/yukari-takeba.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/junpei-iori.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/akihiko-sanada.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/mitsuru-kirijo.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/fuuka-yamagishi.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/koromaru.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/aigis.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/ken-amada.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p3r-vv-name-keychain/shinjiro-aragaki.webp"
+		}
+	]
+}

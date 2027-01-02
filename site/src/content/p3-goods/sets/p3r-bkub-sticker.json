@@ -1,0 +1,24 @@
+{
+	"name": "ペルソナ３ リロード 主人公×ぶくぶ 4カットステッカー",
+	"nameZh": "大川ぶくぶ联动 P3R 主人公 4 格贴纸（全 2 种）",
+	"work": "p3r",
+	"type": "card-sticker",
+	"price": 550,
+	"release": "2025-03-21",
+	"announced": "2025-03-19",
+	"source": "https://p-ch.jp/news/18395/",
+	"images": ["/p3-goods/sets/p3r-bkub-sticker/lineup.webp"],
+	"spec": "4カット2種",
+	"variants": [
+		{
+			"id": "type-a",
+			"characters": ["makoto-yuki"],
+			"name": "结城理 4 格贴纸 A"
+		},
+		{
+			"id": "type-b",
+			"characters": ["makoto-yuki"],
+			"name": "结城理 4 格贴纸 B"
+		}
+	]
+}

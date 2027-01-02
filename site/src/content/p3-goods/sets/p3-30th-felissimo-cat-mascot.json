@@ -1,0 +1,22 @@
+{
+	"name": "P30th×猫部 猫化マスコット（P3主人公）",
+	"nameZh": "女神异闻录30周年×Felissimo猫部 猫化毛绒挂件（P3主人公）",
+	"work": "p3",
+	"type": "plush-keychain",
+	"maker": "株式会社フェリシモ",
+	"seller": "フェリシモ公式通販",
+	"price": 3299,
+	"release": "2027-06",
+	"releaseNote": "2027年6月下旬～7月下旬頃お届け予定（追加予約分）",
+	"announced": "2026-12-23",
+	"source": "https://p-ch.jp/news/27473/",
+	"images": ["/p3-goods/sets/p3-30th-felissimo-cat-mascot/lineup.webp"],
+	"spec": "縦約13cm×横約10cm×厚み約4cm／ポリエステル100%／ボールチェーン付",
+	"note": "全7種の歴代主人公シリーズ（P1/P2罪/P2罰/P3/P3P女主/P4/P5）のうち、本図鑑はP3主人公を収録。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

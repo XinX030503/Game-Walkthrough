@@ -1,0 +1,24 @@
+{
+	"name": "ARTFX J P3R主人公",
+	"nameZh": "ARTFX J P3R 主人公 1/8 比例手办（寿屋）",
+	"work": "p3r",
+	"type": "figure-scale",
+	"maker": "壽屋",
+	"jan": "4934054055753",
+	"price": 19250,
+	"release": "2024-07",
+	"releaseNote": "初版：2024年7月／再生産：2026年5月（再販JAN：4934054081899）",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13221/",
+	"images": [
+		"/p3-goods/sets/p3r-artfx-j-hero/product.webp",
+		"/p3-goods/sets/p3r-artfx-j-hero/angle.webp"
+	],
+	"spec": "1/8スケール 塗装済完成品フィギュア／全高：約225mm（台座含む）／原型：じょんじ",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

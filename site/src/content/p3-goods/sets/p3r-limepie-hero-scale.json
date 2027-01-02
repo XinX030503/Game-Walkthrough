@@ -1,0 +1,22 @@
+{
+	"name": "LIMEPIEシリーズ ペルソナ3 リロード 1/8 完成品フィギュア",
+	"nameZh": "LIMEPIE P3R 主人公 1/8 比例手办（APEX-TOYS）",
+	"work": "p3r",
+	"type": "figure-scale",
+	"maker": "APEX-TOYS",
+	"price": 7480,
+	"release": "2027-04",
+	"announced": "2026-07-06",
+	"source": "https://p-ch.jp/news/24649/",
+	"images": [
+		"/p3-goods/sets/p3r-limepie-hero-scale/product.webp",
+		"/p3-goods/sets/p3r-limepie-hero-scale/angle.webp"
+	],
+	"spec": "PVC&ABS製1/8スケール 塗装済完成品フィギュア／高さ：約23.5cm",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

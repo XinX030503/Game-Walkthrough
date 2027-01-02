@@ -1,0 +1,22 @@
+{
+	"name": "POP UP PARADE P3R 主人公",
+	"nameZh": "POP UP PARADE P3R 主人公",
+	"work": "p3r",
+	"type": "figure-scale",
+	"maker": "グッドスマイルカンパニー",
+	"price": 5500,
+	"release": "2025-05",
+	"announced": "2024-10-31",
+	"source": "https://p-ch.jp/news/16253/",
+	"images": [
+		"/p3-goods/sets/p3r-pop-up-parade-hero/product.webp",
+		"/p3-goods/sets/p3r-pop-up-parade-hero/angle.webp"
+	],
+	"spec": "プラスチック製 ノンスケール 塗装済み完成品・専用台座付属／全高：約17cm",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

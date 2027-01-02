@@ -1,0 +1,17 @@
+{
+	"name": "ペルソナ３ ポータブル 主人公 Ani-Art 缶バッジ vol.2",
+	"nameZh": "P3P Ani-Art 吧唧 vol.2 结城理（AMNIBUS）",
+	"work": "p3p",
+	"type": "badge",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"source": "https://amnibus.com/products/detail/16147",
+	"images": ["/p3-goods/sets/p3p-amnibus-aniart-vol2-can-badge/product.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"name": "P3Rポスターセット（A3サイズ4枚セット）",
+	"nameZh": "P3R 官方 A3 海报 4 枚套装",
+	"work": "p3r",
+	"type": "poster-tapestry",
+	"maker": "株式会社アトラス",
+	"seller": "アトラスDショップ",
+	"jan": "4984995908250",
+	"price": 2200,
+	"release": "2025-07",
+	"announced": "2025-04-25",
+	"source": "https://p-ch.jp/news/18735/",
+	"images": ["/p3-goods/sets/p3r-poster-set-2025/product.webp"],
+	"spec": "A3（297×420mm）4枚セット／紙／日本製",
+	"note": "套装含封面、Episode Aigis 视觉（埃癸斯·梅蒂斯·结城理）以及两张结城理单人插画海报。",
+	"variants": [
+		{
+			"id": "set",
+			"characters": ["makoto-yuki", "aigis", "metis"],
+			"name": "4 枚套装（含 Episode Aigis）"
+		}
+	]
+}

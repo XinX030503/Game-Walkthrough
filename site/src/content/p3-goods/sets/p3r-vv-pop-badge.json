@@ -1,0 +1,57 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード POPバッジ",
+	"nameZh": "VV 联动 黄色 POP 风亚克力徽章（全 10 种）",
+	"work": "p3r",
+	"type": "pin-badge",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア・店頭",
+	"price": 1100,
+	"priceNote": "単品1,100円（税込）／全種セット 11,000円（税込）",
+	"release": "2024-11",
+	"announced": "2024-09-13",
+	"source": "https://p-ch.jp/news/15583/",
+	"images": ["/p3-goods/sets/p3r-vv-pop-badge/lineup.webp"],
+	"spec": "本体：縦50×横70mm／アクリル・金属他／全10種／ブラインド販売",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

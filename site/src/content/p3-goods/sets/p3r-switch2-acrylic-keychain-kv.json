@@ -1,0 +1,21 @@
+{
+	"name": "P3R アクリルキーホルダー（KV）",
+	"nameZh": "P3R Switch 2 发售纪念亚克力钥匙扣（KV）",
+	"work": "p3r",
+	"type": "acrylic-keychain",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995908847",
+	"price": 1210,
+	"release": "2026-01",
+	"announced": "2025-10-23",
+	"source": "https://p-ch.jp/news/20898/",
+	"images": ["/p3-goods/sets/p3r-switch2-acrylic-keychain-kv/product.webp"],
+	"spec": "アクリル：約W44×H70mm／腕章チャーム：約W20×H35mm／PMMA・アルミ",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,28 +1,24 @@
 {
-  "name": "P3R アクリルキーホルダー",
-  "nameZh": "P3R 亚克力钥匙扣（包装视觉图）",
-  "work": "p3r",
-  "type": "acrylic-keychain",
-  "maker": "ATLUS",
-  "seller": "アトラスDショップ",
-  "jan": "4984995906782",
-  "price": 1210,
-  "release": "2023-11",
-  "releaseNote": "2023年11月中旬頃のお届けを予定",
-  "announced": "2023-09-20",
-  "source": "https://p-ch.jp/news/11575/",
-  "images": [
-    "/p3-goods/sets/p3r-acrylic-keychain-kv-2023/product.webp"
-  ],
-  "spec": "本体：約W51×H62.5mm／ロゴチャーム：約W20×H25.5mm／素材：本体 PMMA、カラビナ アルミ／原産国：中国",
-  "note": "使用游戏包装视觉图（主人公）。",
-  "variants": [
-    {
-      "id": "main",
-      "characters": [
-        "makoto-yuki"
-      ],
-      "name": "パッケージイラスト"
-    }
-  ]
+	"name": "P3R アクリルキーホルダー",
+	"nameZh": "P3R 亚克力钥匙扣（包装视觉图）",
+	"work": "p3r",
+	"type": "acrylic-keychain",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906782",
+	"price": 1210,
+	"release": "2023-11",
+	"releaseNote": "2023年11月中旬頃のお届けを予定",
+	"announced": "2023-09-20",
+	"source": "https://p-ch.jp/news/11575/",
+	"images": ["/p3-goods/sets/p3r-acrylic-keychain-kv-2023/product.webp"],
+	"spec": "本体：約W51×H62.5mm／ロゴチャーム：約W20×H25.5mm／素材：本体 PMMA、カラビナ アルミ／原産国：中国",
+	"note": "使用游戏包装视觉图（主人公）。",
+	"variants": [
+		{
+			"id": "main",
+			"characters": ["makoto-yuki"],
+			"name": "パッケージイラスト"
+		}
+	]
 }

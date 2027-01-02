@@ -1,0 +1,21 @@
+{
+	"name": "P3R A3ポスター（KV）",
+	"nameZh": "P3R Switch 2 发售纪念 A3 海报（KV）",
+	"work": "p3r",
+	"type": "poster-tapestry",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995908861",
+	"price": 1540,
+	"release": "2026-01",
+	"announced": "2025-10-23",
+	"source": "https://p-ch.jp/news/20898/",
+	"images": ["/p3-goods/sets/p3r-switch2-poster-kv/product.webp"],
+	"spec": "A3サイズ／一部特殊インク仕様／日本製",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

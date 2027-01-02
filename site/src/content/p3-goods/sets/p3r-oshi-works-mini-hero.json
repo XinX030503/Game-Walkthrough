@@ -1,0 +1,21 @@
+{
+	"name": "OSHI WORKS Mini ペルソナ３ リロード 主人公",
+	"nameZh": "OSHI WORKS Mini P3R 主人公 Q版手办（寿屋）",
+	"work": "p3r",
+	"type": "figure-deformed",
+	"maker": "壽屋",
+	"jan": "4934054079001",
+	"price": 1980,
+	"release": "2027-02",
+	"announced": "2026-08-25",
+	"source": "https://p-ch.jp/news/25331/",
+	"images": ["/p3-goods/sets/p3r-oshi-works-mini-hero/product.webp"],
+	"spec": "NONスケール 塗装済み完成品フィギュア／全高：約10cm",
+	"note": "官方官图为与 P5R Joker 同步发售的宣传合影图。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

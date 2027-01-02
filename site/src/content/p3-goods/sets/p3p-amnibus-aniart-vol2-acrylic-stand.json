@@ -1,0 +1,19 @@
+{
+	"name": "ペルソナ３ ポータブル 主人公 Ani-Art アクリルスタンド vol.2",
+	"nameZh": "P3P Ani-Art 亚克力立牌 vol.2 结城理（AMNIBUS）",
+	"work": "p3p",
+	"type": "acrylic-stand",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 1320,
+	"source": "https://amnibus.com/products/detail/16142",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-acrylic-stand/product.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

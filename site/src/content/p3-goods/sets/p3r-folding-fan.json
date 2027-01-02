@@ -1,0 +1,21 @@
+{
+	"name": "P3R 扇子",
+	"nameZh": "P3R 折扇（结城理）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995907390",
+	"price": 2200,
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": ["/p3-goods/sets/p3r-folding-fan/product.webp"],
+	"spec": "全長約210mm／ポリエステル・竹",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"name": "GiGOクレーンゲーム景品『ペルソナ３ リロード』B2タペストリー",
+	"nameZh": "GiGO 娃娃机景品 P3R B2 挂画（全 2 种）",
+	"work": "p3r",
+	"type": "poster-tapestry",
+	"maker": "GiGO",
+	"seller": "全国GiGOクレーンゲーム景品",
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13303/",
+	"images": ["/p3-goods/sets/p3r-gigo-tapestry/lineup.webp"],
+	"spec": "B2サイズ／全2種（アミューズメント景品）",
+	"variants": [
+		{
+			"id": "hero",
+			"characters": ["makoto-yuki"],
+			"name": "主人公 ver."
+		},
+		{
+			"id": "all",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "全员集合 ver."
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	"name": "PalVerse ペルソナ3 リロード",
+	"nameZh": "PalVerse P3R 盲盒 Q 版手办（全 6 种）",
+	"work": "p3r",
+	"type": "figure-gacha",
+	"maker": "ブシロードクリエイティブ",
+	"price": 1100,
+	"priceNote": "PACK 1,100円（税込）／BOX 6,600円（税込）",
+	"release": "2025-07-11",
+	"announced": "2024-11-29",
+	"source": "https://p-ch.jp/news/16687/",
+	"images": ["/p3-goods/sets/p3r-palverse-figure/lineup.webp"],
+	"spec": "PVC製／ブラインドボックス／全高：約90mm／全6種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

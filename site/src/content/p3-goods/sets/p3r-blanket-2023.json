@@ -1,0 +1,21 @@
+{
+	"name": "P3R ブランケット",
+	"nameZh": "P3R 毛毯（结城理）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906812",
+	"price": 3850,
+	"release": "2023-11",
+	"announced": "2023-09-20",
+	"source": "https://p-ch.jp/news/11575/",
+	"images": ["/p3-goods/sets/p3r-blanket-2023/product.webp"],
+	"spec": "約W900×H600mm／ポリエステル",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

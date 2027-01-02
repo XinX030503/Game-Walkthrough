@@ -1,0 +1,58 @@
+{
+	"name": "GiGO『ペルソナ３ リロード』コラボ オリジナルコースター",
+	"nameZh": "GiGO 联动鲷鱼烧/饮品限定 随机杯垫（SEES 10 款）",
+	"work": "p3r",
+	"type": "card-sticker",
+	"maker": "GiGO",
+	"seller": "GiGOのたい焼き秋葉原・GiGOコラボカフェスタンド全19店舗",
+	"price": 500,
+	"priceNote": "たい焼き・ドリンク各500円（税込）購入特典（ランダム配布）",
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13303/",
+	"images": ["/p3-goods/sets/p3r-gigo-coaster/lineup.webp"],
+	"spec": "全18種（ランダム配布）",
+	"note": "原配布共 18 种（含史特雷加、几月、望月绫时、伊丽莎白、伊戈尔、法洛斯），本图鉴收录主角团 SEES 10 人。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

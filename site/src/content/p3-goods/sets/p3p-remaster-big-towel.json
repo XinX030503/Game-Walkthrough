@@ -1,0 +1,22 @@
+{
+	"name": "ペルソナ3/４/５ 発売記念ビジュアル 大判タオル",
+	"nameZh": "P3P/P4G/P5R 重制版纪念大毛巾",
+	"work": "p3p",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906362",
+	"price": 3850,
+	"release": "2023-08",
+	"announced": "2023-07-25",
+	"source": "https://p-ch.jp/news/10862/",
+	"images": ["/p3-goods/sets/p3p-remaster-big-towel/product.webp"],
+	"spec": "約W500×H900mm／ポリエステル・ナイロン",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "三作主人公联动视觉"
+		}
+	]
+}

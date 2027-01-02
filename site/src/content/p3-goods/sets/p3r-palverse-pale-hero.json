@@ -1,0 +1,19 @@
+{
+	"name": "PalVerse Palé. ペルソナ3 リロード 主人公",
+	"nameZh": "PalVerse Palé. P3R 主人公 Q版手办",
+	"work": "p3r",
+	"type": "figure-deformed",
+	"maker": "ブシロードクリエイティブ",
+	"price": 3300,
+	"release": "2025-07-11",
+	"announced": "2024-11-29",
+	"source": "https://p-ch.jp/news/16687/",
+	"images": ["/p3-goods/sets/p3r-palverse-pale-hero/product.webp"],
+	"spec": "PVC・ABS製／オープンパッケージ／全高：約100mm",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

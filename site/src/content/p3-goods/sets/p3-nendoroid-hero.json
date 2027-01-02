@@ -1,0 +1,19 @@
+{
+	"name": "ねんどろいど ペルソナ3主人公",
+	"nameZh": "黏土人 女神异闻录3 主人公",
+	"work": "p3",
+	"type": "figure-nendoroid",
+	"maker": "グッドスマイルカンパニー",
+	"price": 6100,
+	"priceNote": "6,100円（税込）",
+	"release": "2022-10",
+	"source": "https://www.goodsmile.info/ja/product/12563/",
+	"images": ["/p3-goods/sets/p3-nendoroid-hero/product.webp"],
+	"spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約100mm／原型：七兵衛（松田モデル）",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

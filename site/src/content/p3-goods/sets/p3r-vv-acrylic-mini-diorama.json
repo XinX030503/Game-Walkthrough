@@ -1,0 +1,56 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード アクリルミニジオラマ",
+	"nameZh": "VV 联动 迷你亚克力场景立牌（全 10 种）",
+	"work": "p3r",
+	"type": "acrylic-stand",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア・店頭",
+	"price": 1100,
+	"release": "2024-11",
+	"announced": "2024-09-13",
+	"source": "https://p-ch.jp/news/15583/",
+	"images": ["/p3-goods/sets/p3r-vv-acrylic-mini-diorama/lineup.webp"],
+	"spec": "プレートサイズ：縦65×横65mm／アクリル／全10種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

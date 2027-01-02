@@ -1,0 +1,23 @@
+{
+	"name": "ねんどろいどどーる P3R 主人公 制服Ver.",
+	"nameZh": "黏土人偶 P3R 主人公 制服Ver.",
+	"work": "p3r",
+	"type": "figure-nendoroid",
+	"maker": "グッドスマイルカンパニー",
+	"price": 10000,
+	"release": "2027-08",
+	"announced": "2026-12-24",
+	"source": "https://p-ch.jp/news/27483/",
+	"images": [
+		"/p3-goods/sets/p3r-nendoroid-doll-hero/product.webp",
+		"/p3-goods/sets/p3r-nendoroid-doll-hero/summer.webp"
+	],
+	"spec": "布・磁石・プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属／全高：約140mm",
+	"note": "可脱穿外套切换夏服与冬服；同日另售制服替换衣套装。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

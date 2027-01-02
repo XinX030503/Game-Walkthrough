@@ -1,0 +1,22 @@
+{
+	"name": "ペルソナ3/４/５ 発売記念ビジュアル マウスパッド",
+	"nameZh": "P3P/P4G/P5R 重制版纪念鼠标垫",
+	"work": "p3p",
+	"type": "stationery-desk",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995905969",
+	"price": 1320,
+	"release": "2023-04",
+	"announced": "2023-01-17",
+	"source": "https://p-ch.jp/news/9606/",
+	"images": ["/p3-goods/sets/p3p-remaster-mousepad/product.webp"],
+	"spec": "サイズ：W200×H240mm",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "三作主人公联动视觉"
+		}
+	]
+}

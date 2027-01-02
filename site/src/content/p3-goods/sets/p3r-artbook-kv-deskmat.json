@@ -1,0 +1,20 @@
+{
+	"name": "ペルソナ3 リロード デスクマット（KV）",
+	"nameZh": "P3R 设定画集封面 桌垫（结城理）",
+	"work": "p3r",
+	"type": "stationery-desk",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 3960,
+	"release": "2027-01",
+	"announced": "2026-09-25",
+	"source": "https://p-ch.jp/news/26197/",
+	"images": ["/p3-goods/sets/p3r-artbook-kv-deskmat/product.webp"],
+	"spec": "約W600×H350mm／ポリエステル・ラバー",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

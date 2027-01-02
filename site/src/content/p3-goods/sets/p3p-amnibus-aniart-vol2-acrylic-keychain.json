@@ -1,0 +1,19 @@
+{
+	"name": "ペルソナ３ ポータブル 主人公 Ani-Art アクリルキーホルダー vol.2",
+	"nameZh": "P3P Ani-Art 亚克力钥匙扣 vol.2 结城理（AMNIBUS）",
+	"work": "p3p",
+	"type": "acrylic-keychain",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 715,
+	"source": "https://amnibus.com/products/detail/16138",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-acrylic-keychain/product.webp"
+	],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

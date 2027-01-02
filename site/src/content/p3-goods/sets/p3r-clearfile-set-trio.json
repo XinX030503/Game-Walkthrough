@@ -1,0 +1,22 @@
+{
+	"name": "P3R クリアファイルセット（主人公、岳羽ゆかり、伊織順平）",
+	"nameZh": "P3R A4 文件夹 3 枚套装（理·由加莉·顺平）",
+	"work": "p3r",
+	"type": "clear-file",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995907376",
+	"price": 1430,
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": ["/p3-goods/sets/p3r-clearfile-set-trio/product.webp"],
+	"spec": "A4サイズ（310×220mm）／3種セット／PP／日本製",
+	"variants": [
+		{
+			"id": "set",
+			"characters": ["makoto-yuki", "yukari-takeba", "junpei-iori"],
+			"name": "3 枚套装（理·由加莉·顺平）"
+		}
+	]
+}

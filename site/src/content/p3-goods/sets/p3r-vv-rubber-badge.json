@@ -1,0 +1,57 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード トレーディングラバーバッジ",
+	"nameZh": "VV 联动第 2 弹 盲盒橡胶徽章（全 10 种）",
+	"work": "p3r",
+	"type": "pin-badge",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア",
+	"price": 1100,
+	"priceNote": "単品1,100円（税込）／全種セット 11,000円（税込）",
+	"release": "2025-05",
+	"announced": "2025-03-07",
+	"source": "https://p-ch.jp/news/18227/",
+	"images": ["/p3-goods/sets/p3r-vv-rubber-badge/lineup.webp"],
+	"spec": "横5cm×縦6cm／ラバー・金属／全10種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

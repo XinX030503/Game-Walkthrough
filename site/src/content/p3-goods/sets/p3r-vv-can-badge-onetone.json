@@ -1,0 +1,57 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード トレーディング缶バッジ（ワントーンシリーズ）",
+	"nameZh": "VV 联动第 2 弹 单色盲盒吧唧（全 20 种）",
+	"work": "p3r",
+	"type": "badge",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア",
+	"price": 550,
+	"priceNote": "単品550円（税込）／全種セット 11,000円（税込）",
+	"release": "2025-05",
+	"announced": "2025-03-07",
+	"source": "https://p-ch.jp/news/18227/",
+	"images": ["/p3-goods/sets/p3r-vv-can-badge-onetone/lineup.webp"],
+	"spec": "直径5.7cm／スチール他／全20種（各キャラ2柄）",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

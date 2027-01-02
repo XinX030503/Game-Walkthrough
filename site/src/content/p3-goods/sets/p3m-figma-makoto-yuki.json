@@ -1,0 +1,21 @@
+{
+	"name": "figma 結城 理",
+	"nameZh": "figma 结城理（剧场版 P3）",
+	"work": "p3-movie",
+	"type": "figure-action",
+	"maker": "マックスファクトリー",
+	"seller": "グッドスマイルカンパニー",
+	"price": 7000,
+	"priceNote": "2次再販価格：7,000円（税込）",
+	"release": "2017-04",
+	"releaseNote": "販売：2017年4月／再販：2019年1月／2次再販：2022年8月",
+	"source": "https://www.goodsmile.info/ja/product/5980/",
+	"images": ["/p3-goods/sets/p3m-figma-makoto-yuki/product.webp"],
+	"spec": "ABS&PVC 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約145mm",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

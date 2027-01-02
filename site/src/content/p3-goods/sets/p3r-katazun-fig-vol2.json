@@ -1,55 +1,43 @@
 {
-  "name": "肩ズンFig. ペルソナ３ リロード vol.2",
-  "nameZh": "肩ズンFig. 女神异闻录3 Reload vol.2",
-  "work": "p3r",
-  "type": "figure-gacha",
-  "maker": "株式会社タカラトミーアーツ",
-  "seller": "扭蛋（全国のカプセルトイ自販機）",
-  "price": 500,
-  "priceNote": "1回500円（税込）",
-  "release": "2027-01",
-  "releaseNote": "2027年1月より順次発売予定",
-  "announced": "2026-09-30",
-  "source": "https://p-ch.jp/news/26314/",
-  "images": [
-    "/p3-goods/sets/p3r-katazun-fig-vol2/lineup.webp"
-  ],
-  "spec": "PVC製（カプセルトイ商品）／高さ：約50mm／全5種",
-  "variants": [
-    {
-      "id": "fuuka-yamagishi",
-      "characters": [
-        "fuuka-yamagishi"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol2/fuuka.webp"
-    },
-    {
-      "id": "koromaru",
-      "characters": [
-        "koromaru"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol2/koromaru.webp"
-    },
-    {
-      "id": "aigis",
-      "characters": [
-        "aigis"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol2/aigis.webp"
-    },
-    {
-      "id": "ken-amada",
-      "characters": [
-        "ken-amada"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol2/ken.webp"
-    },
-    {
-      "id": "shinjiro-aragaki",
-      "characters": [
-        "shinjiro-aragaki"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol2/shinjiro.webp"
-    }
-  ]
+	"name": "肩ズンFig. ペルソナ３ リロード vol.2",
+	"nameZh": "肩ズンFig. 女神异闻录3 Reload vol.2",
+	"work": "p3r",
+	"type": "figure-gacha",
+	"maker": "株式会社タカラトミーアーツ",
+	"seller": "扭蛋（全国のカプセルトイ自販機）",
+	"price": 500,
+	"priceNote": "1回500円（税込）",
+	"release": "2027-01",
+	"releaseNote": "2027年1月より順次発売予定",
+	"announced": "2026-09-30",
+	"source": "https://p-ch.jp/news/26314/",
+	"images": ["/p3-goods/sets/p3r-katazun-fig-vol2/lineup.webp"],
+	"spec": "PVC製（カプセルトイ商品）／高さ：約50mm／全5種",
+	"variants": [
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol2/fuuka.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol2/koromaru.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol2/aigis.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol2/ken.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol2/shinjiro.webp"
+		}
+	]
 }

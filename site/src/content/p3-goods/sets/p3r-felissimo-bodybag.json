@@ -1,0 +1,31 @@
+{
+	"name": "フェリシモ×『P3R』アイコン内生地のボディーバッグ",
+	"nameZh": "Felissimo 联动 SEES 战斗图标内衬斜挎包",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "株式会社フェリシモ",
+	"seller": "フェリシモWEB（予約受注生産）",
+	"price": 4180,
+	"announced": "2024-06-12",
+	"source": "https://p-ch.jp/news/14599/",
+	"images": ["/p3-goods/sets/p3r-felissimo-bodybag/product.webp"],
+	"spec": "縦約16.5×横約23.5×まち幅約9cm／ポリエステル100%（撥水加工）",
+	"variants": [
+		{
+			"id": "sees",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "SEES 全员图标内衬"
+		}
+	]
+}

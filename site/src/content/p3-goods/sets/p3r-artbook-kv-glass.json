@@ -1,0 +1,20 @@
+{
+	"name": "ペルソナ3 リロード グラス（KV）",
+	"nameZh": "P3R 设定画集封面 玻璃杯（结城理）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 1650,
+	"release": "2027-01",
+	"announced": "2026-09-25",
+	"source": "https://p-ch.jp/news/26197/",
+	"images": ["/p3-goods/sets/p3r-artbook-kv-glass/product.webp"],
+	"spec": "口径56×高さ150mm／容量280cc／ガラス",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

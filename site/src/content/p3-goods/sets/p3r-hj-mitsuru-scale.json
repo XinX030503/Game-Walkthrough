@@ -1,0 +1,23 @@
+{
+	"name": "ペルソナ３ リロード 桐条美鶴 1/7スケールフィギュア",
+	"nameZh": "P3R 桐条美鹤 1/7 比例手办（Hobby Japan）",
+	"work": "p3r",
+	"type": "figure-scale",
+	"maker": "ホビージャパン",
+	"price": 26400,
+	"release": "2027-08",
+	"releaseNote": "2027年8～9月予定",
+	"announced": "2026-09-25",
+	"source": "https://p-ch.jp/news/26163/",
+	"images": [
+		"/p3-goods/sets/p3r-hj-mitsuru-scale/product.webp",
+		"/p3-goods/sets/p3r-hj-mitsuru-scale/angle.webp"
+	],
+	"spec": "1/7スケール 彩色済みPVCモデル／全高：約21.5cm（台座含む）／原型：Vispo",
+	"variants": [
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		}
+	]
+}

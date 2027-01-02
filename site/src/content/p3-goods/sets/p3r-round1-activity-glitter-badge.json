@@ -1,0 +1,32 @@
+{
+	"name": "『P3R』×ROUND1 描き下ろし アクティビティver. トレーディンググリッター缶バッジ",
+	"nameZh": "ROUND1 联动新绘 活动ver. 盲盒闪粉吧唧（全 8 种）",
+	"work": "p3r",
+	"type": "badge",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS・ROUND1",
+	"price": 605,
+	"priceNote": "単品605円（税込）／BOX 4,840円（税込）",
+	"release": "2026-01",
+	"source": "https://amnibus.com/products/detail/106025",
+	"images": ["/p3-goods/sets/p3r-round1-activity-glitter-badge/lineup.webp"],
+	"spec": "全8種（4キャラ各2柄）／ブラインド販売",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

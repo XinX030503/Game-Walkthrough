@@ -1,0 +1,21 @@
+{
+	"name": "figma アイギス",
+	"nameZh": "figma 埃癸斯（P3）",
+	"work": "p3",
+	"type": "figure-action",
+	"maker": "マックスファクトリー",
+	"seller": "グッドスマイルカンパニー",
+	"price": 2933,
+	"priceNote": "2,933円（税込）",
+	"release": "2009-10",
+	"releaseNote": "1次出荷：2009年10月／再販：2010年11月・12月",
+	"source": "https://www.goodsmile.info/ja/product/2550/",
+	"images": ["/p3-goods/sets/p3-figma-aigis/product.webp"],
+	"spec": "ABS&PVC 塗装済み可動フィギュア・ノンスケール・全高：約150mm／原型：浅井真紀・マックスファクトリー",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

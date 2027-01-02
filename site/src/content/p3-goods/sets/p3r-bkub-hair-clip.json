@@ -1,0 +1,34 @@
+{
+	"name": "ペルソナ３ リロード 主人公×ぶくぶ 前髪クリップ",
+	"nameZh": "大川ぶくぶ联动 P3R 主人公刘海夹（全 4 种）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"price": 1100,
+	"release": "2025-03-21",
+	"announced": "2025-03-19",
+	"source": "https://p-ch.jp/news/18395/",
+	"images": ["/p3-goods/sets/p3r-bkub-hair-clip/lineup.webp"],
+	"spec": "2個1セット／全4種",
+	"variants": [
+		{
+			"id": "hero",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（主人公）"
+		},
+		{
+			"id": "courage",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（勇气）"
+		},
+		{
+			"id": "academics",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（学力）"
+		},
+		{
+			"id": "charm",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（魅力）"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "フェリシモ×『P3R』アイギスのヘアバンド",
+	"nameZh": "Felissimo 联动 埃癸斯印象发带",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "株式会社フェリシモ",
+	"seller": "フェリシモWEB（予約受注生産）",
+	"price": 2860,
+	"announced": "2024-06-12",
+	"source": "https://p-ch.jp/news/14599/",
+	"images": ["/p3-goods/sets/p3r-felissimo-aigis-hairband/product.webp"],
+	"spec": "バンド幅約6cm／ポリエステル100%",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

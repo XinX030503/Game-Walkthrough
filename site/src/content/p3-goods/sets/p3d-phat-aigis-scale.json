@@ -1,0 +1,19 @@
+{
+	"name": "ペルソナ３ ダンシング・ムーンナイト アイギス 1/7スケールフィギュア",
+	"nameZh": "P3D 埃癸斯 宴·舞台服装 1/7 比例手办（Phat!）",
+	"work": "p3d",
+	"type": "figure-scale",
+	"maker": "ファット・カンパニー",
+	"seller": "グッドスマイルカンパニー",
+	"price": 18480,
+	"release": "2022-08",
+	"source": "https://www.goodsmile.info/ja/product/9970/",
+	"images": ["/p3-goods/sets/p3d-phat-aigis-scale/product.webp"],
+	"spec": "ABS&PVC 製塗装済み完成品・1/7スケール・専用台座付属・全高：約200mm（台座込み）",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

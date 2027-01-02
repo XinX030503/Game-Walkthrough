@@ -1,0 +1,19 @@
+{
+	"name": "POP UP PARADE アイギス 制服ver",
+	"nameZh": "POP UP PARADE 埃癸斯 制服Ver.（P3R）",
+	"work": "p3r",
+	"type": "figure-scale",
+	"maker": "グッドスマイルカンパニー",
+	"price": 5500,
+	"release": "2026-05",
+	"announced": "2025-10-23",
+	"source": "https://p-ch.jp/news/21011/",
+	"images": ["/p3-goods/sets/p3r-pop-up-parade-aigis/product.webp"],
+	"spec": "プラスチック製 塗装済み完成品・ノンスケール・専用台座付属／全高：約170mm",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

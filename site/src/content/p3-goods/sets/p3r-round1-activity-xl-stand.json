@@ -1,0 +1,34 @@
+{
+	"name": "『P3R』×ROUND1 描き下ろし アクティビティver. 特大アクリルスタンド",
+	"nameZh": "ROUND1 联动新绘 活动ver. 特大立牌（4 种）",
+	"work": "p3r",
+	"type": "acrylic-stand",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS・ROUND1",
+	"price": 3300,
+	"release": "2026-01",
+	"source": "https://amnibus.com/products/detail/106037",
+	"images": ["/p3-goods/sets/p3r-round1-activity-xl-stand/makoto-yuki.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-round1-activity-xl-stand/makoto-yuki.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3r-round1-activity-xl-stand/yukari-takeba.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3r-round1-activity-xl-stand/junpei-iori.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3r-round1-activity-xl-stand/aigis.webp"
+		}
+	]
+}

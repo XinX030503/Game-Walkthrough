@@ -1,0 +1,51 @@
+{
+	"name": "ペルソナ３ トレーディング バトルアイコン アクリルスタンド",
+	"nameZh": "P3 战斗头像盲盒亚克力立牌（AMNIBUS）",
+	"work": "p3",
+	"type": "acrylic-stand",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 880,
+	"priceNote": "単品880円（税込）／BOX 7,920円（税込）",
+	"source": "https://amnibus.com/products/detail/20416",
+	"images": ["/p3-goods/sets/p3-amnibus-battle-icon-acrylic-stand/lineup.webp"],
+	"spec": "全9種／ブラインド販売（山岸風花を除く戦闘メンバー9名）",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"name": "『P3R』×ROUND1 描き下ろし アクティビティver. トレーディングイラストカード",
+	"nameZh": "ROUND1 联动新绘 活动ver. 盲盒插画卡（全 8 种）",
+	"work": "p3r",
+	"type": "card-sticker",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS・ROUND1",
+	"price": 275,
+	"priceNote": "単品275円（税込）／BOX 2,200円（税込）",
+	"release": "2026-01",
+	"source": "https://amnibus.com/products/detail/106029",
+	"images": ["/p3-goods/sets/p3r-round1-activity-illust-card/lineup.webp"],
+	"spec": "全8種（4キャラ各2柄）／ブラインド販売",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"name": "フェリシモ×『P3R』ペルソナ召喚カットインポーチ",
+	"nameZh": "Felissimo 联动 人格面具召唤 Cut-in 收纳包（2 种）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "株式会社フェリシモ",
+	"seller": "フェリシモWEB（予約受注生産）",
+	"price": 3190,
+	"announced": "2024-06-12",
+	"source": "https://p-ch.jp/news/14599/",
+	"images": ["/p3-goods/sets/p3r-felissimo-cutin-pouch/lineup.webp"],
+	"spec": "縦約13cm×横約17cm×まち幅約4cm／ポリエステル100%／全2種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

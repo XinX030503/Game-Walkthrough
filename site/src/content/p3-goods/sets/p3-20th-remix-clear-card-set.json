@@ -1,0 +1,20 @@
+{
+	"name": "『Persona3』20th Anniversary Remix クリアイラストカードセット",
+	"nameZh": "P3 20周年 Remix 透明插画卡套装",
+	"work": "p3",
+	"type": "card-sticker",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995910277",
+	"price": 2420,
+	"announced": "2026-07-13",
+	"source": "https://p-ch.jp/news/24706/",
+	"images": ["/p3-goods/sets/p3-20th-remix-clear-card-set/product.webp"],
+	"spec": "カード枠付き：W170×H113mm／封筒型ケース：W177×H123mm／PP・紙",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

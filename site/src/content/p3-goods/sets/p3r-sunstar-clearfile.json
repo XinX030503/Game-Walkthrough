@@ -1,0 +1,35 @@
+{
+	"name": "サンスター文具 ペルソナ３ リロード クリアファイル（全4種）",
+	"nameZh": "Sun-Star 文具 P3R 变画机关 A4 文件夹（全 4 种）",
+	"work": "p3r",
+	"type": "clear-file",
+	"maker": "サンスター文具",
+	"price": 440,
+	"release": "2024-01",
+	"announced": "2024-01-26",
+	"source": "https://p-ch.jp/news/13280/",
+	"images": ["/p3-goods/sets/p3r-sunstar-clearfile/lineup.webp"],
+	"spec": "約W220×H310mm／PP／紙を入れると背景が消えるギミック付／全4種",
+	"variants": [
+		{
+			"id": "type-a",
+			"characters": ["makoto-yuki", "yukari-takeba", "junpei-iori"],
+			"name": "A款（理·由加莉·顺平 总攻击）"
+		},
+		{
+			"id": "type-b",
+			"characters": ["akihiko-sanada", "mitsuru-kirijo", "shinjiro-aragaki"],
+			"name": "B款（真田·美鹤·荒垣 总攻击）"
+		},
+		{
+			"id": "type-c",
+			"characters": ["aigis", "koromaru", "ken-amada"],
+			"name": "C款（埃癸斯·虎狼丸·天田 总攻击）"
+		},
+		{
+			"id": "type-d",
+			"characters": ["makoto-yuki"],
+			"name": "D款（结城理单人）"
+		}
+	]
+}

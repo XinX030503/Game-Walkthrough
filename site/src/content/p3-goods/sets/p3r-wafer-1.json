@@ -1,0 +1,93 @@
+{
+	"name": "ペルソナシリーズ ウエハース ～P3R＆P5R～",
+	"nameZh": "女神异闻录系列威化食玩卡 1（P3R 角色与视觉卡）",
+	"work": "p3r",
+	"type": "card-sticker",
+	"maker": "株式会社バンダイ",
+	"jan": "4570117920332",
+	"price": 165,
+	"priceNote": "150円（税抜）／税込165円",
+	"release": "2024-10-14",
+	"announced": "2024-10-15",
+	"source": "https://p-ch.jp/news/16198/",
+	"images": ["/p3-goods/sets/p3r-wafer-1/lineup.webp"],
+	"spec": "メタリックプラカード1枚（約83×56mm）＋ウエハース／全30種（P3R 15種・P5R 15種）",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "visual-kv",
+			"characters": ["makoto-yuki"],
+			"name": "视觉卡 · 游戏封面（结城理）"
+		},
+		{
+			"id": "visual-mv",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "视觉卡 · 主视觉（SEES 全员）"
+		},
+		{
+			"id": "visual-hero-aigis",
+			"characters": ["makoto-yuki", "aigis"],
+			"name": "视觉卡 · 结城理 × 埃癸斯"
+		},
+		{
+			"id": "visual-train",
+			"characters": ["makoto-yuki"],
+			"name": "视觉卡 · 电车（结城理）"
+		},
+		{
+			"id": "sp-hero",
+			"characters": ["makoto-yuki"],
+			"name": "SP 银箔卡 · 结城理"
+		}
+	]
+}

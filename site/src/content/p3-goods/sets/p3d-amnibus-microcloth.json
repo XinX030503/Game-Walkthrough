@@ -1,0 +1,47 @@
+{
+	"name": "PERSONA3 DANCING MOON NIGHT トレーディングマイクロクロス",
+	"nameZh": "P3D 盲盒超细纤维擦拭布（AMNIBUS）",
+	"work": "p3d",
+	"type": "apparel-daily",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"priceNote": "単品440円（税込）／BOX 3,520円（税込）",
+	"source": "https://amnibus.com/products/detail/4257",
+	"images": ["/p3-goods/sets/p3d-amnibus-microcloth/lineup.webp"],
+	"spec": "全8種／ブラインド販売",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		}
+	]
+}

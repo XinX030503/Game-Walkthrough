@@ -1,0 +1,19 @@
+{
+	"name": "HELLO! GOOD SMILE アイギス",
+	"nameZh": "HELLO! GOOD SMILE 埃癸斯 Q版手办",
+	"work": "p3r",
+	"type": "figure-deformed",
+	"maker": "グッドスマイルカンパニー",
+	"price": 2000,
+	"release": "2026-05",
+	"announced": "2025-10-23",
+	"source": "https://p-ch.jp/news/21011/",
+	"images": ["/p3-goods/sets/p3r-hello-good-smile-aigis/product.webp"],
+	"spec": "プラスチック製 塗装済み可動フィギュア（首左右可動）・専用台座付属／全高：約100mm",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

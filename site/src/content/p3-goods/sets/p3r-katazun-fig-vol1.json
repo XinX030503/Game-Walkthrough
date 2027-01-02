@@ -1,55 +1,43 @@
 {
-  "name": "肩ズンFig. ペルソナ３ リロード vol.1",
-  "nameZh": "肩ズンFig. 女神异闻录3 Reload vol.1",
-  "work": "p3r",
-  "type": "figure-gacha",
-  "maker": "株式会社タカラトミーアーツ",
-  "seller": "扭蛋（全国のカプセルトイ自販機）",
-  "price": 500,
-  "priceNote": "1回500円（税込）",
-  "release": "2026-12",
-  "releaseNote": "2026年12月より順次発売予定",
-  "announced": "2026-08-28",
-  "source": "https://p-ch.jp/news/25423/",
-  "images": [
-    "/p3-goods/sets/p3r-katazun-fig-vol1/lineup.webp"
-  ],
-  "spec": "PVC製（カプセルトイ商品）／高さ：約55mm／全5種",
-  "variants": [
-    {
-      "id": "makoto-yuki",
-      "characters": [
-        "makoto-yuki"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol1/hero.webp"
-    },
-    {
-      "id": "yukari-takeba",
-      "characters": [
-        "yukari-takeba"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol1/yukari.webp"
-    },
-    {
-      "id": "junpei-iori",
-      "characters": [
-        "junpei-iori"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol1/junpei.webp"
-    },
-    {
-      "id": "akihiko-sanada",
-      "characters": [
-        "akihiko-sanada"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol1/akihiko.webp"
-    },
-    {
-      "id": "mitsuru-kirijo",
-      "characters": [
-        "mitsuru-kirijo"
-      ],
-      "image": "/p3-goods/sets/p3r-katazun-fig-vol1/mitsuru.webp"
-    }
-  ]
+	"name": "肩ズンFig. ペルソナ３ リロード vol.1",
+	"nameZh": "肩ズンFig. 女神异闻录3 Reload vol.1",
+	"work": "p3r",
+	"type": "figure-gacha",
+	"maker": "株式会社タカラトミーアーツ",
+	"seller": "扭蛋（全国のカプセルトイ自販機）",
+	"price": 500,
+	"priceNote": "1回500円（税込）",
+	"release": "2026-12",
+	"releaseNote": "2026年12月より順次発売予定",
+	"announced": "2026-08-28",
+	"source": "https://p-ch.jp/news/25423/",
+	"images": ["/p3-goods/sets/p3r-katazun-fig-vol1/lineup.webp"],
+	"spec": "PVC製（カプセルトイ商品）／高さ：約55mm／全5種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol1/hero.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol1/yukari.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol1/junpei.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol1/akihiko.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3r-katazun-fig-vol1/mitsuru.webp"
+		}
+	]
 }

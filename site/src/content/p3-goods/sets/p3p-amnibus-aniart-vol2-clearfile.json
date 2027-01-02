@@ -1,0 +1,17 @@
+{
+	"name": "ペルソナ３ ポータブル 主人公 Ani-Art クリアファイル vol.2",
+	"nameZh": "P3P Ani-Art A4 文件夹 vol.2 结城理（AMNIBUS）",
+	"work": "p3p",
+	"type": "clear-file",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"source": "https://amnibus.com/products/detail/18310",
+	"images": ["/p3-goods/sets/p3p-amnibus-aniart-vol2-clearfile/product.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

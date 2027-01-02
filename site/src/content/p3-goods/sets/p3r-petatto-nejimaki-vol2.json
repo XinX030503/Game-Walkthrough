@@ -1,52 +1,42 @@
 {
-  "name": "ペルソナ3 リロード ぺたっと ねじまきますこっと vol.2",
-  "nameZh": "女神异闻录3 Reload 贴贴发条小人 vol.2",
-  "work": "p3r",
-  "type": "figure-gacha",
-  "maker": "ブシロードクリエイティブ",
-  "seller": "扭蛋（全国のカプセルトイコーナー）",
-  "price": 500,
-  "priceNote": "1回 500円（税込）",
-  "release": "2026-08-28",
-  "releaseNote": "2026年8月28日(金)より順次発売。BOX 版 2026年10月30日(金)予定：1PACK 660円、1BOX（6個入り）3,960円（税込），未开封的 1BOX 可集齐全种，附带贴纸",
-  "announced": "2026-08-28",
-  "source": "https://p-ch.jp/news/25395/",
-  "images": [
-    "/p3-goods/sets/p3r-petatto-nejimaki-vol2/lineup.webp",
-    "/p3-goods/sets/p3r-petatto-nejimaki-vol2/box.webp"
-  ],
-  "spec": "NONスケール 塗装済み完成品フィギュア／サイズ：約45mm",
-  "note": "官方文章只给了合影，单品图待补。",
-  "variants": [
-    {
-      "id": "fuuka-yamagishi",
-      "characters": [
-        "fuuka-yamagishi"
-      ]
-    },
-    {
-      "id": "koromaru",
-      "characters": [
-        "koromaru"
-      ]
-    },
-    {
-      "id": "aigis",
-      "characters": [
-        "aigis"
-      ]
-    },
-    {
-      "id": "ken-amada",
-      "characters": [
-        "ken-amada"
-      ]
-    },
-    {
-      "id": "shinjiro-aragaki",
-      "characters": [
-        "shinjiro-aragaki"
-      ]
-    }
-  ]
+	"name": "ペルソナ3 リロード ぺたっと ねじまきますこっと vol.2",
+	"nameZh": "女神异闻录3 Reload 贴贴发条小人 vol.2",
+	"work": "p3r",
+	"type": "figure-gacha",
+	"maker": "ブシロードクリエイティブ",
+	"seller": "扭蛋（全国のカプセルトイコーナー）",
+	"price": 500,
+	"priceNote": "1回 500円（税込）",
+	"release": "2026-08-28",
+	"releaseNote": "2026年8月28日(金)より順次発売。BOX 版 2026年10月30日(金)予定：1PACK 660円、1BOX（6個入り）3,960円（税込），未开封的 1BOX 可集齐全种，附带贴纸",
+	"announced": "2026-08-28",
+	"source": "https://p-ch.jp/news/25395/",
+	"images": [
+		"/p3-goods/sets/p3r-petatto-nejimaki-vol2/lineup.webp",
+		"/p3-goods/sets/p3r-petatto-nejimaki-vol2/box.webp"
+	],
+	"spec": "NONスケール 塗装済み完成品フィギュア／サイズ：約45mm",
+	"note": "官方文章只给了合影，单品图待补。",
+	"variants": [
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
 }

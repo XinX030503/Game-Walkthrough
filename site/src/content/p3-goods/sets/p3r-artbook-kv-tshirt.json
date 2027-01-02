@@ -1,0 +1,20 @@
+{
+	"name": "ペルソナ3 リロード Tシャツ（KV）",
+	"nameZh": "P3R 设定画集封面 T 恤（结城理）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 3850,
+	"release": "2027-01",
+	"announced": "2026-09-25",
+	"source": "https://p-ch.jp/news/26197/",
+	"images": ["/p3-goods/sets/p3r-artbook-kv-tshirt/product.webp"],
+	"spec": "綿100%／サイズ：M・L・XL",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

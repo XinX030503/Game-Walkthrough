@@ -1,0 +1,20 @@
+{
+	"name": "ペルソナ3 アイギス 浴衣Ver.",
+	"nameZh": "P3 埃癸斯 浴衣Ver. 1/8 比例手办（FREEing）",
+	"work": "p3",
+	"type": "figure-scale",
+	"maker": "FREEing",
+	"seller": "グッドスマイルカンパニー",
+	"price": 11000,
+	"priceNote": "11,000円（税込）",
+	"release": "2016-07",
+	"source": "https://www.goodsmile.info/ja/product/5530/",
+	"images": ["/p3-goods/sets/p3-freeing-aigis-yukata/product.webp"],
+	"spec": "PVC製塗装済み完成品・1/8スケール・専用台座付属・全高：約210mm／原型：幻影",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

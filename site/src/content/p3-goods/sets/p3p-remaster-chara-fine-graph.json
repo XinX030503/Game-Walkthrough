@@ -1,0 +1,22 @@
+{
+	"name": "ペルソナ3/４/５ 発売記念ビジュアル キャラファイングラフ",
+	"nameZh": "P3P/P4G/P5R 重制版纪念 额装复制原画",
+	"work": "p3p",
+	"type": "poster-tapestry",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995905914",
+	"price": 6050,
+	"release": "2023-04",
+	"announced": "2023-01-17",
+	"source": "https://p-ch.jp/news/9606/",
+	"images": ["/p3-goods/sets/p3p-remaster-chara-fine-graph/product.webp"],
+	"spec": "額外寸：W307×H240mm",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "三作主人公联动视觉"
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード 長袖Tシャツ（Episode Aegis）",
+	"nameZh": "VV 联动 Episode Aigis 长袖 T 恤（白 / 黑）",
+	"work": "p3r-ea",
+	"type": "apparel-daily",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア・店頭",
+	"price": 6600,
+	"release": "2024-11",
+	"releaseNote": "先行受注：2024年11月上旬～中旬お届け／店頭販売：2024年12月",
+	"announced": "2024-09-13",
+	"source": "https://p-ch.jp/news/15583/",
+	"images": [
+		"/p3-goods/sets/p3r-vv-ea-long-tshirt/white.webp",
+		"/p3-goods/sets/p3r-vv-ea-long-tshirt/black.webp"
+	],
+	"spec": "綿100%／サイズ：M・L・XL／ホワイト・ブラック2色展開",
+	"variants": [
+		{
+			"id": "white",
+			"characters": ["aigis", "metis", "makoto-yuki"],
+			"name": "Episode Aigis 主视觉（白色）",
+			"image": "/p3-goods/sets/p3r-vv-ea-long-tshirt/white.webp"
+		},
+		{
+			"id": "black",
+			"characters": ["aigis", "metis", "makoto-yuki"],
+			"name": "Episode Aigis 主视觉（黑色）",
+			"image": "/p3-goods/sets/p3r-vv-ea-long-tshirt/black.webp"
+		}
+	]
+}

@@ -1,0 +1,55 @@
+{
+	"name": "ペルソナ３ トレーディングアクリルスタンド",
+	"nameZh": "P3 塔罗牌风盲盒亚克力立牌（AMNIBUS）",
+	"work": "p3",
+	"type": "acrylic-stand",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 880,
+	"priceNote": "単品880円（税込）／BOX 8,800円（税込）",
+	"source": "https://amnibus.com/products/detail/3026",
+	"images": ["/p3-goods/sets/p3-amnibus-tarot-acrylic-stand/lineup.webp"],
+	"spec": "全10種／両面プリントタロット風／ブラインド販売",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"name": "ペルソナ３ フェス 桐条 美鶴 1/8スケールフィギュア",
+	"nameZh": "P3 FES 桐条美鹤 1/8 比例手办（Alter）",
+	"work": "p3-fes",
+	"type": "figure-scale",
+	"maker": "アルター",
+	"priceNote": "5,800円（税抜）",
+	"release": "2008-06",
+	"source": "https://alter-web.jp/products/351/",
+	"images": ["/p3-goods/sets/p3fes-alter-mitsuru-scale/product.webp"],
+	"spec": "1/8スケール PVC製塗装済完成品／全高：約210mm／原型：齊藤 史樹（召喚器装備パーツ付）",
+	"variants": [
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		}
+	]
+}

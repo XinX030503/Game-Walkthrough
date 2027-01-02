@@ -1,0 +1,26 @@
+{
+	"name": "サンスター文具 ペルソナ３ リロード デスクマット（全2種）",
+	"nameZh": "Sun-Star 文具 P3R 桌垫（全 2 种）",
+	"work": "p3r",
+	"type": "stationery-desk",
+	"maker": "サンスター文具",
+	"price": 3300,
+	"release": "2024-01",
+	"releaseNote": "初版：2024年1月／再販：2024年11月",
+	"announced": "2024-01-26",
+	"source": "https://p-ch.jp/news/13280/",
+	"images": ["/p3-goods/sets/p3r-sunstar-deskmat/lineup.webp"],
+	"spec": "約W600×H300×D5mm／ポリエステル・天然ゴム／全2種",
+	"variants": [
+		{
+			"id": "title-art",
+			"characters": ["makoto-yuki"],
+			"name": "标题视觉（结城理）"
+		},
+		{
+			"id": "package-art",
+			"characters": ["makoto-yuki"],
+			"name": "游戏封面视觉（结城理）"
+		}
+	]
+}

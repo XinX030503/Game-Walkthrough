@@ -1,0 +1,17 @@
+{
+	"name": "ペルソナ３ ポータブル 主人公 Ani-Art キャンバスボード vol.2",
+	"nameZh": "P3P Ani-Art 画布装饰画 vol.2 结城理（AMNIBUS）",
+	"work": "p3p",
+	"type": "poster-tapestry",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 5500,
+	"source": "https://amnibus.com/products/detail/16144",
+	"images": ["/p3-goods/sets/p3p-amnibus-aniart-vol2-canvas/product.webp"],
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"name": "ペルソナ３ Ani-Art タペストリー",
+	"nameZh": "P3 Ani-Art 挂画（AMNIBUS）",
+	"work": "p3",
+	"type": "poster-tapestry",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 3300,
+	"source": "https://amnibus.com/products/detail/10847",
+	"images": ["/p3-goods/sets/p3-amnibus-aniart-tapestry/product.webp"],
+	"note": "绘有主角团 9 名成员（不含虎狼丸）及望月绫时的 Ani-Art 集合挂画。",
+	"variants": [
+		{
+			"id": "group",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"mitsuru-kirijo",
+				"akihiko-sanada",
+				"fuuka-yamagishi",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "集合款"
+		}
+	]
+}

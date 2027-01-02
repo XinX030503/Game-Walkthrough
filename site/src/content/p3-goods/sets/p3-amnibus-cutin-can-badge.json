@@ -1,0 +1,55 @@
+{
+	"name": "ペルソナ３ トレーディングカットイン缶バッジ",
+	"nameZh": "P3 盲盒 Cut-in 吧唧（AMNIBUS）",
+	"work": "p3",
+	"type": "badge",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"priceNote": "単品440円（税込）／BOX 4,400円（税込）",
+	"source": "https://amnibus.com/products/detail/2897",
+	"images": ["/p3-goods/sets/p3-amnibus-cutin-can-badge/lineup.webp"],
+	"spec": "全10種／ブラインド販売",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

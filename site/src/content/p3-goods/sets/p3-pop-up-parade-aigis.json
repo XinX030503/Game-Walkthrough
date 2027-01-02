@@ -1,0 +1,20 @@
+{
+	"name": "POP UP PARADE アイギス",
+	"nameZh": "POP UP PARADE 埃癸斯（P3）",
+	"work": "p3",
+	"type": "figure-scale",
+	"maker": "マックスファクトリー",
+	"seller": "グッドスマイルカンパニー",
+	"price": 4800,
+	"priceNote": "4,800円（税込）",
+	"release": "2022-11",
+	"source": "https://www.goodsmile.info/ja/product/12788/",
+	"images": ["/p3-goods/sets/p3-pop-up-parade-aigis/product.webp"],
+	"spec": "プラスチック製 塗装済み完成品・ノンスケール・専用台座付属・全高：約170mm",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

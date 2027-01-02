@@ -1,0 +1,21 @@
+{
+	"name": "P3R クリアファイル＆ポストカード＆缶バッジセット",
+	"nameZh": "P3R 文件夹＆明信片＆吧唧 3 件套（首批）",
+	"work": "p3r",
+	"type": "clear-file",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906720",
+	"price": 1210,
+	"release": "2023-11",
+	"announced": "2023-09-20",
+	"source": "https://p-ch.jp/news/11575/",
+	"images": ["/p3-goods/sets/p3r-clearfile-set-2023/product.webp"],
+	"spec": "クリアファイル：A4／缶バッジ：70×44mm／ポストカード：100×148mm／日本製",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

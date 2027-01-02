@@ -1,0 +1,66 @@
+{
+	"name": "ペルソナ3 リロード アイコン ボールペン",
+	"nameZh": "P3R 角色图标圆珠笔（全 10 种）",
+	"work": "p3r",
+	"type": "stationery-desk",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 660,
+	"release": "2027-01",
+	"announced": "2026-09-25",
+	"source": "https://p-ch.jp/news/26197/",
+	"images": ["/p3-goods/sets/p3r-icon-ballpoint-pen/hero.webp"],
+	"spec": "軸径10.5×厚さ15.0×全長139.5mm／全10種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/hero.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/yukari-takeba.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/junpei-iori.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/akihiko-sanada.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/mitsuru-kirijo.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/fuuka-yamagishi.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/koromaru.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/aigis.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/ken-amada.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p3r-icon-ballpoint-pen/shinjiro-aragaki.webp"
+		}
+	]
+}

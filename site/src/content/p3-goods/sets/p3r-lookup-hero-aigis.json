@@ -1,0 +1,26 @@
+{
+	"name": "るかっぷ ペルソナ３ リロード 主人公＆アイギス",
+	"nameZh": "Look Up 抬头系列 P3R 主人公 & 埃癸斯（MegaHouse）",
+	"work": "p3r",
+	"type": "figure-deformed",
+	"maker": "株式会社メガハウス",
+	"price": 4950,
+	"priceNote": "各4,950円（税込）／セット版 10,010円（税込）",
+	"release": "2027-02",
+	"announced": "2026-07-16",
+	"source": "https://p-ch.jp/news/24899/",
+	"images": ["/p3-goods/sets/p3r-lookup-hero-aigis/pair.webp"],
+	"spec": "PVC製フィギュア（首可動）／全高：約110mm",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-lookup-hero-aigis/hero.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3r-lookup-hero-aigis/aigis.webp"
+		}
+	]
+}

@@ -1,51 +1,135 @@
 [
-  {
-    "id": "badge",
-    "name": "吧唧",
-    "nameJa": "缶バッジ",
-    "group": "徽章",
-    "order": 1
-  },
-  {
-    "id": "acrylic-stand",
-    "name": "亚克力立牌",
-    "nameJa": "アクリルスタンド",
-    "group": "亚克力",
-    "order": 2
-  },
-  {
-    "id": "acrylic-keychain",
-    "name": "亚克力钥匙扣",
-    "nameJa": "アクリルキーホルダー",
-    "group": "亚克力",
-    "order": 3
-  },
-  {
-    "id": "acrylic-charm",
-    "name": "亚克力小挂件",
-    "nameJa": "アクリルチャーム",
-    "group": "亚克力",
-    "order": 4
-  },
-  {
-    "id": "acrylic-plate",
-    "name": "亚克力板",
-    "nameJa": "アクリルプレート",
-    "group": "亚克力",
-    "order": 5
-  },
-  {
-    "id": "plush-keychain",
-    "name": "毛绒挂件",
-    "nameJa": "ぬいぐるみキーホルダー",
-    "group": "毛绒",
-    "order": 6
-  },
-  {
-    "id": "figure-gacha",
-    "name": "扭蛋手办",
-    "nameJa": "カプセルトイ・フィギュア",
-    "group": "手办·模型",
-    "order": 7
-  }
+	{
+		"id": "badge",
+		"name": "吧唧",
+		"nameJa": "缶バッジ",
+		"group": "徽章",
+		"order": 1
+	},
+	{
+		"id": "pin-badge",
+		"name": "名牌·橡胶徽章",
+		"nameJa": "ネーム・ラバーバッジ",
+		"group": "徽章",
+		"order": 2
+	},
+	{
+		"id": "acrylic-stand",
+		"name": "亚克力立牌",
+		"nameJa": "アクリルスタンド",
+		"group": "亚克力",
+		"order": 3
+	},
+	{
+		"id": "acrylic-keychain",
+		"name": "亚克力钥匙扣",
+		"nameJa": "アクリルキーホルダー",
+		"group": "亚克力",
+		"order": 4
+	},
+	{
+		"id": "acrylic-charm",
+		"name": "亚克力小挂件",
+		"nameJa": "アクリルチャーム",
+		"group": "亚克力",
+		"order": 5
+	},
+	{
+		"id": "acrylic-plate",
+		"name": "亚克力板·砖",
+		"nameJa": "アクリルプレート・ブロック",
+		"group": "亚克力",
+		"order": 6
+	},
+	{
+		"id": "plush-keychain",
+		"name": "毛绒挂件",
+		"nameJa": "ぬいぐるみキーホルダー",
+		"group": "毛绒",
+		"order": 7
+	},
+	{
+		"id": "plush",
+		"name": "毛绒玩偶",
+		"nameJa": "ぬいぐるみ",
+		"group": "毛绒",
+		"order": 8
+	},
+	{
+		"id": "figure-scale",
+		"name": "比例·完成品手办",
+		"nameJa": "スケール・完成品フィギュア",
+		"group": "手办·模型",
+		"order": 9
+	},
+	{
+		"id": "figure-action",
+		"name": "可动手办",
+		"nameJa": "figma・可動フィギュア",
+		"group": "手办·模型",
+		"order": 10
+	},
+	{
+		"id": "figure-nendoroid",
+		"name": "黏土人·人偶",
+		"nameJa": "ねんどろいど・どーる",
+		"group": "手办·模型",
+		"order": 11
+	},
+	{
+		"id": "figure-deformed",
+		"name": "Q版手办",
+		"nameJa": "デフォルメフィギュア",
+		"group": "手办·模型",
+		"order": 12
+	},
+	{
+		"id": "figure-gacha",
+		"name": "扭蛋·盲盒手办",
+		"nameJa": "カプセルトイ・フィギュア",
+		"group": "手办·模型",
+		"order": 13
+	},
+	{
+		"id": "poster-tapestry",
+		"name": "海报·挂画·装饰画",
+		"nameJa": "ポスター・タペストリー・額装画",
+		"group": "纸制品·画作",
+		"order": 14
+	},
+	{
+		"id": "clear-file",
+		"name": "文件夹·套装",
+		"nameJa": "クリアファイル・セット",
+		"group": "纸制品·画作",
+		"order": 15
+	},
+	{
+		"id": "card-sticker",
+		"name": "卡片·贴纸·杯垫",
+		"nameJa": "カード・ステッカー・コースター",
+		"group": "纸制品·画作",
+		"order": 16
+	},
+	{
+		"id": "stationery-desk",
+		"name": "文具·桌垫",
+		"nameJa": "ステーショナリー・デスクマット",
+		"group": "文具·日用",
+		"order": 17
+	},
+	{
+		"id": "fragrance",
+		"name": "角色香氛",
+		"nameJa": "キャラクターフレグランス",
+		"group": "文具·日用",
+		"order": 18
+	},
+	{
+		"id": "apparel-daily",
+		"name": "服饰·包袋·日用",
+		"nameJa": "アパレル・バッグ・雑貨",
+		"group": "文具·日用",
+		"order": 19
+	}
 ]

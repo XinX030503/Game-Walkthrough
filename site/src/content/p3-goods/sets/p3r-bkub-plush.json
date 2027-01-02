@@ -1,0 +1,34 @@
+{
+	"name": "ペルソナ３ リロード 主人公×ぶくぶ ぬいぐるみ",
+	"nameZh": "大川ぶくぶ联动 P3R 主人公毛绒玩偶（全 4 种）",
+	"work": "p3r",
+	"type": "plush",
+	"price": 2200,
+	"release": "2025-03-21",
+	"announced": "2025-03-19",
+	"source": "https://p-ch.jp/news/18395/",
+	"images": ["/p3-goods/sets/p3r-bkub-plush/lineup.webp"],
+	"spec": "全4種（主人公・音楽・魅力ランク1・勇気ランク6）",
+	"variants": [
+		{
+			"id": "hero",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（通常）"
+		},
+		{
+			"id": "music",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（音乐）"
+		},
+		{
+			"id": "charm-1",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（魅力 Lv.1）"
+		},
+		{
+			"id": "courage-6",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（勇气 Lv.6）"
+		}
+	]
+}

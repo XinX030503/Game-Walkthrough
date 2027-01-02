@@ -1,0 +1,22 @@
+{
+	"name": "figma メティス",
+	"nameZh": "figma 梅蒂斯（P3 FES）",
+	"work": "p3-fes",
+	"type": "figure-action",
+	"maker": "マックスファクトリー",
+	"seller": "グッドスマイルカンパニー",
+	"price": 3143,
+	"priceNote": "3,143円（税込）",
+	"release": "2010-12",
+	"source": "https://www.goodsmile.info/ja/product/2930/",
+	"images": ["/p3-goods/sets/p3fes-figma-metis/product.webp"],
+	"spec": "ABS&PVC 塗装済み可動フィギュア・ノンスケール・全高：約155mm／原型：マックスファクトリー・浅井真紀",
+	"note": "附带黄金之锤、公交站牌以及同比例柴犬虎狼丸配件。",
+	"variants": [
+		{
+			"id": "metis",
+			"characters": ["metis", "koromaru"],
+			"name": "梅蒂斯（附虎狼丸）"
+		}
+	]
+}

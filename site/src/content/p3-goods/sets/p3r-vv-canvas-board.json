@@ -1,0 +1,66 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード キャンバスボード",
+	"nameZh": "VV 联动第 2 弹 F3 画布装饰画（全 10 种）",
+	"work": "p3r",
+	"type": "poster-tapestry",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア",
+	"price": 3500,
+	"release": "2025-05",
+	"announced": "2025-03-07",
+	"source": "https://p-ch.jp/news/18227/",
+	"images": ["/p3-goods/sets/p3r-vv-canvas-board/makoto-yuki.webp"],
+	"spec": "Fサイズ3号（22cm×27.3cm）／キャンバス／全10種",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/makoto-yuki.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/yukari-takeba.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/junpei-iori.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/akihiko-sanada.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/mitsuru-kirijo.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/fuuka-yamagishi.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/koromaru.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/aigis.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/ken-amada.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p3r-vv-canvas-board/shinjiro-aragaki.webp"
+		}
+	]
+}

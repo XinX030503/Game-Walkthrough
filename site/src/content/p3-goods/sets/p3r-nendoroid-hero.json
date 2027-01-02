@@ -1,0 +1,22 @@
+{
+	"name": "ねんどろいど P3R 主人公",
+	"nameZh": "黏土人 P3R 主人公（完全版）",
+	"work": "p3r",
+	"type": "figure-nendoroid",
+	"maker": "グッドスマイルカンパニー",
+	"price": 6800,
+	"release": "2027-06",
+	"announced": "2026-12-04",
+	"source": "https://p-ch.jp/news/27218/",
+	"images": [
+		"/p3-goods/sets/p3r-nendoroid-hero/product.webp",
+		"/p3-goods/sets/p3r-nendoroid-hero/battle.webp"
+	],
+	"spec": "プラスチック製 塗装済み可動フィギュア・ノンスケール・専用台座付属／全高：約100mm（表情3種・召喚器・剣・カットインシート付）",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

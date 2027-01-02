@@ -1,0 +1,18 @@
+{
+	"name": "ペルソナ３ アイギス ART WORKS Ver. 1/6スケールフィギュア",
+	"nameZh": "P3 埃癸斯 ART WORKS Ver. 1/6 比例手办（Alter）",
+	"work": "p3",
+	"type": "figure-scale",
+	"maker": "アルター",
+	"priceNote": "9,800円（税抜）",
+	"release": "2012-03",
+	"source": "https://alter-web.jp/products/452/",
+	"images": ["/p3-goods/sets/p3-alter-aigis-art-works/product.webp"],
+	"spec": "1/6スケール PVC製塗装済完成品／全高：約285mm（台座含む）／原型：齊藤 史樹",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

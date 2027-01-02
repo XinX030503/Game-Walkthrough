@@ -1,0 +1,60 @@
+{
+	"name": "ダイカットステッカー P3R 全12種",
+	"nameZh": "P3R 模切贴纸 全 12 种（百元店）",
+	"work": "p3r",
+	"type": "card-sticker",
+	"seller": "全国の100円ショップ（ダイソー・Seria・キャンドゥ）",
+	"price": 110,
+	"priceNote": "各110円（税込）",
+	"announced": "2024-08-07",
+	"source": "https://p-ch.jp/news/15087/",
+	"images": ["/p3-goods/sets/p3r-hyaku-diecut-sticker/lineup.webp"],
+	"spec": "約65×100mm以内／全12種（SEES 10種＋主人公商店柄＋シークレット）／ブラインド販売",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "hero-shop",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（商店步行图）"
+		}
+	]
+}

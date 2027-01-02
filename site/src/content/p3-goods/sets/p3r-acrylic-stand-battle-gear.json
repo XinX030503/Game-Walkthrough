@@ -1,82 +1,60 @@
 {
-  "name": "P3R アクリルスタンド 新戦闘服",
-  "nameZh": "P3R 亚克力立牌 新战斗服",
-  "work": "p3r",
-  "type": "acrylic-stand",
-  "maker": "ATLUS",
-  "seller": "アトラスDショップ",
-  "jan": "4984995907116",
-  "price": 1980,
-  "priceNote": "各種価格：1,980円（税込）／コロマルのみ1,650円（税込）",
-  "release": "2024-02-02",
-  "announced": "2024-02-02",
-  "source": "https://p-ch.jp/news/13279/",
-  "images": [
-    "/p3-goods/sets/p3r-acrylic-stand-battle-gear/lineup.webp"
-  ],
-  "spec": "H66×W93mm（コロマル）～W147×H164mm（順平）／台座：H40×W60mm／厚み3mm／素材：PMMA／原産国：中国",
-  "note": "发售纪念官方周边第二弹。购买页通过下拉菜单选择角色。官方文章只给了合影，单品图待补。",
-  "variants": [
-    {
-      "id": "makoto-yuki",
-      "characters": [
-        "makoto-yuki"
-      ]
-    },
-    {
-      "id": "yukari-takeba",
-      "characters": [
-        "yukari-takeba"
-      ]
-    },
-    {
-      "id": "junpei-iori",
-      "characters": [
-        "junpei-iori"
-      ]
-    },
-    {
-      "id": "akihiko-sanada",
-      "characters": [
-        "akihiko-sanada"
-      ]
-    },
-    {
-      "id": "mitsuru-kirijo",
-      "characters": [
-        "mitsuru-kirijo"
-      ]
-    },
-    {
-      "id": "fuuka-yamagishi",
-      "characters": [
-        "fuuka-yamagishi"
-      ]
-    },
-    {
-      "id": "aigis",
-      "characters": [
-        "aigis"
-      ]
-    },
-    {
-      "id": "koromaru",
-      "characters": [
-        "koromaru"
-      ],
-      "price": 1650
-    },
-    {
-      "id": "ken-amada",
-      "characters": [
-        "ken-amada"
-      ]
-    },
-    {
-      "id": "shinjiro-aragaki",
-      "characters": [
-        "shinjiro-aragaki"
-      ]
-    }
-  ]
+	"name": "P3R アクリルスタンド 新戦闘服",
+	"nameZh": "P3R 亚克力立牌 新战斗服",
+	"work": "p3r",
+	"type": "acrylic-stand",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995907116",
+	"price": 1980,
+	"priceNote": "各種価格：1,980円（税込）／コロマルのみ1,650円（税込）",
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": ["/p3-goods/sets/p3r-acrylic-stand-battle-gear/lineup.webp"],
+	"spec": "H66×W93mm（コロマル）～W147×H164mm（順平）／台座：H40×W60mm／厚み3mm／素材：PMMA／原産国：中国",
+	"note": "发售纪念官方周边第二弹。购买页通过下拉菜单选择角色。官方文章只给了合影，单品图待补。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"price": 1650
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
 }

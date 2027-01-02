@@ -1,0 +1,27 @@
+{
+	"name": "『Persona3』20th Anniversary Remix Tシャツ",
+	"nameZh": "P3 20周年 Remix 像素风 T 恤（白 / 黑）",
+	"work": "p3",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995910161",
+	"price": 6050,
+	"priceNote": "各6,050円（税込）",
+	"announced": "2026-07-13",
+	"source": "https://p-ch.jp/news/24706/",
+	"images": ["/p3-goods/sets/p3-20th-remix-tshirt/product.webp"],
+	"spec": "綿100%／サイズ：M・L・XL／ホワイト・ブラック2種（デザイン別）",
+	"variants": [
+		{
+			"id": "white",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（白色）"
+		},
+		{
+			"id": "black",
+			"characters": ["makoto-yuki"],
+			"name": "结城理（黑色）"
+		}
+	]
+}

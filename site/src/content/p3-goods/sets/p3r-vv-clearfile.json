@@ -1,0 +1,32 @@
+{
+	"name": "『P3R』×ヴィレッジヴァンガード クリアファイル",
+	"nameZh": "VV 联动新绘 A4 文件夹（SEES 全员）",
+	"work": "p3r",
+	"type": "clear-file",
+	"maker": "ヴィレッジヴァンガード",
+	"seller": "ヴィレッジヴァンガードオンラインストア・店頭",
+	"price": 550,
+	"release": "2024-11",
+	"announced": "2024-09-13",
+	"source": "https://p-ch.jp/news/15583/",
+	"images": ["/p3-goods/sets/p3r-vv-clearfile/product.webp"],
+	"spec": "A4サイズ／ポリプロピレン",
+	"variants": [
+		{
+			"id": "sees",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "SEES 全员集合"
+		}
+	]
+}

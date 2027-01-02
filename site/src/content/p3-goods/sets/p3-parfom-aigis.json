@@ -1,0 +1,21 @@
+{
+	"name": "パルフォム アイギス",
+	"nameZh": "Parfom 埃癸斯 可动手办（Phat!）",
+	"work": "p3",
+	"type": "figure-action",
+	"maker": "Phat!",
+	"seller": "グッドスマイルカンパニー",
+	"price": 4074,
+	"priceNote": "4,074円（税込）",
+	"release": "2014-08",
+	"releaseNote": "販売：2014年8月／再販：2016年2月",
+	"source": "https://www.goodsmile.info/ja/product/4203/",
+	"images": ["/p3-goods/sets/p3-parfom-aigis/product.webp"],
+	"spec": "ABS&ATBC-PVC 塗装済み可動フィギュア・ノンスケール・全高：約140mm／原型：遠那かんし（りゅんりゅん亭）",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

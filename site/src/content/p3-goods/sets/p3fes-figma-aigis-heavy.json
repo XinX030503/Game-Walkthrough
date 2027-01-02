@@ -1,0 +1,21 @@
+{
+	"name": "figma アイギス 重装ver.",
+	"nameZh": "figma 埃癸斯 重装ver.（P3 FES）",
+	"work": "p3-fes",
+	"type": "figure-action",
+	"maker": "マックスファクトリー",
+	"seller": "グッドスマイルカンパニー",
+	"price": 3143,
+	"priceNote": "3,143円（税込）",
+	"release": "2011-07",
+	"releaseNote": "ワンダーフェスティバル 2011［夏］販売商品",
+	"source": "https://www.goodsmile.info/ja/product/3198/",
+	"images": ["/p3-goods/sets/p3fes-figma-aigis-heavy/product.webp"],
+	"spec": "ABS&PVC 塗装済み可動フィギュア・ノンスケール・専用台座付属・全高：約150mm",
+	"variants": [
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		}
+	]
+}

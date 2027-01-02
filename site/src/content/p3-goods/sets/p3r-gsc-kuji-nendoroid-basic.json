@@ -1,0 +1,72 @@
+{
+	"name": "グッスマくじオンライン ペルソナ３ リロード",
+	"nameZh": "Good Smile 线上抽赏 P3R（A赏黏土人 Basic / B赏立牌 / C赏迷你色纸）",
+	"work": "p3r",
+	"type": "figure-nendoroid",
+	"maker": "グッドスマイルカンパニー",
+	"seller": "グッスマくじオンライン",
+	"price": 880,
+	"priceNote": "1回880円（税込）",
+	"release": "2025-10",
+	"announced": "2025-03-28",
+	"source": "https://p-ch.jp/news/18526/",
+	"images": ["/p3-goods/sets/p3r-gsc-kuji-nendoroid-basic/lineup.webp"],
+	"spec": "A賞：ねんどろいど P3R 主人公 べーしっく（全1種）／B賞：アクリルスタンド（全10種）／C賞：クリアミニ色紙（全10種）／D賞：缶バッジ（全20種）ほか",
+	"variants": [
+		{
+			"id": "prize-a-hero",
+			"characters": ["makoto-yuki"],
+			"name": "A赏：黏土人 P3R 主人公 Basic"
+		},
+		{
+			"id": "prize-b-makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "B赏 黏土人绘立牌 · 结城理"
+		},
+		{
+			"id": "prize-b-yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"name": "B赏 黏土人绘立牌 · 岳羽由加莉"
+		},
+		{
+			"id": "prize-b-junpei-iori",
+			"characters": ["junpei-iori"],
+			"name": "B赏 黏土人绘立牌 · 伊织顺平"
+		},
+		{
+			"id": "prize-b-akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"name": "B赏 黏土人绘立牌 · 真田明彦"
+		},
+		{
+			"id": "prize-b-mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"name": "B赏 黏土人绘立牌 · 桐条美鹤"
+		},
+		{
+			"id": "prize-b-fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"name": "B赏 黏土人绘立牌 · 山岸风花"
+		},
+		{
+			"id": "prize-b-koromaru",
+			"characters": ["koromaru"],
+			"name": "B赏 黏土人绘立牌 · 虎狼丸"
+		},
+		{
+			"id": "prize-b-aigis",
+			"characters": ["aigis"],
+			"name": "B赏 黏土人绘立牌 · 埃癸斯"
+		},
+		{
+			"id": "prize-b-ken-amada",
+			"characters": ["ken-amada"],
+			"name": "B赏 黏土人绘立牌 · 天田乾"
+		},
+		{
+			"id": "prize-b-shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"name": "B赏 黏土人绘立牌 · 荒垣真次郎"
+		}
+	]
+}

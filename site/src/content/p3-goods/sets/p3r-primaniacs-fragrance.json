@@ -1,0 +1,57 @@
+{
+	"name": "primaniacs『ペルソナ３ リロード』フレグランス",
+	"nameZh": "primaniacs P3R 角色印象香水（全 11 种）",
+	"work": "p3r",
+	"type": "fragrance",
+	"maker": "primaniacs",
+	"seller": "primaniacs銀座本店・公式ONLINE SHOP",
+	"price": 7920,
+	"release": "2025-07-25",
+	"announced": "2025-05-13",
+	"source": "https://p-ch.jp/news/18857/",
+	"images": ["/p3-goods/sets/p3r-primaniacs-fragrance/lineup.webp"],
+	"spec": "内容量30ml／商品サイズ：86×55×29mm／日本製",
+	"note": "官方全 11 种（含望月绫时），本图鉴收录主角团 SEES 10 名成员；由原 P3 版香氛焕新 P3R 包装。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		}
+	]
+}

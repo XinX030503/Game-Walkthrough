@@ -1,0 +1,20 @@
+{
+	"name": "ペルソナ3 リロード アクリルブロック（KV）",
+	"nameZh": "P3R 设定画集封面 亚克力砖（结城理）",
+	"work": "p3r",
+	"type": "acrylic-plate",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 3300,
+	"release": "2027-01",
+	"announced": "2026-09-25",
+	"source": "https://p-ch.jp/news/26197/",
+	"images": ["/p3-goods/sets/p3r-artbook-kv-acrylic-block/product.webp"],
+	"spec": "約W130×H74×D20mm／アクリル",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

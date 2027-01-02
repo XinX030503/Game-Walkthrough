@@ -1,0 +1,21 @@
+{
+	"name": "P3R キャラファイングラフ",
+	"nameZh": "P3R 额装复制原画（封面视觉）",
+	"work": "p3r",
+	"type": "poster-tapestry",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906744",
+	"price": 19800,
+	"release": "2023-11",
+	"announced": "2023-09-20",
+	"source": "https://p-ch.jp/news/11575/",
+	"images": ["/p3-goods/sets/p3r-chara-fine-graph-2023/product.webp"],
+	"spec": "額外寸：約415×328mm／木製フレーム・高品位美術印刷／日本製",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

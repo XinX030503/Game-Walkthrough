@@ -1,38 +1,30 @@
 {
-  "name": "P3R アクリルプレートキーホルダーセット（主人公、岳羽ゆかり、伊織順平）",
-  "nameZh": "P3R 亚克力板钥匙扣套装（主人公、岳羽由加莉、伊织顺平）",
-  "work": "p3r",
-  "type": "acrylic-keychain",
-  "maker": "ATLUS",
-  "seller": "アトラスDショップ",
-  "jan": "4984995907369",
-  "price": 2750,
-  "release": "2024-02-02",
-  "announced": "2024-02-02",
-  "source": "https://p-ch.jp/news/13279/",
-  "images": [
-    "/p3-goods/sets/p3r-acrylic-plate-keychain-set/product.webp"
-  ],
-  "spec": "H100×W70mm／素材：本体 PMMA、パーツ 亜鉛合金／原産国：中国",
-  "note": "3 种套装发售，不单卖。",
-  "variants": [
-    {
-      "id": "makoto-yuki",
-      "characters": [
-        "makoto-yuki"
-      ]
-    },
-    {
-      "id": "yukari-takeba",
-      "characters": [
-        "yukari-takeba"
-      ]
-    },
-    {
-      "id": "junpei-iori",
-      "characters": [
-        "junpei-iori"
-      ]
-    }
-  ]
+	"name": "P3R アクリルプレートキーホルダーセット（主人公、岳羽ゆかり、伊織順平）",
+	"nameZh": "P3R 亚克力板钥匙扣套装（主人公、岳羽由加莉、伊织顺平）",
+	"work": "p3r",
+	"type": "acrylic-keychain",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995907369",
+	"price": 2750,
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": ["/p3-goods/sets/p3r-acrylic-plate-keychain-set/product.webp"],
+	"spec": "H100×W70mm／素材：本体 PMMA、パーツ 亜鉛合金／原産国：中国",
+	"note": "3 种套装发售，不单卖。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		}
+	]
 }

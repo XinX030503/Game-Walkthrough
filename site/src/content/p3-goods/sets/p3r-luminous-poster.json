@@ -1,0 +1,21 @@
+{
+	"name": "P3R 蓄光ポスター（A3サイズ）",
+	"nameZh": "P3R 夜光 A3 海报（结城理）",
+	"work": "p3r",
+	"type": "poster-tapestry",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995907383",
+	"price": 3080,
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": ["/p3-goods/sets/p3r-luminous-poster/product.webp"],
+	"spec": "A3サイズ／紙（一部蓄光印刷）／日本製",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

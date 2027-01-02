@@ -1,0 +1,21 @@
+{
+	"name": "P3R コーチジャケット",
+	"nameZh": "P3R 教练夹克（封面视觉）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906768",
+	"price": 8800,
+	"release": "2023-11",
+	"announced": "2023-09-20",
+	"source": "https://p-ch.jp/news/11575/",
+	"images": ["/p3-goods/sets/p3r-coach-jacket-2023/product.webp"],
+	"spec": "ナイロン・ポリエステル／サイズ：M・L・XL",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

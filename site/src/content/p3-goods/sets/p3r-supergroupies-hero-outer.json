@@ -1,0 +1,19 @@
+{
+	"name": "SuperGroupies 主人公 モデル アウター ペルソナ３ リロード",
+	"nameZh": "SuperGroupies 联动 P3R 主人公新战斗服印象外套",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "SuperGroupies",
+	"price": 23100,
+	"release": "2025-06",
+	"announced": "2025-01-28",
+	"source": "https://p-ch.jp/news/17568/",
+	"images": ["/p3-goods/sets/p3r-supergroupies-hero-outer/product.webp"],
+	"spec": "サイズ：M・L・XL・XXL",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

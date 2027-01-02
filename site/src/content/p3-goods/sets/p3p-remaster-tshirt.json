@@ -1,0 +1,22 @@
+{
+	"name": "ペルソナ3/４/５ 発売記念ビジュアル Tシャツ",
+	"nameZh": "P3P/P4G/P5R 重制版纪念 T 恤",
+	"work": "p3p",
+	"type": "apparel-daily",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995906379",
+	"price": 4950,
+	"release": "2023-08",
+	"announced": "2023-07-25",
+	"source": "https://p-ch.jp/news/10862/",
+	"images": ["/p3-goods/sets/p3p-remaster-tshirt/product.webp"],
+	"spec": "フリーサイズ（XL相当：身丈78×身巾58cm）／綿",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"name": "三作主人公联动视觉"
+		}
+	]
+}

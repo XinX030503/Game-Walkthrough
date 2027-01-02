@@ -1,0 +1,32 @@
+{
+	"name": "Huggy Good Smile P3R主人公／岳羽ゆかり／伊織順平",
+	"nameZh": "Huggy Good Smile P3R 磁吸 Q 版手办（3 种）",
+	"work": "p3r",
+	"type": "figure-deformed",
+	"maker": "グッドスマイルアーツ上海",
+	"seller": "グッドスマイルカンパニー",
+	"price": 1800,
+	"priceNote": "各1,800円（税込）",
+	"release": "2026-10",
+	"announced": "2026-02-13",
+	"source": "https://p-ch.jp/news/22460/",
+	"images": ["/p3-goods/sets/p3r-huggy-good-smile/lineup.webp"],
+	"spec": "プラスチック製 塗装済み完成品（腕可動・後頭部マグネット内蔵）／全高：約65mm",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-huggy-good-smile/hero.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3r-huggy-good-smile/yukari.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3r-huggy-good-smile/junpei.webp"
+		}
+	]
+}

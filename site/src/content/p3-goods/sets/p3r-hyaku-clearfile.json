@@ -1,0 +1,68 @@
+{
+	"name": "A4クリアファイル P3R 全4種",
+	"nameZh": "P3R A4 文件夹 全 4 种（百元店）",
+	"work": "p3r",
+	"type": "clear-file",
+	"seller": "全国の100円ショップ（ダイソー・Seria・キャンドゥ）",
+	"price": 110,
+	"priceNote": "各110円（税込）",
+	"announced": "2024-08-07",
+	"source": "https://p-ch.jp/news/15087/",
+	"images": ["/p3-goods/sets/p3r-hyaku-clearfile/lineup.webp"],
+	"spec": "約220×310mm／全4種",
+	"variants": [
+		{
+			"id": "package",
+			"characters": ["makoto-yuki"],
+			"name": "封面视觉（结城理）"
+		},
+		{
+			"id": "sees-grid",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "SEES 全员分格"
+		},
+		{
+			"id": "sees-chibi",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "SEES 像素图标集合"
+		},
+		{
+			"id": "sees-status",
+			"characters": [
+				"makoto-yuki",
+				"yukari-takeba",
+				"junpei-iori",
+				"akihiko-sanada",
+				"mitsuru-kirijo",
+				"fuuka-yamagishi",
+				"koromaru",
+				"aigis",
+				"ken-amada",
+				"shinjiro-aragaki"
+			],
+			"name": "SEES 状态栏集合"
+		}
+	]
+}
