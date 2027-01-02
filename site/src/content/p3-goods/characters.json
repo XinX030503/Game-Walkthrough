@@ -16,7 +16,7 @@
 		"nameEn": "Yukari Takeba",
 		"aliases": [],
 		"group": "sees",
-		"order": 2,
+		"order": 3,
 		"bangumi": 547
 	},
 	{
@@ -26,7 +26,7 @@
 		"nameEn": "Junpei Iori",
 		"aliases": [],
 		"group": "sees",
-		"order": 3,
+		"order": 4,
 		"bangumi": 548
 	},
 	{
@@ -36,7 +36,7 @@
 		"nameEn": "Akihiko Sanada",
 		"aliases": [],
 		"group": "sees",
-		"order": 4,
+		"order": 5,
 		"bangumi": 549
 	},
 	{
@@ -46,7 +46,7 @@
 		"nameEn": "Mitsuru Kirijo",
 		"aliases": [],
 		"group": "sees",
-		"order": 5,
+		"order": 6,
 		"bangumi": 551
 	},
 	{
@@ -56,7 +56,7 @@
 		"nameEn": "Fuuka Yamagishi",
 		"aliases": [],
 		"group": "sees",
-		"order": 6,
+		"order": 7,
 		"bangumi": 550
 	},
 	{
@@ -66,7 +66,7 @@
 		"nameEn": "Aigis",
 		"aliases": ["Aegis"],
 		"group": "sees",
-		"order": 7,
+		"order": 8,
 		"bangumi": 553
 	},
 	{
@@ -76,7 +76,7 @@
 		"nameEn": "Koromaru",
 		"aliases": [],
 		"group": "sees",
-		"order": 8,
+		"order": 9,
 		"bangumi": 555
 	},
 	{
@@ -86,7 +86,7 @@
 		"nameEn": "Ken Amada",
 		"aliases": [],
 		"group": "sees",
-		"order": 9,
+		"order": 10,
 		"bangumi": 554
 	},
 	{
@@ -96,7 +96,7 @@
 		"nameEn": "Shinjiro Aragaki",
 		"aliases": [],
 		"group": "sees",
-		"order": 10,
+		"order": 11,
 		"bangumi": 11886
 	},
 	{
@@ -106,7 +106,284 @@
 		"nameEn": "Metis",
 		"aliases": [],
 		"group": "sees",
-		"order": 11,
+		"order": 12,
 		"bangumi": 164312
+	},
+	{
+		"id": "p3p-heroine",
+		"name": "汐见琴音",
+		"nameJa": "汐見琴音",
+		"nameEn": "Kotone Shiomi",
+		"aliases": [
+			"女主人公",
+			"女性主人公",
+			"主人公（女性）",
+			"HEROINE",
+			"Hamuko",
+			"ハム子",
+			"月光露娜子"
+		],
+		"group": "sees",
+		"order": 2,
+		"bangumi": 11887
+	},
+	{
+		"id": "takaya-sakaki",
+		"name": "榊贵隆也",
+		"nameJa": "榊貴隆也",
+		"nameEn": "Takaya Sakaki",
+		"aliases": ["タカヤ", "Takaya"],
+		"group": "villain",
+		"order": 21,
+		"bangumi": 75745
+	},
+	{
+		"id": "jin-shirato",
+		"name": "白户阵",
+		"nameJa": "白戸陣",
+		"nameEn": "Jin Shirato",
+		"aliases": ["ジン", "Jin"],
+		"group": "villain",
+		"order": 22,
+		"bangumi": 75747
+	},
+	{
+		"id": "chidori-yoshino",
+		"name": "吉野千鸟",
+		"nameJa": "吉野千鳥",
+		"nameEn": "Chidori Yoshino",
+		"aliases": ["チドリ", "Chidori"],
+		"group": "villain",
+		"order": 23,
+		"bangumi": 75748
+	},
+	{
+		"id": "elizabeth",
+		"name": "伊丽莎白",
+		"nameJa": "エリザベス",
+		"nameEn": "Elizabeth",
+		"aliases": [],
+		"group": "elizabeth",
+		"order": 13,
+		"bangumi": 22266
+	},
+	{
+		"id": "igor",
+		"name": "伊格尔",
+		"nameJa": "イゴール",
+		"nameEn": "Igor",
+		"aliases": [],
+		"group": "velvet",
+		"order": 31,
+		"bangumi": 21489
+	},
+	{
+		"id": "theodore",
+		"name": "希奥多",
+		"nameJa": "テオドア",
+		"nameEn": "Theodore",
+		"aliases": [],
+		"group": "velvet",
+		"order": 32,
+		"bangumi": 41457
+	},
+	{
+		"id": "ryoji-mochizuki",
+		"name": "望月绫时",
+		"nameJa": "望月綾時",
+		"nameEn": "Ryoji Mochizuki",
+		"aliases": ["リョージ", "Ryoji"],
+		"group": "coop",
+		"order": 41,
+		"bangumi": 75749
+	},
+	{
+		"id": "pharos",
+		"name": "法洛斯",
+		"nameJa": "ファルロス",
+		"nameEn": "Pharos",
+		"aliases": [],
+		"group": "coop",
+		"order": 42
+	},
+	{
+		"id": "kenji-tomochika",
+		"name": "友近健二",
+		"nameJa": "友近健二",
+		"nameEn": "Kenji Tomochika",
+		"aliases": [],
+		"group": "coop",
+		"order": 43,
+		"bangumi": 152334
+	},
+	{
+		"id": "hidetoshi-odagiri",
+		"name": "小田桐秀利",
+		"nameJa": "小田桐秀利",
+		"nameEn": "Hidetoshi Odagiri",
+		"aliases": [],
+		"group": "coop",
+		"order": 44,
+		"bangumi": 152335
+	},
+	{
+		"id": "bunkichi-kitamura",
+		"name": "北村文吉",
+		"nameJa": "北村文吉",
+		"nameEn": "Bunkichi Kitamura",
+		"aliases": [],
+		"group": "coop",
+		"order": 45,
+		"bangumi": 152336
+	},
+	{
+		"id": "mitsuko-kitamura",
+		"name": "北村光子",
+		"nameJa": "北村光子",
+		"nameEn": "Mitsuko Kitamura",
+		"aliases": [],
+		"group": "coop",
+		"order": 46,
+		"bangumi": 152337
+	},
+	{
+		"id": "kazushi-miyamoto",
+		"name": "宫本一志",
+		"nameJa": "宮本一志",
+		"nameEn": "Kazushi Miyamoto",
+		"aliases": [],
+		"group": "coop",
+		"order": 47,
+		"bangumi": 152338
+	},
+	{
+		"id": "yuko-nishiwaki",
+		"name": "西胁结子",
+		"nameJa": "西脇結子",
+		"nameEn": "Yuko Nishiwaki",
+		"aliases": [],
+		"group": "coop",
+		"order": 48,
+		"bangumi": 152339
+	},
+	{
+		"id": "keisuke-hiraga",
+		"name": "平贺庆介",
+		"nameJa": "平賀慶介",
+		"nameEn": "Keisuke Hiraga",
+		"aliases": [],
+		"group": "coop",
+		"order": 49,
+		"bangumi": 152340
+	},
+	{
+		"id": "chihiro-fushimi",
+		"name": "伏见千寻",
+		"nameJa": "伏見千尋",
+		"nameEn": "Chihiro Fushimi",
+		"aliases": [],
+		"group": "coop",
+		"order": 50,
+		"bangumi": 152341
+	},
+	{
+		"id": "maiko-ohashi",
+		"name": "大桥舞子",
+		"nameJa": "大橋舞子",
+		"nameEn": "Maiko Ohashi",
+		"aliases": [],
+		"group": "coop",
+		"order": 51,
+		"bangumi": 152342
+	},
+	{
+		"id": "bebe",
+		"name": "贝培",
+		"nameJa": "べべ",
+		"nameEn": "Bebe",
+		"aliases": [],
+		"group": "coop",
+		"order": 52,
+		"bangumi": 152343
+	},
+	{
+		"id": "president-tanaka",
+		"name": "田中社长",
+		"nameJa": "たなか社長",
+		"nameEn": "President Tanaka",
+		"aliases": [],
+		"group": "coop",
+		"order": 53,
+		"bangumi": 73854
+	},
+	{
+		"id": "mutatsu",
+		"name": "无达",
+		"nameJa": "無達",
+		"nameEn": "Mutatsu",
+		"aliases": [],
+		"group": "coop",
+		"order": 54,
+		"bangumi": 152344
+	},
+	{
+		"id": "mamoru-hayase",
+		"name": "早濑护",
+		"nameJa": "早瀬護",
+		"nameEn": "Mamoru Hayase",
+		"aliases": [],
+		"group": "coop",
+		"order": 55,
+		"bangumi": 152345
+	},
+	{
+		"id": "nozomi-suemitsu",
+		"name": "末光望美",
+		"nameJa": "末光望美",
+		"nameEn": "Nozomi Suemitsu",
+		"aliases": [],
+		"group": "coop",
+		"order": 56,
+		"bangumi": 152346
+	},
+	{
+		"id": "akinari-kamiki",
+		"name": "神木秋成",
+		"nameJa": "神木秋成",
+		"nameEn": "Akinari Kamiki",
+		"aliases": [],
+		"group": "coop",
+		"order": 57,
+		"bangumi": 152347
+	},
+	{
+		"id": "isako-toriumi",
+		"name": "鸟海浩子",
+		"nameJa": "鳥海いさ子",
+		"nameEn": "Isako Toriumi",
+		"aliases": [],
+		"group": "coop",
+		"order": 58,
+		"bangumi": 152348
+	},
+	{
+		"id": "natsuki-moriyama",
+		"name": "森山夏纪",
+		"nameJa": "森山夏紀",
+		"nameEn": "Natsuki Moriyama",
+		"aliases": [],
+		"group": "coop",
+		"order": 59,
+		"bangumi": 152349
+	},
+	{
+		"id": "shuji-ikutsuki",
+		"name": "几月修司",
+		"nameJa": "幾月修司",
+		"nameEn": "Shuji Ikutsuki",
+		"aliases": [],
+		"group": "other",
+		"order": 61,
+		"bangumi": 552
 	}
 ]

@@ -1,0 +1,27 @@
+{
+	"name": "ペルソナ３ ポータブル エリザベス／テオドア Ani-Art クリアファイル vol.2",
+	"nameZh": "P3P Ani-Art 文件夹 vol.2 伊丽莎白／希奥多（AMNIBUS）",
+	"work": "p3p",
+	"type": "clear-file",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"source": "https://amnibus.com/products/detail/18312",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-clearfile-elizabeth-theodore/elizabeth.webp"
+	],
+	"spec": "A4／素材：PP",
+	"note": "同一系列的两款，按角色分开售卖（伊丽莎白商品 18312，希奥多商品 18313）。",
+	"variants": [
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"image": "/p3-goods/sets/p3p-amnibus-aniart-vol2-clearfile-elizabeth-theodore/elizabeth.webp"
+		},
+		{
+			"id": "theodore",
+			"characters": ["theodore"],
+			"image": "/p3-goods/sets/p3p-amnibus-aniart-vol2-clearfile-elizabeth-theodore/theodore.webp"
+		}
+	]
+}

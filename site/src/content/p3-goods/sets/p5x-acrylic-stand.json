@@ -1,0 +1,64 @@
+{
+	"name": "ペルソナ5: The Phantom X アクリルスタンド（特別課外活動部）",
+	"nameZh": "P5X 实装纪念 亚克力立牌（S.E.E.S.）",
+	"work": "p5x",
+	"type": "acrylic-stand",
+	"seller": "アトラスDショップ",
+	"price": 1540,
+	"priceNote": "各1,540円（税込）",
+	"source": "https://store.kadokawa.co.jp/shop/ebtenatlus/e/eebten-b00004/",
+	"images": ["/p3-goods/sets/p5x-acrylic-stand/4573646115750.webp"],
+	"spec": "サイズ：(本体)約W100×H120mm(厚み3mm)、(台座)約W60×H35mm(厚み3mm)／製品素材：アクリル",
+	"note": "《Persona 5: The Phantom X》实装 S.E.E.S. 成员时的纪念周边，按角色和人格神一对发售。截至 2027-01-02 官方商店列出 7 人：结城理、汐见琴音、岳羽由加莉、真田明彦、桐条美鹤、山岸风花、伊织顺平。每人一件，各有独立 JAN 和发货时间（见各款式备注）。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"jan": "4573646115750",
+			"note": "2026年7月下旬予定",
+			"image": "/p3-goods/sets/p5x-acrylic-stand/4573646115750.webp"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"jan": "4580894156640",
+			"note": "2026年12月上旬予定",
+			"image": "/p3-goods/sets/p5x-acrylic-stand/4580894156640.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"jan": "4573646115729",
+			"note": "2026年8月中旬予定",
+			"image": "/p3-goods/sets/p5x-acrylic-stand/4573646115729.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"jan": "4573646115699",
+			"note": "2026年8月下旬予定",
+			"image": "/p3-goods/sets/p5x-acrylic-stand/4573646115699.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"jan": "4580894161101",
+			"note": "2026年12月下旬予定",
+			"image": "/p3-goods/sets/p5x-acrylic-stand/4580894161101.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"jan": "4580894161071",
+			"note": "2027年1月上旬予定",
+			"image": "/p3-goods/sets/p5x-acrylic-stand/4580894161071.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"jan": "4580894161705",
+			"note": "2027年2月中旬予定",
+			"image": "/p3-goods/sets/p5x-acrylic-stand/4580894161705.webp"
+		}
+	]
+}

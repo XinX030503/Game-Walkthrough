@@ -1,0 +1,75 @@
+{
+	"name": "『P3R』×ROUND1 ちびキャラ ROUND1ver. イラストカード2枚セット",
+	"nameZh": "ROUND1 联动 Q 版插画卡 2 张套装（12 款）",
+	"work": "p3r",
+	"type": "card-sticker",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS・ROUND1",
+	"price": 385,
+	"source": "https://amnibus.com/products/detail/110389",
+	"images": ["/p3-goods/sets/p3r-round1-chibi-illust-card/makoto-yuki.webp"],
+	"spec": "（約）80×50mm／素材：紙／2枚セット",
+	"note": "每位角色单独售卖（不是盲盒），共 12 种：S.E.E.S. 10 人加望月绫时、伊丽莎白。各款都有官方商品图。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/makoto-yuki.webp"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/yukari-takeba.webp"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/junpei-iori.webp"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/akihiko-sanada.webp"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/mitsuru-kirijo.webp"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/fuuka-yamagishi.webp"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/koromaru.webp"
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/aigis.webp"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/ken-amada.webp"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/shinjiro-aragaki.webp"
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/ryoji-mochizuki.webp"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"image": "/p3-goods/sets/p3r-round1-chibi-illust-card/elizabeth.webp"
+		}
+	]
+}

@@ -12,18 +12,8 @@
 	"variants": [
 		{
 			"id": "group",
-			"characters": [
-				"makoto-yuki",
-				"yukari-takeba",
-				"junpei-iori",
-				"mitsuru-kirijo",
-				"akihiko-sanada",
-				"fuuka-yamagishi",
-				"aigis",
-				"ken-amada",
-				"shinjiro-aragaki"
-			],
-			"name": "集合款"
+			"characters": ["makoto-yuki", "ryoji-mochizuki"],
+			"name": "S.E.E.S. ＋望月绫时"
 		}
 	]
 }

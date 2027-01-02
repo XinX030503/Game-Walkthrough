@@ -1,0 +1,27 @@
+{
+	"name": "ペルソナ３ ポータブル エリザベス／テオドア Ani-Art 缶バッジ vol.2",
+	"nameZh": "P3P Ani-Art 吧唧 vol.2 伊丽莎白／希奥多（AMNIBUS）",
+	"work": "p3p",
+	"type": "badge",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"source": "https://amnibus.com/products/detail/16149",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-can-badge-elizabeth-theodore/elizabeth.webp"
+	],
+	"spec": "（約）直径56mm／素材：紙、ブリキ",
+	"note": "同一系列的两款，按角色分开售卖（伊丽莎白商品 16149，希奥多商品 16150）。",
+	"variants": [
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"image": "/p3-goods/sets/p3p-amnibus-aniart-vol2-can-badge-elizabeth-theodore/elizabeth.webp"
+		},
+		{
+			"id": "theodore",
+			"characters": ["theodore"],
+			"image": "/p3-goods/sets/p3p-amnibus-aniart-vol2-can-badge-elizabeth-theodore/theodore.webp"
+		}
+	]
+}

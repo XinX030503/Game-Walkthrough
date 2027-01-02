@@ -1,0 +1,31 @@
+{
+	"name": "P30th 30周年記念イラストC 主人公アクリルキーホルダー 7種",
+	"nameZh": "P30th 30 周年纪念插画 C 主人公亚克力钥匙扣（7 种）",
+	"work": "p30",
+	"type": "acrylic-keychain",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 1320,
+	"priceNote": "各1,320円（税込）",
+	"release": "2027-01",
+	"releaseNote": "2027年1月上旬（アトラスDショップ）",
+	"announced": "2026-09-20",
+	"source": "https://p-ch.jp/news/26016/",
+	"images": [
+		"/p3-goods/sets/p30-illust-c-acrylic-keychain-protagonists/lineup.webp"
+	],
+	"spec": "P3：約W61×H64mm／P3P：約W51×H66mm／素材：PMMA・樹脂・亜鉛合金／原産国：中国",
+	"note": "全 7 种：P1、P2 罪、P2 罚、P3、P3P、P4、P5 的主人公（没有 P5X）。这里收 P3 主人公和 P3P 女主人公，各自有独立 JAN。 官方只有合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"jan": "4984995910789"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"jan": "4984995910796"
+		}
+	]
+}

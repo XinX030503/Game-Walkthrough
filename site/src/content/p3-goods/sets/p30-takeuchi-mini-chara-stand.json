@@ -1,0 +1,31 @@
+{
+	"name": "タケウチリョースケ × P30th ミニキャラクタースタンド",
+	"nameZh": "竹内龙介 × P30th Q 版角色立牌（历代主人公）",
+	"work": "p30",
+	"type": "acrylic-stand",
+	"seller": "ヴィレッジヴァンガード（受注販売）",
+	"price": 1200,
+	"priceNote": "各1,200円（税込）",
+	"release": "2026-08",
+	"releaseNote": "2026年8月中旬～8月下旬予定（预约期 2026-06-12 至 06-28）",
+	"announced": "2026-06-12",
+	"source": "https://p-ch.jp/news/24020/",
+	"images": ["/p3-goods/sets/p30-takeuchi-mini-chara-stand/lineup.webp"],
+	"note": "タケウチリョースケ为 30 周年新绘的历代主人公（原创服装）。全 7 种：P1、P2 罪、P2 罚、P3、P3P、P4、P5。这里收 P3 主人公和 P3P 女主人公，每款有独立 JAN 和官方商品图。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"jan": "4560485702012",
+			"image": "/p3-goods/sets/p30-takeuchi-mini-chara-stand/5065667.webp",
+			"note": "H7×W3.5cm／アクリル樹脂"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"jan": "4560485702005",
+			"image": "/p3-goods/sets/p30-takeuchi-mini-chara-stand/5065666.webp",
+			"note": "H7×W3.7cm／アクリル樹脂"
+		}
+	]
+}

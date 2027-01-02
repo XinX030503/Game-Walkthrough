@@ -9,6 +9,7 @@ import MainGridLayout from "@/layouts/MainGridLayout.astro";
 import "@/styles/pages/card-grid.css";
 import "@/styles/pages/common.css";
 import {
+	characterGroupLabel,
 	getCatalog,
 	getFacetUrl,
 	P3_FACETS,
@@ -66,6 +67,8 @@ const facetInfo: Record<
 		icon: "material-symbols:person",
 		title: (entry as P3Character).data.name,
 		sub: [
+			// 分类名（S.E.E.S.、伊丽莎白、反派团……）放在最前
+			characterGroupLabel((entry as P3Character).data.group),
 			(entry as P3Character).data.nameJa,
 			(entry as P3Character).data.nameEn,
 		]
@@ -169,6 +172,7 @@ const pill =
 		) : (
 			<div class="card-base py-12 text-center text-sm text-neutral-400 dark:text-neutral-500">
 				{i18n(I18nKey.p3GoodsNoVariants)}
+				<p class="mt-2 text-xs">{i18n(I18nKey.p3GoodsNoVariantsHint)}</p>
 			</div>
 		)}
 	</CatalogShell>

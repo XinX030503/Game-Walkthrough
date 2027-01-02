@@ -1,0 +1,23 @@
+{
+	"name": "P30th ラバーキーホルダー",
+	"nameZh": "P30th 虎狼丸·熊·摩尔加纳橡胶挂件",
+	"work": "p30",
+	"type": "rubber-strap",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 1320,
+	"priceNote": "各1,320円（税込）",
+	"release": "2026-04",
+	"releaseNote": "2026年4月下旬（アトラスDショップ）",
+	"announced": "2026-01-08",
+	"source": "https://p-ch.jp/news/21781/",
+	"images": ["/p3-goods/sets/p30-rubber-keychain-mascots/lineup.webp"],
+	"spec": "コロマル：W95×H44×D9mm／クマ：W98×H44×D9mm／モルガナ：W90×H45×D9mm／素材：PVC・亜鉛合金／原産国：中国",
+	"note": "P4 的熊、P5 的摩尔加纳和 P3 的虎狼丸共 3 种，这里只收虎狼丸。",
+	"variants": [
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		}
+	]
+}

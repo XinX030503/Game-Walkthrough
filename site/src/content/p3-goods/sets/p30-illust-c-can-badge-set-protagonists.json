@@ -1,0 +1,31 @@
+{
+	"name": "P30th 30周年記念イラストC 主人公缶バッジセット 7種",
+	"nameZh": "P30th 30 周年纪念插画 C 主人公吧唧套装（7 种）",
+	"work": "p30",
+	"type": "badge",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 1320,
+	"priceNote": "各1,320円（税込）",
+	"release": "2027-01",
+	"releaseNote": "2027年1月上旬（アトラスDショップ）",
+	"announced": "2026-09-20",
+	"source": "https://p-ch.jp/news/26016/",
+	"images": [
+		"/p3-goods/sets/p30-illust-c-can-badge-set-protagonists/lineup.webp"
+	],
+	"spec": "約56mm／素材：ブリキ・PET・紙／原産国：中国／各主人公不同的特殊加工",
+	"note": "全 7 种：P1、P2 罪、P2 罚、P3、P3P、P4、P5 的主人公（没有 P5X）。这里收 P3 主人公和 P3P 女主人公，各自有独立 JAN。 官方只有合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"jan": "4984995910895"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"jan": "4984995910901"
+		}
+	]
+}

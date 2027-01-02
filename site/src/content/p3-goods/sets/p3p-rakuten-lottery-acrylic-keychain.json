@@ -1,0 +1,66 @@
+{
+	"name": "P3P × 楽天コレクション C賞 描き起こしアクリルキーホルダー",
+	"nameZh": "P3P × 楽天コレクション 网络抽选 C 赏 新绘亚克力钥匙扣（全 12 种）",
+	"work": "p3p",
+	"type": "acrylic-keychain",
+	"seller": "楽天コレクション（ネットくじ）",
+	"price": 770,
+	"priceNote": "1回770円（税込）",
+	"release": "2023-06",
+	"releaseNote": "2023年6月中旬頃お届け／販売期間 2023-03-08～03-29",
+	"announced": "2023-03-08",
+	"source": "https://p-ch.jp/news/10074/",
+	"images": ["/p3-goods/sets/p3p-rakuten-lottery-acrylic-keychain/lineup.webp"],
+	"spec": "ランダム（くじ）",
+	"note": "无空奖的网络抽选。S.E.E.S. 10 人、女主人公、望月绫时，共 12 种。 没有单品图，用官方奖项图裁切。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"]
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"]
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"]
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"]
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"]
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"]
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"]
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"]
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		}
+	]
+}

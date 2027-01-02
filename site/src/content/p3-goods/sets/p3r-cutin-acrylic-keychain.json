@@ -13,7 +13,7 @@
 	"source": "https://p-ch.jp/news/13279/",
 	"images": ["/p3-goods/sets/p3r-cutin-acrylic-keychain/lineup.webp"],
 	"spec": "H80×W43mm／厚み3mm／素材：本体 PMMA、パーツ 亜鉛合金／原産国：中国",
-	"note": "全 14 种（1BOX 14 包）：S.E.E.S. 的 10 种，加伊丽莎白和 Strega 的 4 种。这里只收 S.E.E.S. 的 10 种。JAN 是单品的，BOX 的 JAN 是 4984995907284。官方文章只给了合影，单品图待补。",
+	"note": "全 14 种（1BOX 14 包）：S.E.E.S. 10 种，加伊丽莎白和 Strega 的榊贵隆也、白户阵、吉野千鸟。JAN 是单品的，BOX 的 JAN 是 4984995907284。官方只给了合影，单品图待补。",
 	"variants": [
 		{
 			"id": "makoto-yuki",
@@ -54,6 +54,22 @@
 		{
 			"id": "shinjiro-aragaki",
 			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
+		},
+		{
+			"id": "takaya-sakaki",
+			"characters": ["takaya-sakaki"]
+		},
+		{
+			"id": "jin-shirato",
+			"characters": ["jin-shirato"]
+		},
+		{
+			"id": "chidori-yoshino",
+			"characters": ["chidori-yoshino"]
 		}
 	]
 }

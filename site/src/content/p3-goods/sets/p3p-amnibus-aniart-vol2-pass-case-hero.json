@@ -1,0 +1,21 @@
+{
+	"name": "ペルソナ３ ポータブル 主人公 Ani-Art 1ポケットパスケース",
+	"nameZh": "P3P Ani-Art 单层卡套 结城理（AMNIBUS）",
+	"work": "p3p",
+	"type": "apparel-daily",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 1980,
+	"source": "https://amnibus.com/products/detail/18314",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-pass-case-hero/product.webp"
+	],
+	"spec": "（約）幅71mm×高さ103mm",
+	"note": "AMNIBUS 页面没有 JAN 和发售日。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

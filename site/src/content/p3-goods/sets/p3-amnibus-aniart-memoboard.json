@@ -8,7 +8,7 @@
 	"price": 880,
 	"source": "https://amnibus.com/products/detail/12728",
 	"images": ["/p3-goods/sets/p3-amnibus-aniart-memoboard/hero.webp"],
-	"note": "AMNIBUS 按角色分售的显示器备忘板（共 10 种含望月绫时，此处收录主角团 9 人；首图为结城理款）。",
+	"note": "AMNIBUS 按角色分售的 Ani-Art 备忘板，共 10 种：S.E.E.S. 9 人加望月绫时。首图为结城理款。",
 	"variants": [
 		{
 			"id": "makoto-yuki",
@@ -45,6 +45,11 @@
 		{
 			"id": "shinjiro-aragaki",
 			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"note": "AMNIBUS 单独商品（按角色分售）"
 		}
 	]
 }

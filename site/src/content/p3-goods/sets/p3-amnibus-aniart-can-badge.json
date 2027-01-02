@@ -10,7 +10,7 @@
 	"source": "https://amnibus.com/products/detail/6251",
 	"images": ["/p3-goods/sets/p3-amnibus-aniart-can-badge/lineup.webp"],
 	"spec": "全10種／ブラインド販売",
-	"note": "原套系共 10 种（含望月绫时），本图鉴仅收录主角团 9 名成员（不含虎狼丸）。",
+	"note": "全 10 种（盲盒）：S.E.E.S. 9 人加望月绫时，不含虎狼丸。",
 	"variants": [
 		{
 			"id": "makoto-yuki",
@@ -47,6 +47,10 @@
 		{
 			"id": "shinjiro-aragaki",
 			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
 		}
 	]
 }

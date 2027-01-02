@@ -1,0 +1,21 @@
+{
+	"name": "P30th×猫部 猫化主人公ミニアクリルスタンド 7個セット",
+	"nameZh": "P30th×Felissimo 猫部 猫化历代主人公小号亚克力立牌 7 个套装",
+	"work": "p30",
+	"type": "acrylic-stand",
+	"maker": "株式会社フェリシモ",
+	"seller": "フェリシモ公式通販（受注生産）",
+	"price": 3519,
+	"announced": "2026-06-04",
+	"source": "https://p-ch.jp/news/23879/",
+	"images": ["/p3-goods/sets/p30-nyabu-mini-acrylic-stand-set/product.webp"],
+	"spec": "縦：約3.5cm×横約2.5cm（デザインにより若干異なる）／台座：縦約2.5cm×横約3cm／素材：アクリル",
+	"note": "历代主人公猫化的小立牌 7 个套装，台座带 30 周年标志、可拼接。套装同时含 P3 主人公和 P3P 女主人公，不单卖。",
+	"variants": [
+		{
+			"id": "set",
+			"characters": ["makoto-yuki", "p3p-heroine"],
+			"name": "7個セット"
+		}
+	]
+}

@@ -11,7 +11,7 @@
 	"source": "https://amnibus.com/products/detail/106024",
 	"images": ["/p3-goods/sets/p3r-round1-chibi-glitter-badge/lineup.webp"],
 	"spec": "全12種（ブラインド販売）",
-	"note": "原套系共 12 种（含望月绫时、伊丽莎白），本图鉴收录主角团 SEES 10 人。",
+	"note": "全 12 种（盲盒）：S.E.E.S. 10 人加望月绫时、伊丽莎白。官方只给了合影，单品图待补。",
 	"variants": [
 		{
 			"id": "makoto-yuki",
@@ -52,6 +52,14 @@
 		{
 			"id": "shinjiro-aragaki",
 			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
 		}
 	]
 }

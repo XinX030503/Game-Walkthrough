@@ -1,0 +1,21 @@
+{
+	"name": "ペルソナ３ ポータブル 女性主人公 Ani-Art 缶バッジ vol.2",
+	"nameZh": "P3P Ani-Art 吧唧 vol.2 汐见琴音（AMNIBUS）",
+	"work": "p3p",
+	"type": "badge",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 440,
+	"source": "https://amnibus.com/products/detail/16148",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-can-badge-heroine/product.webp"
+	],
+	"spec": "（約）直径56mm／素材：紙、ブリキ",
+	"note": "P3P 的 Ani-Art vol.2 系列（官方把 P3P 女主人公写作「女性主人公」）。AMNIBUS 页面没有 JAN 和发售日，故留空。",
+	"variants": [
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

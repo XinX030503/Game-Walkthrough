@@ -542,7 +542,7 @@ export const en: Translation = {
 	[Key.tocCollapse]: "Collapse directory",
 	[Key.p3GoodsTitle]: "P3 Goods Catalog",
 	[Key.p3GoodsDescription]:
-		"A catalog of Persona 3 merchandise for S.E.E.S. and Metis, sorted by character, title, product line and goods type.",
+		"A catalog of Persona 3 merchandise for every character in the game (S.E.E.S., the P3P heroine, Elizabeth, Strega and Social Link NPCs) plus series anniversary and crossover protagonists, sorted by character, title, product line and goods type.",
 	[Key.p3GoodsVariants]: " items",
 	[Key.p3GoodsSets]: " product lines",
 	[Key.p3GoodsCharacter]: "Character",
@@ -554,6 +554,9 @@ export const en: Translation = {
 	[Key.p3GoodsOwned]: "Collected",
 	[Key.p3GoodsMissing]: "Missing",
 	[Key.p3GoodsLocal]: "Collection saved in this browser only",
+	[Key.p3GoodsToggleGroup]: "Select or clear this group",
+	[Key.p3GoodsNoVariantsHint]:
+		"Listed in the roster; no official merchandise verified yet",
 	[Key.p3GoodsStorageError]:
 		"Could not save your collection. Check your browser storage settings.",
 	[Key.p3GoodsReset]: "Reset",

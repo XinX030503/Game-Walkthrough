@@ -68,5 +68,32 @@
 		"parent": "p3r",
 		"bangumi": 484720,
 		"order": 7
+	},
+	{
+		"id": "p25",
+		"name": "女神异闻录系列 25 周年",
+		"nameJa": "ペルソナ25周年",
+		"short": "P25th",
+		"kind": "anniversary",
+		"date": "2021-09",
+		"order": 8
+	},
+	{
+		"id": "p30",
+		"name": "女神异闻录系列 30 周年",
+		"nameJa": "ペルソナ30周年",
+		"short": "P30th",
+		"kind": "anniversary",
+		"date": "2026-09",
+		"order": 9
+	},
+	{
+		"id": "p5x",
+		"name": "Persona 5: The Phantom X 联动",
+		"nameJa": "ペルソナ5: The Phantom X コラボ",
+		"short": "P5X 联动",
+		"kind": "event",
+		"date": "2026-07",
+		"order": 10
 	}
 ]

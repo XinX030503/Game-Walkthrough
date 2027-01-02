@@ -543,7 +543,7 @@ export const ru: Translation = {
 	[Key.tocCollapse]: "Свернуть оглавление",
 	[Key.p3GoodsTitle]: "Каталог товаров",
 	[Key.p3GoodsDescription]:
-		"Каталог товаров по Persona 3 для S.E.E.S. и Метис: по персонажам, произведениям, сериям и типам.",
+		"Каталог товаров по Persona 3 для всех персонажей игры (S.E.E.S., героиня P3P, Элизабет, Стрэга и NPC социальных связей), а также протагонистов юбилейных и кроссоверных серий: по персонажам, произведениям, сериям и типам.",
 	[Key.p3GoodsVariants]: " позиций",
 	[Key.p3GoodsSets]: " серий",
 	[Key.p3GoodsCharacter]: "Персонаж",
@@ -555,6 +555,9 @@ export const ru: Translation = {
 	[Key.p3GoodsOwned]: "В коллекции",
 	[Key.p3GoodsMissing]: "Нет в коллекции",
 	[Key.p3GoodsLocal]: "Коллекция хранится только в этом браузере",
+	[Key.p3GoodsToggleGroup]: "Выбрать или снять всю группу",
+	[Key.p3GoodsNoVariantsHint]:
+		"Есть в списке; официальные товары пока не подтверждены",
 	[Key.p3GoodsStorageError]:
 		"Не удалось сохранить коллекцию. Проверьте настройки хранилища браузера.",
 	[Key.p3GoodsReset]: "Сброс",

@@ -11,7 +11,7 @@
 	"source": "https://p-ch.jp/news/20080/",
 	"images": ["/p3-goods/sets/p3r-wafer-2/lineup.webp"],
 	"spec": "メタリックプラカード1枚（約83×56mm）＋ウエハース／全30種（P3R 10種）",
-	"note": "P3R 全 10 种含史特雷加、伊丽莎白及隐藏款，此处收录主角团与梅蒂斯相关 7 款。",
+	"note": "P3R 共 10 种，含 S.E.E.S. 相关 7 种、伊丽莎白 × 希奥多、伊丽莎白单人卡和隐藏款；这里收录前 9 种，隐藏款内容不明。",
 	"variants": [
 		{
 			"id": "hero-aigis",
@@ -47,6 +47,16 @@
 			"id": "sp-hero",
 			"characters": ["makoto-yuki"],
 			"name": "SP 银箔卡 · 结城理"
+		},
+		{
+			"id": "elizabeth-theodore",
+			"characters": ["elizabeth", "theodore"],
+			"name": "伊丽莎白 × 希奥多"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"name": "伊丽莎白"
 		}
 	]
 }

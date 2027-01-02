@@ -1,0 +1,29 @@
+{
+	"name": "P30th 主人公アクリルスタンド 8種",
+	"nameZh": "P30th 历代主人公亚克力立牌（8 种）",
+	"work": "p30",
+	"type": "acrylic-stand",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 1980,
+	"priceNote": "各1,980円（税込）",
+	"release": "2026-04",
+	"releaseNote": "2026年4月下旬（アトラスDショップ）",
+	"announced": "2026-01-08",
+	"source": "https://p-ch.jp/news/21781/",
+	"images": ["/p3-goods/sets/p30-acrylic-stand-protagonists/lineup.webp"],
+	"spec": "本体：W76×H139mm（P2罰）～W130×H156mm（P5）／台座：70×H40mm／厚み：3mm／素材：PMMA／原産国：中国",
+	"note": "全 8 种：P1、P2 罪、P2 罚、P3、P3P、P4、P5、P5X 的主人公。这里收 P3 主人公和 P3P 女主人公。 各自有独立 JAN；官方只有合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"jan": "4984995908946"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"jan": "4984995908953"
+		}
+	]
+}

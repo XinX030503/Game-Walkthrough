@@ -1,6 +1,6 @@
 {
 	"name": "GiGO『ペルソナ３ リロード』コラボ オリジナルコースター",
-	"nameZh": "GiGO 联动鲷鱼烧/饮品限定 随机杯垫（SEES 10 款）",
+	"nameZh": "GiGO 联动鲷鱼烧/饮品限定 随机杯垫（18 款）",
 	"work": "p3r",
 	"type": "card-sticker",
 	"maker": "GiGO",
@@ -12,7 +12,7 @@
 	"source": "https://p-ch.jp/news/13303/",
 	"images": ["/p3-goods/sets/p3r-gigo-coaster/lineup.webp"],
 	"spec": "全18種（ランダム配布）",
-	"note": "原配布共 18 种（含史特雷加、几月、望月绫时、伊丽莎白、伊戈尔、法洛斯），本图鉴收录主角团 SEES 10 人。",
+	"note": "全 18 种（随机配布）：S.E.E.S. 10 人，加 Strega 3 人、几月修司、望月绫时、伊丽莎白、伊格尔、法洛斯。",
 	"variants": [
 		{
 			"id": "makoto-yuki",
@@ -53,6 +53,38 @@
 		{
 			"id": "shinjiro-aragaki",
 			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "takaya-sakaki",
+			"characters": ["takaya-sakaki"]
+		},
+		{
+			"id": "jin-shirato",
+			"characters": ["jin-shirato"]
+		},
+		{
+			"id": "chidori-yoshino",
+			"characters": ["chidori-yoshino"]
+		},
+		{
+			"id": "shuji-ikutsuki",
+			"characters": ["shuji-ikutsuki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
+		},
+		{
+			"id": "igor",
+			"characters": ["igor"]
+		},
+		{
+			"id": "pharos",
+			"characters": ["pharos"]
 		}
 	]
 }

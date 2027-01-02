@@ -531,7 +531,7 @@ export const zh_TW: Translation = {
 	[Key.tocCollapse]: "摺疊目錄",
 	[Key.p3GoodsTitle]: "周邊圖鑑",
 	[Key.p3GoodsDescription]:
-		"《女神異聞錄 3》S.E.E.S. 與梅蒂斯的周邊收集圖鑑，按角色、作品、套系和類型分類。",
+		"《女神異聞錄 3》出場角色的周邊收集圖鑑：S.E.E.S.、P3P 女主人公、伊麗莎白、反派團和社群路人，加上週年與聯動裡的歷代主人公商品，按角色、作品、套系和類型分類。",
 	[Key.p3GoodsVariants]: "個款式",
 	[Key.p3GoodsSets]: "個套系",
 	[Key.p3GoodsCharacter]: "角色",
@@ -543,6 +543,8 @@ export const zh_TW: Translation = {
 	[Key.p3GoodsOwned]: "已收藏",
 	[Key.p3GoodsMissing]: "未收藏",
 	[Key.p3GoodsLocal]: "收藏紀錄僅儲存在目前的瀏覽器",
+	[Key.p3GoodsToggleGroup]: "全選或取消這個分類",
+	[Key.p3GoodsNoVariantsHint]: "已列入名冊，暫時沒有核實到這個角色的官方周邊",
 	[Key.p3GoodsStorageError]: "無法儲存收藏紀錄，請檢查瀏覽器儲存設定。",
 	[Key.p3GoodsReset]: "重設",
 	[Key.p3GoodsSearch]: "搜尋套系、款式或角色",

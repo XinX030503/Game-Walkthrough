@@ -1,0 +1,25 @@
+{
+	"name": "主人公トレーディングフォトカード（全8種）",
+	"nameZh": "P25th 历代主人公盲盒照片卡（全 8 种）",
+	"work": "p25",
+	"type": "card-sticker",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ・animate ONLINE SHOP",
+	"price": 550,
+	"priceNote": "1個入り550円（税込）／1BOX 4,400円（税込）",
+	"announced": "2021-08-24",
+	"source": "https://p-ch.jp/news/6160/",
+	"images": ["/p3-goods/sets/p25-trading-photocard-protagonists/lineup.webp"],
+	"spec": "全8種／ランダム仕様",
+	"note": "历代主人公的盲盒照片卡，全 8 种（含隐藏款）。这里收 P3 主人公和 P3P 女主人公；官方只有合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

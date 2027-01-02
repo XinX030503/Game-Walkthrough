@@ -1,5 +1,6 @@
 ---
 import CatalogShell from "@/components/pages/p3-goods/CatalogShell.astro";
+import FacetCard from "@/components/pages/p3-goods/FacetCard.astro";
 import PageHeader from "@/components/pages/p3-goods/PageHeader.astro";
 import SetCard from "@/components/pages/p3-goods/SetCard.astro";
 import { siteConfig } from "@/config";
@@ -9,6 +10,7 @@ import MainGridLayout from "@/layouts/MainGridLayout.astro";
 import "@/styles/pages/card-grid.css";
 import "@/styles/pages/common.css";
 import {
+	CHARACTER_GROUPS,
 	getCatalog,
 	getFacetUrl,
 	type P3Facet,
@@ -62,15 +64,20 @@ const pill =
 	"category-pill inline-flex items-center px-3 py-1.5 text-sm font-medium transition-colors duration-200";
 
 // 角色 / 作品 / 类型用入口卡片列出；套系用带图的卡片
-const entryLists: Record<
-	P3Facet,
-	{ id: string; label: string; sub: string; count: number }[]
-> = {
+type Entry = {
+	id: string;
+	label: string;
+	sub: string;
+	count: number;
+	group?: string;
+};
+const entryLists: Record<P3Facet, Entry[]> = {
 	characters: catalog.characters.map((c) => ({
 		id: c.id,
 		label: c.data.name,
 		sub: [c.data.nameJa, c.data.nameEn].filter(Boolean).join(" · "),
 		count: variantsForCharacter(catalog, c.id).length,
+		group: c.data.group,
 	})),
 	works: catalog.works.map((w) => ({
 		id: w.id,
@@ -85,8 +92,19 @@ const entryLists: Record<
 		count: variantsForType(catalog, t.id).length,
 	})),
 };
-const entries: { id: string; label: string; sub: string; count: number }[] =
-	facet === "sets" ? [] : entryLists[facet];
+const entries: Entry[] = facet === "sets" ? [] : entryLists[facet];
+
+// 角色索引按分类分段：S.E.E.S.、伊丽莎白、反派团……
+const characterSections = CHARACTER_GROUPS.map((group) => ({
+	...group,
+	rows: entries.filter((entry) => entry.group === group.id),
+})).filter((section) => section.rows.length > 0);
+
+// 入口卡片头像位的文字
+const avatarOf = (entry: Entry) =>
+	facet === "works"
+		? (catalog.workById.get(entry.id)?.data.short ?? "")
+		: entry.label.charAt(0);
 
 const count = facet === "sets" ? sets.length : entries.length;
 
@@ -126,21 +144,28 @@ const detailFacet = facet as P3Facet;
 					/>
 				))}
 			</div>
+		) : facet === "characters" ? (
+			<div class="flex flex-col gap-6">
+				{characterSections.map((section) => (
+					<section aria-label={section.label}>
+						<h3 class="p3-facet-title">
+							{section.label}
+							<span class="ml-2 text-xs font-medium text-(--content-meta)">
+								{section.rows.length} {i18n(I18nKey.p3GoodsCharacter)}
+							</span>
+						</h3>
+						<div class="grid gap-3 sm:grid-cols-2">
+							{section.rows.map((entry) => (
+								<FacetCard facet={detailFacet} entry={entry} avatar={avatarOf(entry)} />
+							))}
+						</div>
+					</section>
+				))}
+			</div>
 		) : (
 			<div class="grid gap-3 sm:grid-cols-2">
 				{entries.map((entry) => (
-					<a href={getFacetUrl(detailFacet, entry.id)} class="p3-facet-card card-base">
-						<span class="p3-facet-avatar" aria-hidden="true" data-kind={facet}>
-							{facet === "works" ? catalog.workById.get(entry.id)?.data.short : entry.label.charAt(0)}
-						</span>
-						<span class="flex-1 min-w-0">
-							<span class="block font-bold text-black/90 dark:text-white/90">{entry.label}</span>
-							<span class="block text-xs text-(--content-meta) line-clamp-1">{entry.sub}</span>
-						</span>
-						<span class="text-sm font-semibold text-(--primary) tabular-nums whitespace-nowrap">
-							{entry.count} {variantUnit}
-						</span>
-					</a>
+					<FacetCard facet={detailFacet} entry={entry} avatar={avatarOf(entry)} />
 				))}
 			</div>
 		)}

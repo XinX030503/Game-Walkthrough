@@ -11,7 +11,7 @@
 	"source": "https://p-ch.jp/news/18857/",
 	"images": ["/p3-goods/sets/p3r-primaniacs-fragrance/lineup.webp"],
 	"spec": "内容量30ml／商品サイズ：86×55×29mm／日本製",
-	"note": "官方全 11 种（含望月绫时），本图鉴收录主角团 SEES 10 名成员；由原 P3 版香氛焕新 P3R 包装。",
+	"note": "官方全 11 种：S.E.E.S. 10 人加望月绫时。由原 P3 版香氛焕新 P3R 包装。",
 	"variants": [
 		{
 			"id": "makoto-yuki",
@@ -52,6 +52,10 @@
 		{
 			"id": "shinjiro-aragaki",
 			"characters": ["shinjiro-aragaki"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
 		}
 	]
 }

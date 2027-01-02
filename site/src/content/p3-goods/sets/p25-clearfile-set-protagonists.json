@@ -1,0 +1,21 @@
+{
+	"name": "主人公クリアファイル 5種セット",
+	"nameZh": "P25th 历代主人公文件夹 5 种套装",
+	"work": "p25",
+	"type": "clear-file",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ・animate ONLINE SHOP",
+	"jan": "7015021091528",
+	"price": 2200,
+	"announced": "2021-08-24",
+	"source": "https://p-ch.jp/news/6160/",
+	"images": ["/p3-goods/sets/p25-clearfile-set-protagonists/product.webp"],
+	"note": "P2 罚、P3、P3P、P4、P5 五位主人公各一款，只整套发售。P3 款是结城理，P3P 款是女主人公。",
+	"variants": [
+		{
+			"id": "set",
+			"characters": ["makoto-yuki", "p3p-heroine"],
+			"name": "5種セット"
+		}
+	]
+}

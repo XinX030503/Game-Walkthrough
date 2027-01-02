@@ -1,0 +1,29 @@
+---
+import I18nKey from "@/i18n/i18nKey";
+import { i18n } from "@/i18n/translation";
+import { getFacetUrl, type P3Facet } from "@/utils/p3-goods-utils";
+
+interface Props {
+	facet: P3Facet;
+	entry: { id: string; label: string; sub: string; count: number };
+	/** 头像位显示的文字：作品用简称，其余用名字首字 */
+	avatar: string;
+}
+
+const { facet, entry, avatar } = Astro.props;
+const countText =
+	entry.count > 0
+		? `${entry.count} ${i18n(I18nKey.p3GoodsVariants)}`
+		: i18n(I18nKey.p3GoodsNoVariants);
+---
+
+<a href={getFacetUrl(facet, entry.id)} class="p3-facet-card card-base">
+	<span class="p3-facet-avatar" aria-hidden="true" data-kind={facet}>
+		{avatar}
+	</span>
+	<span class="flex-1 min-w-0">
+		<span class="block font-bold text-black/90 dark:text-white/90">{entry.label}</span>
+		<span class="block text-xs text-(--content-meta) line-clamp-1">{entry.sub}</span>
+	</span>
+	<span class="text-sm font-semibold text-(--primary) tabular-nums whitespace-nowrap">{countText}</span>
+</a>

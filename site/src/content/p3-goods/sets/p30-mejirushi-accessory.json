@@ -1,0 +1,31 @@
+{
+	"name": "『ペルソナ』シリーズ めじるしアクセサリー",
+	"nameZh": "女神异闻录系列 标识饰品扭蛋（历代主人公 8 种）",
+	"work": "p30",
+	"type": "figure-gacha",
+	"maker": "株式会社バンダイ",
+	"seller": "ガシャポンオンライン・全国のガシャポン自販機",
+	"jan": "4582770026573",
+	"price": 400,
+	"priceNote": "1回400円（税込）",
+	"release": "2026-12",
+	"releaseNote": "2026年12月25日（ガシャポンオンライン）発送／12月から全国のガシャポン自販機で順次",
+	"announced": "2026-09-14",
+	"source": "https://p-ch.jp/news/25797/",
+	"images": [
+		"/p3-goods/sets/p30-mejirushi-accessory/lineup.webp",
+		"/p3-goods/sets/p30-mejirushi-accessory/product.webp"
+	],
+	"spec": "約2.5cm／PVC製彩色マスコット＋シリコン製わっかパーツ＋カニカンパーツ／全8種",
+	"note": "全 8 种：P1、P2 罪、P2 罰、P3、P3P、P4、P5、P5X 的主人公（各 12.5%）。这里收 P3 主人公和 P3P 女主人公；官方未给单品图。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

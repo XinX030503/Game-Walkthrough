@@ -1,0 +1,21 @@
+{
+	"name": "ペルソナ３ ポータブル 主人公 Ani-Art 手帳型スマホケース",
+	"nameZh": "P3P Ani-Art 翻盖手机壳 结城理（AMNIBUS）",
+	"work": "p3p",
+	"type": "apparel-daily",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 3850,
+	"source": "https://amnibus.com/products/detail/18706",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-smartphone-case-hero/product.webp"
+	],
+	"spec": "本体サイズ（閉じた状態）：幅69mm×高さ142mm",
+	"note": "AMNIBUS 页面没有 JAN 和发售日。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

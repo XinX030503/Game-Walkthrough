@@ -12,7 +12,7 @@
 	"source": "https://p-ch.jp/news/12761/",
 	"images": ["/p3-goods/sets/p3r-plush-keychain-vol1/lineup.webp"],
 	"spec": "本体サイズ：約110mm（頭～足先まで約11cm）／素材：ポリエステル（本体）、ナイロン（頭のひも）、鉄（ボールチェーン）／原産国：中国",
-	"note": "全 10 种里 P3R 的是主人公、アイギス、望月綾時 3 种，本图鉴只收前两种。2024-06-21 起和第 2 弹一起再贩。",
+	"note": "全 10 种里 P3R 的是主人公、アイギス、望月绫时 3 种（P4G 4 种、P5R 3 种）。2024-06-21 起和第 2 弹一起再贩。官方只给了合影，单品图待补。",
 	"variants": [
 		{
 			"id": "makoto-yuki",
@@ -21,6 +21,10 @@
 		{
 			"id": "aigis",
 			"characters": ["aigis"]
+		},
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"]
 		}
 	]
 }

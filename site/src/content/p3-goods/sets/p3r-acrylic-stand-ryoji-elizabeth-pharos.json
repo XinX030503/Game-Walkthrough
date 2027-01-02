@@ -1,0 +1,35 @@
+{
+	"name": "P3R アクリルスタンド（望月綾時、エリザベス、ファルロス）",
+	"nameZh": "P3R 亚克力立牌 望月绫时·伊丽莎白·法洛斯",
+	"work": "p3r",
+	"type": "acrylic-stand",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 1980,
+	"priceNote": "各種価格：1,980円（税込）",
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": [
+		"/p3-goods/sets/p3r-acrylic-stand-ryoji-elizabeth-pharos/lineup.webp"
+	],
+	"spec": "H66×W93mm（コロマル）～W147×H164mm（順平）と同等のサイズ展開／台座：H40×W60mm／厚み3mm／原産国：中国／素材：PMMA",
+	"note": "P3R 新立绘的三人，和 S.E.E.S. 的新战斗服立牌同批发售，各自有独立 JAN。官方只有合影。",
+	"variants": [
+		{
+			"id": "ryoji-mochizuki",
+			"characters": ["ryoji-mochizuki"],
+			"jan": "4984995907239"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"jan": "4984995907215"
+		},
+		{
+			"id": "pharos",
+			"characters": ["pharos"],
+			"jan": "4984995907222"
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"name": "でふぉラバ！ペルソナシリーズ 歴代主人公キーホルダー",
+	"nameZh": "でふぉラバ！ 女神异闻录系列 历代主人公橡胶挂件扭蛋（7 种）",
+	"work": "p30",
+	"type": "rubber-strap",
+	"maker": "株式会社タカラトミーアーツ",
+	"seller": "全国のガチャ™",
+	"price": 300,
+	"priceNote": "1回300円",
+	"release": "2026-12",
+	"releaseNote": "2026年12月発売予定",
+	"announced": "2026-08-27",
+	"source": "https://p-ch.jp/news/25364/",
+	"images": ["/p3-goods/sets/p30-deforuba-keychain/lineup.webp"],
+	"spec": "全高約5cm／PVC製（カプセルトイ商品）／全7種",
+	"note": "全 7 种：P1、P2 罪、P2 罰、P3、P3P、P4、P5 的主人公。这里收 P3 主人公和 P3P 女主人公，两款都有官方单品图。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p30-deforuba-keychain/makoto-yuki.webp"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"image": "/p3-goods/sets/p30-deforuba-keychain/p3p-heroine.webp"
+		}
+	]
+}

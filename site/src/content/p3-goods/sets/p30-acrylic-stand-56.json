@@ -1,0 +1,91 @@
+{
+	"name": "P30th記念 アクリルスタンド 56種",
+	"nameZh": "P30th 纪念亚克力立牌（历代角色 56 种）",
+	"work": "p30",
+	"type": "acrylic-stand",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 1980,
+	"priceNote": "1,980円（税込）／コロマル、モルガナのみ1,650円（税込）",
+	"release": "2027-01",
+	"releaseNote": "2027年1月上旬（アトラスDショップ）",
+	"announced": "2026-09-20",
+	"source": "https://p-ch.jp/news/26016/",
+	"images": ["/p3-goods/sets/p30-acrylic-stand-56/lineup.webp"],
+	"spec": "本体：約W60×H155mm／台座：約W70×H40mm／パーツ：約W73×H43mm／素材：PMMA／原産国：中国",
+	"note": "历代作品的角色各一种，共 56 种，在商店里按作品分页签售卖。这里收 P3 页签的 12 种（S.E.E.S. 10 人和 P3P 男女主人公）与天鹅绒房间页签的 P3 伊丽莎白、P3P 希奥多。每个角色有独立 JAN，可指定角色购买；官方只有合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"jan": "4984995911229"
+		},
+		{
+			"id": "yukari-takeba",
+			"characters": ["yukari-takeba"],
+			"jan": "4984995911236"
+		},
+		{
+			"id": "junpei-iori",
+			"characters": ["junpei-iori"],
+			"jan": "4984995911243"
+		},
+		{
+			"id": "akihiko-sanada",
+			"characters": ["akihiko-sanada"],
+			"jan": "4984995911250"
+		},
+		{
+			"id": "mitsuru-kirijo",
+			"characters": ["mitsuru-kirijo"],
+			"jan": "4984995911267"
+		},
+		{
+			"id": "fuuka-yamagishi",
+			"characters": ["fuuka-yamagishi"],
+			"jan": "4984995911274"
+		},
+		{
+			"id": "koromaru",
+			"characters": ["koromaru"],
+			"jan": "4984995911281",
+			"price": 1650
+		},
+		{
+			"id": "aigis",
+			"characters": ["aigis"],
+			"jan": "4984995911298"
+		},
+		{
+			"id": "ken-amada",
+			"characters": ["ken-amada"],
+			"jan": "4984995911304"
+		},
+		{
+			"id": "shinjiro-aragaki",
+			"characters": ["shinjiro-aragaki"],
+			"jan": "4984995911311"
+		},
+		{
+			"id": "p3p-hero",
+			"characters": ["makoto-yuki"],
+			"jan": "4984995911328",
+			"name": "P3P 男性主人公"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"jan": "4984995911335"
+		},
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"],
+			"jan": "4984995911526"
+		},
+		{
+			"id": "theodore",
+			"characters": ["theodore"],
+			"jan": "4984995911533"
+		}
+	]
+}

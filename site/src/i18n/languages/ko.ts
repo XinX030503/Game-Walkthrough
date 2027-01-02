@@ -539,7 +539,7 @@ export const ko: Translation = {
 	[Key.tocCollapse]: "목차 접기",
 	[Key.p3GoodsTitle]: "굿즈 도감",
 	[Key.p3GoodsDescription]:
-		"페르소나 3 S.E.E.S.와 메티스의 굿즈 도감. 캐릭터·작품·시리즈·유형별로 분류.",
+		"페르소나 3 전체 등장 인물(S.E.E.S., P3P 여성 주인공, 엘리자베스, 스트레가, 커뮤 NPC)과 주년·콜라보 역대 주인공의 굿즈 도감. 캐릭터·작품·시리즈·유형별로 분류.",
 	[Key.p3GoodsVariants]: "개 아이템",
 	[Key.p3GoodsSets]: "개 시리즈",
 	[Key.p3GoodsCharacter]: "캐릭터",
@@ -551,6 +551,9 @@ export const ko: Translation = {
 	[Key.p3GoodsOwned]: "수집 완료",
 	[Key.p3GoodsMissing]: "미수집",
 	[Key.p3GoodsLocal]: "수집 기록은 이 브라우저에만 저장됩니다",
+	[Key.p3GoodsToggleGroup]: "이 분류 전체 선택 또는 해제",
+	[Key.p3GoodsNoVariantsHint]:
+		"명단에 등록됨. 아직 확인된 공식 굿즈가 없습니다",
 	[Key.p3GoodsStorageError]:
 		"저장할 수 없습니다. 브라우저 저장소 설정을 확인하세요.",
 	[Key.p3GoodsReset]: "초기화",

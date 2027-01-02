@@ -1,0 +1,22 @@
+{
+	"name": "ペルソナ３ ポータブル 女性主人公＆テオドア Ani-Art マグカップ vol.2",
+	"nameZh": "P3P Ani-Art 马克杯 vol.2 汐见琴音＆希奥多（AMNIBUS）",
+	"work": "p3p",
+	"type": "apparel-daily",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 1650,
+	"source": "https://amnibus.com/products/detail/20020",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-mug-heroine-theodore/product.webp"
+	],
+	"spec": "（約）直径82mm×高さ95mm",
+	"note": "女主人公和天鹅绒房间的希奥多同框的马克杯。",
+	"variants": [
+		{
+			"id": "set",
+			"characters": ["p3p-heroine", "theodore"],
+			"name": "汐见琴音＆希奥多"
+		}
+	]
+}

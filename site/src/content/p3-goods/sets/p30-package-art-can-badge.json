@@ -1,0 +1,34 @@
+{
+	"name": "P30th パッケージアート 缶バッジ",
+	"nameZh": "P30th 历代作品包装艺术吧唧（盲盒 13 种）",
+	"work": "p30",
+	"type": "badge",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 440,
+	"priceNote": "単品：440円（税込）／BOX：5,720円（税込）（1BOX 13パック入り）",
+	"release": "2026-04",
+	"releaseNote": "2026年4月下旬（アトラスDショップ）",
+	"announced": "2026-01-08",
+	"source": "https://p-ch.jp/news/21781/",
+	"images": ["/p3-goods/sets/p30-package-art-can-badge/lineup.webp"],
+	"spec": "W53×H80mm／素材：紙・ブリキ・PET／原産国：日本／ランダム仕様（デザインは選べません）",
+	"note": "全 13 种，历代作品的包装艺术各一种。这里收《女神异闻录3》《3 携带版》《3 Reload》三种；P3P 的封面上是男女两位主人公。官方只有合影。",
+	"variants": [
+		{
+			"id": "p3",
+			"characters": ["makoto-yuki"],
+			"name": "ペルソナ3"
+		},
+		{
+			"id": "p3p",
+			"characters": ["p3p-heroine", "makoto-yuki"],
+			"name": "ペルソナ3 ポータブル"
+		},
+		{
+			"id": "p3r",
+			"characters": ["makoto-yuki"],
+			"name": "ペルソナ3 リロード"
+		}
+	]
+}

@@ -33,6 +33,8 @@ export interface P3VariantItem {
 	usesSetImage: boolean;
 	/** 款式价格，没有就用套系价格 */
 	price: number | undefined;
+	/** 款式自己的 JAN；没有就是套系的 JAN */
+	jan: string | undefined;
 }
 
 export interface P3Catalog {
@@ -52,6 +54,21 @@ export interface P3Catalog {
 /** 有独立索引页和详情页的三个维度；套系有自己的详情页 */
 export const P3_FACETS = ["characters", "works", "types"] as const;
 export type P3Facet = (typeof P3_FACETS)[number];
+
+/** 角色分类，按显示顺序。伊丽莎白视为主角团一员，但单独成一类 */
+export const CHARACTER_GROUPS = [
+	{ id: "sees", label: "S.E.E.S." },
+	{ id: "elizabeth", label: "伊丽莎白" },
+	{ id: "villain", label: "反派团" },
+	{ id: "coop", label: "CoOp 路人" },
+	{ id: "velvet", label: "天鹅绒房间" },
+	{ id: "other", label: "其他" },
+] as const;
+export type P3CharacterGroup = (typeof CHARACTER_GROUPS)[number]["id"];
+
+export function characterGroupLabel(id: string): string {
+	return CHARACTER_GROUPS.find((group) => group.id === id)?.label ?? id;
+}
 
 // Astro 以站点目录为工作目录（本地 dev 和 Cloudflare Pages 构建都是），public 在它下面。
 // 不能用 import.meta.url 推这个路径：打包后它指向 dist 里的 chunk。
@@ -165,6 +182,7 @@ export async function getCatalog(): Promise<P3Catalog> {
 				// 只有一个款式的套系，套系图就是商品图，不用标
 				usesSetImage: !variant.image && d.variants.length > 1,
 				price: variant.price ?? d.price,
+				jan: variant.jan ?? d.jan,
 			});
 		}
 	}
@@ -209,12 +227,16 @@ export function variantSearchText(item: P3VariantItem): string {
 		c.data.nameJa,
 		c.data.nameEn ?? "",
 		...c.data.aliases,
+		// 分类名也能搜到，比如「反派团」「CoOp」
+		characterGroupLabel(c.data.group),
 	]);
 	return [
 		item.set.data.name,
 		item.set.data.nameZh ?? "",
 		item.set.data.maker ?? "",
 		item.set.data.jan ?? "",
+		item.variant.jan ?? "",
+		item.variant.note ?? "",
 		item.type.data.group,
 		item.work.data.nameJa,
 		item.variant.name ?? "",

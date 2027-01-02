@@ -1,0 +1,21 @@
+{
+	"name": "ペルソナ３ ポータブル 女性主人公 Ani-Art アクリルスタンド vol.2",
+	"nameZh": "P3P Ani-Art 亚克力立牌 vol.2 汐见琴音（AMNIBUS）",
+	"work": "p3p",
+	"type": "acrylic-stand",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 1320,
+	"source": "https://amnibus.com/products/detail/16143",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-acrylic-stand-heroine/product.webp"
+	],
+	"spec": "本体：（約）縦75mm×横93mm／台座：（約）縦25mm×横41mm／素材：アクリル",
+	"note": "P3P 的 Ani-Art vol.2 系列（官方把 P3P 女主人公写作「女性主人公」）。AMNIBUS 页面没有 JAN 和发售日，故留空。",
+	"variants": [
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

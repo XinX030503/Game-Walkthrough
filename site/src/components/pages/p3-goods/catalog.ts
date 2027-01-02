@@ -70,6 +70,8 @@ class P3CatalogElement extends HTMLElement {
 
 	private restore(params: URLSearchParams) {
 		this.status = "";
+		// ?group=<分类> 选中整个角色分类；之后地址栏会改写成具体角色列表
+		const group = params.get("group");
 		for (const facet of facets) {
 			const ids = params.get(facet)?.split(",") ?? [];
 			this.selected[facet].clear();
@@ -77,7 +79,9 @@ class P3CatalogElement extends HTMLElement {
 				`[data-facet="${facet}"]`,
 			)) {
 				const id = button.dataset.value;
-				if (id && ids.includes(id)) this.selected[facet].add(id);
+				if (!id) continue;
+				const inGroup = facet === "character" && group === button.dataset.group;
+				if (ids.includes(id) || inGroup) this.selected[facet].add(id);
 			}
 		}
 		const search = this.querySelector<HTMLInputElement>("[data-search]");
@@ -108,6 +112,22 @@ class P3CatalogElement extends HTMLElement {
 		}
 		if (button.hasAttribute("data-reset")) {
 			this.restore(new URLSearchParams());
+		} else if (button.hasAttribute("data-group-toggle")) {
+			// 分类名：整类没选全就全选，已全选就取消整类
+			const ids = this.selected.character;
+			const members = Array.from(
+				this.querySelectorAll<HTMLElement>(
+					"[data-facet=character][data-value]",
+				),
+			).filter((chip) => chip.dataset.group === button.dataset.groupToggle);
+			const complete =
+				members.length > 0 &&
+				members.every((chip) => ids.has(chip.dataset.value ?? ""));
+			for (const chip of members) {
+				const id = chip.dataset.value ?? "";
+				if (complete) ids.delete(id);
+				else ids.add(id);
+			}
 		} else if (status) {
 			this.status = status === this.status ? "" : status;
 		} else if (facet) {
@@ -202,6 +222,22 @@ class P3CatalogElement extends HTMLElement {
 		for (const button of panel.querySelectorAll<HTMLElement>("[data-status]")) {
 			press(button, this.status === button.dataset.status);
 		}
+		for (const button of panel.querySelectorAll<HTMLElement>(
+			"[data-group-toggle]",
+		)) {
+			const members = Array.from(
+				panel.querySelectorAll<HTMLElement>(
+					"[data-facet=character][data-value]",
+				),
+			).filter((chip) => chip.dataset.group === button.dataset.groupToggle);
+			press(
+				button,
+				members.length > 0 &&
+					members.every((chip) =>
+						this.selected.character.has(chip.dataset.value ?? ""),
+					),
+			);
+		}
 		const update = (selector: string, text: string) => {
 			const el = panel.querySelector(selector);
 			if (el) el.textContent = text;
@@ -230,6 +266,7 @@ class P3CatalogElement extends HTMLElement {
 			if (ids.size) next.searchParams.set(facet, [...ids].join(","));
 			else next.searchParams.delete(facet);
 		}
+		next.searchParams.delete("group");
 		if (set) next.searchParams.set("set", set);
 		else next.searchParams.delete("set");
 		if (search) next.searchParams.set("q", search);

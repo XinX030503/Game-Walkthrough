@@ -529,7 +529,7 @@ export const zh_CN: Translation = {
 	[Key.tocCollapse]: "折叠目录",
 	[Key.p3GoodsTitle]: "谷子图鉴",
 	[Key.p3GoodsDescription]:
-		"《女神异闻录 3》S.E.E.S. 与梅蒂斯的周边收集图鉴，按角色、作品、套系和谷子类型分类。",
+		"《女神异闻录 3》出场角色的周边收集图鉴：S.E.E.S.、P3P 女主人公、伊丽莎白、反派团和社群路人，加上周年与联动里的历代主人公商品，按角色、作品、套系和谷子类型分类。",
 	[Key.p3GoodsVariants]: "个款式",
 	[Key.p3GoodsSets]: "个套系",
 	[Key.p3GoodsCharacter]: "角色",
@@ -541,6 +541,8 @@ export const zh_CN: Translation = {
 	[Key.p3GoodsOwned]: "已收集",
 	[Key.p3GoodsMissing]: "未收集",
 	[Key.p3GoodsLocal]: "收集记录仅保存在当前浏览器",
+	[Key.p3GoodsToggleGroup]: "全选或取消这个分类",
+	[Key.p3GoodsNoVariantsHint]: "已列入名册，暂时没有核实到这个角色的官方周边",
 	[Key.p3GoodsStorageError]: "无法保存收集记录，请检查浏览器存储设置。",
 	[Key.p3GoodsReset]: "重置",
 	[Key.p3GoodsSearch]: "搜索角色、套系、厂商或 JAN",

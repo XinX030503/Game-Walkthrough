@@ -267,6 +267,27 @@ p3-catalog .page-header {
 	font-variant-numeric: tabular-nums;
 }
 
+/* 角色分类名：S.E.E.S.、伊丽莎白、反派团……点一下全选或取消整类 */
+.p3-filters .p3-group-label {
+	min-height: 2.125rem;
+	padding: 0 0.625rem;
+	border: 0;
+	border-left: 2px solid var(--primary);
+	border-radius: 0;
+	background: none;
+	color: var(--primary);
+	font-size: 0.75rem;
+	font-weight: 700;
+	white-space: nowrap;
+	opacity: 0.7;
+	transition: opacity 0.2s;
+}
+
+.p3-filters .p3-group-label:hover,
+.p3-filters .p3-group-label[data-active] {
+	opacity: 1;
+}
+
 .p3-progress {
 	border-top: 1px solid var(--line-divider);
 	padding-top: 0.875rem;

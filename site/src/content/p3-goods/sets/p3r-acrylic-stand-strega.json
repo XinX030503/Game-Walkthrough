@@ -1,0 +1,23 @@
+{
+	"name": "P3R アクリルスタンド ストレガ",
+	"nameZh": "P3R 亚克力立牌 Strega（3 人套装）",
+	"work": "p3r",
+	"type": "acrylic-stand",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"jan": "4984995907246",
+	"price": 4400,
+	"release": "2024-02-02",
+	"announced": "2024-02-02",
+	"source": "https://p-ch.jp/news/13279/",
+	"images": ["/p3-goods/sets/p3r-acrylic-stand-strega/lineup.webp"],
+	"spec": "W290×H205mm／厚み3mm／素材：PMMA／原産国：中国",
+	"note": "榊贵隆也、白户阵、吉野千鸟三人一套，官方说明可以拆开组合摆放。",
+	"variants": [
+		{
+			"id": "set",
+			"characters": ["takaya-sakaki", "jin-shirato", "chidori-yoshino"],
+			"name": "3人セット"
+		}
+	]
+}

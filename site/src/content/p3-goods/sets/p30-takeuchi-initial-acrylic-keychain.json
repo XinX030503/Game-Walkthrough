@@ -1,0 +1,51 @@
+{
+	"name": "タケウチリョースケ × P30th イニシャルアクリルキーホルダー",
+	"nameZh": "竹内龙介 × P30th 首字母亚克力钥匙扣（历代主人公）",
+	"work": "p30",
+	"type": "acrylic-keychain",
+	"seller": "ヴィレッジヴァンガード（受注販売）",
+	"price": 1200,
+	"priceNote": "各1,200円（税込）",
+	"release": "2026-08",
+	"releaseNote": "2026年8月中旬～8月下旬予定（预约期 2026-06-12 至 06-28）",
+	"announced": "2026-06-12",
+	"source": "https://p-ch.jp/news/24020/",
+	"images": [
+		"/p3-goods/sets/p30-takeuchi-initial-acrylic-keychain/lineup.webp"
+	],
+	"note": "タケウチリョースケ为 30 周年新绘的历代主人公（原创服装）。全 14 种（7 位主人公各 2 种：等身和 Q 版）：P1、P2 罪、P2 罚、P3、P3P、P4、P5。这里收 P3 主人公和 P3P 女主人公，每款有独立 JAN 和官方商品图。",
+	"variants": [
+		{
+			"id": "p3-chibi",
+			"characters": ["makoto-yuki"],
+			"jan": "4560485702463",
+			"image": "/p3-goods/sets/p30-takeuchi-initial-acrylic-keychain/5065695.webp",
+			"name": "结城理（Q版）",
+			"note": "H6.1×W3.6cm／アクリル樹脂/鉄"
+		},
+		{
+			"id": "p3-toshin",
+			"characters": ["makoto-yuki"],
+			"jan": "4560485702395",
+			"image": "/p3-goods/sets/p30-takeuchi-initial-acrylic-keychain/5065688.webp",
+			"name": "结城理（等身）",
+			"note": "H6.3×W6.4cm／アクリル樹脂/鉄"
+		},
+		{
+			"id": "p3p-chibi",
+			"characters": ["p3p-heroine"],
+			"jan": "4560485702456",
+			"image": "/p3-goods/sets/p30-takeuchi-initial-acrylic-keychain/5065694.webp",
+			"name": "汐见琴音（Q版）",
+			"note": "H6.1×W3.3cm／アクリル樹脂/鉄"
+		},
+		{
+			"id": "p3p-toshin",
+			"characters": ["p3p-heroine"],
+			"jan": "4560485702388",
+			"image": "/p3-goods/sets/p30-takeuchi-initial-acrylic-keychain/5065687.webp",
+			"name": "汐见琴音（等身）",
+			"note": "H6.3×W6.4cm／アクリル樹脂/鉄"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"name": "ペルソナ３ ポータブル 主人公＆エリザベス Ani-Art マグカップ vol.2",
+	"nameZh": "P3P Ani-Art 马克杯 vol.2 结城理＆伊丽莎白（AMNIBUS）",
+	"work": "p3p",
+	"type": "apparel-daily",
+	"maker": "アルマビアンカ",
+	"seller": "AMNIBUS",
+	"price": 1650,
+	"source": "https://amnibus.com/products/detail/20019",
+	"images": [
+		"/p3-goods/sets/p3p-amnibus-aniart-vol2-mug-hero-elizabeth/product.webp"
+	],
+	"spec": "（約）直径82mm×高さ95mm",
+	"note": "男主人公和伊丽莎白同框的马克杯。",
+	"variants": [
+		{
+			"id": "set",
+			"characters": ["makoto-yuki", "elizabeth"],
+			"name": "结城理＆伊丽莎白"
+		}
+	]
+}

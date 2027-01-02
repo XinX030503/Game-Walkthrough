@@ -1,0 +1,26 @@
+{
+	"name": "P30th 主人公×ぶくぶ ちいさめアクリルスタンド",
+	"nameZh": "P30th 主人公×大川ぶくぶ 小号亚克力立牌（盲盒 8 种）",
+	"work": "p30",
+	"type": "acrylic-stand",
+	"maker": "株式会社empty",
+	"seller": "empty 公式通販（受注販売）",
+	"price": 770,
+	"priceNote": "1個770円（税込）／ブラインド仕様（種類は選べません）",
+	"release": "2026-07",
+	"releaseNote": "2026年7月予定（预约期 2026-05-20 至 06-10）",
+	"announced": "2026-05-20",
+	"source": "https://p-ch.jp/news/23731/",
+	"images": ["/p3-goods/sets/p30-bukubu-small-acrylic-stand/lineup.webp"],
+	"note": "全 8 种：P1、P2 罪、P2 罚、P3、P3P、P4、P5、P5X 的主人公（大川ぶくぶ新绘插画）。这里收 P3 主人公和 P3P 女主人公。 官方只有合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

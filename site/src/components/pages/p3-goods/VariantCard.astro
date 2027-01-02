@@ -119,6 +119,13 @@ const filterAttrs = filterable
 			)}
 		</div>
 
+		{/* 套系详情页：按角色分售时，每个款式自己的备注和 JAN */}
+		{anchorId && (item.variant.note || item.variant.jan) && (
+			<p class="text-xs text-(--content-meta) leading-relaxed">
+				{item.variant.note && <span class="block">{item.variant.note}</span>}
+				{item.variant.jan && <span class="block tabular-nums">JAN {item.variant.jan}</span>}
+			</p>
+		)}
 		{!anchorId && <a
 			href={getFacetUrl("sets", item.setId)}
 			class="mt-auto text-sm text-(--content-meta) hover:text-(--primary) transition-colors line-clamp-1"

@@ -1,0 +1,26 @@
+{
+	"name": "ねんどろいどもあ ペルソナ30周年コラボヴィネット",
+	"nameZh": "黏土人也喵 女神异闻录30周年联动摆件（P3·P4·P5 主人公）",
+	"work": "p30",
+	"type": "figure-nendoroid",
+	"maker": "グッドスマイルカンパニー",
+	"seller": "グッドスマイルカンパニー公式ショップ",
+	"jan": "4570232585225",
+	"price": 7900,
+	"releaseNote": "预约期至 2026-07-15",
+	"announced": "2026-06-05",
+	"source": "https://www.goodsmile.com/ja/product/1142036",
+	"images": [
+		"/p3-goods/sets/p30-nendoroid-vignette/product.webp",
+		"/p3-goods/sets/p30-nendoroid-vignette/group.webp"
+	],
+	"spec": "プラスチック製 塗装済み完成品・ノンスケール・専用台座付属・全高：約150mm（台座込）／原型制作：NEQ／制作協力：ねんどろん",
+	"note": "P3、P4、P5 三位主人公的新绘插画做成黏土人比例的摆件，一件商品含三人，台座带各作标志和 30 周年标志。限定商品。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p30-nendoroid-vignette/makoto-yuki.webp"
+		}
+	]
+}

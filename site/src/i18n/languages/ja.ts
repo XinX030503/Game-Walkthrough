@@ -539,7 +539,7 @@ export const ja: Translation = {
 	[Key.tocCollapse]: "目錄をたたむ",
 	[Key.p3GoodsTitle]: "グッズ図鑑",
 	[Key.p3GoodsDescription]:
-		"『ペルソナ3』S.E.E.S.とメティスのグッズ図鑑。キャラクター・作品・シリーズ・種別で分類。",
+		"『ペルソナ3』登場キャラクター（S.E.E.S.、P3P女性主人公、エリザベス、ストレガ、コミュNPC）と、周年・コラボの歴代主人公のグッズ図鑑。キャラクター・作品・シリーズ・種別で分類。",
 	[Key.p3GoodsVariants]: "点（款式）",
 	[Key.p3GoodsSets]: "シリーズ",
 	[Key.p3GoodsCharacter]: "キャラクター",
@@ -551,6 +551,9 @@ export const ja: Translation = {
 	[Key.p3GoodsOwned]: "収集済み",
 	[Key.p3GoodsMissing]: "未収集",
 	[Key.p3GoodsLocal]: "収集記録はこのブラウザにのみ保存されます",
+	[Key.p3GoodsToggleGroup]: "この分類を全選択／解除",
+	[Key.p3GoodsNoVariantsHint]:
+		"名簿に掲載済み。公式グッズはまだ確認できていません",
 	[Key.p3GoodsStorageError]:
 		"記録できません。ブラウザのストレージ設定を確認してください。",
 	[Key.p3GoodsReset]: "リセット",

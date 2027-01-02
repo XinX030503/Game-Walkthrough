@@ -131,5 +131,12 @@
 		"nameJa": "アパレル・バッグ・雑貨",
 		"group": "文具·日用",
 		"order": 19
+	},
+	{
+		"id": "rubber-strap",
+		"name": "橡胶挂件",
+		"nameJa": "ラバーストラップ・キーホルダー",
+		"group": "橡胶",
+		"order": 20
 	}
 ]

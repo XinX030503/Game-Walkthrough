@@ -145,7 +145,11 @@ const p3CharactersCollection = defineCollection({
 		nameJa: z.string(),
 		nameEn: z.string().optional(),
 		aliases: z.array(z.string()).default([]),
-		group: z.enum(["sees", "other"]).default("sees"),
+		// sees=S.E.E.S.；elizabeth=伊丽莎白（单独一类）；villain=反派团（Strega）；
+		// coop=可发展社群的路人；velvet=天鹅绒房间的其他住人；other=其余
+		group: z
+			.enum(["sees", "elizabeth", "villain", "coop", "velvet", "other"])
+			.default("sees"),
 		order: z.number().default(0),
 		bangumi: z.number().optional(),
 	}),
@@ -208,6 +212,11 @@ const p3SetsCollection = defineCollection({
 					price: z.number().nonnegative().optional(),
 					image: z.string().optional(),
 					note: z.string().optional(),
+					// 按角色分售时每个款式自己的 JAN
+					jan: z
+						.string()
+						.regex(/^\d{13}$/)
+						.optional(),
 				}),
 			)
 			.min(1),

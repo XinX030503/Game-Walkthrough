@@ -1,0 +1,20 @@
+{
+	"name": "TJMOOK ペルソナ３ リロード エリザベスのペルソナ全書風ポーチ付きBOOK",
+	"nameZh": "P3R 伊丽莎白的人格全书风收纳包附带 MOOK（宝岛社）",
+	"work": "p3r",
+	"type": "apparel-daily",
+	"maker": "株式会社宝島社",
+	"price": 3190,
+	"release": "2024-01-30",
+	"announced": "2024-02-09",
+	"source": "https://p-ch.jp/news/13766/",
+	"images": ["/p3-goods/sets/p3r-elizabeth-pouch-book/product.webp"],
+	"spec": "付録サイズ(約)：W135×H200×D40mm／タロットカード型チャーム付き",
+	"note": "杂志的附录是伊丽莎白的人格全书风收纳包。本体价格 3,190 円（税込）。",
+	"variants": [
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
+		}
+	]
+}

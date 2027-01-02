@@ -1,0 +1,25 @@
+{
+	"name": "ARTFX J エリザベス",
+	"nameZh": "ARTFX J 伊丽莎白 1/8 比例手办（寿屋）",
+	"work": "p3r",
+	"type": "figure-scale",
+	"maker": "株式会社壽屋",
+	"jan": "4934054055760",
+	"price": 19250,
+	"release": "2024-06",
+	"releaseNote": "受注期間 2023-12-14～2024-02-13／2024年6月発売",
+	"announced": "2023-12-14",
+	"source": "https://p-ch.jp/news/12787/",
+	"images": [
+		"/p3-goods/sets/p3r-elizabeth-artfx-j/product.webp",
+		"/p3-goods/sets/p3r-elizabeth-artfx-j/detail.webp"
+	],
+	"spec": "1/8スケール／PVC（非フタル酸）・ABS・PC／全高：約220mm（台座含む）",
+	"note": "手持人格全书、塔罗牌的伊丽莎白，台座是塔罗牌背面图案。JAN 取自寿屋商品链接。",
+	"variants": [
+		{
+			"id": "elizabeth",
+			"characters": ["elizabeth"]
+		}
+	]
+}

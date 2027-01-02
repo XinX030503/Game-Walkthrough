@@ -9,6 +9,7 @@ import MainGridLayout from "@/layouts/MainGridLayout.astro";
 import "@/styles/pages/card-grid.css";
 import "@/styles/pages/common.css";
 import {
+	characterGroupLabel,
 	getCatalog,
 	getFacetUrl,
 	variantsForCharacter,
@@ -35,6 +36,7 @@ const filterGroups = [
 			.map((c) => ({
 				id: c.id,
 				label: c.data.name,
+				group: c.data.group,
 				count: variantsForCharacter(catalog, c.id).length,
 			}))
 			.filter((chip) => chip.count > 0),
@@ -46,6 +48,7 @@ const filterGroups = [
 			.map((w) => ({
 				id: w.id,
 				label: w.data.short,
+				group: "",
 				count: variantsForWork(catalog, w.id).length,
 			}))
 			.filter((chip) => chip.count > 0),
@@ -57,6 +60,7 @@ const filterGroups = [
 			.map((t) => ({
 				id: t.id,
 				label: t.data.name,
+				group: "",
 				count: variantsForType(catalog, t.id).length,
 			}))
 			.filter((chip) => chip.count > 0),
@@ -129,18 +133,34 @@ const pill =
 							<button type="button" class={pill} data-facet={group.key} data-value="" data-active aria-pressed="true">
 								{i18n(I18nKey.p3GoodsAll)}
 							</button>
-							{group.chips.map((chip) => (
-								<button
-									type="button"
-									class={pill}
-									data-facet={group.key}
-									data-value={chip.id}
-									data-label={chip.label}
-									aria-pressed="false"
-								>
-									{chip.label}
-									<span class="pill-count">{chip.count}</span>
-								</button>
+							{group.chips.map((chip, index) => (
+								<>
+									{/* 角色按分类分段显示：S.E.E.S.、伊丽莎白、反派团……点分类名选中整类 */}
+									{group.key === "character" &&
+										(index === 0 || group.chips[index - 1].group !== chip.group) && (
+											<button
+												type="button"
+												class="p3-group-label"
+												data-group-toggle={chip.group}
+												aria-pressed="false"
+												title={i18n(I18nKey.p3GoodsToggleGroup)}
+											>
+												{characterGroupLabel(chip.group)}
+											</button>
+										)}
+									<button
+										type="button"
+										class={pill}
+										data-facet={group.key}
+										data-value={chip.id}
+										data-label={chip.label}
+										data-group={group.key === "character" ? chip.group : undefined}
+										aria-pressed="false"
+									>
+										{chip.label}
+										<span class="pill-count">{chip.count}</span>
+									</button>
+								</>
 							))}
 						</div>
 					</div>

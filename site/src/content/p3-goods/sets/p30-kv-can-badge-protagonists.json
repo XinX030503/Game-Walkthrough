@@ -1,0 +1,28 @@
+{
+	"name": "P30th KV 缶バッジ 8種",
+	"nameZh": "P30th 主视觉历代主人公吧唧（8 种）",
+	"work": "p30",
+	"type": "badge",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 550,
+	"priceNote": "各550円（税込）",
+	"release": "2026-04",
+	"releaseNote": "2026年4月下旬（アトラスDショップ）",
+	"announced": "2026-01-08",
+	"source": "https://p-ch.jp/news/21781/",
+	"images": ["/p3-goods/sets/p30-kv-can-badge-protagonists/lineup.webp"],
+	"spec": "56mmφ／素材：ブリキ・PET・紙／原産国：中国",
+	"note": "全 8 种：P1、P2 罪、P2 罚、P3、P3P、P4、P5、P5X 的主人公。这里收 P3 主人公和 P3P 女主人公。 P3 主人公有官方单品图，其余款式用合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p30-kv-can-badge-protagonists/makoto-yuki.webp"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

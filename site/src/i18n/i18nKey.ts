@@ -553,6 +553,8 @@ enum I18nKey {
 	p3GoodsBrowseBy = "p3GoodsBrowseBy",
 	p3GoodsImageNote = "p3GoodsImageNote",
 	p3GoodsUnknownPrice = "p3GoodsUnknownPrice",
+	p3GoodsToggleGroup = "p3GoodsToggleGroup",
+	p3GoodsNoVariantsHint = "p3GoodsNoVariantsHint",
 }
 
 export default I18nKey;

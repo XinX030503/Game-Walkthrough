@@ -1,22 +1,33 @@
 {
-	"name": "P30th×猫部 猫化マスコット（P3主人公）",
-	"nameZh": "女神异闻录30周年×Felissimo猫部 猫化毛绒挂件（P3主人公）",
-	"work": "p3",
+	"name": "P30th×猫部 猫化マスコット（歴代主人公）",
+	"nameZh": "P30th×Felissimo 猫部 猫化毛绒挂件（历代主人公）",
+	"work": "p30",
 	"type": "plush-keychain",
 	"maker": "株式会社フェリシモ",
-	"seller": "フェリシモ公式通販",
+	"seller": "フェリシモ公式通販（受注生産）",
 	"price": 3299,
 	"release": "2027-06",
-	"releaseNote": "2027年6月下旬～7月下旬頃お届け予定（追加予約分）",
-	"announced": "2026-12-23",
+	"releaseNote": "2027年6月下旬～7月下旬頃お届け予定（2026-12-23 起的追加预约分）。第 1 弹 P3·P4·P5 的发货时间官方文章没有写",
+	"announced": "2026-06-04",
 	"source": "https://p-ch.jp/news/27473/",
-	"images": ["/p3-goods/sets/p3-30th-felissimo-cat-mascot/lineup.webp"],
-	"spec": "縦約13cm×横約10cm×厚み約4cm／ポリエステル100%／ボールチェーン付",
-	"note": "全7種の歴代主人公シリーズ（P1/P2罪/P2罰/P3/P3P女主/P4/P5）のうち、本図鑑はP3主人公を収録。",
+	"images": [
+		"/p3-goods/sets/p3-30th-felissimo-cat-mascot/lineup.webp",
+		"/p3-goods/sets/p3-30th-felissimo-cat-mascot/lineup-7.webp"
+	],
+	"spec": "縦約13cm（耳の長さ含まず）、横約10cm、厚み約4cm／ポリエステル100%／ボールチェーン付き",
+	"note": "全 7 种，按主人公单卖。第 1 弹（2026-06-04，https://p-ch.jp/news/23879/）是 P3、P4、P5 的主人公，2026-12-23 追加 P1、P2 罪、P2 罚、P3P 的主人公。这里收 P3 主人公和 P3P 女主人公。",
 	"variants": [
 		{
 			"id": "makoto-yuki",
-			"characters": ["makoto-yuki"]
+			"characters": ["makoto-yuki"],
+			"image": "/p3-goods/sets/p3-30th-felissimo-cat-mascot/makoto-yuki.webp",
+			"note": "第 1 弹（2026-06-04 起）"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"image": "/p3-goods/sets/p3-30th-felissimo-cat-mascot/p3p-heroine.webp",
+			"note": "2026-12-23 追加阵容"
 		}
 	]
 }

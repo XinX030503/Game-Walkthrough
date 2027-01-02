@@ -1,0 +1,21 @@
+{
+	"name": "キューティ１プラス 『ペルソナ』シリーズ ペルソナ3 主人公",
+	"nameZh": "Cutie1+ 女神异闻录系列 结城理（25 周年历代主人公）",
+	"work": "p25",
+	"type": "figure-deformed",
+	"maker": "株式会社プライム１スタジオ",
+	"price": 5000,
+	"release": "2022-11",
+	"releaseNote": "2022年11月発売予定（受注期間 2021-09-30～11-30）",
+	"announced": "2021-09-30",
+	"source": "https://p-ch.jp/news/6691/",
+	"images": ["/p3-goods/sets/p25-cutie1-plus-protagonists/product.webp"],
+	"spec": "H：約12cm／本体：PVC/ABS、ベース：ABS",
+	"note": "25 周年的 Cutie1+ 历代主人公共 5 款：P1、P2 罪、P3、P4、P5 的主人公，没有 P3P 女主人公。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		}
+	]
+}

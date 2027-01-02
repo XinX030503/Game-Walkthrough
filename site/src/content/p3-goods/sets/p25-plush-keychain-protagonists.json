@@ -1,0 +1,24 @@
+{
+	"name": "主人公ぬいぐるみキーホルダー7種",
+	"nameZh": "P25th【ペルソナ25周年】主人公毛绒挂件（7 种）",
+	"work": "p25",
+	"type": "plush-keychain",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ・animate ONLINE SHOP",
+	"price": 1650,
+	"priceNote": "各1,650円（税込）",
+	"announced": "2021-08-24",
+	"source": "https://p-ch.jp/news/6160/",
+	"images": ["/p3-goods/sets/p25-plush-keychain-protagonists/lineup.webp"],
+	"note": "全 7 种：P1、P2 罪、P2 罚、P3、P3P 女主人公、P4、P5 的主人公。这里收 P3 主人公和 P3P 女主人公；官方只有合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

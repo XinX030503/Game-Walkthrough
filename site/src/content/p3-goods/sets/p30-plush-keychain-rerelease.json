@@ -1,0 +1,31 @@
+{
+	"name": "『ペルソナ』シリーズ歴代主人公 ぬいぐるみキーホルダー（再販版）",
+	"nameZh": "女神异闻录系列 历代主人公毛绒挂件（再贩 9 种）",
+	"work": "p30",
+	"type": "plush-keychain",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ",
+	"price": 1760,
+	"priceNote": "各1,760円（税込）",
+	"release": "2026-02-27",
+	"releaseNote": "2026年2月27日19:00販売開始／2026年8月中旬頃お届け予定",
+	"announced": "2026-02-27",
+	"source": "https://p-ch.jp/news/22871/",
+	"images": ["/p3-goods/sets/p30-plush-keychain-rerelease/lineup.webp"],
+	"spec": "本体サイズ：約11cm／素材：ポリエステル（本体）、ナイロン（頭のひも）、鉄（ボールチェーン）／原産国：中国",
+	"note": "全 9 种：P1、P2 罪、P2 罚、P3、P3P 女主人公、P3R、P4G、P5R 的主人公和 P5R ジョーカー。部分款式由 25 周年版焕新而来。这里收 P3 主人公和 P3P 女主人公；P3R 主人公和 P3R 第 1 弹是同一商品（JAN 4984995906690），不重复收录。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"],
+			"jan": "4984995909660",
+			"image": "/p3-goods/sets/p30-plush-keychain-rerelease/makoto-yuki.webp"
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"],
+			"jan": "4984995909677",
+			"image": "/p3-goods/sets/p30-plush-keychain-rerelease/p3p-heroine.webp"
+		}
+	]
+}

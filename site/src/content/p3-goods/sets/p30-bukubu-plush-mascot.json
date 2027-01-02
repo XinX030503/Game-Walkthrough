@@ -1,0 +1,27 @@
+{
+	"name": "P30th 主人公×ぶくぶ ぬいぐるみマスコット",
+	"nameZh": "P30th 主人公×大川ぶくぶ 毛绒挂件（8 种）",
+	"work": "p30",
+	"type": "plush",
+	"maker": "株式会社empty",
+	"seller": "SEGA STORE TOKYO・アニメイト・あみあみ・コトブキヤの一部店舗（店舗先行販売）",
+	"price": 2200,
+	"priceNote": "1個2,200円（税込）",
+	"release": "2026-07-17",
+	"releaseNote": "2026年7月17日(金)より店舗先行販売",
+	"announced": "2026-07-10",
+	"source": "https://p-ch.jp/news/24668/",
+	"images": ["/p3-goods/sets/p30-bukubu-plush-mascot/lineup.webp"],
+	"spec": "全8種",
+	"note": "全 8 种：P1、P2 罪、P2 罚、P3、P3P、P4、P5、P5X 的主人公（大川ぶくぶ新绘插画）。这里收 P3 主人公和 P3P 女主人公。 官方只有合影。",
+	"variants": [
+		{
+			"id": "makoto-yuki",
+			"characters": ["makoto-yuki"]
+		},
+		{
+			"id": "p3p-heroine",
+			"characters": ["p3p-heroine"]
+		}
+	]
+}

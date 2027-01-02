@@ -1,0 +1,29 @@
+{
+	"name": "シリーズポスター風トレーディングアクリルスタンド（全11種）",
+	"nameZh": "P25th 各作海报风盲盒亚克力立牌（全 11 种）",
+	"work": "p25",
+	"type": "acrylic-stand",
+	"maker": "ATLUS",
+	"seller": "アトラスDショップ・animate ONLINE SHOP",
+	"price": 1100,
+	"priceNote": "1個入り1,100円（税込）／1BOX 12,100円（税込）",
+	"announced": "2021-08-24",
+	"source": "https://p-ch.jp/news/6160/",
+	"images": [
+		"/p3-goods/sets/p25-trading-acrylic-stand-series-poster/lineup.webp"
+	],
+	"spec": "全11種（公開9種＋シークレット2種）／ランダム仕様",
+	"note": "历代作品包装海报风的立牌，公开 9 种加隐藏 2 种。这里收公开的《女神异闻录3》和《3 FES》两种（封面上是结城理）；官方只有合影。",
+	"variants": [
+		{
+			"id": "p3",
+			"characters": ["makoto-yuki"],
+			"name": "ペルソナ3"
+		},
+		{
+			"id": "p3-fes",
+			"characters": ["makoto-yuki"],
+			"name": "ペルソナ3 フェス"
+		}
+	]
+}
